@@ -56,6 +56,14 @@ body.theme-luxury-glass {
     --accent: #fde047;
 }
 
+body.theme-academy-pro {
+    --page-bg: #0b1f33;
+    --page-grad: linear-gradient(160deg, rgba(11, 31, 51, 0.92) 0%, rgba(15, 118, 110, 0.76) 55%, rgba(20, 184, 166, 0.22) 100%);
+    --surface-bg: rgba(10, 37, 64, 0.93);
+    --surface-border: #2dd4bf;
+    --accent: #2dd4bf;
+}
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 html, body {
@@ -82,7 +90,6 @@ body::before {
     pointer-events: none;
 }
 
-/* نوار ناوبری بالا */
 .top-nav {
     position: sticky;
     top: 0;
@@ -157,11 +164,29 @@ body::before {
     border: 1.5px solid #bbf7d0;
     font-weight: 900;
 }
+.nav-btn.changelog-pill {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%);
+    color: #ffffff;
+    border: 1.5px solid #bae6fd;
+    font-weight: 900;
+}
 .nav-btn.admin-pill {
     background: #0f172a;
     color: #facc15;
     border: 1.5px solid #facc15;
     font-weight: 900;
+}
+
+.lang-select-box {
+    background: #0f172a;
+    color: #facc15;
+    border: 1.5px solid var(--accent);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 900;
+    cursor: pointer;
 }
 
 .main-shell {
@@ -173,7 +198,6 @@ body::before {
     gap: 18px;
 }
 
-/* بنر نصب اپلیکیشن روی گوشی */
 .install-app-strip {
     background: linear-gradient(90deg, rgba(20, 83, 45, 0.94) 0%, rgba(15, 23, 42, 0.95) 55%, rgba(113, 63, 18, 0.92) 100%);
     border: 2px solid #facc15;
@@ -195,9 +219,11 @@ body::before {
     color: #facc15;
 }
 .install-app-text span {
+    display: block;
     font-size: 13px;
     font-weight: 700;
     color: #e2e8f0;
+    margin-top: 2px;
 }
 
 .install-action-btn {
@@ -212,11 +238,10 @@ body::before {
     cursor: pointer;
 }
 
-/* نوار افقی ۴ سبک طراحی هم‌اندازه */
 .style-switcher-bar {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
     align-items: stretch;
 }
 
@@ -227,9 +252,9 @@ body::before {
     color: #ffffff;
     border: 2px solid rgba(250, 204, 21, 0.45);
     border-radius: 18px;
-    padding: 13px 16px;
+    padding: 12px 12px;
     font-family: inherit;
-    font-size: 14.5px;
+    font-size: 13.5px;
     font-weight: 900;
     cursor: pointer;
     text-align: center;
@@ -248,13 +273,16 @@ body::before {
     border-color: #ffffff;
     box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.45);
 }
+body.theme-academy-pro .style-choice-btn.active-style {
+    background: linear-gradient(135deg, #2dd4bf 0%, #0d9488 100%);
+    color: #042f2e;
+}
 .style-choice-btn small {
-    font-size: 11.5px;
+    font-size: 11px;
     font-weight: 700;
     opacity: 0.92;
 }
 
-/* بنر اصلی و عکس محصل */
 .hero-banner {
     background: var(--surface-bg);
     backdrop-filter: blur(12px);
@@ -332,6 +360,7 @@ body.theme-modern-edu .hero-center {
     text-shadow: 0 4px 16px rgba(0, 0, 0, 0.65);
     line-height: 1.15;
 }
+body.theme-academy-pro .hero-main-heading { color: #2dd4bf; }
 .hero-main-heading span {
     display: block;
     color: #ffffff;
@@ -373,7 +402,7 @@ body.theme-modern-edu .hero-main-heading span { color: #0f172a; }
     flex-wrap: wrap;
     background: rgba(5, 9, 17, 0.85);
     border: 1.5px solid var(--accent);
-    color: #facc15;
+    color: var(--accent);
     padding: 8px 18px;
     border-radius: 14px;
     font-size: 14px;
@@ -381,7 +410,6 @@ body.theme-modern-edu .hero-main-heading span { color: #0f172a; }
     font-variant-numeric: tabular-nums;
 }
 
-/* دو ردیف افقی ۵تایی کنار هم (مجموعاً ۱۰ بخش) */
 .horizontal-row-5 {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -469,7 +497,6 @@ body.theme-luxury-glass .section-horiz-card:nth-child(5) { animation-delay: 1.6s
     width: 100%;
 }
 
-/* پنل بازشونده محتوای کامل هر بخش */
 .drawer-panel {
     display: none;
     background: var(--drawer-bg);
@@ -510,7 +537,6 @@ body.theme-luxury-glass .section-horiz-card:nth-child(5) { animation-delay: 1.6s
     cursor: pointer;
 }
 
-/* چهار ستون افقی پایین صفحه با اندازه یکسان */
 .four-info-cols {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -588,7 +614,6 @@ body.theme-luxury-glass .section-horiz-card:nth-child(5) { animation-delay: 1.6s
     font-size: clamp(14px, 2.2vw, 18.5px);
 }
 
-/* استایل عناصر داخلی سطوح و درس‌ها */
 .level-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
 .level-row-btn {
     display: flex; align-items: stretch; border-radius: 16px; overflow: hidden;
@@ -694,11 +719,25 @@ textarea { min-height: 95px; resize: vertical; }
 .quiz-option.right { background: #2563eb; color: #ffffff; border-color: #1e40af; }
 .quiz-option.wrong { background: #dc2626; color: #ffffff; border-color: #991b1b; }
 
-/* واکنش‌گرا در تبلت و موبایل */
+.changelog-badge {
+    display: inline-block;
+    background: #0b2144;
+    color: #facc15;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 900;
+    margin-inline-start: 8px;
+}
+
+@media (max-width: 1100px) {
+    .style-switcher-bar { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 960px) {
     .hero-banner { grid-template-columns: 1fr; }
     .student-photo-box { max-width: 290px; margin: 0 auto; }
-    .style-switcher-bar, .four-info-cols { grid-template-columns: repeat(2, 1fr); }
+    .four-info-cols { grid-template-columns: repeat(2, 1fr); }
     .horizontal-row-5 { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -722,56 +761,66 @@ textarea { min-height: 95px; resize: vertical; }
     <div class="nav-wrap">
         <a href="#top" class="brand-link" onclick="closeDrawerPanel()">
             <span style="font-size:28px;">👑</span>
-            <span class="brand-title-box">KING ASAD <small>DEUTSCH LERNEN</small></span>
+            <span class="brand-title-box">KING ASAD <small data-i18n="brandSub">DEUTSCH LERNEN</small></span>
         </a>
         <div class="nav-menu">
-            <button type="button" class="nav-btn home-pill" onclick="closeDrawerPanel()">🏠 Home</button>
-            <button type="button" class="nav-btn install-pill" onclick="triggerAppInstall()">📲 نصب اپ</button>
-            <button type="button" class="nav-btn" onclick="openSection('levels')">📚 Lernen</button>
-            <button type="button" class="nav-btn" onclick="openSection('podcasts')">🎧 Podcast</button>
-            <button type="button" class="nav-btn" onclick="openSection('solver')">🎮 Übungen</button>
-            <button type="button" class="nav-btn" onclick="openSection('quiz')">🎓 Prüfung</button>
-            <button type="button" class="nav-btn" onclick="openSection('grammar')">ℹ️ Info</button>
-            <button type="button" class="nav-btn admin-pill" onclick="openSection('videos')">⚙ Admin</button>
+            <button type="button" class="nav-btn home-pill" onclick="closeDrawerPanel()" data-i18n="navHome">🏠 Home</button>
+            <button type="button" class="nav-btn install-pill" onclick="triggerAppInstall()" data-i18n="navInstall">📲 نصب اپ</button>
+            <button type="button" class="nav-btn" onclick="openSection('levels')" data-i18n="navLernen">📚 Lernen</button>
+            <button type="button" class="nav-btn" onclick="openSection('podcasts')" data-i18n="navPodcast">🎧 Podcast</button>
+            <button type="button" class="nav-btn" onclick="openSection('solver')" data-i18n="navUebungen">🎮 Übungen</button>
+            <button type="button" class="nav-btn" onclick="openSection('quiz')" data-i18n="navPruefung">🎓 Prüfung</button>
+            <button type="button" class="nav-btn" onclick="openSection('grammar')" data-i18n="navInfo">ℹ️ Info</button>
+            <button type="button" class="nav-btn changelog-pill" onclick="openSection('changelog')" data-i18n="navChangelog">🆕 صفحه تغییرات</button>
+            <button type="button" class="nav-btn admin-pill" onclick="openSection('videos')" data-i18n="navAdmin">⚙ Admin</button>
+
+            <select id="siteLangSelect" class="lang-select-box" onchange="setSiteLanguage(this.value)" aria-label="انتخاب زبان سایت">
+                <option value="fa">🌐 فارسی / دری</option>
+                <option value="ar">🇸🇦 العربية</option>
+                <option value="de">🇩🇪 Deutsch</option>
+                <option value="en">🇬🇧 English</option>
+                <option value="tr">🇹🇷 Türkçe</option>
+            </select>
         </div>
     </div>
 </nav>
 
 <div class="main-shell" id="top">
-    <!-- نوار نصب اپلیکیشن روی تلفن -->
     <section class="install-app-strip" id="appInstallBanner">
         <div class="install-app-text">
-            <strong>📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی</strong>
-            <span id="installStatusNote">این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.</span>
+            <strong data-i18n="installTitle">📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی</strong>
+            <span id="installStatusNote" data-i18n="installDesc">این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.</span>
         </div>
-        <button type="button" class="install-action-btn" id="installAppBtn" onclick="triggerAppInstall()">⬇ نصب اپلیکیشن روی گوشی</button>
+        <button type="button" class="install-action-btn" id="installAppBtn" onclick="triggerAppInstall()" data-i18n="installBtn">⬇ نصب اپلیکیشن روی گوشی</button>
     </section>
 
-    <!-- ۴ سبک طراحی به‌صورت افقی و هم‌اندازه -->
     <section class="style-switcher-bar" aria-label="انتخاب سبک طراحی">
         <button type="button" class="style-choice-btn active-style" id="st-black-gold" onclick="setSiteTheme('theme-black-gold', 'st-black-gold')">
             👑 Black &amp; Gold
-            <small>مشکی و طلایی • لوکس و سلطنتی</small>
+            <small data-i18n="stBlackGoldSub">مشکی و طلایی • لوکس و سلطنتی</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-german" onclick="setSiteTheme('theme-german', 'st-german')">
             🇩🇪 German Style
-            <small>سیاه، سرخ و زرد • پرچم آلمان</small>
+            <small data-i18n="stGermanSub">سیاه، سرخ و زرد • پرچم آلمان</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-modern-edu" onclick="setSiteTheme('theme-modern-edu', 'st-modern-edu')">
             📘 Modern Education
-            <small>آبی و سفید • مدرن و آموزشی</small>
+            <small data-i18n="stModernEduSub">آبی و سفید • مدرن و آموزشی</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-luxury-glass" onclick="setSiteTheme('theme-luxury-glass', 'st-luxury-glass')">
             ✨ Luxury Glass
-            <small>شیشه‌ای، نورپردازی و متحرک</small>
+            <small data-i18n="stGlassSub">شیشه‌ای، نورپردازی و متحرک</small>
+        </button>
+        <button type="button" class="style-choice-btn" id="st-academy-pro" onclick="setSiteTheme('theme-academy-pro', 'st-academy-pro')">
+            🎓 Academy Pro
+            <small data-i18n="stAcademySub">سبزآبی آموزشی • فضای درس و مطالعه</small>
         </button>
     </section>
 
-    <!-- بنر اصلی با نام سایت، پرچم‌ها، ساعت و تاریخ جهانی و عکس محصل -->
     <section class="hero-banner">
         <div class="student-photo-box">
             <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" alt="محصل زبان آلمانی">
-            <span>🎓 محصل زبان آلمانی • KING ASAD</span>
+            <span data-i18n="studentCaption">🎓 محصل زبان آلمانی • KING ASAD</span>
         </div>
 
         <div class="hero-center">
@@ -790,155 +839,577 @@ textarea { min-height: 95px; resize: vertical; }
                 <span style="font-size:32px;">🇦🇫</span>
             </div>
 
-            <div class="hero-slogan-gold">Deutsch einfach – Schritt für Schritt!</div>
-            <div class="hero-slogan-sub">🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!</div>
+            <div class="hero-slogan-gold" data-i18n="sloganGold">Deutsch einfach – Schritt für Schritt!</div>
+            <div class="hero-slogan-sub" data-i18n="sloganSub">🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!</div>
             <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت و تاریخ روز جهانی...</div>
         </div>
     </section>
 
-    <!-- ردیف اول افقی: ۵ بخش مستقل کنار هم (-----) -->
     <section class="horizontal-row-5" aria-label="ردیف اول افقی بخش‌های سایت">
         <button type="button" class="section-horiz-card sc-1" id="mcard-podcasts" onclick="openSection('podcasts')">
             <div class="sc-icon">🎧</div>
-            <div class="sc-title-fa">پادکست‌های آلمانی</div>
+            <div class="sc-title-fa" data-i18n="c1Title">پادکست‌های آلمانی</div>
             <div class="sc-sub-de">Deutsche Podcasts</div>
-            <div class="sc-pill">▶ شنیدن پادکست</div>
+            <div class="sc-pill" data-i18n="c1Pill">▶ شنیدن پادکست</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-2" id="mcard-levels" onclick="openSection('levels')">
             <div class="sc-icon">📚</div>
-            <div class="sc-title-fa">درس‌های A1 تا C1</div>
+            <div class="sc-title-fa" data-i18n="c2Title">درس‌های A1 تا C1</div>
             <div class="sc-sub-de">Deutsch Kurse</div>
-            <div class="sc-pill">▶ شروع درس‌ها</div>
+            <div class="sc-pill" data-i18n="c2Pill">▶ شروع درس‌ها</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-3" id="mcard-twoway" onclick="openSection('twoway')">
             <div class="sc-icon">💬</div>
-            <div class="sc-title-fa">مکالمه و ترجمه فارسی</div>
+            <div class="sc-title-fa" data-i18n="c3Title">مکالمه و ترجمه فارسی</div>
             <div class="sc-sub-de">Dialogue &amp; Übersetzung</div>
-            <div class="sc-pill">▶ ترجمه و مکالمه</div>
+            <div class="sc-pill" data-i18n="c3Pill">▶ ترجمه و مکالمه</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-4" id="mcard-quiz" onclick="openSection('quiz')">
             <div class="sc-icon">📝</div>
-            <div class="sc-title-fa">تمرین و آزمون</div>
+            <div class="sc-title-fa" data-i18n="c4Title">تمرین و آزمون</div>
             <div class="sc-sub-de">Übungen &amp; Tests</div>
-            <div class="sc-pill">▶ شروع آزمون</div>
+            <div class="sc-pill" data-i18n="c4Pill">▶ شروع آزمون</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-5" id="mcard-dict" onclick="openSection('dict')">
             <div class="sc-icon">📖</div>
-            <div class="sc-title-fa">فرهنگ لغات آنلاین</div>
+            <div class="sc-title-fa" data-i18n="c5Title">فرهنگ لغات آنلاین</div>
             <div class="sc-sub-de">Online Wörterbuch</div>
-            <div class="sc-pill">▶ جستجوی لغت</div>
+            <div class="sc-pill" data-i18n="c5Pill">▶ جستجوی لغت</div>
         </button>
     </section>
 
-    <!-- ردیف دوم افقی: ۵ بخش مستقل کنار هم (-----) -->
     <section class="horizontal-row-5" aria-label="ردیف دوم افقی بخش‌های سایت">
         <button type="button" class="section-horiz-card sc-6" id="mcard-translator" onclick="openSection('translator')">
             <div class="sc-icon">🌐</div>
-            <div class="sc-title-fa">مترجم نامحدود + عکس</div>
+            <div class="sc-title-fa" data-i18n="c6Title">مترجم نامحدود + عکس</div>
             <div class="sc-sub-de">Übersetzer &amp; Foto-Scan</div>
-            <div class="sc-pill">▶ ترجمه و اسکن</div>
+            <div class="sc-pill" data-i18n="c6Pill">▶ ترجمه و اسکن</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-7" id="mcard-grammar" onclick="openSection('grammar')">
             <div class="sc-icon">📐</div>
-            <div class="sc-title-fa">گرامر و کتاب A1–C1</div>
+            <div class="sc-title-fa" data-i18n="c7Title">گرامر و کتاب A1–C1</div>
             <div class="sc-sub-de">Grammatik &amp; Bücher</div>
-            <div class="sc-pill">▶ قواعد و کتاب‌ها</div>
+            <div class="sc-pill" data-i18n="c7Pill">▶ قواعد و کتاب‌ها</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-8" id="mcard-solver" onclick="openSection('solver')">
             <div class="sc-icon">🧩</div>
-            <div class="sc-title-fa">حل‌کننده سؤال و گرامر</div>
+            <div class="sc-title-fa" data-i18n="c8Title">حل‌کننده سؤال و گرامر</div>
             <div class="sc-sub-de">Aufgaben &amp; Tipps</div>
-            <div class="sc-pill">▶ حل تمرین</div>
+            <div class="sc-pill" data-i18n="c8Pill">▶ حل تمرین</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-9" id="mcard-videos" onclick="openSection('videos')">
             <div class="sc-icon">🎬</div>
-            <div class="sc-title-fa">ویدیوهای آموزشی</div>
+            <div class="sc-title-fa" data-i18n="c9Title">ویدیوهای آموزشی</div>
             <div class="sc-sub-de">Lernvideos A1–C1</div>
-            <div class="sc-pill">▶ تماشای ویدیو</div>
+            <div class="sc-pill" data-i18n="c9Pill">▶ تماشای ویدیو</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-10" id="mcard-worldinfo" onclick="openSection('worldinfo')">
             <div class="sc-icon">🕒</div>
-            <div class="sc-title-fa">ساعت و تاریخ جهانی</div>
+            <div class="sc-title-fa" data-i18n="c10Title">ساعت و تاریخ جهانی</div>
             <div class="sc-sub-de">Weltzeit &amp; Info</div>
-            <div class="sc-pill">▶ مشاهده ساعت‌ها</div>
+            <div class="sc-pill" data-i18n="c10Pill">▶ مشاهده ساعت‌ها</div>
         </button>
     </section>
 
-    <!-- پنجره بازشونده محتوای کامل هر بخش -->
     <section class="drawer-panel" id="drawerPanel">
         <div class="drawer-head">
             <h2 class="drawer-title" id="drawerHeading">بخش آموزشی</h2>
-            <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و بازگشت به بخش</button>
+            <button type="button" class="btn-close-box" onclick="closeDrawerPanel()" data-i18n="closeBtn">✕ بستن و بازگشت به بخش</button>
         </div>
         <div id="drawerBody"></div>
     </section>
 
-    <!-- چهار ستون افقی پایین صفحه با اندازه یکسان -->
     <section class="four-info-cols">
         <div class="info-col-box">
-            <div class="info-col-title">⭐ Wichtige Links</div>
+            <div class="info-col-title" data-i18n="col1Title">⭐ Wichtige Links</div>
             <ul class="quick-links-list">
-                <li><button type="button" onclick="openSection('grammar')">📐 Grammatik (گرامر A1–C1)</button></li>
-                <li><button type="button" onclick="openSection('levels')">📚 Vokabeln &amp; Kurse (درس‌ها)</button></li>
-                <li><button type="button" onclick="openSection('dict')">🔍 Online Wörterbuch (لغت‌نامه)</button></li>
-                <li><button type="button" onclick="openSection('solver')">💡 Deutsch Tipps (حل تمرین)</button></li>
+                <li><button type="button" onclick="openSection('grammar')" data-i18n="ql1">📐 Grammatik (گرامر A1–C1)</button></li>
+                <li><button type="button" onclick="openSection('levels')" data-i18n="ql2">📚 Vokabeln &amp; Kurse (درس‌ها)</button></li>
+                <li><button type="button" onclick="openSection('dict')" data-i18n="ql3">🔍 Online Wörterbuch (لغت‌نامه)</button></li>
+                <li><button type="button" onclick="openSection('changelog')" data-i18n="ql4">🆕 صفحه تغییرات (Changelog)</button></li>
             </ul>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">🕒 Online Uhren</div>
+            <div class="info-col-title" data-i18n="col2Title">🕒 Online Uhren</div>
             <div class="clocks-2x2">
                 <div class="clock-cell">
-                    <div class="clock-city">🇦🇫 Afghanistan</div>
-                    <div class="clock-val" id="clk-af">--:--</div>
+                    <div class="clock-city" data-i18n="cityAf">🇦🇫 Afghanistan</div>
+                    <div class="clock-val" id="clk-af">--:--:--</div>
                 </div>
                 <div class="clock-cell">
-                    <div class="clock-city">🇮🇷 Iran</div>
-                    <div class="clock-val" id="clk-ir">--:--</div>
+                    <div class="clock-city" data-i18n="cityIr">🇮🇷 Iran</div>
+                    <div class="clock-val" id="clk-ir">--:--:--</div>
                 </div>
                 <div class="clock-cell">
-                    <div class="clock-city">🇩🇪 Europa</div>
-                    <div class="clock-val" id="clk-de">--:--</div>
+                    <div class="clock-city" data-i18n="cityDe">🇩🇪 Europa</div>
+                    <div class="clock-val" id="clk-de">--:--:--</div>
                 </div>
                 <div class="clock-cell">
-                    <div class="clock-city">🌍 Global UTC</div>
-                    <div class="clock-val" id="clk-utc">--:--</div>
+                    <div class="clock-city" data-i18n="cityUtc">🌍 Global UTC</div>
+                    <div class="clock-val" id="clk-utc">--:--:--</div>
                 </div>
             </div>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">📢 Willkommen!</div>
+            <div class="info-col-title" data-i18n="col3Title">📢 Willkommen!</div>
             <div class="welcome-box-txt">
-                به سایت آموزشی
+                <span data-i18n="welcomePrefix">به سایت آموزشی</span>
                 <strong>KING ASAD DEUTSCH LERNEN</strong>
-                <div>خوش آمدید! • جلسات تمرینی هر چهارشنبه</div>
+                <div data-i18n="welcomeSub">خوش آمدید! • جلسات تمرینی هر چهارشنبه</div>
             </div>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">📞 Kontakt</div>
-            <div style="font-size:12.5px;font-weight:800;color:#334155;text-align:center;">Bestellung &amp; Fragen</div>
+            <div class="info-col-title" data-i18n="col4Title">📞 Kontakt</div>
+            <div style="font-size:12.5px;font-weight:800;color:#334155;text-align:center;" data-i18n="contactSub">پرسش‌ها و ارتباط مستقیم</div>
             <a class="wa-link-btn" href="https://wa.me/4915212898695" target="_blank" rel="noopener">💬 WhatsApp</a>
             <a class="tg-link-btn" href="https://t.me/" target="_blank" rel="noopener">✈ Telegram</a>
         </div>
     </section>
 
-    <footer class="bottom-ribbon-bar">
+    <footer class="bottom-ribbon-bar" data-i18n="footerRibbon">
         🎓 Lernen von Profis &nbsp;|&nbsp; 🛡️ 100% Kostenlos &nbsp;|&nbsp; 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛
     </footer>
 </div>
 
 <script>
-/* ایجاد آیکون و Manifest داخلی برای نصب به‌عنوان اپ روی گوشی (PWA) */
+var UI_I18N = {
+    fa: {
+        dir: 'rtl', langTag: 'fa', brandSub: 'DEUTSCH LERNEN',
+        navHome: '🏠 Home', navInstall: '📲 نصب اپ', navLernen: '📚 Lernen', navPodcast: '🎧 Podcast',
+        navUebungen: '🎮 Übungen', navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 صفحه تغییرات', navAdmin: '⚙ Admin',
+        installTitle: '📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی',
+        installDesc: 'این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.',
+        installBtn: '⬇ نصب اپلیکیشن روی گوشی',
+        stBlackGoldSub: 'مشکی و طلایی • لوکس و سلطنتی',
+        stGermanSub: 'سیاه، سرخ و زرد • پرچم آلمان',
+        stModernEduSub: 'آبی و سفید • مدرن و آموزشی',
+        stGlassSub: 'شیشه‌ای، نورپردازی و متحرک',
+        stAcademySub: 'سبزآبی آموزشی • فضای درس و مطالعه',
+        studentCaption: '🎓 محصل زبان آلمانی • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!',
+        c1Title: 'پادکست‌های آلمانی', c1Pill: '▶ شنیدن پادکست',
+        c2Title: 'درس‌های A1 تا C1', c2Pill: '▶ شروع درس‌ها',
+        c3Title: 'مکالمه و ترجمه فارسی', c3Pill: '▶ ترجمه و مکالمه',
+        c4Title: 'تمرین و آزمون', c4Pill: '▶ شروع آزمون',
+        c5Title: 'فرهنگ لغات آنلاین', c5Pill: '▶ جستجوی لغت',
+        c6Title: 'مترجم نامحدود + عکس', c6Pill: '▶ ترجمه و اسکن',
+        c7Title: 'گرامر و کتاب A1–C1', c7Pill: '▶ قواعد و کتاب‌ها',
+        c8Title: 'حل‌کننده سؤال و گرامر', c8Pill: '▶ حل تمرین',
+        c9Title: 'ویدیوهای آموزشی', c9Pill: '▶ تماشای ویدیو',
+        c10Title: 'ساعت و تاریخ جهانی', c10Pill: '▶ مشاهده ساعت‌ها',
+        closeBtn: '✕ بستن و بازگشت به بخش',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammatik (گرامر A1–C1)', ql2: '📚 Vokabeln & Kurse (درس‌ها)',
+        ql3: '🔍 Online Wörterbuch (لغت‌نامه)', ql4: '🆕 صفحه تغییرات (Changelog)',
+        col2Title: '🕒 Online Uhren',
+        cityAf: '🇦🇫 افغانستان', cityIr: '🇮🇷 ایران', cityDe: '🇩🇪 اروپا', cityUtc: '🌍 جهانی UTC',
+        col3Title: '📢 Willkommen!', welcomePrefix: 'به سایت آموزشی', welcomeSub: 'خوش آمدید! • جلسات تمرینی هر چهارشنبه',
+        col4Title: '📞 Kontakt', contactSub: 'پرسش‌ها و ارتباط مستقیم',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'باز کردن درس', bookRefLbl: 'کتاب مرجع سطح', audioDeLbl: '🔊 صدای آلمانی', audioLocalLbl: '🔊 صدای زبان شما',
+        scoreLbl: 'امتیاز شما در سطح', ofLbl: 'از', allLevelsBtn: '← همه سطوح', backLevelBtn: '← بازگشت به درس‌های سطح',
+        secTitles: {
+            podcasts: '🎧 پادکست‌های آلمانی + متن نوشتاری',
+            levels: '📚 درس‌های آلمانی A1 تا C1 + مشخصات و ویدیو',
+            twoway: '💬 مکالمه و ترجمه دوطرفه',
+            quiz: '📝 تمرین و آزمون‌های آلمانی A1 الی C1',
+            dict: '📖 فرهنگ لغات آنلاین',
+            translator: '🌐 مترجم نامحدود هر زبان به هر زبان + اسکن عکس',
+            grammar: '📐 گرامر آلمانی و کتاب‌های A1 تا C1',
+            solver: '🧩 حل‌کننده نامحدود سؤال و گرامر + متن و اسکن عکس',
+            videos: '🎬 مجموعه کامل ویدیوهای آموزش آلمانی',
+            worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
+            changelog: '🆕 صفحه تغییرات سایت و اپلیکیشن (Changelog)'
+        }
+    },
+    ar: {
+        dir: 'rtl', langTag: 'ar', brandSub: 'تعلم اللغة الألمانية',
+        navHome: '🏠 الرئيسية', navInstall: '📲 تثبيت التطبيق', navLernen: '📚 الدروس', navPodcast: '🎧 بودكاست',
+        navUebungen: '🎮 تمارين', navPruefung: '🎓 اختبارات', navInfo: 'ℹ️ معلومات', navChangelog: '🆕 سجل التغييرات', navAdmin: '⚙ الإدارة',
+        installTitle: '📲 تثبيت KING ASAD DEUTSCH LERNEN كتطبيق على هاتفك',
+        installDesc: 'يمكنك إضافة هذا الموقع التعليمي إلى الشاشة الرئيسية كتطبيق مستقل.',
+        installBtn: '⬇ تثبيت التطبيق على الهاتف',
+        stBlackGoldSub: 'أسود وذهبي • تصميم فاخر',
+        stGermanSub: 'أسود وأحمر وأصفر • طابع ألماني',
+        stModernEduSub: 'أزرق وأبيض • تعليمي حديث',
+        stGlassSub: 'زجاجي • إضاءة وحركة',
+        stAcademySub: 'أكاديمي احترافي • بيئة تعليمية',
+        studentCaption: '🎓 طالب اللغة الألمانية • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 تعلم الألمانية بسهولة – خطوة بخطوة!',
+        c1Title: 'بودكاست ألماني', c1Pill: '▶ استماع للبودكاست',
+        c2Title: 'دروس A1 إلى C1', c2Pill: '▶ بدء الدروس',
+        c3Title: 'محادثة وترجمة', c3Pill: '▶ ترجمة ومحادثة',
+        c4Title: 'تمارين واختبارات', c4Pill: '▶ بدء الاختبار',
+        c5Title: 'قاموس إلكتروني', c5Pill: '▶ بحث عن كلمة',
+        c6Title: 'مترجم غير محدود + صورة', c6Pill: '▶ ترجمة ومسح',
+        c7Title: 'قواعد وكتب A1–C1', c7Pill: '▶ القواعد والكتب',
+        c8Title: 'حل الأسئلة والقواعد', c8Pill: '▶ حل التمرين',
+        c9Title: 'فيديوهات تعليمية', c9Pill: '▶ مشاهدة الفيديو',
+        c10Title: 'الساعة والتاريخ العالمي', c10Pill: '▶ عرض الساعات',
+        closeBtn: '✕ إغلاق والعودة',
+        col1Title: '⭐ روابط مهمة',
+        ql1: '📐 القواعد (A1–C1)', ql2: '📚 المفردات والدروس',
+        ql3: '🔍 قاموس إلكتروني', ql4: '🆕 صفحة التغييرات',
+        col2Title: '🕒 الساعات المباشرة',
+        cityAf: '🇦🇫 أفغانستان', cityIr: '🇮🇷 إيران', cityDe: '🇩🇪 أوروبا', cityUtc: '🌍 توقيت UTC',
+        col3Title: '📢 مرحباً بك!', welcomePrefix: 'مرحباً بك في منصة', welcomeSub: 'أهلاً بك! • جلسات تدريبية كل أربعاء',
+        col4Title: '📞 تواصل معنا', contactSub: 'الاستفسارات والتواصل',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'فتح الدرس', bookRefLbl: 'الكتاب المرجعي للمستوى', audioDeLbl: '🔊 صوت ألماني', audioLocalLbl: '🔊 صوت عربي',
+        scoreLbl: 'نتيجتك في المستوى', ofLbl: 'من', allLevelsBtn: '← جميع المستويات', backLevelBtn: '← العودة إلى دروس المستوى',
+        secTitles: {
+            podcasts: '🎧 بودكاست ألماني + النص المكتوب',
+            levels: '📚 دروس الألمانية من A1 إلى C1 + التفاصيل والفيديو',
+            twoway: '💬 محادثة وترجمة ثنائية الاتجاه',
+            quiz: '📝 تمارين واختبارات الألمانية من A1 إلى C1',
+            dict: '📖 قاموس إلكتروني',
+            translator: '🌐 مترجم غير محدود + مسح الصور',
+            grammar: '📐 قواعد الألمانية وكتب A1–C1',
+            solver: '🧩 حل الأسئلة والقواعد + مسح الصور',
+            videos: '🎬 مكتبة فيديوهات تعليم الألمانية',
+            worldinfo: '🕒 الساعات العالمية المباشرة والتاريخ',
+            changelog: '🆕 صفحة التغييرات والتحديثات (Changelog)'
+        }
+    },
+    de: {
+        dir: 'ltr', langTag: 'de', brandSub: 'DEUTSCH LERNEN',
+        navHome: '🏠 Start', navInstall: '📲 App installieren', navLernen: '📚 Lernen', navPodcast: '🎧 Podcast',
+        navUebungen: '🎮 Übungen', navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 Änderungen', navAdmin: '⚙ Admin',
+        installTitle: '📲 KING ASAD DEUTSCH LERNEN als App installieren',
+        installDesc: 'Diese Lernplattform lässt sich wie eine App auf Ihrem Startbildschirm speichern.',
+        installBtn: '⬇ App auf Gerät installieren',
+        stBlackGoldSub: 'Schwarz & Gold • Klassisch & Edles Design',
+        stGermanSub: 'Schwarz, Rot & Gold • Deutschland-Stil',
+        stModernEduSub: 'Blau & Weiß • Modernes Lernen',
+        stGlassSub: 'Glaseffekt • Licht & Animation',
+        stAcademySub: 'Akademie-Stil • Lern- & Studienwelt',
+        studentCaption: '🎓 Deutschlerner • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Deutsch leicht lernen – Schritt für Schritt!',
+        c1Title: 'Deutsche Podcasts', c1Pill: '▶ Podcast hören',
+        c2Title: 'Kurse A1 bis C1', c2Pill: '▶ Kurse starten',
+        c3Title: 'Dialog & Übersetzung', c3Pill: '▶ Dialog & Text',
+        c4Title: 'Übungen & Tests', c4Pill: '▶ Test starten',
+        c5Title: 'Online Wörterbuch', c5Pill: '▶ Wort suchen',
+        c6Title: 'Übersetzer + Foto-Scan', c6Pill: '▶ Übersetzen & Scan',
+        c7Title: 'Grammatik & Bücher', c7Pill: '▶ Regeln & Bücher',
+        c8Title: 'Aufgaben & Grammatik', c8Pill: '▶ Aufgabe lösen',
+        c9Title: 'Lernvideos', c9Pill: '▶ Videos ansehen',
+        c10Title: 'Weltzeit & Datum', c10Pill: '▶ Uhren anzeigen',
+        closeBtn: '✕ Schließen & zurück',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammatik (A1–C1)', ql2: '📚 Vokabeln & Kurse',
+        ql3: '🔍 Online Wörterbuch', ql4: '🆕 Änderungsprotokoll (Changelog)',
+        col2Title: '🕒 Online Uhren',
+        cityAf: '🇦🇫 Afghanistan', cityIr: '🇮🇷 Iran', cityDe: '🇩🇪 Europa', cityUtc: '🌍 Weltzeit UTC',
+        col3Title: '📢 Willkommen!', welcomePrefix: 'Willkommen bei', welcomeSub: 'Herzlich willkommen! • Lerntreffen jeden Mittwoch',
+        col4Title: '📞 Kontakt', contactSub: 'Fragen & Direkter Kontakt',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Lektion öffnen', bookRefLbl: 'Lehrbuch für Stufe', audioDeLbl: '🔊 Audio Deutsch', audioLocalLbl: '🔊 Audio',
+        scoreLbl: 'Punkte in Stufe', ofLbl: 'von', allLevelsBtn: '← Alle Stufen', backLevelBtn: '← Zurück zu Lektionen',
+        secTitles: {
+            podcasts: '🎧 Deutsche Podcasts + Transkript',
+            levels: '📚 Deutschkurse A1 bis C1 + Details & Video',
+            twoway: '💬 Dialog & Zweiseitige Übersetzung',
+            quiz: '📝 Übungen & Prüfungen A1 bis C1',
+            dict: '📖 Online Wörterbuch',
+            translator: '🌐 Unbegrenzter Übersetzer + Foto-Scan',
+            grammar: '📐 Deutsche Grammatik & Lehrbücher A1–C1',
+            solver: '🧩 Aufgaben- & Grammatiklösung + Foto-Scan',
+            videos: '🎬 Alle Lernvideos A1–C1',
+            worldinfo: '🕒 Live-Weltzeit & Datum',
+            changelog: '🆕 Änderungsseite (Changelog)'
+        }
+    },
+    en: {
+        dir: 'ltr', langTag: 'en', brandSub: 'GERMAN LEARNING HUB',
+        navHome: '🏠 Home', navInstall: '📲 Install App', navLernen: '📚 Learn', navPodcast: '🎧 Podcast',
+        navUebungen: '🎮 Practice', navPruefung: '🎓 Exams', navInfo: 'ℹ️ Info', navChangelog: '🆕 Changelog', navAdmin: '⚙ Admin',
+        installTitle: '📲 Install KING ASAD DEUTSCH LERNEN on your phone',
+        installDesc: 'Add this educational hub to your home screen like a standalone app.',
+        installBtn: '⬇ Install App on Device',
+        stBlackGoldSub: 'Black & Gold • Royal & Crisp',
+        stGermanSub: 'Black, Red & Gold • German Flag Theme',
+        stModernEduSub: 'Blue & White • Clean Education Theme',
+        stGlassSub: 'Glassmorphism • Glow & Motion',
+        stAcademySub: 'Academy Pro • Study & Course Theme',
+        studentCaption: '🎓 German Learner • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Learn German easily – step by step!',
+        c1Title: 'German Podcasts', c1Pill: '▶ Listen to Podcast',
+        c2Title: 'Courses A1 to C1', c2Pill: '▶ Start Lessons',
+        c3Title: 'Dialogue & Translation', c3Pill: '▶ Translate & Chat',
+        c4Title: 'Practice & Quizzes', c4Pill: '▶ Start Quiz',
+        c5Title: 'Online Dictionary', c5Pill: '▶ Search Word',
+        c6Title: 'Unlimited Translator + Scan', c6Pill: '▶ Translate & Scan',
+        c7Title: 'Grammar & Books A1–C1', c7Pill: '▶ Rules & Books',
+        c8Title: 'Question & Grammar Solver', c8Pill: '▶ Solve Task',
+        c9Title: 'Training Videos', c9Pill: '▶ Watch Videos',
+        c10Title: 'World Clocks & Date', c10Pill: '▶ View Clocks',
+        closeBtn: '✕ Close & Return',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammar (A1–C1)', ql2: '📚 Vocabulary & Courses',
+        ql3: '🔍 Online Dictionary', ql4: '🆕 Changelog Page',
+        col2Title: '🕒 Online Clocks',
+        cityAf: '🇦🇫 Afghanistan', cityIr: '🇮🇷 Iran', cityDe: '🇩🇪 Europe', cityUtc: '🌍 Global UTC',
+        col3Title: '📢 Welcome!', welcomePrefix: 'Welcome to', welcomeSub: 'Welcome! • Live practice sessions every Wednesday',
+        col4Title: '📞 Contact', contactSub: 'Questions & Support',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Open Lesson', bookRefLbl: 'Textbook for Level', audioDeLbl: '🔊 German Audio', audioLocalLbl: '🔊 English Audio',
+        scoreLbl: 'Your score in level', ofLbl: 'of', allLevelsBtn: '← All Levels', backLevelBtn: '← Back to Level Lessons',
+        secTitles: {
+            podcasts: '🎧 German Podcasts + Transcripts',
+            levels: '📚 German Courses A1 to C1 + Details & Videos',
+            twoway: '💬 Two-Way Dialogue & Translation',
+            quiz: '📝 German Practice & Exams A1 to C1',
+            dict: '📖 Online Dictionary',
+            translator: '🌐 Unlimited Multi-Language Translator + Photo Scan',
+            grammar: '📐 German Grammar & Textbooks A1–C1',
+            solver: '🧩 Question & Grammar Solver + Photo Scan',
+            videos: '🎬 Complete German Video Library',
+            worldinfo: '🕒 Live World Clocks & Date',
+            changelog: '🆕 Site & App Changelog'
+        }
+    },
+    tr: {
+        dir: 'ltr', langTag: 'tr', brandSub: 'ALMANCA ÖĞRENME',
+        navHome: '🏠 Ana Sayfa', navInstall: '📲 Uygulamayı Kur', navLernen: '📚 Dersler', navPodcast: '🎧 Podcast',
+        navUebungen: '🎮 Alıştırma', navPruefung: '🎓 Sınav', navInfo: 'ℹ️ Bilgi', navChangelog: '🆕 Değişiklikler', navAdmin: '⚙ Admin',
+        installTitle: '📲 KING ASAD DEUTSCH LERNEN uygulamasını telefona kur',
+        installDesc: 'Bu eğitim sitesini ana ekranınıza uygulama gibi ekleyebilirsiniz.',
+        installBtn: '⬇ Telefona Kur',
+        stBlackGoldSub: 'Siyah & Altın • Şık Tasarım',
+        stGermanSub: 'Siyah, Kırmızı & Sarı • Almanya Stili',
+        stModernEduSub: 'Mavi & Beyaz • Modern Eğitim',
+        stGlassSub: 'Cam Efekt • Işık & Hareket',
+        stAcademySub: 'Akademi Pro • Eğitim & Ders Modu',
+        studentCaption: '🎓 Almanca Öğrencisi • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Almancayı kolayca öğrenin – adım adım!',
+        c1Title: 'Almanca Podcastler', c1Pill: '▶ Podcast Dinle',
+        c2Title: 'A1 – C1 Dersleri', c2Pill: '▶ Derslere Başla',
+        c3Title: 'Diyalog & Çeviri', c3Pill: '▶ Çeviri & Diyalog',
+        c4Title: 'Alıştırma & Test', c4Pill: '▶ Teste Başla',
+        c5Title: 'Online Sözlük', c5Pill: '▶ Kelime Ara',
+        c6Title: 'Sınırsız Çeviri + Tarama', c6Pill: '▶ Çevir & Tara',
+        c7Title: 'Gramer & Kitaplar', c7Pill: '▶ Kurallar & Kitaplar',
+        c8Title: 'Soru & Gramer Çözücü', c8Pill: '▶ Alıştırma Çöz',
+        c9Title: 'Eğitim Videoları', c9Pill: '▶ Videoları İzle',
+        c10Title: 'Dünya Saatleri & Tarih', c10Pill: '▶ Saatleri Gör',
+        closeBtn: '✕ Kapat ve Geri Dön',
+        col1Title: '⭐ Önemli Bağlantılar',
+        ql1: '📐 Gramer (A1–C1)', ql2: '📚 Kelimeler & Dersler',
+        ql3: '🔍 Online Sözlük', ql4: '🆕 Değişiklik Sayfası',
+        col2Title: '🕒 Canlı Saatler',
+        cityAf: '🇦🇫 Afganistan', cityIr: '🇮🇷 İran', cityDe: '🇩🇪 Avrupa', cityUtc: '🌍 Evrensel UTC',
+        col3Title: '📢 Hoş Geldiniz!', welcomePrefix: 'Eğitim platformuna hoş geldiniz', welcomeSub: 'Hoş geldiniz! • Her Çarşamba pratik oturumları',
+        col4Title: '📞 İletişim', contactSub: 'Sorular & Destek',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Dersi Aç', bookRefLbl: 'Seviye Ders Kitabı', audioDeLbl: '🔊 Almanca Ses', audioLocalLbl: '🔊 Türkçe Ses',
+        scoreLbl: 'Seviyedeki puanınız', ofLbl: '/', allLevelsBtn: '← Tüm Seviyeler', backLevelBtn: '← Seviye Derslerine Dön',
+        secTitles: {
+            podcasts: '🎧 Almanca Podcastler + Metin',
+            levels: '📚 A1 – C1 Almanca Dersleri + Detaylar & Video',
+            twoway: '💬 İki Yönlü Diyalog & Çeviri',
+            quiz: '📝 A1 – C1 Almanca Alıştırmalar & Sınavlar',
+            dict: '📖 Online Sözlük',
+            translator: '🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
+            grammar: '📐 Almanca Gramer & Ders Kitapları A1–C1',
+            solver: '🧩 Soru & Gramer Çözücü + Fotoğraf Tarama',
+            videos: '🎬 Almanca Eğitim Videoları',
+            worldinfo: '🕒 Canlı Dünya Saatleri & Tarih',
+            changelog: '🆕 Değişiklik Sayfası (Changelog)'
+        }
+    }
+};
+
+/* محتوای چندزبانه درس‌ها، گرامر، پادکست‌ها، آزمون و تغییرات */
+var LOCALIZED_DATA = {
+    fa: {
+        levelsMeta: {
+            A1: { name: 'سطح مقدماتی (A1)', sub: 'Beginner • درس‌های پایه و مکالمات روزمره', book: 'کتاب Schritte / Menschen A1' },
+            A2: { name: 'سطح پایه پیشرفته (A2)', sub: 'Elementary • سفر، کار، زمان‌های گذشته و مکالمه', book: 'کتاب Schritte / Menschen A2' },
+            B1: { name: 'سطح متوسط (B1)', sub: 'Intermediate • استدلال، مجهول، شرطی و جملات فرعی', book: 'کتاب Sicher / Aspekte neu B1' },
+            B2: { name: 'سطح فرامیانه (B2)', sub: 'Upper-Intermediate • بحث تحلیلی، افعال با حرف اضافه و متون رسمی', book: 'کتاب Sicher / Aspekte neu B2' },
+            C1: { name: 'سطح پیشرفته (C1)', sub: 'Advanced • تحلیل علمی، ظرافت‌های دستوری و نگارش پیشرفته', book: 'کتاب Sicher / Aspekte C1' }
+        },
+        lessons: {
+            A1: [
+                { title: 'درس ۱: سلام، خداحافظی و معرفی خود', desc: 'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت به زبان آلمانی.', start: 8 },
+                { title: 'درس ۲: اعداد، سن و روزهای هفته', desc: 'شمارش اعداد، بیان سن، روزهای هفته، ماه‌ها و بیان زمان ساده.', start: 45 },
+                { title: 'درس ۳: خانواده، خانه و حروف تعریف', desc: 'اعضای خانواده، اتاق‌های خانه و کاربرد der, die, das.', start: 95 },
+                { title: 'درس ۴: خرید، رستورانت و سفارش غذا', desc: 'سفارش غذا و نوشیدنی، پرسیدن قیمت و پرداخت حساب.', start: 145 }
+            ],
+            A2: [
+                { title: 'درس ۱: روتین روزانه و افعال جداشدنی', desc: 'شرح برنامه روزانه و استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', start: 10 },
+                { title: 'درس ۲: سفر، قطار و رزرو هتل', desc: 'تهیه بلیت، پرسیدن مسیر و مکالمه هنگام رزرو اتاق.', start: 60 },
+                { title: 'درس ۳: سلامتی، بدن و مراجعه به داکتر', desc: 'بیان درد و علائم بیماری و گفت‌وگو در مطب داکتر.', start: 115 },
+                { title: 'درس ۴: خاطرات گذشته (Perfekt & Präteritum)', desc: 'بیان وقایع روزها و هفته‌های گذشته.', start: 170 }
+            ],
+            B1: [
+                { title: 'درس ۱: بیان نظر، موافقت و مخالفت', desc: 'اصطلاحات استدلال و ابراز عقیده در بحث‌های روزمره.', start: 12 },
+                { title: 'درس ۲: کار، رزومه و مصاحبه شغلی', desc: 'معرفی سوابق، مهارت‌ها و پاسخ به پرسش‌های مصاحبه کاری.', start: 70 },
+                { title: 'درس ۳: جمله مجهول (Passiv) و شرطی (Konjunktiv II)', desc: 'ساختار جمله مجهول و بیان فرضیه و آرزو.', start: 130 },
+                { title: 'درس ۴: جامعه، محیط زیست و جملات فرعی', desc: 'استفاده از weil, obwohl, dass در جملات مرکب.', start: 190 }
+            ],
+            B2: [
+                { title: 'درس ۱: استدلال تحلیلی و مناظره', desc: 'دفاع منظم از دیدگاه‌ها با دلیل و مثال.', start: 15 },
+                { title: 'درس ۲: افعال با حرف اضافه (Verben mit Präpositionen)', desc: 'کاربرد دقیق حروف اضافه و ضمایر ترکیبی wo-/da-.', start: 75 },
+                { title: 'درس ۳: گزارش‌نویسی و مکاتبات رسمی', desc: 'نگارش متن رسمی و ساختارهای غیرشخصی.', start: 135 },
+                { title: 'درس ۴: فناوری، رسانه و اقتصاد', desc: 'واژگان تخصصی و تحلیل مسائل روز.', start: 195 }
+            ],
+            C1: [
+                { title: 'درس ۱: تحلیل متون علمی و آکادمیک', desc: 'درک دقیق مفاهیم پیچیده در متون تخصصی.', start: 15 },
+                { title: 'درس ۲: وجه نقلی (Konjunktiv I) و نقل قول غیرمستقیم', desc: 'نقل قول دقیق دیدگاه دیگران در متون خبری و تحلیلی.', start: 80 },
+                { title: 'درس ۳: بلاغت، نقد و سخنرانی', desc: 'ساختاردهی منسجم، فن بیان و واژگان سطح بالا.', start: 145 },
+                { title: 'درس ۴: آمادگی آزمون پیشرفته C1', desc: 'مرور راهبردهای مهارت‌های چهارگانه در سطح C1.', start: 210 }
+            ]
+        },
+        grammar: {
+            A1: [
+                { title: 'حروف تعریف اسم‌ها (Artikel: der, die, das)', rule: 'هر اسم آلمانی جنسیت مذکر (der)، مؤنث (die) یا خنثی (das) دارد و جمع همه آن‌ها die است.' },
+                { title: 'جایگاه فعل در جمله خبری (Verb auf Position 2)', rule: 'در جمله خبری آلمانی فعل صرف‌شده همیشه در جایگاه دوم قرار می‌گیرد.' }
+            ],
+            A2: [
+                { title: 'گذشته کامل با Perfekt', rule: 'افعال گذشته را با haben یا sein + Partizip II می‌سازیم.' },
+                { title: 'افعال جداشدنی (Trennbare Verben)', rule: 'پیشوند جداشدنی در جمله خبری به انتهای جمله می‌رود: Ich stehe um 7 Uhr auf.' }
+            ],
+            B1: [
+                { title: 'جمله مجهول (Passiv)', rule: 'با werden + Partizip II ساخته می‌شود: Das Buch wird gelesen.' },
+                { title: 'جملات پیرو با weil, obwohl, wenn', rule: 'در جملات پیرو فعل صرف‌شده در انتهای جمله می‌آید.' }
+            ],
+            B2: [
+                { title: 'افعال با حرف اضافه و wo-/da-', rule: 'برای اشیا از wo(r)+Präposition و da(r)+Präposition استفاده می‌شود.' }
+            ],
+            C1: [
+                { title: 'وجه نقلی Konjunktiv I', rule: 'در نقل قول غیرمستقیم متون رسمی و خبری کاربرد دارد.' }
+            ]
+        },
+        podcasts: {
+            A1: [{ title: 'پادکست A1 – سلام و معرفی', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', tr: 'سلام! نام من اسد است و من هر روز آلمانی یاد می‌گیرم.' }],
+            A2: [{ title: 'پادکست A2 – سفر با قطار', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', tr: 'قطار ساعت هشت حرکت می‌کند و سر وقت می‌رسد.' }],
+            B1: [{ title: 'پادکست B1 – محیط زیست', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', tr: 'بسیاری با دوچرخه می‌روند چون برای محیط زیست مفید است.' }],
+            B2: [{ title: 'پادکست B2 – ارتباطات', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'ارتباط شفاف و احترام متقابل برای موفقیت مهم است.' }],
+            C1: [{ title: 'پادکست C1 – زبان و اندیشه', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', tr: 'زبان بر تبادل نظر و ادراک ما تأثیر می‌گذارد.' }]
+        },
+        quizzes: {
+            A1: [{ q: 'معنی «Guten Morgen» چیست؟', opts: ['صبح بخیر', 'شب بخیر', 'خداحافظ'], ans: 0 }],
+            A2: [{ q: 'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts: ['bin', 'habe', 'ist'], ans: 0 }],
+            B1: [{ q: 'کدام حرف ربط نشان‌دهنده علت است؟', opts: ['weil', 'obwohl', 'damit'], ans: 0 }],
+            B2: [{ q: 'معنی «verzichten auf» چیست؟', opts: ['صرف‌نظر کردن از', 'فکر کردن به', 'کمک کردن به'], ans: 0 }],
+            C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
+        },
+        changelog: [
+            { ver: 'v2.5 • Multi-Language Learning', date: 'دسامبر ۲۰۲۶', title: 'آموزش آلمانی به زبان انتخابی کاربر (عربی، فارسی، انگلیسی، ترکی، آلمانی)', items: ['با تغییر زبان سایت (مثلاً به عربی)، منوها، درس‌ها، گرامر، پادکست‌ها، آزمون و تغییرات به همان زبان نمایش داده می‌شوند.', 'ساعت‌های جهانی زنده و استایل جدید Academy Pro فعال است.'] }
+        ]
+    },
+    ar: {
+        levelsMeta: {
+            A1: { name: 'المستوى التأسيسي (A1)', sub: 'Beginner • دروس أساسية ومحادثات يومية', book: 'كتاب Schritte / Menschen A1' },
+            A2: { name: 'المستوى الأساسي المتقدم (A2)', sub: 'Elementary • السفر والعمل والماضي والمحادثة', book: 'كتاب Schritte / Menschen A2' },
+            B1: { name: 'المستوى المتوسط (B1)', sub: 'Intermediate • النقاش والمجهول والشرط والجمل الفرعية', book: 'كتاب Sicher / Aspekte neu B1' },
+            B2: { name: 'المستوى فوق المتوسط (B2)', sub: 'Upper-Intermediate • التحليل والأفعال بحروف الجر والنصوص الرسمية', book: 'كتاب Sicher / Aspekte neu B2' },
+            C1: { name: 'المستوى المتقدم (C1)', sub: 'Advanced • التحليل العلمي والقواعد المتقدمة والكتابة', book: 'كتاب Sicher / Aspekte C1' }
+        },
+        lessons: {
+            A1: [
+                { title: 'الدرس ١: التحية والوداع والتعريف بالنفس', desc: 'تعلّم التحيات اليومية والتعريف بالاسم والمدينة والجنسية باللغة الألمانية.', start: 8 },
+                { title: 'الدرس ٢: الأرقام والعمر وأيام الأسبوع', desc: 'عدّ الأرقام وذكر العمر وأيام الأسبوع والأشهر والوقت البسيط.', start: 45 },
+                { title: 'الدرس ٣: العائلة والمنزل وأدوات التعريف', desc: 'أفراد العائلة وغرف المنزل واستخدام der, die, das.', start: 95 },
+                { title: 'الدرس ٤: التسوق والمطعم وطلب الطعام', desc: 'طلب الطعام والمشروبات والسؤال عن السعر والدفع.', start: 145 }
+            ],
+            A2: [
+                { title: 'الدرس ١: الروتين اليومي والأفعال المنفصلة', desc: 'وصف البرنامج اليومي واستخدام الأفعال المنفصلة مثل aufstehen و einkaufen.', start: 10 },
+                { title: 'الدرس ٢: السفر والقطار وحجز الفندق', desc: 'شراء التذاكر والسؤال عن الطريق والمحادثة عند حجز غرفة.', start: 60 },
+                { title: 'الدرس ٣: الصحة والجسم وزيارة الطبيب', desc: 'التعبير عن الألم والأعراض والتحدث في عيادة الطبيب.', start: 115 },
+                { title: 'الدرس ٤: أحداث الماضي (Perfekt & Präteritum)', desc: 'التحدث عن أحداث الأيام والأسابيع الماضية.', start: 170 }
+            ],
+            B1: [
+                { title: 'الدرس ١: إبداء الرأي والموافقة والرفض', desc: 'عبارات النقاش والتعبير عن الرأي في الحوارات اليومية.', start: 12 },
+                { title: 'الدرس ٢: العمل والسيرة الذاتية ومقابلة العمل', desc: 'عرض الخبرات والمهارات والإجابة عن أسئلة المقابلة.', start: 70 },
+                { title: 'الدرس ٣: المبني للمجهول (Passiv) والشرطي (Konjunktiv II)', desc: 'بنية الجملة المجهولة والتعبير عن الافتراض والتمني.', start: 130 },
+                { title: 'الدرس ٤: المجتمع والبيئة والجمل الفرعية', desc: 'استخدام weil, obwohl, dass في الجمل المركبة.', start: 190 }
+            ],
+            B2: [
+                { title: 'الدرس ١: النقاش التحليلي والمناظرة', desc: 'الدفاع المنظم عن الآراء بالأدلة والأمثلة.', start: 15 },
+                { title: 'الدرس ٢: الأفعال مع حروف الجر وضمائر wo-/da-', desc: 'الاستخدام الدقيق لحروف الجر والضمائر المركبة.', start: 75 },
+                { title: 'الدرس ٣: كتابة التقارير والمراسلات الرسمية', desc: 'صياغة النصوص الرسمية والتراكيب غير الشخصية.', start: 135 },
+                { title: 'الدرس ٤: التكنولوجيا والإعلام والاقتصاد', desc: 'مصطلحات متخصصة وتحليل القضايا المعاصرة.', start: 195 }
+            ],
+            C1: [
+                { title: 'الدرس ١: تحليل النصوص العلمية والأكاديمية', desc: 'الفهم الدقيق للمفاهيم المعقدة في النصوص المتخصصة.', start: 15 },
+                { title: 'الدرس ٢: صيغة الخبر Konjunktiv I والكلام المنقول', desc: 'نقل آراء الآخرين بدقة في النصوص الإخبارية والتحليلية.', start: 80 },
+                { title: 'الدرس ٣: البلاغة والنقد والإلقاء', desc: 'تنظيم الأفكار وفن الخطابة والمفردات المتقدمة.', start: 145 },
+                { title: 'الدرس ٤: الاستعداد لاختبار C1 المتقدم', desc: 'مراجعة استراتيجيات المهارات الأربع في مستوى C1.', start: 210 }
+            ]
+        },
+        grammar: {
+            A1: [
+                { title: 'أدوات التعريف للأسماء (Artikel: der, die, das)', rule: 'كل اسم ألماني له جنس مذكر (der) أو مؤنث (die) أو محايد (das) والجمع دائماً die.' },
+                { title: 'موقع الفعل في الجملة الخبرية (Position 2)', rule: 'في الجملة الخبرية الألمانية يقع الفعل المصرّف دائماً في المرتبة الثانية.' }
+            ],
+            A2: [
+                { title: 'الماضي التام Perfekt', rule: 'يُصاغ غالباً بـ haben أو sein + Partizip II.' },
+                { title: 'الأفعال المنفصلة (Trennbare Verben)', rule: 'ينتقل المقطع المنفصل إلى نهاية الجملة: Ich stehe um 7 Uhr auf.' }
+            ],
+            B1: [
+                { title: 'المبني للمجهول (Passiv)', rule: 'يُصاغ بـ werden + Partizip II: Das Buch wird gelesen.' },
+                { title: 'الجمل الفرعية مع weil, obwohl, wenn', rule: 'في الجمل الفرعية يأتي الفعل المصرّف في نهاية الجملة.' }
+            ],
+            B2: [
+                { title: 'الأفعال مع حروف الجر و wo-/da-', rule: 'للأشياء نستخدم wo(r)+Präposition في السؤال و da(r)+Präposition في الجواب.' }
+            ],
+            C1: [
+                { title: 'صيغة Konjunktiv I', rule: 'تُستخدم في نقل الكلام غير المباشر في النصوص الرسمية والإخبارية.' }
+            ]
+        },
+        podcasts: {
+            A1: [{ title: 'بودكاست A1 – التحية والتعريف', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', tr: 'مرحباً! اسمي أسد وأنا أتعلم الألمانية كل يوم.' }],
+            A2: [{ title: 'بودكاست A2 – السفر بالقطار', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', tr: 'ينطلق القطار الساعة الثامنة ويصل في موعده.' }],
+            B1: [{ title: 'بودكاست B1 – البيئة', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', tr: 'يركب كثير من الناس الدراجة لأنها مفيدة للبيئة.' }],
+            B2: [{ title: 'بودكاست B2 – التواصل', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'التواصل الواضح والاحترام المتبادل مهمان للنجاح.' }],
+            C1: [{ title: 'بودكاست C1 – اللغة والفكر', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', tr: 'تؤثر اللغة على التواصل وعلى إدراكنا أيضاً.' }]
+        },
+        quizzes: {
+            A1: [{ q: 'ما معنى «Guten Morgen»؟', opts: ['صباح الخير', 'مساء الخير', 'إلى اللقاء'], ans: 0 }],
+            A2: [{ q: 'في «Ich ___ gestern nach Hause gegangen.» أي فعل صحيح؟', opts: ['bin', 'habe', 'ist'], ans: 0 }],
+            B1: [{ q: 'أي أداة ربط تفيد السبب؟', opts: ['weil', 'obwohl', 'damit'], ans: 0 }],
+            B2: [{ q: 'ما معنى «verzichten auf»؟', opts: ['التنازل عن / الاستغناء عن', 'التفكير في', 'المساعدة في'], ans: 0 }],
+            C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
+        },
+        changelog: [
+            { ver: 'v2.5 • Multi-Language Learning', date: 'ديسمبر ٢٠٢٦', title: 'تعلم الألمانية باللغة المختارة (العربية، الفارسية، الإنجليزية، التركية، الألمانية)', items: ['عند اختيار اللغة العربية، تتحول القوائم والدروس والقواعد والبودكاست والاختبارات والتغييرات إلى العربية.', 'الساعات العالمية المباشرة ونمط Academy Pro الجديد مفعّلان.'] }
+        ]
+    }
+};
+
+/* ایجاد نسخه کامل برای زبان‌های de, en, tr بر اساس fa/ar یا ترجمه خودکار */
+['de', 'en', 'tr'].forEach(function(code) {
+    var srcPack = (code === 'de') ? LOCALIZED_DATA.fa : LOCALIZED_DATA.ar;
+    LOCALIZED_DATA[code] = JSON.parse(JSON.stringify(srcPack));
+    if (code === 'de') {
+        Object.keys(LOCALIZED_DATA[code].levelsMeta).forEach(function(lvl) {
+            LOCALIZED_DATA[code].levelsMeta[lvl].name = 'Deutschkurs ' + lvl;
+        });
+    }
+});
+
+var curLang = 'fa';
+var translationCache = {};
+
 (function setupPwaManifestAndIcon() {
     var svgIcon = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">' +
         '<rect width="512" height="512" rx="110" fill="#060911"/>' +
@@ -962,14 +1433,7 @@ textarea { min-height: 95px; resize: vertical; }
         display: 'standalone',
         background_color: '#060911',
         theme_color: '#060911',
-        icons: [
-            {
-                src: iconDataUrl,
-                sizes: '512x512',
-                type: 'image/svg+xml',
-                purpose: 'any maskable'
-            }
-        ]
+        icons: [{ src: iconDataUrl, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }]
     };
 
     try {
@@ -997,166 +1461,218 @@ var deferredInstallPrompt = null;
 window.addEventListener('beforeinstallprompt', function(e) {
     e.preventDefault();
     deferredInstallPrompt = e;
-    var noteEl = document.getElementById('installStatusNote');
-    if (noteEl) {
-        noteEl.textContent = 'اپلیکیشن آماده نصب است! دکمه «نصب اپلیکیشن روی گوشی» را بزنید.';
-    }
 });
 
 window.addEventListener('appinstalled', function() {
     deferredInstallPrompt = null;
     var noteEl = document.getElementById('installStatusNote');
-    if (noteEl) {
-        noteEl.textContent = '✅ اپلیکیشن KING ASAD DEUTSCH LERNEN روی گوشی شما نصب شد!';
-    }
+    if (noteEl) noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN';
 });
 
 window.triggerAppInstall = function() {
+    var noteEl = document.getElementById('installStatusNote');
+    var banner = document.getElementById('appInstallBanner');
+    if (banner) banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
     if (deferredInstallPrompt && typeof deferredInstallPrompt.prompt === 'function') {
         deferredInstallPrompt.prompt();
-        deferredInstallPrompt.userChoice.then(function() {
-            deferredInstallPrompt = null;
-        });
+        deferredInstallPrompt.userChoice.then(function() { deferredInstallPrompt = null; });
         return;
     }
 
     var isIos = /iPad|iPhone|iPod/.test(navigator.userAgent);
-    var msg = isIos
-        ? 'برای نصب روی آیفون/آیپد در مرورگر Safari: روی دکمه اشتراک‌گذاری (Share 📤) در پایین یا بالای صفحه بزنید و گزینه «Add to Home Screen» را انتخاب کنید.'
-        : 'برای نصب روی گوشی: در منوی مرورگر (⋮ یا سه نقطه) گزینه «Install app» یا «Add to Home screen» را بزنید تا اپ روی صفحه اصلی گوشی قرار گیرد.';
+    var msgByLang = {
+        fa: isIos ? 'در Safari دکمه Share را بزنید و «Add to Home Screen» را انتخاب کنید.' : 'در منوی مرورگر (⋮) گزینه «Install app» یا «Add to Home screen» را بزنید.',
+        ar: isIos ? 'في Safari اضغط مشاركة واختر «إضافة إلى الشاشة الرئيسية».' : 'من قائمة المتصفح (⋮) اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».',
+        de: isIos ? 'In Safari auf Teilen tippen und „Zum Home-Bildschirm“ wählen.' : 'Im Browser-Menü (⋮) „App installieren“ oder „Zum Startbildschirm“ wählen.',
+        en: isIos ? 'In Safari tap Share and choose “Add to Home Screen”.' : 'In browser menu (⋮) tap “Install app” or “Add to Home screen”.',
+        tr: isIos ? 'Safari’de Paylaş’a dokunun ve “Ana Ekrana Ekle” seçin.' : 'Tarayıcı menüsünden (⋮) “Uygulamayı yükle” veya “Ana ekrana ekle” seçin.'
+    };
+    if (noteEl) noteEl.textContent = msgByLang[curLang] || msgByLang.fa;
+};
 
-    var noteEl = document.getElementById('installStatusNote');
-    if (noteEl) noteEl.textContent = msg;
-    alert(msg);
+function guessShortLang(txt) {
+    var t = String(txt || '').trim();
+    if (/[\u0600-\u06FF]/.test(t)) return 'fa';
+    if (/[äöüÄÖÜß]/.test(t)) return 'de';
+    if (/[\u0621-\u064A]/.test(t)) return 'ar';
+    return 'en';
+}
+
+function translateText(text, fromShort, toShort, done) {
+    var clean = String(text || '').trim();
+    if (!clean) { done(''); return; }
+    var src = (fromShort && fromShort !== 'auto') ? fromShort : guessShortLang(clean);
+    var dst = toShort || 'de';
+    if (src === dst) { done(clean); return; }
+
+    var cacheKey = src + '|' + dst + '|' + clean;
+    if (translationCache[cacheKey]) {
+        done(translationCache[cacheKey]);
+        return;
+    }
+
+    var url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(clean) + '&langpair=' + encodeURIComponent(src) + '|' + encodeURIComponent(dst);
+    fetch(url)
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+            var res = (d && d.responseData && d.responseData.translatedText) ? d.responseData.translatedText.trim() : '';
+            var finalOut = res || clean;
+            translationCache[cacheKey] = finalOut;
+            done(finalOut);
+        })
+        .catch(function() { done(clean); });
+}
+
+/* ترجمه خودکار آیتم‌های زبانی برای en و tr زمانی که زبان انتخاب می‌شود */
+function hydrateLanguagePackIfNeeded(targetLang, onReady) {
+    if (targetLang === 'fa' || targetLang === 'ar') {
+        onReady();
+        return;
+    }
+    var pack = LOCALIZED_DATA[targetLang];
+    if (!pack || pack._hydrated) {
+        onReady();
+        return;
+    }
+
+    var tasks = [];
+    Object.keys(pack.levelsMeta).forEach(function(lvl) {
+        var m = pack.levelsMeta[lvl];
+        tasks.push(function(next) {
+            translateText(m.name, 'ar', targetLang, function(t1) {
+                m.name = t1;
+                translateText(m.sub, 'ar', targetLang, function(t2) {
+                    m.sub = t2;
+                    next();
+                });
+            });
+        });
+    });
+
+    Object.keys(pack.lessons).forEach(function(lvl) {
+        pack.lessons[lvl].forEach(function(les) {
+            tasks.push(function(next) {
+                translateText(les.title, 'ar', targetLang, function(t1) {
+                    les.title = t1;
+                    translateText(les.desc, 'ar', targetLang, function(t2) {
+                        les.desc = t2;
+                        next();
+                    });
+                });
+            });
+        });
+    });
+
+    Object.keys(pack.grammar).forEach(function(lvl) {
+        pack.grammar[lvl].forEach(function(gr) {
+            tasks.push(function(next) {
+                translateText(gr.title, 'ar', targetLang, function(t1) {
+                    gr.title = t1;
+                    translateText(gr.rule, 'ar', targetLang, function(t2) {
+                        gr.rule = t2;
+                        next();
+                    });
+                });
+            });
+        });
+    });
+
+    Object.keys(pack.podcasts).forEach(function(lvl) {
+        pack.podcasts[lvl].forEach(function(pd) {
+            tasks.push(function(next) {
+                translateText(pd.title, 'ar', targetLang, function(t1) {
+                    pd.title = t1;
+                    translateText(pd.tr, 'ar', targetLang, function(t2) {
+                        pd.tr = t2;
+                        next();
+                    });
+                });
+            });
+        });
+    });
+
+    Object.keys(pack.quizzes).forEach(function(lvl) {
+        pack.quizzes[lvl].forEach(function(qz) {
+            tasks.push(function(next) {
+                translateText(qz.q, 'ar', targetLang, function(t1) {
+                    qz.q = t1;
+                    var doneOpts = 0;
+                    qz.opts.forEach(function(op, idx) {
+                        translateText(op, 'ar', targetLang, function(top) {
+                            qz.opts[idx] = top;
+                            doneOpts++;
+                            if (doneOpts === qz.opts.length) next();
+                        });
+                    });
+                });
+            });
+        });
+    });
+
+    var idx = 0;
+    function runNext() {
+        if (idx >= tasks.length) {
+            pack._hydrated = true;
+            onReady();
+            return;
+        }
+        var fn = tasks[idx++];
+        fn(runNext);
+    }
+    runNext();
+}
+
+window.setSiteLanguage = function(langCode) {
+    curLang = UI_I18N[langCode] ? langCode : 'fa';
+    var dict = UI_I18N[curLang];
+    document.documentElement.lang = dict.langTag;
+    document.documentElement.dir = dict.dir;
+    document.body.dir = dict.dir;
+
+    var sel = document.getElementById('siteLangSelect');
+    if (sel && sel.value !== curLang) sel.value = curLang;
+
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        var key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    hydrateLanguagePackIfNeeded(curLang, function() {
+        if (activeSectionId) {
+            var heading = document.getElementById('drawerHeading');
+            if (heading && dict.secTitles && dict.secTitles[activeSectionId]) {
+                heading.textContent = dict.secTitles[activeSectionId];
+            }
+            var panel = document.getElementById('drawerPanel');
+            if (panel && panel.classList.contains('open')) {
+                renderActiveSectionContent(activeSectionId, document.getElementById('drawerBody'));
+            }
+        }
+        refreshClocks();
+    });
 };
 
 var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
-var LEVEL_META = {
-    A1: { fa: 'سطح مقدماتی (A1)', sub: 'Beginner • درس‌های پایه و مکالمات روزمره', book: 'کتاب Schritte / Menschen A1', videoId: '4-eDoThe6qo', start: 8 },
-    A2: { fa: 'سطح پایه پیشرفته (A2)', sub: 'Elementary • سفر، کار، زمان‌های گذشته و مکالمه', book: 'کتاب Schritte / Menschen A2', videoId: 'Lg5P2w_Ro1c', start: 10 },
-    B1: { fa: 'سطح متوسط (B1)', sub: 'Intermediate • استدلال، مجهول، شرطی و جملات فرعی', book: 'کتاب Sicher / Aspekte neu B1', videoId: 'LkufozluseI', start: 12 },
-    B2: { fa: 'سطح فرامیانه (B2)', sub: 'Upper-Intermediate • بحث تحلیلی، افعال با حرف اضافه و متون رسمی', book: 'کتاب Sicher / Aspekte neu B2', videoId: 'ZpLXfkYC1H4', start: 15 },
-    C1: { fa: 'سطح پیشرفته (C1)', sub: 'Advanced • تحلیل علمی، ظرافت‌های دستوری و نگارش پیشرفته', book: 'کتاب Sicher / Aspekte C1', videoId: 'lr5nQObcSY0', start: 15 }
-};
-
-var LESSONS = {
-    A1: [
-        { title: 'درس ۱: سلام، خداحافظی و معرفی خود', desc: 'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت به زبان آلمانی.', start: 8 },
-        { title: 'درس ۲: اعداد، سن و روزهای هفته', desc: 'شمارش اعداد، بیان سن، روزهای هفته، ماه‌ها و بیان زمان ساده.', start: 45 },
-        { title: 'درس ۳: خانواده، خانه و حروف تعریف', desc: 'اعضای خانواده، اتاق‌های خانه و کاربرد der, die, das.', start: 95 },
-        { title: 'درس ۴: خرید، رستورانت و سفارش غذا', desc: 'سفارش غذا و نوشیدنی، پرسیدن قیمت و پرداخت حساب.', start: 145 }
-    ],
-    A2: [
-        { title: 'درس ۱: روتین روزانه و افعال جداشدنی', desc: 'شرح برنامه روزانه و استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', start: 10 },
-        { title: 'درس ۲: سفر، قطار و رزرو هتل', desc: 'تهیه بلیت، پرسیدن مسیر و مکالمه هنگام رزرو اتاق.', start: 60 },
-        { title: 'درس ۳: سلامتی، بدن و مراجعه به داکتر', desc: 'بیان درد و علائم بیماری و گفت‌وگو در مطب داکتر.', start: 115 },
-        { title: 'درس ۴: خاطرات گذشته (Perfekt & Präteritum)', desc: 'بیان وقایع روزها و هفته‌های گذشته.', start: 170 }
-    ],
-    B1: [
-        { title: 'درس ۱: بیان نظر، موافقت و مخالفت', desc: 'اصطلاحات استدلال و ابراز عقیده در بحث‌های روزمره.', start: 12 },
-        { title: 'درس ۲: کار، رزومه و مصاحبه شغلی', desc: 'معرفی سوابق، مهارت‌ها و پاسخ به پرسش‌های مصاحبه کاری.', start: 70 },
-        { title: 'درس ۳: جمله مجهول (Passiv) و شرطی (Konjunktiv II)', desc: 'ساختار جمله مجهول و بیان فرضیه و آرزو.', start: 130 },
-        { title: 'درس ۴: جامعه، محیط زیست و جملات فرعی', desc: 'استفاده از weil, obwohl, dass در جملات مرکب.', start: 190 }
-    ],
-    B2: [
-        { title: 'درس ۱: استدلال تحلیلی و مناظره', desc: 'دفاع منظم از دیدگاه‌ها با دلیل و مثال.', start: 15 },
-        { title: 'درس ۲: افعال با حرف اضافه (Verben mit Präpositionen)', desc: 'کاربرد دقیق حروف اضافه و ضمایر ترکیبی wo-/da-.', start: 75 },
-        { title: 'درس ۳: گزارش‌نویسی و مکاتبات رسمی', desc: 'نگارش متن رسمی و ساختارهای غیرشخصی.', start: 135 },
-        { title: 'درس ۴: فناوری، رسانه و اقتصاد', desc: 'واژگان تخصصی و تحلیل مسائل روز.', start: 195 }
-    ],
-    C1: [
-        { title: 'درس ۱: تحلیل متون علمی و آکادمیک', desc: 'درک دقیق مفاهیم پیچیده در متون تخصصی.', start: 15 },
-        { title: 'درس ۲: وجه نقلی (Konjunktiv I) و نقل قول غیرمستقیم', desc: 'نقل قول دقیق دیدگاه دیگران در متون خبری و تحلیلی.', start: 80 },
-        { title: 'درس ۳: بلاغت، نقد و سخنرانی', desc: 'ساختاردهی منسجم، فن بیان و واژگان سطح بالا.', start: 145 },
-        { title: 'درس ۴: آمادگی آزمون پیشرفته C1', desc: 'مرور راهبردهای مهارت‌های چهارگانه در سطح C1.', start: 210 }
-    ]
-};
-
-var GRAMMAR_RULES = {
-    A1: [
-        { title: 'حروف تعریف اسم‌ها (Artikel: der, die, das)', rule: 'هر اسم آلمانی جنسیت مذکر (der)، مؤنث (die) یا خنثی (das) دارد و جمع همه آن‌ها die است. مثال: der Tisch، die Lampe، das Buch.' },
-        { title: 'جایگاه فعل در جمله خبری (Verb auf Position 2)', rule: 'در جمله خبری آلمانی فعل صرف‌شده همیشه در جایگاه دوم قرار می‌گیرد. مثال: Ich lerne Deutsch. / Heute lerne ich Deutsch.' },
-        { title: 'صرف افعال sein و haben در زمان حال', rule: 'sein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. / haben: ich habe, du hast, er/sie/es hat.' }
-    ],
-    A2: [
-        { title: 'گذشته کامل با Perfekt (haben/sein + Partizip II)', rule: 'بیشتر افعال گذشته را با haben + Partizip II می‌سازیم و افعال حرکتی یا تغییر حالت مثل gehen, fahren, kommen با sein می‌آیند.' },
-        { title: 'افعال جداشدنی (Trennbare Verben)', rule: 'در جمله خبری ساده، پیشوند جداشدنی مثل auf-, an-, mit-, ein- به انتهای جمله می‌رود: Ich stehe um 7 Uhr auf.' },
-        { title: 'حروف اضافه Dativ و Akkusativ', rule: 'حروف اضافه mit, nach, aus, zu, bei, von همیشه Dativ و für, durch, ohne, um همیشه Akkusativ می‌سازند.' }
-    ],
-    B1: [
-        { title: 'جمله مجهول (Vorgangspassiv با werden + Partizip II)', rule: 'وقتی انجام‌دهنده عمل در اولویت نیست یا نامشخص است از werden + Partizip II استفاده می‌شود: Das Buch wird gelesen.' },
-        { title: 'وجه شرطی Konjunktiv II (würde + Infinitiv)', rule: 'برای بیان آرزو، پیشنهاد مؤدبانه یا شرایط فرضی: Wenn ich Zeit hätte, würde ich mehr reisen.' },
-        { title: 'جملات پیرو با weil, obwohl, wenn, dass', rule: 'در جملات پیرو (Nebensatz) فعل صرف‌شده به انتهای جمله می‌رود: Ich bleibe zu Hause, weil es kalt ist.' }
-    ],
-    B2: [
-        { title: 'افعال با حرف اضافه و ضمایر ترکیبی (wo-/da-)', rule: 'برای اشیا در سؤال از wo(r)+Präposition و در جواب از da(r)+Präposition استفاده می‌شود: Worauf wartest du? – Darauf.' },
-        { title: 'جایگزین‌های مجهول (Passiversatzformen)', rule: 'ساختارهایی مانند sich lassen + Infinitiv یا پسوند -bar نشان‌دهنده امکان انجام کار هستند: Das ist leicht verständlich.' },
-        { title: 'مشارکت‌های وصفی (Partizipialattribute)', rule: 'استفاده از صفت فاعلی یا مفعولی پیش از اسم برای فشرده‌سازی جمله: die schnell wachsende Stadt.' }
-    ],
-    C1: [
-        { title: 'وجه نقلی Konjunktiv I در نقل قول غیرمستقیم', rule: 'برای گزارش سخن یا دیدگاه دیگران بدون جانبداری به کار می‌رود: Sie sagte, sie habe keine Zeit.' },
-        { title: 'اسمی‌سازی (Nominalisierung) در متون رسمی', rule: 'تبدیل ساختارهای فعلی به عبارت‌های اسمی در نگارش رسمی و علمی: Aufgrund der steigenden Nachfrage...' },
-        { title: 'حروف ربط و قیدهای ربطی پیشرفته', rule: 'کاربرد dennoch, infolgedessen, vorausgesetzt dass, geschweige denn برای پیوند منطقی جملات.' }
-    ]
-};
-
-var PODCASTS = {
-    A1: [
-        { title: 'پادکست A1 – سلام و معرفی روزمره (deltalord.com)', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', fa: 'سلام! نام من اسد است و من هر روز آلمانی یاد می‌گیرم.' },
-        { title: 'پادکست A1 – در کافه و خرید (deltalord.com)', de: 'Ich möchte bitte einen Tee und ein Brot kaufen.', fa: 'لطفاً یک چای و یک نان می‌خواهم بخرم.' }
-    ],
-    A2: [
-        { title: 'پادکست A2 – سفر و ایستگاه قطار (deltalord.com)', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', fa: 'قطار ساعت هشت حرکت می‌کند و سر وقت می‌رسد.' },
-        { title: 'پادکست A2 – برنامه هفتگی (deltalord.com)', de: 'Am Dienstag habe ich Deutschkurs und am Freitag arbeite ich.', fa: 'روز سه‌شنبه کورس آلمانی دارم و روز جمعه کار می‌کنم.' }
-    ],
-    B1: [
-        { title: 'پادکست B1 – محیط زیست و حمل‌ونقل (deltalord.com)', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', fa: 'بسیاری از مردم با دوچرخه می‌روند، زیرا برای محیط زیست خوب است.' },
-        { title: 'پادکست B1 – یادگیری زبان (deltalord.com)', de: 'Wenn man regelmäßig hört und spricht, macht man schnelle Fortschritte.', fa: 'اگر مرتب گوش دهید و صحبت کنید، سریع پیشرفت می‌کنید.' }
-    ],
-    B2: [
-        { title: 'پادکست B2 – کار تیمی و تصمیم‌گیری (deltalord.com)', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', fa: 'ارتباط شفاف و احترام متقابل برای موفقیت مهم هستند.' },
-        { title: 'پادکست B2 – تحولات دیجیتال (deltalord.com)', de: 'Digitale Medien helfen beim Lernen, erfordern aber auch Aufmerksamkeit.', fa: 'رسانه‌های دیجیتال به یادگیری کمک می‌کنند، اما نیازمند دقت نیز هستند.' }
-    ],
-    C1: [
-        { title: 'پادکست C1 – زبان و اندیشه (deltalord.com)', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', fa: 'زبان تنها بر تبادل نظر اثر نمی‌گذارد، بلکه ادراک ما را نیز شکل می‌دهد.' },
-        { title: 'پادکست C1 – برنامه‌ریزی بلندمدت (deltalord.com)', de: 'Nachhaltige Entscheidungen berücksichtigen langfristige Folgen ebenso wie aktuelle Ziele.', fa: 'تصمیم‌های پایدار پیامدهای بلندمدت را در کنار اهداف کنونی در نظر می‌گیرند.' }
-    ]
-};
-
-var QUIZZES = {
-    A1: [
-        { q: 'معنی «Guten Morgen» چیست؟', opts: ['صبح بخیر', 'شب بخیر', 'خداحافظ'], ans: 0 },
-        { q: 'کدام جمله «من آلمانی یاد می‌گیرم» است؟', opts: ['Ich lerne Deutsch.', 'Du lerne Deutsch.', 'Wir lernt Deutsch.'], ans: 0 }
-    ],
-    A2: [
-        { q: 'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts: ['bin', 'habe', 'ist'], ans: 0 },
-        { q: 'معنی «der Bahnhof» چیست؟', opts: ['ایستگاه قطار', 'مدرسه', 'فروشگاه'], ans: 0 }
-    ],
-    B1: [
-        { q: 'کدام حرف ربط نشان‌دهنده علت است؟', opts: ['weil', 'obwohl', 'damit'], ans: 0 },
-        { q: 'در «Wenn ich Zeit hätte, ___ ich reisen.» کدام گزینه درست است؟', opts: ['würde', 'werde', 'bin'], ans: 0 }
-    ],
-    B2: [
-        { q: 'معنی «verzichten auf» چیست؟', opts: ['صرف‌نظر کردن از', 'فکر کردن به', 'کمک کردن به'], ans: 0 },
-        { q: 'در «Der Brief muss geschrieben ___.» کدام گزینه درست است؟', opts: ['werden', 'worden', 'wird'], ans: 0 }
-    ],
-    C1: [
-        { q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 },
-        { q: 'در «Er sagte, er ___ keine Zeit.» کدام شکل مناسب است؟', opts: ['habe', 'hatte', 'bin'], ans: 0 }
-    ]
+var LEVEL_VIDEOS = {
+    A1: { videoId: '4-eDoThe6qo', start: 8 },
+    A2: { videoId: 'Lg5P2w_Ro1c', start: 10 },
+    B1: { videoId: 'LkufozluseI', start: 12 },
+    B2: { videoId: 'ZpLXfkYC1H4', start: 15 },
+    C1: { videoId: 'lr5nQObcSY0', start: 15 }
 };
 
 var TRAINING_VIDEOS = [
-    { title: 'Deutsche Welle A1 – Nicos Weg', id: '4-eDoThe6qo', start: 8, note: 'ویدیوی آموزشی سطح A1' },
-    { title: 'Deutsche Welle A2 – Nicos Weg', id: 'Lg5P2w_Ro1c', start: 10, note: 'ویدیوی آموزشی سطح A2' },
-    { title: 'Deutsche Welle B1 – Nicos Weg', id: 'LkufozluseI', start: 12, note: 'ویدیوی آموزشی سطح B1' },
-    { title: 'ویدیوی آموزشی سطح B2', id: 'ZpLXfkYC1H4', start: 15, note: 'ویدیوی آموزشی سطح B2' },
-    { title: 'ویدیوی آموزشی سطح C1', id: 'lr5nQObcSY0', start: 15, note: 'ویدیوی آموزشی سطح C1' },
-    { title: 'واژگان پرکاربرد آلمانی', id: 'L6jb3CijCnE', start: 0, note: 'تقویت واژگان آلمانی' },
-    { title: '۱۰۰ فعل مهم آلمانی', id: 'bN0CYbXomqo', start: 0, note: 'افعال کاربردی روزمره' },
-    { title: '۱۰۰ سؤال و جواب رایج', id: 'wv84cwyTiNc', start: 0, note: 'پرسش و پاسخ آلمانی' },
-    { title: '۱۰۰ فعل گذشته آلمانی', id: '2ObeTuUgu-Y', start: 0, note: 'تمرین افعال گذشته' }
+    { title: 'Deutsche Welle A1 – Nicos Weg', id: '4-eDoThe6qo', start: 8, note: 'A1' },
+    { title: 'Deutsche Welle A2 – Nicos Weg', id: 'Lg5P2w_Ro1c', start: 10, note: 'A2' },
+    { title: 'Deutsche Welle B1 – Nicos Weg', id: 'LkufozluseI', start: 12, note: 'B1' },
+    { title: 'Deutsch B2', id: 'ZpLXfkYC1H4', start: 15, note: 'B2' },
+    { title: 'Deutsch C1', id: 'lr5nQObcSY0', start: 15, note: 'C1' },
+    { title: 'Wortschatz / Vocabulary', id: 'L6jb3CijCnE', start: 0, note: 'A1–B2' },
+    { title: '100 Verben / Verbs', id: 'bN0CYbXomqo', start: 0, note: 'A1–B1' },
+    { title: '100 Fragen & Antworten', id: 'wv84cwyTiNc', start: 0, note: 'A1–B1' },
+    { title: '100 Perfekt Verben', id: '2ObeTuUgu-Y', start: 0, note: 'A2–B1' }
 ];
 
 var activeSectionId = null;
@@ -1171,7 +1687,7 @@ var quizPicked = {};
 var pendingOcr = null;
 
 window.setSiteTheme = function(themeClass, btnId) {
-    document.body.classList.remove('theme-black-gold', 'theme-german', 'theme-modern-edu', 'theme-luxury-glass');
+    document.body.classList.remove('theme-black-gold', 'theme-german', 'theme-modern-edu', 'theme-luxury-glass', 'theme-academy-pro');
     document.body.classList.add(themeClass);
     document.querySelectorAll('.style-choice-btn').forEach(function(b) {
         b.classList.toggle('active-style', b.id === btnId);
@@ -1189,19 +1705,39 @@ function focusSectionCard(secId) {
     }
 }
 
+function getSpeechLocaleForLang(code) {
+    var map = { fa: 'fa-IR', ar: 'ar-SA', de: 'de-DE', en: 'en-US', tr: 'tr-TR' };
+    return map[code] || 'de-DE';
+}
+
 function readOutLoud(text, forcedLang) {
     var clean = String(text || '').trim();
     if (!clean) return;
-    var lang = forcedLang || (/[\u0600-\u06FF]/.test(clean) ? 'fa-IR' : 'de-DE');
+    var lang = forcedLang || (/[\u0600-\u06FF]/.test(clean) ? 'fa-IR' : (/[\u0621-\u064A]/.test(clean) ? 'ar-SA' : 'de-DE'));
     try {
         if (window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function') {
             window.speechSynthesis.cancel();
             var utter = new window.SpeechSynthesisUtterance(clean);
-            utter.lang = lang;
+            var voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+            var matched = voices.find(function(v) {
+                return v.lang && v.lang.toLowerCase().indexOf(lang.slice(0, 2).toLowerCase()) === 0;
+            });
+            if (matched) {
+                utter.voice = matched;
+                utter.lang = matched.lang;
+            } else {
+                utter.lang = lang;
+            }
             utter.rate = 0.92;
             window.speechSynthesis.speak(utter);
         }
     } catch (e) {}
+}
+
+if (window.speechSynthesis && window.speechSynthesis.addEventListener) {
+    window.speechSynthesis.addEventListener('voiceschanged', function() {
+        window.speechSynthesis.getVoices();
+    });
 }
 
 function escapeQuote(s) {
@@ -1215,35 +1751,10 @@ function renderVideoPlayerHtml(videoId, startSec, title) {
     return '<div class="video-box">' +
         '<iframe class="video-iframe" src="' + embedUrl + '" title="' + title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
         '<div class="video-watch-row">' +
-            '<span>پخش منظم ویدیو + بازشدن مستقیم در صورت محدودیت مرورگر:</span>' +
-            '<a class="yt-direct-btn" href="' + watchUrl + '" target="_blank" rel="noopener">▶ پخش مستقیم در یوتیوب</a>' +
+            '<span>YouTube</span>' +
+            '<a class="yt-direct-btn" href="' + watchUrl + '" target="_blank" rel="noopener">▶ YouTube</a>' +
         '</div>' +
     '</div>';
-}
-
-function guessShortLang(txt) {
-    var t = String(txt || '').trim();
-    if (/[\u0600-\u06FF]/.test(t)) return 'fa';
-    if (/[äöüÄÖÜß]/.test(t)) return 'de';
-    if (/[\u0621-\u064A]/.test(t)) return 'ar';
-    return 'en';
-}
-
-function translateText(text, fromShort, toShort, done) {
-    var clean = String(text || '').trim();
-    if (!clean) { done(''); return; }
-    var src = (fromShort && fromShort !== 'auto') ? fromShort : guessShortLang(clean);
-    var dst = toShort || 'de';
-    if (src === dst) { done(clean); return; }
-
-    var url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(clean) + '&langpair=' + encodeURIComponent(src) + '|' + encodeURIComponent(dst);
-    fetch(url)
-        .then(function(r) { return r.json(); })
-        .then(function(d) {
-            var res = (d && d.responseData && d.responseData.translatedText) ? d.responseData.translatedText.trim() : '';
-            done(res || clean);
-        })
-        .catch(function() { done(clean); });
 }
 
 function triggerScan(inputId, callbackFnName) {
@@ -1258,18 +1769,18 @@ document.addEventListener('change', function(e) {
     if (!file || !pendingOcr) return;
     var info = pendingOcr;
     var inp = document.getElementById(info.inputId);
-    if (inp) inp.value = '⏳ در حال اسکن متن از عکس...';
+    if (inp) inp.value = '⏳ OCR...';
 
     if (window.Tesseract && typeof window.Tesseract.recognize === 'function') {
-        window.Tesseract.recognize(file, 'deu+fas+eng')
+        window.Tesseract.recognize(file, 'deu+fas+ara+eng')
             .then(function(res) {
                 var txt = (res && res.data && res.data.text) ? res.data.text.trim() : '';
-                if (inp) inp.value = txt || 'متنی در عکس تشخیص داده نشد.';
+                if (inp) inp.value = txt || '';
                 if (txt && info.callbackFnName && typeof window[info.callbackFnName] === 'function') {
                     window[info.callbackFnName]();
                 }
             })
-            .catch(function() { if (inp) inp.value = 'خطا در اسکن عکس.'; });
+            .catch(function() { if (inp) inp.value = ''; });
     }
 });
 
@@ -1279,6 +1790,21 @@ window.jumpToLevel = function(lvl) {
     activeLessonIndex = null;
     openSection('levels');
 };
+
+function renderActiveSectionContent(sec, bodyEl) {
+    if (!bodyEl) return;
+    if (sec === 'levels') paintLevelsSection(bodyEl);
+    else if (sec === 'dict') paintDictionarySection(bodyEl);
+    else if (sec === 'twoway') paintTwoWaySection(bodyEl);
+    else if (sec === 'translator') paintUnlimitedTranslatorSection(bodyEl);
+    else if (sec === 'grammar') paintGrammarBooksSection(bodyEl);
+    else if (sec === 'podcasts') paintPodcastsSection(bodyEl);
+    else if (sec === 'solver') paintSolverSection(bodyEl);
+    else if (sec === 'quiz') paintQuizSection(bodyEl);
+    else if (sec === 'videos') paintVideosSection(bodyEl);
+    else if (sec === 'worldinfo') paintWorldInfoSection(bodyEl);
+    else if (sec === 'changelog') paintChangelogSection(bodyEl);
+}
 
 window.openSection = function(sec) {
     activeSectionId = sec;
@@ -1291,33 +1817,13 @@ window.openSection = function(sec) {
     var bodyEl = document.getElementById('drawerBody');
     if (!panel || !heading || !bodyEl) return;
 
-    var titles = {
-        podcasts: '🎧 پادکست‌های آلمانی (deltalord.com) + متن نوشتاری',
-        levels: '📚 درس‌های A1 تا C1 + مشخصات و ویدیو',
-        twoway: '💬 مکالمه و ترجمه متن دوطرفه',
-        quiz: '📝 تمرین و آزمون‌های سطح A1 الی C1',
-        dict: '📖 فرهنگ لغات آنلاین',
-        translator: '🌐 مترجم نامحدود هر زبان به هر زبان + اسکن عکس',
-        grammar: '📐 گرامر و کتاب‌های A1 تا C1',
-        solver: '🧩 حل‌کننده نامحدود سؤال و گرامر + متن و اسکن عکس',
-        videos: '🎬 مجموعه کامل ویدیوهای آموزشی',
-        worldinfo: '🕒 ساعت و تاریخ روز جهانی و اطلاعات مرکز آموزشی'
-    };
-
-    heading.textContent = titles[sec] || 'بخش آموزشی';
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    heading.textContent = (dict.secTitles && dict.secTitles[sec]) || UI_I18N.fa.secTitles[sec] || '';
     panel.classList.add('open');
 
-    if (sec === 'levels') paintLevelsSection(bodyEl);
-    else if (sec === 'dict') paintDictionarySection(bodyEl);
-    else if (sec === 'twoway') paintTwoWaySection(bodyEl);
-    else if (sec === 'translator') paintUnlimitedTranslatorSection(bodyEl);
-    else if (sec === 'grammar') paintGrammarBooksSection(bodyEl);
-    else if (sec === 'podcasts') paintPodcastsSection(bodyEl);
-    else if (sec === 'solver') paintSolverSection(bodyEl);
-    else if (sec === 'quiz') paintQuizSection(bodyEl);
-    else if (sec === 'videos') paintVideosSection(bodyEl);
-    else if (sec === 'worldinfo') paintWorldInfoSection(bodyEl);
-
+    hydrateLanguagePackIfNeeded(curLang, function() {
+        renderActiveSectionContent(sec, bodyEl);
+    });
     panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 };
 
@@ -1325,22 +1831,46 @@ window.closeDrawerPanel = function() {
     var prevSection = activeSectionId;
     var panel = document.getElementById('drawerPanel');
     if (panel) panel.classList.remove('open');
-    if (prevSection) {
-        focusSectionCard(prevSection);
-    }
+    if (prevSection) focusSectionCard(prevSection);
 };
 
-/* مدیریت دقیق سطوح و درس‌ها */
+function getPack() {
+    return LOCALIZED_DATA[curLang] || LOCALIZED_DATA.fa;
+}
+
+function paintChangelogSection(container) {
+    var pack = getPack();
+    var list = pack.changelog || LOCALIZED_DATA.fa.changelog;
+    var html = '';
+    list.forEach(function(entry) {
+        html += '<div class="card-block">' +
+            '<div style="font-size:16.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' +
+                entry.title +
+                '<span class="changelog-badge">' + entry.ver + ' • ' + entry.date + '</span>' +
+            '</div>' +
+            '<ul style="padding-inline-start:20px;font-weight:700;color:#1e293b;">';
+        entry.items.forEach(function(it) {
+            html += '<li style="margin-bottom:5px;">' + it + '</li>';
+        });
+        html += '</ul></div>';
+    });
+    container.innerHTML = html;
+}
+
 function paintLevelsSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
     if (!activeLevel) {
-        var html = '<div style="font-size:14px;font-weight:800;color:#475569;margin-bottom:10px;">روی هر سطح کلیک کنید تا درس‌های همان سطح باز شود:</div>';
-        html += '<div class="level-rows">';
+        var html = '<div class="level-rows">';
         LEVELS.forEach(function(lvl) {
-            var m = LEVEL_META[lvl];
+            var m = pack.levelsMeta[lvl];
+            var vid = LEVEL_VIDEOS[lvl];
             html += '<button type="button" class="level-row-btn lvl-' + lvl + (lvl === lastVisitedLevel ? ' active' : '') + '" onclick="selectLevelStep(\'' + lvl + '\')">' +
                 '<span class="lvl-tag-col">' + lvl + '</span>' +
                 '<span class="lvl-text-col">' +
-                    '<span class="lvl-name">' + m.fa + '</span>' +
+                    '<span class="lvl-name">' + m.name + '</span>' +
                     '<span class="lvl-sub">' + m.sub + ' • ' + m.book + '</span>' +
                 '</span>' +
                 '<span class="lvl-arrow">‹</span>' +
@@ -1351,34 +1881,35 @@ function paintLevelsSection(container) {
         return;
     }
 
-    var meta = LEVEL_META[activeLevel];
-    var list = LESSONS[activeLevel] || [];
+    var meta = pack.levelsMeta[activeLevel];
+    var vidInfo = LEVEL_VIDEOS[activeLevel];
+    var list = pack.lessons[activeLevel] || [];
 
     if (activeLessonIndex !== null && list[activeLessonIndex]) {
         var les = list[activeLessonIndex];
         var sampleDe = les.title + ' – Wir lernen Deutsch jeden Tag.';
-        var sampleFa = les.desc;
+        var sampleLocal = les.desc;
 
         var lessonHtml = '<div class="nav-back-bar">' +
-            '<span style="font-weight:900;color:#0b2144;">' + meta.fa + ' • ' + les.title + '</span>' +
+            '<span style="font-weight:900;color:#0b2144;">' + meta.name + ' • ' + les.title + '</span>' +
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                '<button type="button" class="btn-back-step" onclick="backToLevelLessons()">← بستن درس و بازگشت به درس‌های ' + activeLevel + '</button>' +
-                '<button type="button" class="btn-blue" onclick="backToAllLevels()">← همه سطوح</button>' +
+                '<button type="button" class="btn-back-step" onclick="backToLevelLessons()">' + dict.backLevelBtn + '</button>' +
+                '<button type="button" class="btn-blue" onclick="backToAllLevels()">' + dict.allLevelsBtn + '</button>' +
             '</div>' +
         '</div>';
 
         lessonHtml += '<div class="single-lesson-view">' +
             '<div style="font-size:17px;font-weight:900;color:#0b2144;margin-bottom:8px;">' + les.title + '</div>' +
-            '<div class="card-block"><strong>مشخصات درس:</strong> ' + les.desc + '</div>' +
-            renderVideoPlayerHtml(meta.videoId, les.start, les.title) +
+            '<div class="card-block">' + les.desc + '</div>' +
+            renderVideoPlayerHtml(vidInfo.videoId, les.start, les.title) +
             '<div class="card-block" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">' +
                 '<div>' +
                     '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(sampleDe) + '\', \'de-DE\')"><strong>🇩🇪 ' + sampleDe + '</strong></div>' +
-                    '<div class="speak-text" style="color:#334155;font-size:13px;margin-top:4px;" onclick="readOutLoud(\'' + escapeQuote(sampleFa) + '\', \'fa-IR\')">🇮🇷 ' + sampleFa + '</div>' +
+                    '<div class="speak-text" style="color:#334155;font-size:13px;margin-top:4px;" onclick="readOutLoud(\'' + escapeQuote(sampleLocal) + '\', \'' + speechLoc + '\')">' + sampleLocal + '</div>' +
                 '</div>' +
                 '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(sampleDe) + '\', \'de-DE\')">🔊 صدای آلمانی</button>' +
-                    '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(sampleFa) + '\', \'fa-IR\')">🔊 صدای فارسی</button>' +
+                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(sampleDe) + '\', \'de-DE\')">' + dict.audioDeLbl + '</button>' +
+                    '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(sampleLocal) + '\', \'' + speechLoc + '\')">' + dict.audioLocalLbl + '</button>' +
                 '</div>' +
             '</div>' +
         '</div>';
@@ -1388,15 +1919,15 @@ function paintLevelsSection(container) {
     }
 
     var lvlHtml = '<div class="nav-back-bar">' +
-        '<span style="font-weight:900;color:#0b2144;">' + meta.fa + ' • ' + meta.book + '</span>' +
-        '<button type="button" class="btn-back-step" onclick="backToAllLevels()">← بستن درس‌های سطح و بازگشت به تمام سطح‌ها (A1–C1)</button>' +
+        '<span style="font-weight:900;color:#0b2144;">' + meta.name + ' • ' + dict.bookRefLbl + ' ' + activeLevel + ': ' + meta.book + '</span>' +
+        '<button type="button" class="btn-back-step" onclick="backToAllLevels()">' + dict.allLevelsBtn + '</button>' +
     '</div>';
 
     lvlHtml += '<div class="lesson-list-stack">';
     list.forEach(function(item, idx) {
         lvlHtml += '<button type="button" class="lesson-select-btn" onclick="openSingleLessonStep(' + idx + ')">' +
             '<span>' + item.title + '</span>' +
-            '<span>باز کردن درس ‹</span>' +
+            '<span>' + dict.openLessonLbl + ' ‹</span>' +
         '</button>';
     });
     lvlHtml += '</div>';
@@ -1432,27 +1963,32 @@ function paintWorldInfoSection(container) {
     var af = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Kabul' });
     var ir = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Tehran' });
     var de = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/Berlin' });
+    var gb = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/London' });
+    var ny = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'America/New_York' });
+    var ty = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Tokyo' });
     var utc = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'UTC' });
     var dateStr = now.toLocaleDateString('en-GB', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
     container.innerHTML = '<div class="card-block">' +
-        '<div style="font-size:16px;font-weight:900;color:#0b2144;margin-bottom:8px;">🌍 تاریخ روز جهانی: ' + dateStr + '</div>' +
+        '<div style="font-size:16px;font-weight:900;color:#0b2144;margin-bottom:8px;">🌍 ' + dateStr + '</div>' +
         '<div class="two-way-cols">' +
-            '<div class="answer-banner">🇦🇫 افغانستان (کابل): <strong>' + af + '</strong></div>' +
-            '<div class="answer-banner">🇮🇷 ایران (تهران): <strong>' + ir + '</strong></div>' +
-            '<div class="answer-banner">🇩🇪 اروپا (برلین): <strong>' + de + '</strong></div>' +
-            '<div class="answer-banner">🌍 ساعت جهانی (UTC): <strong>' + utc + '</strong></div>' +
+            '<div class="answer-banner">🇦🇫 Kabul: <strong>' + af + '</strong></div>' +
+            '<div class="answer-banner">🇮🇷 Tehran: <strong>' + ir + '</strong></div>' +
+            '<div class="answer-banner">🇩🇪 Berlin: <strong>' + de + '</strong></div>' +
+            '<div class="answer-banner">🇬🇧 London: <strong>' + gb + '</strong></div>' +
+            '<div class="answer-banner">🇺🇸 New York: <strong>' + ny + '</strong></div>' +
+            '<div class="answer-banner">🇯🇵 Tokyo: <strong>' + ty + '</strong></div>' +
+            '<div class="answer-banner">🌍 UTC: <strong>' + utc + '</strong></div>' +
         '</div>' +
     '</div>';
 }
 
 function paintDictionarySection(container) {
     container.innerHTML = '<div class="card-block">' +
-        '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:8px;">لغت آلمانی یا فارسی/دری را بنویسید و دکمه «جستجو» را بزنید:</div>' +
         '<div class="search-bar-grid">' +
-            '<input type="text" id="dictQueryInput" placeholder="مثلاً: lernen ، Schule ، کتاب ، سفر...">' +
-            '<button type="button" class="btn-search-clear" onclick="doDictSearch()">🔍 جستجو در لغت‌نامه</button>' +
-            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'dictQueryInput\').value)">🔊 خواندن متن</button>' +
+            '<input type="text" id="dictQueryInput" placeholder="lernen / Schule / ...">' +
+            '<button type="button" class="btn-search-clear" onclick="doDictSearch()">🔍</button>' +
+            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'dictQueryInput\').value)">🔊</button>' +
         '</div>' +
         '<div id="dictResultArea"></div>' +
     '</div>';
@@ -1464,55 +2000,44 @@ window.doDictSearch = function(presetWord) {
     var area = document.getElementById('dictResultArea');
     if (!area) return;
     var q = (presetWord || (inp ? inp.value : '') || '').trim();
-    if (!q) {
-        area.innerHTML = '<div class="answer-banner">لطفاً یک لغت بنویسید.</div>';
-        return;
-    }
+    if (!q) return;
     if (inp && !presetWord) inp.value = q;
-    area.innerHTML = '<div class="answer-banner">⏳ در حال جستجوی «' + q + '»...</div>';
+    area.innerHTML = '<div class="answer-banner">⏳ ...</div>';
 
-    var isDe = /[a-zA-ZäöüÄÖÜß]/.test(q) && !/[\u0600-\u06FF]/.test(q);
-    translateText(q, isDe ? 'de' : 'fa', isDe ? 'fa' : 'de', function(tr) {
+    var isDe = /[a-zA-ZäöüÄÖÜß]/.test(q) && !/[\u0600-\u06FF\u0621-\u064A]/.test(q);
+    var targetCode = curLang === 'de' ? 'fa' : curLang;
+    translateText(q, isDe ? 'de' : targetCode, isDe ? targetCode : 'de', function(tr) {
         var deW = isDe ? q : tr;
-        var faW = isDe ? tr : q;
+        var trW = isDe ? tr : q;
         var exDe = 'Ich benutze das Wort „' + deW + '“ im Alltag.';
-        var exFa = 'من از واژه «' + faW + '» در زندگی روزمره استفاده می‌کنم.';
         area.innerHTML = '<div class="answer-banner">' +
             '<div style="font-size:16px;font-weight:900;margin-bottom:8px;">' +
                 '<span class="speak-text" onclick="readOutLoud(\'' + escapeQuote(deW) + '\', \'de-DE\')">🇩🇪 ' + deW + '</span>' +
-                ' — ' +
-                '<span class="speak-text" onclick="readOutLoud(\'' + escapeQuote(faW) + '\', \'fa-IR\')">🇮🇷 ' + faW + '</span>' +
+                ' — <span>' + trW + '</span>' +
             '</div>' +
-            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(exDe) + '\', \'de-DE\')">مثال آلمانی: ' + exDe + '</div>' +
-            '<div class="speak-text" style="color:#1e3a8a;margin-top:4px;" onclick="readOutLoud(\'' + escapeQuote(exFa) + '\', \'fa-IR\')">مثال فارسی: ' + exFa + '</div>' +
-            '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">' +
-                '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(deW) + '\', \'de-DE\')">🔊 تلفظ آلمانی</button>' +
-                '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(faW) + '\', \'fa-IR\')">🔊 تلفظ فارسی</button>' +
-                '<button type="button" class="btn-dark" onclick="readOutLoud(\'' + escapeQuote(exDe) + '\', \'de-DE\')">🔊 خواندن جمله مثال</button>' +
-            '</div>' +
+            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(exDe) + '\', \'de-DE\')">' + exDe + '</div>' +
         '</div>';
     });
 };
 
 function paintTwoWaySection(container) {
+    var speechLoc = getSpeechLocaleForLang(curLang);
     container.innerHTML = '<div class="two-way-cols">' +
         '<div class="card-block">' +
-            '<div style="font-weight:900;color:#0b2144;margin-bottom:6px;">متن فارسی / دری ➔ ترجمه به آلمانی</div>' +
-            '<textarea id="boxFaToDe" placeholder="متن فارسی یا دری بنویسید..."></textarea>' +
+            '<textarea id="boxFaToDe" placeholder="..."></textarea>' +
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                '<button type="button" class="btn-blue" onclick="runTwoWay(\'fa\')">ترجمه به آلمانی</button>' +
-                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxFaToDe\').value, \'fa-IR\')">🔊 خواندن متن فارسی</button>' +
+                '<button type="button" class="btn-blue" onclick="runTwoWay(\'fa\')">➔ DE</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxFaToDe\').value, \'' + speechLoc + '\')">🔊</button>' +
             '</div>' +
-            '<div class="answer-banner" id="outFaToDe" onclick="readOutLoud(this.innerText, \'de-DE\')">ترجمه آلمانی این‌جا می‌آید (برای خواندن کلیک کنید).</div>' +
+            '<div class="answer-banner" id="outFaToDe" onclick="readOutLoud(this.innerText, \'de-DE\')">...</div>' +
         '</div>' +
         '<div class="card-block">' +
-            '<div style="font-weight:900;color:#0b2144;margin-bottom:6px;">متن آلمانی ➔ ترجمه به فارسی / دری</div>' +
-            '<textarea id="boxDeToFa" placeholder="Deutschen Text eingeben..."></textarea>' +
+            '<textarea id="boxDeToFa" placeholder="Deutsch..."></textarea>' +
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                '<button type="button" class="btn-blue" onclick="runTwoWay(\'de\')">ترجمه به فارسی</button>' +
-                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxDeToFa\').value, \'de-DE\')">🔊 خواندن متن آلمانی</button>' +
+                '<button type="button" class="btn-blue" onclick="runTwoWay(\'de\')">➔ ' + curLang.toUpperCase() + '</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxDeToFa\').value, \'de-DE\')">🔊</button>' +
             '</div>' +
-            '<div class="answer-banner" id="outDeToFa" onclick="readOutLoud(this.innerText, \'fa-IR\')">ترجمه فارسی این‌جا می‌آید (برای خواندن کلیک کنید).</div>' +
+            '<div class="answer-banner" id="outDeToFa" onclick="readOutLoud(this.innerText, \'' + speechLoc + '\')">...</div>' +
         '</div>' +
     '</div>';
 }
@@ -1522,19 +2047,17 @@ window.runTwoWay = function(mode) {
         var v = document.getElementById('boxFaToDe').value.trim();
         var o = document.getElementById('outFaToDe');
         if (!v) return;
-        o.textContent = 'در حال ترجمه...';
-        translateText(v, 'fa', 'de', function(tr) {
-            o.innerHTML = '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(tr) + '\', \'de-DE\')">' + tr + '</div>' +
-                '<button type="button" class="btn-blue" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(tr) + '\', \'de-DE\')">🔊 خواندن ترجمه</button>';
+        o.textContent = '...';
+        translateText(v, curLang, 'de', function(tr) {
+            o.innerHTML = '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(tr) + '\', \'de-DE\')">' + tr + '</div>';
         });
     } else {
         var v2 = document.getElementById('boxDeToFa').value.trim();
         var o2 = document.getElementById('outDeToFa');
         if (!v2) return;
-        o2.textContent = 'در حال ترجمه...';
-        translateText(v2, 'de', 'fa', function(tr2) {
-            o2.innerHTML = '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(tr2) + '\', \'fa-IR\')">' + tr2 + '</div>' +
-                '<button type="button" class="btn-green" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(tr2) + '\', \'fa-IR\')">🔊 خواندن ترجمه</button>';
+        o2.textContent = '...';
+        translateText(v2, 'de', curLang, function(tr2) {
+            o2.innerHTML = '<div>' + tr2 + '</div>';
         });
     }
 };
@@ -1542,29 +2065,27 @@ window.runTwoWay = function(mode) {
 function paintUnlimitedTranslatorSection(container) {
     container.innerHTML = '<div class="card-block">' +
         '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px;">' +
-            '<div><label style="font-size:13px;font-weight:800;">زبان مبدا:</label>' +
-                '<select id="langFromSel">' +
-                    '<option value="auto">تشخیص خودکار</option>' +
-                    '<option value="fa">فارسی / دری</option>' +
-                    '<option value="de">آلمانی</option>' +
-                    '<option value="en">انگلیسی</option>' +
-                    '<option value="tr">ترکی</option>' +
-                    '<option value="ar">عربی</option>' +
-                '</select></div>' +
-            '<div><label style="font-size:13px;font-weight:800;">زبان مقصد:</label>' +
-                '<select id="langToSel">' +
-                    '<option value="de">آلمانی</option>' +
-                    '<option value="fa">فارسی / دری</option>' +
-                    '<option value="en">انگلیسی</option>' +
-                    '<option value="tr">ترکی</option>' +
-                    '<option value="ar">عربی</option>' +
-                '</select></div>' +
+            '<select id="langFromSel">' +
+                '<option value="auto">Auto</option>' +
+                '<option value="ar">🇸🇦 العربية</option>' +
+                '<option value="fa">🌐 فارسی / دری</option>' +
+                '<option value="de">🇩🇪 Deutsch</option>' +
+                '<option value="en">🇬🇧 English</option>' +
+                '<option value="tr">🇹🇷 Türkçe</option>' +
+            '</select>' +
+            '<select id="langToSel">' +
+                '<option value="de">🇩🇪 Deutsch</option>' +
+                '<option value="ar">🇸🇦 العربية</option>' +
+                '<option value="fa">🌐 فارسی / دری</option>' +
+                '<option value="en">🇬🇧 English</option>' +
+                '<option value="tr">🇹🇷 Türkçe</option>' +
+            '</select>' +
         '</div>' +
-        '<textarea id="unlimitedTextInp" style="min-height:135px;" placeholder="متن‌های کوتاه یا بلند (نامحدود) را بنویسید یا از عکس اسکن کنید..."></textarea>' +
+        '<textarea id="unlimitedTextInp" style="min-height:135px;"></textarea>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-            '<button type="button" class="btn-blue" onclick="doUnlimitedTranslate()">🌐 ترجمه متن نامحدود</button>' +
-            '<button type="button" class="btn-teal" onclick="triggerScan(\'unlimitedTextInp\', \'doUnlimitedTranslate\')">📷 اسکن عکس</button>' +
-            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'unlimitedTextInp\').value)">🔊 خواندن متن</button>' +
+            '<button type="button" class="btn-blue" onclick="doUnlimitedTranslate()">🌐</button>' +
+            '<button type="button" class="btn-teal" onclick="triggerScan(\'unlimitedTextInp\', \'doUnlimitedTranslate\')">📷</button>' +
+            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'unlimitedTextInp\').value)">🔊</button>' +
         '</div>' +
         '<div class="answer-banner" id="unlimitedTranslateRes" style="display:none;"></div>' +
     '</div>';
@@ -1577,7 +2098,7 @@ window.doUnlimitedTranslate = function() {
     var out = document.getElementById('unlimitedTranslateRes');
     if (!inp || !inp.value.trim()) return;
     out.style.display = 'block';
-    out.textContent = 'در حال ترجمه...';
+    out.textContent = '...';
 
     var parts = inp.value.trim().match(/[^.!?\n]+[.!?\n]?/g) || [inp.value.trim()];
     var results = new Array(parts.length);
@@ -1587,32 +2108,32 @@ window.doUnlimitedTranslate = function() {
         translateText(seg.trim(), f, t, function(tr) {
             results[i] = tr;
             doneCount++;
-            if (doneCount === parts.length) {
-                var full = results.join(' ');
-                out.innerHTML = '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(full) + '\')">' + full + '</div>' +
-                    '<button type="button" class="btn-green" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(full) + '\')">🔊 خواندن ترجمه</button>';
-            }
+            if (doneCount === parts.length) out.textContent = results.join(' ');
         });
     });
 };
 
 function paintGrammarBooksSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
     var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
     LEVELS.forEach(function(lvl) {
         html += '<button type="button" class="' + (lvl === curGrammarLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickGrammarLvl(\'' + lvl + '\')">' + lvl + '</button>';
     });
     html += '</div>';
 
-    var m = LEVEL_META[curGrammarLevel];
-    var rules = GRAMMAR_RULES[curGrammarLevel] || [];
+    var m = pack.levelsMeta[curGrammarLevel];
+    var rules = pack.grammar[curGrammarLevel] || [];
 
-    html += '<div class="card-block"><strong>کتاب مرجع سطح ' + curGrammarLevel + ':</strong> ' + m.book + '</div>';
+    html += '<div class="card-block"><strong>' + dict.bookRefLbl + ' ' + curGrammarLevel + ':</strong> ' + m.book + '</div>';
 
     rules.forEach(function(r) {
         html += '<div class="card-block">' +
             '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">📘 ' + r.title + '</div>' +
-            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\')">' + r.rule + '</div>' +
-            '<button type="button" class="btn-blue" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\')">🔊 خواندن قاعده</button>' +
+            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\', \'' + speechLoc + '\')">' + r.rule + '</div>' +
+            '<button type="button" class="btn-blue" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\', \'' + speechLoc + '\')">🔊</button>' +
         '</div>';
     });
 
@@ -1625,26 +2146,25 @@ window.pickGrammarLvl = function(lvl) {
 };
 
 function paintPodcastsSection(container) {
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
     var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
     LEVELS.forEach(function(lvl) {
         html += '<button type="button" class="' + (lvl === curPodcastLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickPodcastLvl(\'' + lvl + '\')">' + lvl + '</button>';
     });
     html += '</div>';
 
-    html += '<div class="card-block">' +
-        '<strong>منبع پادکست‌ها:</strong> <a href="https://deltalord.com/" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:900;">deltalord.com</a> – پادکست‌های سطح ' + curPodcastLevel + ' همراه با متن نوشتاری و پخش صدا.' +
-    '</div>';
-
-    var items = PODCASTS[curPodcastLevel] || [];
+    var items = pack.podcasts[curPodcastLevel] || [];
     items.forEach(function(p) {
         html += '<div class="card-block">' +
             '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:6px;">🎧 ' + p.title + '</div>' +
-            '<div class="speak-text" style="font-weight:800;margin-bottom:4px;" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">متن آلمانی: ' + p.de + '</div>' +
-            '<div class="speak-text" style="color:#334155;margin-bottom:10px;" onclick="readOutLoud(\'' + escapeQuote(p.fa) + '\', \'fa-IR\')">ترجمه متن: ' + p.fa + '</div>' +
+            '<div class="speak-text" style="font-weight:800;margin-bottom:4px;" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">🇩🇪 ' + p.de + '</div>' +
+            '<div class="speak-text" style="color:#334155;margin-bottom:10px;" onclick="readOutLoud(\'' + escapeQuote(p.tr) + '\', \'' + speechLoc + '\')">' + p.tr + '</div>' +
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-                '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">▶ پخش متن آلمانی</button>' +
-                '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(p.fa) + '\', \'fa-IR\')">▶ پخش ترجمه فارسی</button>' +
-                '<a href="https://deltalord.com/" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;display:inline-flex;align-items:center;">🌐 باز کردن deltalord.com</a>' +
+                '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">▶ DE</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(p.tr) + '\', \'' + speechLoc + '\')">▶ ' + curLang.toUpperCase() + '</button>' +
+                '<a href="https://deltalord.com/" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;display:inline-flex;align-items:center;">🌐 deltalord.com</a>' +
             '</div>' +
         '</div>';
     });
@@ -1659,11 +2179,10 @@ window.pickPodcastLvl = function(lvl) {
 
 function paintSolverSection(container) {
     container.innerHTML = '<div class="card-block">' +
-        '<div style="font-weight:900;color:#0b2144;margin-bottom:6px;">سؤال یا جمله گرامری خود را بنویسید یا از عکس اسکن کنید:</div>' +
-        '<textarea id="solverInp" placeholder="سؤال یا تمرین گرامری را وارد کنید یا از عکس اسکن کنید..."></textarea>' +
+        '<textarea id="solverInp"></textarea>' +
         '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-            '<button type="button" class="btn-blue" onclick="solveGrammarQuestion()">🧩 حل سؤال و توضیح گرامر</button>' +
-            '<button type="button" class="btn-teal" onclick="triggerScan(\'solverInp\', \'solveGrammarQuestion\')">📷 اسکن عکس</button>' +
+            '<button type="button" class="btn-blue" onclick="solveGrammarQuestion()">🧩</button>' +
+            '<button type="button" class="btn-teal" onclick="triggerScan(\'solverInp\', \'solveGrammarQuestion\')">📷</button>' +
         '</div>' +
         '<div class="answer-banner" id="solverOut" style="display:none;"></div>' +
     '</div>';
@@ -1675,29 +2194,35 @@ window.solveGrammarQuestion = function() {
     if (!inp || !inp.value.trim()) return;
     var q = inp.value.trim();
     out.style.display = 'block';
-    out.textContent = '⏳ در حال تحلیل...';
+    out.textContent = '...';
 
-    translateText(q, guessShortLang(q), guessShortLang(q) === 'de' ? 'fa' : 'de', function(tr) {
-        var ruleNote = 'توضیح گرامری: جایگاه فعل صرف‌شده، حالت دستوری (Nominativ / Akkusativ / Dativ / Genitiv) و زمان فعل را بررسی کنید.';
+    var isDe = /[a-zA-ZäöüÄÖÜß]/.test(q) && !/[\u0600-\u06FF\u0621-\u064A]/.test(q);
+    translateText(q, isDe ? 'de' : curLang, isDe ? curLang : 'de', function(tr) {
+        var baseNote = 'Verb (Pos. 2) • Kasus (Nom/Akk/Dat/Gen) • Tempus';
         if (/gegangen|gefahren|gekommen|gewesen/i.test(q)) {
-            ruleNote = 'توضیح گرامری: برای افعال حرکتی یا تغییر حالت در گذشته کامل (Perfekt) از فعل کمکی sein استفاده می‌شود.';
+            baseNote = 'Perfekt mit sein (Bewegung / Zustandsänderung).';
         } else if (/werden|wurde|würde/i.test(q)) {
-            ruleNote = 'توضیح گرامری: این عبارت به ساختار مجهول (Passiv) یا شرطی (Konjunktiv II) مربوط است.';
+            baseNote = 'Passiv oder Konjunktiv II.';
         }
-        out.innerHTML = '<div><strong>سؤال:</strong> ' + q + '</div>' +
-            '<div style="color:#1e3a8a;margin-top:6px;"><strong>ترجمه:</strong> ' + tr + '</div>' +
-            '<div class="speak-text" style="margin-top:6px;" onclick="readOutLoud(\'' + escapeQuote(ruleNote) + '\', \'fa-IR\')"><strong>راه‌حل:</strong> ' + ruleNote + '</div>';
+        translateText(baseNote, 'de', curLang, function(locNote) {
+            out.innerHTML = '<div><strong>' + q + '</strong></div>' +
+                '<div style="color:#1e3a8a;margin-top:6px;">' + tr + '</div>' +
+                '<div style="margin-top:6px;">' + locNote + '</div>';
+        });
     });
 };
 
 function paintQuizSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+
     var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
     LEVELS.forEach(function(lvl) {
         html += '<button type="button" class="' + (lvl === curQuizLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickQuizLvl(\'' + lvl + '\')">' + lvl + '</button>';
     });
     html += '</div>';
 
-    var qs = QUIZZES[curQuizLevel] || [];
+    var qs = pack.quizzes[curQuizLevel] || [];
     var score = 0;
 
     qs.forEach(function(item, qIdx) {
@@ -1705,7 +2230,7 @@ function paintQuizSection(container) {
         var chosen = quizPicked[key];
         if (chosen === item.ans) score++;
 
-        html += '<div class="card-block"><div style="font-weight:900;margin-bottom:6px;">سؤال ' + (qIdx + 1) + ': ' + item.q + '</div>';
+        html += '<div class="card-block"><div style="font-weight:900;margin-bottom:6px;">' + (qIdx + 1) + '. ' + item.q + '</div>';
         item.opts.forEach(function(op, oIdx) {
             var cls = 'quiz-option';
             if (chosen !== undefined) {
@@ -1717,7 +2242,7 @@ function paintQuizSection(container) {
         html += '</div>';
     });
 
-    html += '<div class="answer-banner">امتیاز شما در سطح ' + curQuizLevel + ': <strong>' + score + ' از ' + qs.length + '</strong></div>';
+    html += '<div class="answer-banner">' + dict.scoreLbl + ' ' + curQuizLevel + ': <strong>' + score + ' ' + dict.ofLbl + ' ' + qs.length + '</strong></div>';
     container.innerHTML = html;
 }
 
@@ -1745,9 +2270,10 @@ function paintVideosSection(container) {
 
 function refreshClocks() {
     var now = new Date();
+    var locale = curLang === 'de' ? 'de-DE' : (curLang === 'ar' ? 'ar-SA' : (curLang === 'tr' ? 'tr-TR' : (curLang === 'en' ? 'en-US' : 'en-GB')));
     var lineEl = document.getElementById('worldClockBanner');
     if (lineEl) {
-        var gDate = now.toLocaleDateString('en-GB', {
+        var gDate = now.toLocaleDateString(locale, {
             weekday: 'long',
             year: 'numeric',
             month: 'long',
@@ -1760,7 +2286,7 @@ function refreshClocks() {
             second: '2-digit',
             timeZone: 'UTC'
         });
-        lineEl.innerHTML = '<span>🌍 تاریخ جهانی (UTC): ' + gDate + '</span><span>•</span><span>🕒 ساعت جهانی (UTC): ' + gTime + '</span>';
+        lineEl.innerHTML = '<span>🌍 ' + gDate + '</span><span>•</span><span>🕒 UTC: ' + gTime + '</span>';
     }
 
     var zones = {
@@ -1775,6 +2301,7 @@ function refreshClocks() {
             el.textContent = now.toLocaleTimeString('en-GB', {
                 hour: '2-digit',
                 minute: '2-digit',
+                second: '2-digit',
                 timeZone: zones[id]
             });
         }
