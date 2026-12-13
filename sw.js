@@ -1,5 +1,5 @@
-const CACHE_NAME = 'king-asad-de-v1';
-const BASE_PATH = '/king-asad-deutsch-lernen/';
+const CACHE_NAME = 'king-asad-de-v2';
+const BASE_PATH = '/KING-ASAD-DEUTSCH-LERNEN/';
 
 self.addEventListener('install', function (event) {
   event.waitUntil(
