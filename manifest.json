@@ -1,25 +1,27 @@
-
 {
-  "name": "KING ASAD - DEUTSCH LERNEN",
-  "short_name": "KING ASAD",
-  "description": "Deutsch lernen mit KING ASAD - آموزش زبان آلمانی",
-  "start_url": "/KING-ASAD-DEUTSCH-LERNEN/",
-  "scope": "/KING-ASAD-DEUTSCH-LERNEN/",
+  "name": "KING ASAD DEUTSCH LERNEN",
+  "short_name": "Deutsch Lernen",
+  "description": "آموزش زبان آلمانی - KING ASAD DEUTSCH LERNEN",
+  "start_url": "/king-asad-deutsch-lernen/",
+  "scope": "/king-asad-deutsch-lernen/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#101827",
-  "theme_color": "#101827",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "dir": "rtl",
   "lang": "fa",
   "icons": [
     {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-192.png",
+      "src": "/king-asad-deutsch-lernen/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-512.png",
+      "src": "/king-asad-deutsch-lernen/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
