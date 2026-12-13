@@ -1,57 +1,50 @@
-const CACHE_NAME = 'king-asad-deutsch-lernen-v1';
+const CACHE_NAME = 'king-asad-de-v1';
 const BASE_PATH = '/king-asad-deutsch-lernen/';
 
-const URLS_TO_CACHE = [
-  BASE_PATH,
-  BASE_PATH + 'index.html',
-  BASE_PATH + 'manifest.json',
-  BASE_PATH + 'icon-192.png',
-  BASE_PATH + 'icon-512.png'
-];
-
-self.addEventListener('install', (event) => {
+self.addEventListener('install', function (event) {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(URLS_TO_CACHE).catch(() => {});
+    caches.open(CACHE_NAME).then(function (cache) {
+      return cache.addAll([
+        BASE_PATH,
+        BASE_PATH + 'index.html',
+        BASE_PATH + 'manifest.json'
+      ]).catch(function () {});
     })
   );
   self.skipWaiting();
 });
 
-self.addEventListener('activate', (event) => {
+self.addEventListener('activate', function (event) {
   event.waitUntil(
-    caches.keys().then((cacheNames) => {
+    caches.keys().then(function (keys) {
       return Promise.all(
-        cacheNames
-          .filter((name) => name !== CACHE_NAME)
-          .map((name) => caches.delete(name))
+        keys.filter(function (key) {
+          return key !== CACHE_NAME;
+        }).map(function (key) {
+          return caches.delete(key);
+        })
       );
     })
   );
   self.clients.claim();
 });
 
-self.addEventListener('fetch', (event) => {
+self.addEventListener('fetch', function (event) {
   if (event.request.method !== 'GET') return;
-
   event.respondWith(
     fetch(event.request)
-      .then((networkResponse) => {
-        if (
-          networkResponse &&
-          networkResponse.status === 200 &&
-          networkResponse.type === 'basic'
-        ) {
-          const responseClone = networkResponse.clone();
-          caches.open(CACHE_NAME).then((cache) => {
-            cache.put(event.request, responseClone);
+      .then(function (response) {
+        if (response && response.status === 200 && response.type === 'basic') {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(function (cache) {
+            cache.put(event.request, clone);
           });
         }
-        return networkResponse;
+        return response;
       })
-      .catch(() => {
-        return caches.match(event.request).then((cachedResponse) => {
-          return cachedResponse || caches.match(BASE_PATH + 'index.html');
+      .catch(function () {
+        return caches.match(event.request).then(function (cached) {
+          return cached || caches.match(BASE_PATH + 'index.html');
         });
       })
   );
