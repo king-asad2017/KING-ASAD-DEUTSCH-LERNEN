@@ -2,21 +2,21 @@
   "name": "KING ASAD DEUTSCH LERNEN",
   "short_name": "KING ASAD DE",
   "description": "مرکز آموزشی و اپ آنلاین یادگیری زبان آلمانی A1 تا C1",
-  "start_url": "/king-asad-deutsch-lernen/",
-  "scope": "/king-asad-deutsch-lernen/",
+  "start_url": "/KING-ASAD-DEUTSCH-LERNEN/",
+  "scope": "/KING-ASAD-DEUTSCH-LERNEN/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "background_color": "#060911",
   "theme_color": "#060911",
   "icons": [
     {
-      "src": "/king-asad-deutsch-lernen/icon-192.png",
+      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/king-asad-deutsch-lernen/icon-512.png",
+      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
