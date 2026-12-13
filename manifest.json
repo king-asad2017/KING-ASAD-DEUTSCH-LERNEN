@@ -1,38 +1,25 @@
 {
-  "id": "/KING-ASAD-DEUTSCH-LERNEN/",
   "name": "KING ASAD DEUTSCH LERNEN",
-  "short_name": "KING ASAD DE",
-  "description": "مرکز آموزشی و اپ آنلاین یادگیری زبان آلمانی A1 تا C1",
+  "short_name": "KING ASAD",
+  "description": "مرکز آموزشی زبان آلمانی - از A1 تا C1",
   "start_url": "/KING-ASAD-DEUTSCH-LERNEN/",
   "scope": "/KING-ASAD-DEUTSCH-LERNEN/",
   "display": "standalone",
-  "orientation": "portrait-primary",
-  "background_color": "#060911",
-  "theme_color": "#060911",
+  "background_color": "#0b1120",
+  "theme_color": "#d4af37",
+  "orientation": "portrait",
   "icons": [
     {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-192.png",
+      "src": "https://cdn-icons-png.flaticon.com/512/197/197571.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     },
     {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-512.png",
+      "src": "https://cdn-icons-png.flaticon.com/512/197/197571.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/KING-ASAD-DEUTSCH-LERNEN/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
+      "purpose": "any maskable"
     }
   ]
 }
