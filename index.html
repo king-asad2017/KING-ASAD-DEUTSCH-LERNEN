@@ -8,8 +8,8 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="KING ASAD DE">
-<link rel="manifest" href="/king-asad-deutsch-lernen/manifest.json">
-<link rel="apple-touch-icon" href="/king-asad-deutsch-lernen/icon-192.png">
+<link rel="manifest" id="pwaManifestLink" href="/king-asad-deutsch-lernen/manifest.json">
+<link rel="apple-touch-icon" id="pwaAppleIcon" href="/king-asad-deutsch-lernen/icon-192.png">
 <title>KING ASAD DEUTSCH LERNEN – مرکز آموزشی و اپ آنلاین</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -256,6 +256,67 @@ body.theme-campus-horizon .nav-btn.home-pill {
     font-size: 14px;
     font-weight: 900;
     cursor: pointer;
+}
+
+/* مودال راهنمای نصب روی گوشی */
+.install-modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(2, 6, 23, 0.78);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+.install-modal-backdrop.open { display: flex; }
+
+.install-modal-card {
+    width: 100%;
+    max-width: 540px;
+    background: #ffffff;
+    color: #0f172a;
+    border: 3px solid #eab308;
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.install-modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.install-modal-title {
+    font-size: 17px;
+    font-weight: 900;
+    color: #0b2144;
+}
+
+.install-steps-box {
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.install-step-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
 }
 
 /* نوار استایل‌ها: ۶ استایل آموزشی هم‌اندازه در چوکات */
@@ -819,6 +880,16 @@ textarea { min-height: 95px; resize: vertical; }
 <body class="theme-campus-horizon">
 
 <input type="file" id="ocrFileInput" accept="image/*" capture="environment" style="display:none;">
+
+<div class="install-modal-backdrop" id="installGuideModal" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="install-modal-card">
+        <div class="install-modal-head">
+            <div class="install-modal-title" id="installModalTitle">📲 نصب KING ASAD DEUTSCH LERNEN روی گوشی</div>
+            <button type="button" class="btn-close-box" onclick="closeInstallGuideModal()">✕</button>
+        </div>
+        <div class="install-steps-box" id="installModalBody"></div>
+    </div>
+</div>
 
 <nav class="top-nav">
     <div class="nav-wrap">
@@ -1384,7 +1455,7 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
         },
         changelog: [
-            { ver: 'v2.7 • PWA Ready', date: 'دسامبر ۲۰۲۶', title: 'فعال‌سازی نصب مستقیم روی گوشی با manifest.json و Service Worker', items: ['اتصال مستقیم به /king-asad-deutsch-lernen/manifest.json و /king-asad-deutsch-lernen/sw.js برای نصب روی گوشی.', 'حفظ کامل تمام بخش‌ها، طراحی‌ها، ساعت جهانی، مترجم و آزمون‌ها.', 'پشتیبانی از نصب در اندروید و راهنمای نصب در آیفون.'] }
+            { ver: 'v2.8 • PWA Ready', date: 'دسامبر ۲۰۲۶', title: 'فعال‌سازی نصب مستقیم روی گوشی + پنجره راهنمای نصب اندروید و آیفون', items: ['پشتیبانی از پنجره نصب مستقیم مرورگر و راهنمای گام‌به‌گام نصب در اندروید و آیفون.', 'اتصال مستقیم به manifest.json و Service Worker برای تجربه اپ مستقل.', 'حفظ کامل تمام بخش‌ها، طراحی‌ها، ساعت جهانی، مترجم و آزمون‌ها.'] }
         ]
     },
     ar: {
@@ -1462,7 +1533,7 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
         },
         changelog: [
-            { ver: 'v2.7 • PWA Ready', date: 'ديسمبر ٢٠٢٦', title: 'تفعيل التثبيت المباشر على الهاتف مع manifest.json و Service Worker', items: ['ربط مباشر بملفي manifest.json و sw.js على المسار /king-asad-deutsch-lernen/.', 'الاحتفاظ بجميع الأقسام والساعات والترجمة والاختبارات.', 'دعم تثبيت أندرويد ودليل آيفون.'] }
+            { ver: 'v2.8 • PWA Ready', date: 'ديسمبر ٢٠٢٦', title: 'تفعيل التثبيت المباشر على الهاتف + دليل التثبيت لأندرويد وآيفون', items: ['دعم نافذة التثبيت المباشرة للمتصفح ودليل التثبيت خطوة بخطوة.', 'ربط مباشر بملفي manifest.json و sw.js لتجربة تطبيق مستقلة.', 'الاحتفاظ بجميع الأقسام والساعات والترجمة والاختبارات.'] }
         ]
     }
 };
@@ -1480,8 +1551,22 @@ var LOCALIZED_DATA = {
 var curLang = 'fa';
 var translationCache = {};
 
-(function registerPwaServiceWorker() {
-    var basePath = '/king-asad-deutsch-lernen/';
+function getPwaBasePath() {
+    var path = window.location.pathname || '/';
+    if (path.indexOf('/king-asad-deutsch-lernen/') === 0) {
+        return '/king-asad-deutsch-lernen/';
+    }
+    var lastSlash = path.lastIndexOf('/');
+    return lastSlash >= 0 ? path.slice(0, lastSlash + 1) : '/';
+}
+
+(function setupPwaAssetsAndWorker() {
+    var basePath = getPwaBasePath();
+    var manifestEl = document.getElementById('pwaManifestLink');
+    var appleIconEl = document.getElementById('pwaAppleIcon');
+    if (manifestEl) manifestEl.setAttribute('href', basePath + 'manifest.json');
+    if (appleIconEl) appleIconEl.setAttribute('href', basePath + 'icon-192.png');
+
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
         window.addEventListener('load', function() {
             navigator.serviceWorker.register(basePath + 'sw.js', { scope: basePath }).catch(function() {});
@@ -1498,7 +1583,57 @@ window.addEventListener('beforeinstallprompt', function(e) {
 window.addEventListener('appinstalled', function() {
     deferredInstallPrompt = null;
     var noteEl = document.getElementById('installStatusNote');
-    if (noteEl) noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN';
+    if (noteEl) noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN روی گوشی نصب شد.';
+});
+
+function buildInstallGuideHtml() {
+    var guides = {
+        fa: [
+            '<div class="install-step-item"><strong>📱 اندروید (Chrome / Edge):</strong> روی منوی سه‌نقطه (⋮) بالای مرورگر بزنید و گزینه <strong>«Install app»</strong> یا <strong>«Add to Home screen»</strong> را انتخاب کنید.</div>',
+            '<div class="install-step-item"><strong>🍎 آیفون (Safari):</strong> روی دکمه <strong>Share</strong> (مربع با فلش بالا) در پایین صفحه بزنید، گزینه <strong>«Add to Home Screen»</strong> را انتخاب کنید و <strong>Add</strong> را بزنید.</div>',
+            '<div class="install-step-item"><strong>💡 نکته مهم برای مالک سایت:</strong> برای اینکه بدون هیچ خطایی نصب شود، فایل‌های <code>manifest.json</code> و <code>sw.js</code> و آیکون‌ها (مثل <code>icon-192.png</code>) را در کنار فایل HTML قرار دهید.</div>'
+        ],
+        ar: [
+            '<div class="install-step-item"><strong>📱 أندرويد (Chrome):</strong> اضغط على قائمة النقاط الثلاث (⋮) واختر <strong>«تثبيت التطبيق»</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
+            '<div class="install-step-item"><strong>🍎 آيفون (Safari):</strong> اضغط على زر المشاركة <strong>Share</strong> ثم اختر <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
+            '<div class="install-step-item"><strong>💡 ملاحظة:</strong> تأكد من وجود <code>manifest.json</code> و <code>sw.js</code> وأيقونات التطبيق في نفس المسار.</div>'
+        ],
+        de: [
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tippen Sie oben rechts auf das Menü (⋮) und wählen Sie <strong>„App installieren“</strong> oder <strong>„Zum Startbildschirm hinzufügen“</strong>.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tippen Sie auf <strong>Teilen</strong> und wählen Sie <strong>„Zum Home-Bildschirm“</strong>.</div>',
+            '<div class="install-step-item"><strong>💡 Hinweis:</strong> Stellen Sie sicher, dass <code>manifest.json</code>, <code>sw.js</code> und Icons im Projektordner liegen.</div>'
+        ],
+        en: [
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tap the three-dot menu (⋮) and choose <strong>“Install app”</strong> or <strong>“Add to Home screen”</strong>.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tap <strong>Share</strong> and select <strong>“Add to Home Screen”</strong>.</div>',
+            '<div class="install-step-item"><strong>💡 Note:</strong> Keep <code>manifest.json</code>, <code>sw.js</code>, and icon files in your hosted folder.</div>'
+        ],
+        tr: [
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Sağ üstteki menüye (⋮) dokunun ve <strong>“Uygulamayı yükle”</strong> veya <strong>“Ana ekrana ekle”</strong> seçeneğini seçin.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> <strong>Paylaş</strong> simgesine dokunun ve <strong>“Ana Ekrana Ekle”</strong>yi seçin.</div>',
+            '<div class="install-step-item"><strong>💡 Not:</strong> <code>manifest.json</code>, <code>sw.js</code> ve ikon dosyalarının yayın dizininde bulunduğundan emin olun.</div>'
+        ]
+    };
+    return (guides[curLang] || guides.fa).join('');
+}
+
+window.openInstallGuideModal = function() {
+    var modal = document.getElementById('installGuideModal');
+    var body = document.getElementById('installModalBody');
+    if (body) body.innerHTML = buildInstallGuideHtml();
+    if (modal) modal.classList.add('open');
+};
+
+window.closeInstallGuideModal = function() {
+    var modal = document.getElementById('installGuideModal');
+    if (modal) modal.classList.remove('open');
+};
+
+document.addEventListener('click', function(e) {
+    var modal = document.getElementById('installGuideModal');
+    if (modal && e.target === modal) {
+        closeInstallGuideModal();
+    }
 });
 
 window.triggerAppInstall = function() {
@@ -1508,7 +1643,14 @@ window.triggerAppInstall = function() {
 
     if (deferredInstallPrompt && typeof deferredInstallPrompt.prompt === 'function') {
         deferredInstallPrompt.prompt();
-        deferredInstallPrompt.userChoice.then(function() { deferredInstallPrompt = null; });
+        deferredInstallPrompt.userChoice.then(function(choiceResult) {
+            deferredInstallPrompt = null;
+            if (choiceResult && choiceResult.outcome === 'accepted' && noteEl) {
+                noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN';
+            } else {
+                openInstallGuideModal();
+            }
+        });
         return;
     }
 
@@ -1521,6 +1663,7 @@ window.triggerAppInstall = function() {
         tr: isIos ? 'Safari’de Paylaş’a dokunun ve “Ana Ekrana Ekle” seçin.' : 'Tarayıcı menüsünden (⋮) “Uygulamayı yükle” veya “Ana ekrana ekle” seçin.'
     };
     if (noteEl) noteEl.textContent = msgByLang[curLang] || msgByLang.fa;
+    openInstallGuideModal();
 };
 
 function guessShortLang(txt) {
