@@ -8,8 +8,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="KING ASAD DE">
-<link rel="manifest" id="pwaManifestLink" href="/king-asad-deutsch-lernen/manifest.json">
-<link rel="apple-touch-icon" id="pwaAppleIcon" href="/king-asad-deutsch-lernen/icon-192.png">
+<link rel="manifest" id="pwaManifestLink" href="./manifest.json">
+<link rel="icon" id="pwaFaviconLink" href="https://cdn-icons-png.flaticon.com/512/197/197571.png">
+<link rel="apple-touch-icon" id="pwaAppleIcon" href="https://cdn-icons-png.flaticon.com/512/197/197571.png">
 <title>KING ASAD DEUTSCH LERNEN – مرکز آموزشی و اپ آنلاین</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,7 +68,6 @@ body.theme-academy-pro {
     --accent: #2dd4bf;
 }
 
-/* دیزاین جدید صفحه نمایش: Campus Horizon */
 body.theme-campus-horizon {
     --page-bg: #0f172a;
     --page-grad: linear-gradient(145deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 41, 59, 0.88) 48%, rgba(59, 130, 246, 0.28) 100%);
@@ -258,7 +258,6 @@ body.theme-campus-horizon .nav-btn.home-pill {
     cursor: pointer;
 }
 
-/* مودال راهنمای نصب روی گوشی */
 .install-modal-backdrop {
     display: none;
     position: fixed;
@@ -319,7 +318,6 @@ body.theme-campus-horizon .nav-btn.home-pill {
     padding: 10px 12px;
 }
 
-/* نوار استایل‌ها: ۶ استایل آموزشی هم‌اندازه در چوکات */
 .style-switcher-bar {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -514,7 +512,6 @@ body.theme-campus-horizon .hero-slogan-gold {
     font-variant-numeric: tabular-nums;
 }
 
-/* چوکات‌های افقی ۵تایی */
 .horizontal-row-5 {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -1455,7 +1452,7 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
         },
         changelog: [
-            { ver: 'v2.8 • PWA Ready', date: 'دسامبر ۲۰۲۶', title: 'فعال‌سازی نصب مستقیم روی گوشی + پنجره راهنمای نصب اندروید و آیفون', items: ['پشتیبانی از پنجره نصب مستقیم مرورگر و راهنمای گام‌به‌گام نصب در اندروید و آیفون.', 'اتصال مستقیم به manifest.json و Service Worker برای تجربه اپ مستقل.', 'حفظ کامل تمام بخش‌ها، طراحی‌ها، ساعت جهانی، مترجم و آزمون‌ها.'] }
+            { ver: 'v2.9 • PWA Ready', date: 'دسامبر ۲۰۲۶', title: 'فعال‌سازی نصب مستقیم روی گوشی + پنجره راهنمای نصب اندروید و آیفون', items: ['پشتیبانی از پنجره نصب مستقیم مرورگر و راهنمای گام‌به‌گام نصب در اندروید و آیفون.', 'اتصال سازگار به manifest.json و Service Worker برای تجربه اپ مستقل.', 'حفظ کامل تمام بخش‌ها، طراحی‌ها، ساعت جهانی، مترجم و آزمون‌ها.'] }
         ]
     },
     ar: {
@@ -1533,7 +1530,7 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
         },
         changelog: [
-            { ver: 'v2.8 • PWA Ready', date: 'ديسمبر ٢٠٢٦', title: 'تفعيل التثبيت المباشر على الهاتف + دليل التثبيت لأندرويد وآيفون', items: ['دعم نافذة التثبيت المباشرة للمتصفح ودليل التثبيت خطوة بخطوة.', 'ربط مباشر بملفي manifest.json و sw.js لتجربة تطبيق مستقلة.', 'الاحتفاظ بجميع الأقسام والساعات والترجمة والاختبارات.'] }
+            { ver: 'v2.9 • PWA Ready', date: 'ديسمبر ٢٠٢٦', title: 'تفعيل التثبيت المباشر على الهاتف + دليل التثبيت لأندرويد وآيفون', items: ['دعم نافذة التثبيت المباشرة للمتصفح ودليل التثبيت خطوة بخطوة.', 'ربط متوافق مع manifest.json و sw.js لتجربة تطبيق مستقلة.', 'الاحتفاظ بجميع الأقسام والساعات والترجمة والاختبارات.'] }
         ]
     }
 };
@@ -1553,9 +1550,6 @@ var translationCache = {};
 
 function getPwaBasePath() {
     var path = window.location.pathname || '/';
-    if (path.indexOf('/king-asad-deutsch-lernen/') === 0) {
-        return '/king-asad-deutsch-lernen/';
-    }
     var lastSlash = path.lastIndexOf('/');
     return lastSlash >= 0 ? path.slice(0, lastSlash + 1) : '/';
 }
@@ -1563,9 +1557,7 @@ function getPwaBasePath() {
 (function setupPwaAssetsAndWorker() {
     var basePath = getPwaBasePath();
     var manifestEl = document.getElementById('pwaManifestLink');
-    var appleIconEl = document.getElementById('pwaAppleIcon');
     if (manifestEl) manifestEl.setAttribute('href', basePath + 'manifest.json');
-    if (appleIconEl) appleIconEl.setAttribute('href', basePath + 'icon-192.png');
 
     if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
         window.addEventListener('load', function() {
@@ -1591,27 +1583,27 @@ function buildInstallGuideHtml() {
         fa: [
             '<div class="install-step-item"><strong>📱 اندروید (Chrome / Edge):</strong> روی منوی سه‌نقطه (⋮) بالای مرورگر بزنید و گزینه <strong>«Install app»</strong> یا <strong>«Add to Home screen»</strong> را انتخاب کنید.</div>',
             '<div class="install-step-item"><strong>🍎 آیفون (Safari):</strong> روی دکمه <strong>Share</strong> (مربع با فلش بالا) در پایین صفحه بزنید، گزینه <strong>«Add to Home Screen»</strong> را انتخاب کنید و <strong>Add</strong> را بزنید.</div>',
-            '<div class="install-step-item"><strong>💡 نکته مهم برای مالک سایت:</strong> برای اینکه بدون هیچ خطایی نصب شود، فایل‌های <code>manifest.json</code> و <code>sw.js</code> و آیکون‌ها (مثل <code>icon-192.png</code>) را در کنار فایل HTML قرار دهید.</div>'
+            '<div class="install-step-item"><strong>💡 نکته مهم برای مالک سایت:</strong> فایل‌های <code>manifest.json</code> و <code>sw.js</code> را در پوشه اصلی ریپازیتوری <code>KING-ASAD-DEUTSCH-LERNEN</code> قرار دهید.</div>'
         ],
         ar: [
             '<div class="install-step-item"><strong>📱 أندرويد (Chrome):</strong> اضغط على قائمة النقاط الثلاث (⋮) واختر <strong>«تثبيت التطبيق»</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
             '<div class="install-step-item"><strong>🍎 آيفون (Safari):</strong> اضغط على زر المشاركة <strong>Share</strong> ثم اختر <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 ملاحظة:</strong> تأكد من وجود <code>manifest.json</code> و <code>sw.js</code> وأيقونات التطبيق في نفس المسار.</div>'
+            '<div class="install-step-item"><strong>💡 ملاحظة:</strong> تأكد من وجود <code>manifest.json</code> و <code>sw.js</code> في مجلد المشروع الرئيسي.</div>'
         ],
         de: [
             '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tippen Sie oben rechts auf das Menü (⋮) und wählen Sie <strong>„App installieren“</strong> oder <strong>„Zum Startbildschirm hinzufügen“</strong>.</div>',
             '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tippen Sie auf <strong>Teilen</strong> und wählen Sie <strong>„Zum Home-Bildschirm“</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 Hinweis:</strong> Stellen Sie sicher, dass <code>manifest.json</code>, <code>sw.js</code> und Icons im Projektordner liegen.</div>'
+            '<div class="install-step-item"><strong>💡 Hinweis:</strong> Stellen Sie sicher, dass <code>manifest.json</code> und <code>sw.js</code> im Hauptordner liegen.</div>'
         ],
         en: [
             '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tap the three-dot menu (⋮) and choose <strong>“Install app”</strong> or <strong>“Add to Home screen”</strong>.</div>',
             '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tap <strong>Share</strong> and select <strong>“Add to Home Screen”</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 Note:</strong> Keep <code>manifest.json</code>, <code>sw.js</code>, and icon files in your hosted folder.</div>'
+            '<div class="install-step-item"><strong>💡 Note:</strong> Keep <code>manifest.json</code> and <code>sw.js</code> in your repository root folder.</div>'
         ],
         tr: [
             '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Sağ üstteki menüye (⋮) dokunun ve <strong>“Uygulamayı yükle”</strong> veya <strong>“Ana ekrana ekle”</strong> seçeneğini seçin.</div>',
             '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> <strong>Paylaş</strong> simgesine dokunun ve <strong>“Ana Ekrana Ekle”</strong>yi seçin.</div>',
-            '<div class="install-step-item"><strong>💡 Not:</strong> <code>manifest.json</code>, <code>sw.js</code> ve ikon dosyalarının yayın dizininde bulunduğundan emin olun.</div>'
+            '<div class="install-step-item"><strong>💡 Not:</strong> <code>manifest.json</code> ve <code>sw.js</code> dosyalarının ana dizinde bulunduğundan emin olun.</div>'
         ]
     };
     return (guides[curLang] || guides.fa).join('');
@@ -1646,7 +1638,7 @@ window.triggerAppInstall = function() {
         deferredInstallPrompt.userChoice.then(function(choiceResult) {
             deferredInstallPrompt = null;
             if (choiceResult && choiceResult.outcome === 'accepted' && noteEl) {
-                noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN';
+                noteEl.textContent = '✅ KING ASAD DEUTSCH LERNEN روی گوشی نصب شد.';
             } else {
                 openInstallGuideModal();
             }
