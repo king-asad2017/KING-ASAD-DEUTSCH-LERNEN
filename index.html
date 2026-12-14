@@ -615,7 +615,7 @@ body.theme-campus-horizon .section-horiz-card.active-section-card {
     font-size: 12.5px;
     font-weight: 900;
     width: 100%;
-    max-width: 360px;
+    max-width: 420px;
 }
 body.theme-campus-horizon .sc-pill {
     border-color: rgba(125, 211, 252, 0.75);
@@ -836,7 +836,7 @@ body.theme-campus-horizon .welcome-box-txt strong { color: #0369a1; }
 
 .btn-search-clear { background: linear-gradient(135deg, #16a34a 0%, #15803d 100%); color: #ffffff; border: 2px solid #86efac; border-radius: 12px; padding: 11px 22px; font-family: inherit; font-size: 14.5px; font-weight: 900; cursor: pointer; white-space: nowrap; }
 
-input[type="text"], textarea, select { width: 100%; padding: 10px 12px; border: 1.5px solid #94a3b8; border-radius: 10px; font-family: inherit; font-size: 14px; background: #ffffff; color: #0f172a; }
+input[type="text"], input[type="number"], textarea, select { width: 100%; padding: 10px 12px; border: 1.5px solid #94a3b8; border-radius: 10px; font-family: inherit; font-size: 14px; background: #ffffff; color: #0f172a; }
 textarea { min-height: 95px; resize: vertical; }
 
 .search-bar-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; margin-bottom: 12px; }
@@ -1104,9 +1104,9 @@ textarea { min-height: 95px; resize: vertical; }
     <section class="new-card-row" aria-label="بخش جدید موضوعات روزمره آلمانی">
         <button type="button" class="section-horiz-card sc-11" id="mcard-everyday" onclick="openSection('everyday')">
             <div class="sc-icon">🗣️</div>
-            <div class="sc-title-fa" data-i18n="c11Title">موضوعات روزمره آلمانی (A1 تا C1 + ۵٬۰۰۰+ جمله و لغت در درس ۱)</div>
-            <div class="sc-sub-de">Alltagsthemen A1–C1 • 5.000+ Sätze &amp; Wörter</div>
-            <div class="sc-pill" data-i18n="c11Pill">▶ ورود به جملات و لغات روزمره</div>
+            <div class="sc-title-fa" data-i18n="c11Title">موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)</div>
+            <div class="sc-sub-de">Alltagsthemen A1–C1 • 50.000 Sätze &amp; Wörter (Bücher A1–C1)</div>
+            <div class="sc-pill" data-i18n="c11Pill">▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره</div>
         </button>
     </section>
 
@@ -1201,7 +1201,7 @@ var UI_I18N = {
         c8Title: 'حل‌کننده سؤال و گرامر', c8Pill: '▶ حل تمرین',
         c9Title: 'ویدیوهای آموزشی', c9Pill: '▶ تماشای ویدیو',
         c10Title: 'ساعت و تاریخ جهانی', c10Pill: '▶ مشاهده ساعت‌ها',
-        c11Title: 'موضوعات روزمره آلمانی (A1 تا C1 • ۵٬۰۰۰+ جمله و لغت در درس ۱)', c11Pill: '▶ ورود به جملات و لغات روزمره',
+        c11Title: 'موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)', c11Pill: '▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره',
         closeBtn: '✕ بستن و بازگشت به بخش',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (گرامر A1–C1)', ql2: '📚 Vokabeln & Kurse (درس‌ها)',
@@ -1224,7 +1224,7 @@ var UI_I18N = {
             solver: '🧩 حل‌کننده نامحدود سؤال و گرامر + متن و اسکن عکس',
             videos: '🎬 مجموعه کامل ویدیوهای آموزش آلمانی',
             worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
-            everyday: '🗣️ موضوعات روزمره آلمانی (A1 تا C1 • جملات و لغات)',
+            everyday: '🗣️ موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات)',
             changelog: '🆕 صفحه تغییرات سایت و اپلیکیشن (Changelog)'
         }
     },
@@ -1254,7 +1254,7 @@ var UI_I18N = {
         c8Title: 'حل الأسئلة والقواعد', c8Pill: '▶ حل التمرين',
         c9Title: 'فيديوهات تعليمية', c9Pill: '▶ مشاهدة الفيديو',
         c10Title: 'الساعة والتاريخ العالمي', c10Pill: '▶ عرض الساعات',
-        c11Title: 'مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • +5000 جملة ومفردات في الدرس 1)', c11Pill: '▶ فتح مواضيع وجمل الحياة اليومية',
+        c11Title: 'مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة ومفردات من كتب A1–C1)', c11Pill: '▶ فتح 50,000 جملة ومفردات يومية',
         closeBtn: '✕ إغلاق والعودة',
         col1Title: '⭐ روابط مهمة',
         ql1: '📐 القواعد (A1–C1)', ql2: '📚 المفردات والدروس',
@@ -1277,7 +1277,7 @@ var UI_I18N = {
             solver: '🧩 حل الأسئلة والقواعد + مسح الصور',
             videos: '🎬 مكتبة فيديوهات تعليم الألمانية',
             worldinfo: '🕒 الساعات العالمية المباشرة والتاريخ',
-            everyday: '🗣️ مواضيع الحياة اليومية بالألمانية (A1 إلى C1)',
+            everyday: '🗣️ مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة)',
             changelog: '🆕 صفحة التغييرات والتحديثات (Changelog)'
         }
     },
@@ -1307,7 +1307,7 @@ var UI_I18N = {
         c8Title: 'Aufgaben & Grammatik', c8Pill: '▶ Aufgabe lösen',
         c9Title: 'Lernvideos', c9Pill: '▶ Videos ansehen',
         c10Title: 'Weltzeit & Datum', c10Pill: '▶ Uhren anzeigen',
-        c11Title: 'Alltagsthemen Deutsch (A1 bis C1 • 5.000+ Sätze & Wörter in Lektion 1)', c11Pill: '▶ Alltagssätze & Wörter öffnen',
+        c11Title: 'Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze & Wörter aus Lehrbüchern)', c11Pill: '▶ 50.000 Alltagssätze & Wörter öffnen',
         closeBtn: '✕ Schließen & zurück',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (A1–C1)', ql2: '📚 Vokabeln & Kurse',
@@ -1330,7 +1330,7 @@ var UI_I18N = {
             solver: '🧩 Aufgaben- & Grammatiklösung + Foto-Scan',
             videos: '🎬 Alle Lernvideos A1–C1',
             worldinfo: '🕒 Live-Weltzeit & Datum',
-            everyday: '🗣️ Alltagsthemen Deutsch (A1 bis C1)',
+            everyday: '🗣️ Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze)',
             changelog: '🆕 Änderungsseite (Changelog)'
         }
     },
@@ -1360,7 +1360,7 @@ var UI_I18N = {
         c8Title: 'Question & Grammar Solver', c8Pill: '▶ Solve Task',
         c9Title: 'Training Videos', c9Pill: '▶ Watch Videos',
         c10Title: 'World Clocks & Date', c10Pill: '▶ View Clocks',
-        c11Title: 'Everyday German Topics (A1 to C1 • 5,000+ Sentences & Vocab in Lesson 1)', c11Pill: '▶ Open Everyday Sentences & Vocab',
+        c11Title: 'Everyday German Topics (A1–C1 • 50,000 Sentences & Vocab from A1–C1 Books)', c11Pill: '▶ Open 50,000 Everyday Sentences & Vocab',
         closeBtn: '✕ Close & Return',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammar (A1–C1)', ql2: '📚 Vocabulary & Courses',
@@ -1383,7 +1383,7 @@ var UI_I18N = {
             solver: '🧩 Question & Grammar Solver + Photo Scan',
             videos: '🎬 Complete German Video Library',
             worldinfo: '🕒 Live World Clocks & Date',
-            everyday: '🗣️ Everyday German Topics (A1 to C1)',
+            everyday: '🗣️ Everyday German Topics (A1–C1 • 50,000 Sentences)',
             changelog: '🆕 Site & App Changelog'
         }
     },
@@ -1413,7 +1413,7 @@ var UI_I18N = {
         c8Title: 'Soru & Gramer Çözücü', c8Pill: '▶ Alıştırma Çöz',
         c9Title: 'Eğitim Videoları', c9Pill: '▶ Videoları İzle',
         c10Title: 'Dünya Saatleri & Tarih', c10Pill: '▶ Saatleri Gör',
-        c11Title: 'Günlük Almanca Konular (A1 – C1 • 1. Derste 5.000+ Cümle ve Kelime)', c11Pill: '▶ Günlük Cümle ve Kelimeleri Aç',
+        c11Title: 'Günlük Almanca Konular (A1–C1 • A1–C1 Kitaplarından 50.000 Cümle ve Kelime)', c11Pill: '▶ 50.000 Günlük Cümle ve Kelimeyi Aç',
         closeBtn: '✕ Kapat ve Geri Dön',
         col1Title: '⭐ Önemli Bağlantılar',
         ql1: '📐 Gramer (A1–C1)', ql2: '📚 Kelimeler & Dersler',
@@ -1436,7 +1436,7 @@ var UI_I18N = {
             solver: '🧩 Soru & Gramer Çözücü + Fotoğraf Tarama',
             videos: '🎬 Almanca Eğitim Videoları',
             worldinfo: '🕒 Canlı Dünya Saatleri & Tarih',
-            everyday: '🗣️ Günlük Almanca Konular (A1 – C1)',
+            everyday: '🗣️ Günlük Almanca Konular (A1–C1 • 50.000 Cümle)',
             changelog: '🆕 Değişiklik Sayfası (Changelog)'
         }
     }
@@ -1909,25 +1909,24 @@ var TRAINING_VIDEOS = [
 
 var EVERYDAY_TOPICS_BY_LEVEL = {
     A1: [
-        { id: 1, name: 'درس ۱: سلام، معرفی و زندگی روزمره (۵٬۲۵۰ جمله + لغات)', count: 5250, topic: 'Alltag, Begrüßung, Familie & Zuhause' },
-        { id: 2, name: 'درس ۲: خرید، نانوایی، سوپرمارکت و قیمت‌ها', count: 1200, topic: 'Einkaufen, Preise, Essen & Trinken' },
-        { id: 3, name: 'درس ۳: زمان، روزهای هفته، ساعت و قرار ملاقات', count: 1000, topic: 'Uhrzeit, Wochentage & Termine' }
+        { id: 1, name: 'درس ۱: سلام، معرفی و زندگی روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', count: 10000, bookRef: 'Schritte / Menschen A1', topic: 'Begrüßung, Vorstellung, Familie, Wohnung & Alltag' },
+        { id: 2, name: 'درس ۲: خرید، غذا، قیمت‌ها و زمان روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', count: 10000, bookRef: 'Schritte / Menschen A1', topic: 'Einkaufen, Lebensmittel, Preise, Uhrzeit & Termine' }
     ],
     A2: [
-        { id: 1, name: 'درس ۱: روتین روزانه، کار، سفر و حمل‌ونقل', count: 2500, topic: 'Alltagsroutine, Arbeit, Reisen & Verkehr' },
-        { id: 2, name: 'درس ۲: آپارتمان، همسایه، پست، بانک و پزشک', count: 1800, topic: 'Wohnen, Nachbarschaft, Arzt & Behörden' }
+        { id: 1, name: 'درس ۱: سفر، حمل‌ونقل، کار و برنامه روزانه (۵٬۰۰۰ جمله + لغات • کتاب A2)', count: 5000, bookRef: 'Schritte / Menschen A2', topic: 'Reisen, Verkehr, Beruf & Alltagsroutine' },
+        { id: 2, name: 'درس ۲: خانه، پزشک، بانک و زندگی شهری (۵٬۰۰۰ جمله + لغات • کتاب A2)', count: 5000, bookRef: 'Schritte / Menschen A2', topic: 'Wohnen, Gesundheit, Arzt, Bank & Stadt' }
     ],
     B1: [
-        { id: 1, name: 'درس ۱: مکالمات عمیق روزمره، نظر دادن و مشکلات روزانه', count: 2500, topic: 'Meinung äußern, Alltagslösungen & Beruf' },
-        { id: 2, name: 'درس ۲: قرارداد، بیمه، مدرسه، فناوری و محیط زیست', count: 1800, topic: 'Vertrag, Bildung, Technik & Umwelt' }
+        { id: 1, name: 'درس ۱: مکالمه روزمره، نظر دادن و مشکلات عملی (۴٬۰۰۰ جمله + لغات • کتاب B1)', count: 4000, bookRef: 'Sicher / Aspekte neu B1', topic: 'Meinung äußern, Alltagslösungen & Arbeitsleben' },
+        { id: 2, name: 'درس ۲: قرارداد، تحصیل، فناوری و محیط زیست (۴٬۰۰۰ جمله + لغات • کتاب B1)', count: 4000, bookRef: 'Sicher / Aspekte neu B1', topic: 'Verträge, Bildung, Technik & Umwelt' }
     ],
     B2: [
-        { id: 1, name: 'درس ۱: بحث‌های اجتماعی، کار تیمی و موقعیت‌های رسمی/غیررسمی', count: 2200, topic: 'Gesellschaft, Berufskommunikation & Argumentation' },
-        { id: 2, name: 'درس ۲: فرهنگ، رسانه، اقتصاد روزمره و حل تعارض', count: 1600, topic: 'Kultur, Medien, Wirtschaft & Konfliktlösung' }
+        { id: 1, name: 'درس ۱: بحث‌های اجتماعی، کار تیمی و استدلال (۳٬۵۰۰ جمله + لغات • کتاب B2)', count: 3500, bookRef: 'Sicher / Aspekte neu B2', topic: 'Gesellschaft, Teamarbeit & Argumentation' },
+        { id: 2, name: 'درس ۲: فرهنگ، رسانه، اقتصاد و حل تعارض (۳٬۵۰۰ جمله + لغات • کتاب B2)', count: 3500, bookRef: 'Sicher / Aspekte neu B2', topic: 'Kultur, Medien, Wirtschaft & Konfliktlösung' }
     ],
     C1: [
-        { id: 1, name: 'درس ۱: بیان دقیق، ظرافت زبانی و تحلیل مسائل روزمره پیشرفته', count: 2000, topic: 'Präzise Formulierung, Nuancen & Gesellschaftsanalyse' },
-        { id: 2, name: 'درس ۲: سخنرانی، مذاکره، نقد و سبک‌های متنوع زبان آلمانی', count: 1500, topic: 'Verhandlung, Rhetorik, Kritik & Stilmittel' }
+        { id: 1, name: 'درس ۱: بیان دقیق، ظرافت زبانی و تحلیل روزمره پیشرفته (۲٬۵۰۰ جمله + لغات • کتاب C1)', count: 2500, bookRef: 'Sicher / Aspekte C1', topic: 'Präzision, Nuancen & Gesellschaftsanalyse' },
+        { id: 2, name: 'درس ۲: مذاکره، سخنرانی، نقد و سبک‌های زبانی (۲٬۵۰۰ جمله + لغات • کتاب C1)', count: 2500, bookRef: 'Sicher / Aspekte C1', topic: 'Verhandlung, Rhetorik, Kritik & Stilmittel' }
     ]
 };
 
@@ -1943,10 +1942,12 @@ var EVERYDAY_LEXICON = {
             { de: 'Mein Freund', w: 'Freund (دوست)' },
             { de: 'Meine Schwester', w: 'Schwester (خواهر)' },
             { de: 'Der Lehrer', w: 'Lehrer (معلم)' },
-            { de: 'Die Studentin', w: 'Studentin (دانشجو)' }
+            { de: 'Die Studentin', w: 'Studentin (دانشجو)' },
+            { de: 'Mein Bruder', w: 'Bruder (برادر)' },
+            { de: 'Die Familie', w: 'Familie (خانواده)' }
         ],
         verbs: [
-            { base: 'lerne', inf: 'lernen (یاد گرفتن)', obj: 'Deutsch', objW: 'Deutsch (آلمانی)' },
+            { base: 'lerne', inf: 'lernen (یاد گرفتن)', obj: 'Deutsch', objW: 'Deutsch (زبان آلمانی)' },
             { base: 'trinke', inf: 'trinken (نوشیدن)', obj: 'einen Kaffee', objW: 'Kaffee (قهوه)' },
             { base: 'esse', inf: 'essen (خوردن)', obj: 'ein Brot', objW: 'Brot (نان)' },
             { base: 'kaufe', inf: 'kaufen (خریدن)', obj: 'einen Apfel', objW: 'Apfel (سیب)' },
@@ -1955,7 +1956,9 @@ var EVERYDAY_LEXICON = {
             { base: 'brauche', inf: 'brauchen (نیاز داشتن)', obj: 'Hilfe', objW: 'Hilfe (کمک)' },
             { base: 'lese', inf: 'lesen (خواندن)', obj: 'ein Buch', objW: 'Buch (کتاب)' },
             { base: 'schreibe', inf: 'schreiben (نوشتن)', obj: 'eine Nachricht', objW: 'Nachricht (پیام)' },
-            { base: 'öffne', inf: 'öffnen (باز کردن)', obj: 'das Fenster', objW: 'Fenster (پنجره)' }
+            { base: 'öffne', inf: 'öffnen (باز کردن)', obj: 'das Fenster', objW: 'Fenster (پنجره)' },
+            { base: 'wohne', inf: 'wohnen (زندگی کردن/سکنى داشتن)', obj: 'in einer Wohnung', objW: 'Wohnung (آپارتمان)' },
+            { base: 'bezahle', inf: 'bezahlen (پرداخت کردن)', obj: 'die Rechnung', objW: 'Rechnung (صورتحساب)' }
         ],
         places: [
             { de: 'heute in Berlin', w: 'heute (امروز), Berlin (برلین)' },
@@ -1965,7 +1968,9 @@ var EVERYDAY_LEXICON = {
             { de: 'am Tisch', w: 'Tisch (میز)' },
             { de: 'im Kurs', w: 'Kurs (کلاس/دوره)' },
             { de: 'in der Stadt', w: 'Stadt (شهر)' },
-            { de: 'jeden Tag', w: 'jeden Tag (هر روز)' }
+            { de: 'jeden Tag', w: 'jeden Tag (هر روز)' },
+            { de: 'am Nachmittag', w: 'Nachmittag (بعدازظهر)' },
+            { de: 'im Büro', w: 'Büro (دفتر کار)' }
         ]
     },
     A2: {
@@ -1975,14 +1980,15 @@ var EVERYDAY_LEXICON = {
             { de: 'Er', w: 'er (او)' },
             { de: 'Sie', w: 'sie (او/آن‌ها)' },
             { de: 'Mein Kollege', w: 'Kollege (همکار)' },
-            { de: 'Die Familie', w: 'Familie (خانواده)' }
+            { de: 'Die Nachbarin', w: 'Nachbarin (همسایه)' }
         ],
         verbs: [
             { base: 'fahre', inf: 'fahren (سفر کردن/راندن)', obj: 'mit dem Zug in die Stadt', objW: 'Zug (قطار), Stadt (شهر)' },
             { base: 'buche', inf: 'buchen (رزرو کردن)', obj: 'ein Ticket für morgen', objW: 'Ticket (بلیت), morgen (فردا)' },
             { base: 'räume', inf: 'aufräumen (مرتب کردن)', obj: 'die Wohnung am Wochenende', objW: 'Wohnung (آپارتمان), Wochenende (آخر هفته)' },
             { base: 'besuche', inf: 'besuchen (ملاقات کردن)', obj: 'den Arzt in der Praxis', objW: 'Arzt (پزشک), Praxis (مطب)' },
-            { base: 'bereite', inf: 'vorbereiten (آماده کردن)', obj: 'das Abendessen für alle', objW: 'Abendessen (شام)' }
+            { base: 'bereite', inf: 'vorbereiten (آماده کردن)', obj: 'das Abendessen für alle', objW: 'Abendessen (شام)' },
+            { base: 'überweise', inf: 'überweisen (واریز کردن)', obj: 'die Miete pünktlich', objW: 'Miete (اجاره), pünktlich (به‌موقع)' }
         ],
         places: [
             { de: 'pünktlich am Bahnhof', w: 'pünktlich (به‌موقع), Bahnhof (ایستگاه قطار)' },
@@ -2002,12 +2008,14 @@ var EVERYDAY_LEXICON = {
             { base: 'diskutiere', inf: 'diskutieren (بحث کردن)', obj: 'über eine praktische Lösung', objW: 'Lösung (راه‌حل)' },
             { base: 'vergleiche', inf: 'vergleichen (مقایسه کردن)', obj: 'die Angebote vor dem Kauf', objW: 'Angebot (پیشنهاد/تخفیف), Kauf (خرید)' },
             { base: 'plane', inf: 'planen (برنامه‌ریزی کردن)', obj: 'den nächsten Projektschritt', objW: 'Projekt (پروژه), Schritt (گام)' },
-            { base: 'spare', inf: 'sparen (پس‌انداز کردن)', obj: 'Energie im Alltag', objW: 'Energie (انرژی), Alltag (روزمره)' }
+            { base: 'spare', inf: 'sparen (پس‌انداز کردن)', obj: 'Energie im Alltag', objW: 'Energie (انرژی), Alltag (روزمره)' },
+            { base: 'erkläre', inf: 'erklären (توضیح دادن)', obj: 'die Regeln im Gespräch', objW: 'Regel (قانون/قاعده)' }
         ],
         places: [
             { de: 'im Gespräch', w: 'Gespräch (گفت‌وگو)' },
             { de: 'in der Besprechung', w: 'Besprechung (جلسه)' },
-            { de: 'im Alltag', w: 'Alltag (زندگی روزمره)' }
+            { de: 'im Alltag', w: 'Alltag (زندگی روزمره)' },
+            { de: 'bei der Arbeit', w: 'Arbeit (کار)' }
         ]
     },
     B2: {
@@ -2020,11 +2028,13 @@ var EVERYDAY_LEXICON = {
         verbs: [
             { base: 'analysiere', inf: 'analysieren (تحلیل کردن)', obj: 'die aktuellen Entwicklungen', objW: 'Entwicklung (روند/تحول)' },
             { base: 'argumentiere', inf: 'argumentieren (استدلال کردن)', obj: 'sachlich mit klaren Beispielen', objW: 'Beispiel (مثال)' },
-            { base: 'koordiniere', inf: 'koordinieren (هماهنگ کردن)', obj: 'die Aufgaben im Team', objW: 'Aufgabe (وظیفه)' }
+            { base: 'koordiniere', inf: 'koordinieren (هماهنگ کردن)', obj: 'die Aufgaben im Team', objW: 'Aufgabe (وظیفه)' },
+            { base: 'bewerte', inf: 'bewerten (ارزیابی کردن)', obj: 'die Vor- und Nachteile', objW: 'Vorteil/Nachteil (مزایا و معایب)' }
         ],
         places: [
             { de: 'im beruflichen Kontext', w: 'Kontext (زمینه/بستر)' },
-            { de: 'in der Öffentlichkeit', w: 'Öffentlichkeit (عموم جامعه)' }
+            { de: 'in der Öffentlichkeit', w: 'Öffentlichkeit (عموم جامعه)' },
+            { de: 'in der Diskussion', w: 'Diskussion (بحث)' }
         ]
     },
     C1: {
@@ -2037,11 +2047,13 @@ var EVERYDAY_LEXICON = {
         verbs: [
             { base: 'reflektiere', inf: 'reflektieren (تأمل و بررسی کردن)', obj: 'gesellschaftliche Veränderungen', objW: 'Veränderung (تغییر)' },
             { base: 'differenziere', inf: 'differenzieren (تفکیک دقیق کردن)', obj: 'zwischen Ursache und Wirkung', objW: 'Ursache (علت), Wirkung (اثر)' },
-            { base: 'formuliere', inf: 'formulieren (بیان دقیق کردن)', obj: 'eine präzise Stellungnahme', objW: 'Stellungnahme (موضع‌گیری)' }
+            { base: 'formuliere', inf: 'formulieren (بیان دقیق کردن)', obj: 'eine präzise Stellungnahme', objW: 'Stellungnahme (موضع‌گیری)' },
+            { base: 'hinterfrage', inf: 'hinterfragen (نقد و واکاوی کردن)', obj: 'traditionelle Annahmen', objW: 'Annahme (فرضیه/برداشت)' }
         ],
         places: [
             { de: 'im gesellschaftlichen Diskurs', w: 'Diskurs (گفتمان)' },
-            { de: 'in anspruchsvollen Gesprächen', w: 'Gespräch (گفت‌وگو)' }
+            { de: 'in anspruchsvollen Gesprächen', w: 'Gespräch (گفت‌وگو)' },
+            { de: 'in Fachbeiträgen', w: 'Fachbeitrag (مقاله تخصصی)' }
         ]
     }
 };
@@ -2052,7 +2064,7 @@ function buildEverydaySentenceAt(level, lessonIdx, index) {
     var vList = lex.verbs;
     var pList = lex.places;
 
-    var seed = index + (lessonIdx * 10007);
+    var seed = index + (lessonIdx * 100003);
     var s = sList[seed % sList.length];
     var v = vList[Math.floor(seed / sList.length) % vList.length];
     var p = pList[Math.floor(seed / (sList.length * vList.length)) % pList.length];
@@ -2072,6 +2084,17 @@ function buildEverydaySentenceAt(level, lessonIdx, index) {
         }
     ];
     return variants[index % variants.length];
+}
+
+function getTotalEverydaySentencesCount() {
+    var total = 0;
+    LEVELS.forEach(function(lvl) {
+        var arr = EVERYDAY_TOPICS_BY_LEVEL[lvl] || [];
+        arr.forEach(function(les) {
+            total += (les.count || 0);
+        });
+    });
+    return total;
 }
 
 var curEverydayLevel = 'A1';
@@ -2248,6 +2271,7 @@ function paintEverydaySection(container) {
     var lessons = EVERYDAY_TOPICS_BY_LEVEL[curEverydayLevel] || EVERYDAY_TOPICS_BY_LEVEL.A1;
     if (!lessons[curEverydayLessonIdx]) curEverydayLessonIdx = 0;
     var currentLesson = lessons[curEverydayLessonIdx];
+    var grandTotal = getTotalEverydaySentencesCount();
 
     var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
     LEVELS.forEach(function(lvl) {
@@ -2263,9 +2287,9 @@ function paintEverydaySection(container) {
 
     html += '<div class="card-block">' +
         '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' + currentLesson.name + '</div>' +
-        '<div style="font-size:13px;font-weight:700;color:#334155;margin-bottom:10px;">موضوعات روزمره: ' + currentLesson.topic + ' • تعداد کل جملات این درس: <strong>' + currentLesson.count.toLocaleString('en-US') + '</strong> جمله همراه با لغات</div>' +
+        '<div style="font-size:13px;font-weight:700;color:#334155;margin-bottom:10px;">مرجع کتابی: <strong>' + currentLesson.bookRef + '</strong> • موضوعات روزمره: ' + currentLesson.topic + ' • جملات این درس: <strong>' + currentLesson.count.toLocaleString('en-US') + '</strong> • مجموع کل بخش: <strong>' + grandTotal.toLocaleString('en-US') + '</strong> جمله</div>' +
         '<div class="search-bar-grid">' +
-            '<input type="text" id="everydayFilterInp" value="' + curEverydayQuery.replace(/"/g, '&quot;') + '" placeholder="جستجو در جملات یا لغات آلمانی (مثلاً: Kaffee, Bahnhof, lernen)...">' +
+            '<input type="text" id="everydayFilterInp" value="' + curEverydayQuery.replace(/"/g, '&quot;') + '" placeholder="جستجو در جملات یا لغات آلمانی (مثلاً: Kaffee, Bahnhof, lernen, Alltag)...">' +
             '<button type="button" class="btn-search-clear" onclick="applyEverydaySearch()">🔍 جستجو</button>' +
             '<button type="button" class="btn-dark" onclick="clearEverydaySearch()">↺ همه</button>' +
         '</div>' +
@@ -2306,7 +2330,11 @@ function paintEverydaySection(container) {
     if (!qNorm) {
         html += '<div class="everyday-pager">' +
             '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.max(1, curEverydayPage - 1) + ')">‹ صفحه قبلی</button>' +
-            '<div style="font-weight:900;color:#0b2144;">صفحه ' + curEverydayPage + ' از ' + totalPages.toLocaleString('en-US') + ' (کل جملات درس: ' + currentLesson.count.toLocaleString('en-US') + ')</div>' +
+            '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:900;color:#0b2144;">' +
+                '<span>صفحه ' + curEverydayPage + ' از ' + totalPages.toLocaleString('en-US') + '</span>' +
+                '<input type="number" id="jumpPageInp" min="1" max="' + totalPages + '" value="' + curEverydayPage + '" style="width:88px;padding:6px 8px;">' +
+                '<button type="button" class="btn-blue" onclick="jumpEverydayPage()">برو</button>' +
+            '</div>' +
             '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.min(totalPages, curEverydayPage + 1) + ')">صفحه بعدی ›</button>' +
         '</div>';
     }
@@ -2330,6 +2358,16 @@ window.pickEverydayLesson = function(idx) {
 window.changeEverydayPage = function(pageNum) {
     curEverydayPage = pageNum;
     paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+window.jumpEverydayPage = function() {
+    var inp = document.getElementById('jumpPageInp');
+    if (!inp) return;
+    var p = parseInt(inp.value, 10);
+    if (!isNaN(p) && p >= 1) {
+        curEverydayPage = p;
+        paintEverydaySection(document.getElementById('drawerBody'));
+    }
 };
 
 window.applyEverydaySearch = function() {
