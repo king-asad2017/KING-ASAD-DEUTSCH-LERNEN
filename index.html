@@ -866,6 +866,12 @@ textarea { min-height: 95px; resize: vertical; }
     color: #0b2144;
     cursor: pointer;
 }
+.everyday-tr-line {
+    margin-top: 4px;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #1e3a8a;
+}
 .everyday-vocab-line {
     margin-top: 6px;
     font-size: 12.5px;
@@ -889,12 +895,23 @@ textarea { min-height: 95px; resize: vertical; }
     border: 2px solid #9333ea;
     border-radius: 16px;
     padding: 16px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     white-space: pre-line;
     font-size: 14px;
     font-weight: 700;
     color: #0f172a;
     line-height: 1.8;
+}
+
+.email-rule-note {
+    background: #f3e8ff;
+    border: 1.5px solid #c084fc;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #3b0764;
 }
 
 .quiz-option { display: flex; align-items: center; gap: 8px; padding: 9px 12px; margin: 6px 0; border-radius: 10px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-weight: 700; }
@@ -1224,7 +1241,7 @@ var UI_I18N = {
         c9Title: 'ویدیوهای آموزشی', c9Pill: '▶ تماشای ویدیو',
         c10Title: 'ساعت و تاریخ جهانی', c10Pill: '▶ مشاهده ساعت‌ها',
         c11Title: 'موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)', c11Pill: '▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره',
-        c12Title: 'قواعد و روش نوشتن ایمیل آلمانی (A1 تا C1)', c12Pill: '▶ قواعد، ساختار و ساخت ایمیل A1–C1',
+        c12Title: 'قواعد و روش نوشتن ایمیل آلمانی (چند ایمیل در هر سطح • A1 تا C1)', c12Pill: '▶ قواعد، ایمیل‌های متنوع و ساخت ایمیل A1–C1',
         closeBtn: '✕ بستن و بازگشت به بخش',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (گرامر A1–C1)', ql2: '📚 Vokabeln & Kurse (درس‌ها)',
@@ -1248,7 +1265,7 @@ var UI_I18N = {
             videos: '🎬 مجموعه کامل ویدیوهای آموزش آلمانی',
             worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
             everyday: '🗣️ موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات)',
-            emails: '✉️ قواعد و مشخصات نوشتن ایمیل آلمانی (A1 تا C1)',
+            emails: '✉️ قواعد و نمونه‌های متنوع نوشتن ایمیل آلمانی (A1 تا C1)',
             changelog: '🆕 صفحه تغییرات سایت و اپلیکیشن (Changelog)'
         }
     },
@@ -1279,7 +1296,7 @@ var UI_I18N = {
         c9Title: 'فيديوهات تعليمية', c9Pill: '▶ مشاهدة الفيديو',
         c10Title: 'الساعة والتاريخ العالمي', c10Pill: '▶ عرض الساعات',
         c11Title: 'مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة ومفردات من كتب A1–C1)', c11Pill: '▶ فتح 50,000 جملة ومفردات يومية',
-        c12Title: 'قواعد وطريقة كتابة البريد الإلكتروني بالألمانية (A1 إلى C1)', c12Pill: '▶ قواعد وبنية وإنشاء بريد A1–C1',
+        c12Title: 'قواعد وطريقة كتابة البريد الإلكتروني بالألمانية (عدة رسائل لكل مستوى • A1 إلى C1)', c12Pill: '▶ قواعد ورسائل متنوعة وإنشاء بريد A1–C1',
         closeBtn: '✕ إغلاق والعودة',
         col1Title: '⭐ روابط مهمة',
         ql1: '📐 القواعد (A1–C1)', ql2: '📚 المفردات والدروس',
@@ -1303,7 +1320,7 @@ var UI_I18N = {
             videos: '🎬 مكتبة فيديوهات تعليم الألمانية',
             worldinfo: '🕒 الساعات العالمية المباشرة والتاريخ',
             everyday: '🗣️ مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة)',
-            emails: '✉️ قواعد ومواصفات كتابة البريد الإلكتروني بالألمانية (A1 إلى C1)',
+            emails: '✉️ قواعد ونماذج متنوعة لكتابة البريد الإلكتروني الألماني (A1 إلى C1)',
             changelog: '🆕 صفحة التغييرات والتحديثات (Changelog)'
         }
     },
@@ -1334,7 +1351,7 @@ var UI_I18N = {
         c9Title: 'Lernvideos', c9Pill: '▶ Videos ansehen',
         c10Title: 'Weltzeit & Datum', c10Pill: '▶ Uhren anzeigen',
         c11Title: 'Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze & Wörter aus Lehrbüchern)', c11Pill: '▶ 50.000 Alltagssätze & Wörter öffnen',
-        c12Title: 'E-Mail schreiben auf Deutsch • Regeln & Aufbau (A1–C1)', c12Pill: '▶ Regeln, Aufbau & E-Mail-Generator A1–C1',
+        c12Title: 'E-Mail schreiben auf Deutsch • Mehrere Muster & Regeln (A1–C1)', c12Pill: '▶ Regeln, verschiedene E-Mails & Generator A1–C1',
         closeBtn: '✕ Schließen & zurück',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (A1–C1)', ql2: '📚 Vokabeln & Kurse',
@@ -1358,7 +1375,7 @@ var UI_I18N = {
             videos: '🎬 Alle Lernvideos A1–C1',
             worldinfo: '🕒 Live-Weltzeit & Datum',
             everyday: '🗣️ Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze)',
-            emails: '✉️ Regeln & Aufbau für E-Mails auf Deutsch (A1–C1)',
+            emails: '✉️ Regeln & verschiedene E-Mail-Muster auf Deutsch (A1–C1)',
             changelog: '🆕 Änderungsseite (Changelog)'
         }
     },
@@ -1389,7 +1406,7 @@ var UI_I18N = {
         c9Title: 'Training Videos', c9Pill: '▶ Watch Videos',
         c10Title: 'World Clocks & Date', c10Pill: '▶ View Clocks',
         c11Title: 'Everyday German Topics (A1–C1 • 50,000 Sentences & Vocab from A1–C1 Books)', c11Pill: '▶ Open 50,000 Everyday Sentences & Vocab',
-        c12Title: 'German Email Writing Rules & Specs (A1 to C1)', c12Pill: '▶ Rules, Structure & Email Builder A1–C1',
+        c12Title: 'German Email Rules & Multiple Samples (A1 to C1)', c12Pill: '▶ Rules, Diverse Emails & Builder A1–C1',
         closeBtn: '✕ Close & Return',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammar (A1–C1)', ql2: '📚 Vocabulary & Courses',
@@ -1413,7 +1430,7 @@ var UI_I18N = {
             videos: '🎬 Complete German Video Library',
             worldinfo: '🕒 Live World Clocks & Date',
             everyday: '🗣️ Everyday German Topics (A1–C1 • 50,000 Sentences)',
-            emails: '✉️ German Email Writing Rules & Specs (A1–C1)',
+            emails: '✉️ German Email Rules & Diverse Samples (A1–C1)',
             changelog: '🆕 Site & App Changelog'
         }
     },
@@ -1444,7 +1461,7 @@ var UI_I18N = {
         c9Title: 'Eğitim Videoları', c9Pill: '▶ Videoları İzle',
         c10Title: 'Dünya Saatleri & Tarih', c10Pill: '▶ Saatleri Gör',
         c11Title: 'Günlük Almanca Konular (A1–C1 • A1–C1 Kitaplarından 50.000 Cümle ve Kelime)', c11Pill: '▶ 50.000 Günlük Cümle ve Kelimeyi Aç',
-        c12Title: 'Almanca E-Posta Yazma Kuralları & Yapısı (A1–C1)', c12Pill: '▶ Kurallar, Yapı & E-Posta Oluşturucu A1–C1',
+        c12Title: 'Almanca E-Posta Kuralları & Farklı Örnekler (A1–C1)', c12Pill: '▶ Kurallar, Farklı E-Postalar & Oluşturucu A1–C1',
         closeBtn: '✕ Kapat ve Geri Dön',
         col1Title: '⭐ Önemli Bağlantılar',
         ql1: '📐 Gramer (A1–C1)', ql2: '📚 Kelimeler & Dersler',
@@ -1468,7 +1485,7 @@ var UI_I18N = {
             videos: '🎬 Almanca Eğitim Videoları',
             worldinfo: '🕒 Canlı Dünya Saatleri & Tarih',
             everyday: '🗣️ Günlük Almanca Konular (A1–C1 • 50.000 Cümle)',
-            emails: '✉️ Almanca E-Posta Yazma Kuralları & Özellikleri (A1–C1)',
+            emails: '✉️ Almanca E-Posta Kuralları & Farklı E-Posta Örnekleri (A1–C1)',
             changelog: '🆕 Değişiklik Sayfası (Changelog)'
         }
     }
@@ -1550,40 +1567,103 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
         },
         emailGuide: {
-            intro: 'در زبان آلمانی، ایمیل‌ها به دو دسته غیررسمی (informell / du) و رسمی (formell / Sie) تقسیم می‌شوند. رعایت ساختار استاندارد، حروف بزرگ برای اسم‌ها و «Sie/Ihr» در خطاب رسمی، و علائم نگارشی درست بسیار مهم است.',
+            intro: 'نوشتن ایمیل در آلمانی بسته به مخاطب به دو حالت غیررسمی (du / informell) و رسمی (Sie / formell) انجام می‌شود. هر سطح علاوه بر ساختار کلی (Betreff, Anrede, Einleitung, Hauptteil, Schluss, Grußformel) قواعد زبانی خاص خود را دارد.',
             specs: [
-                '۱. موضوع ایمیل (Betreff): کوتاه، روشن و مشخص (بدون نقطه در پایان). مثال: Anfrage zum Deutschkurs A1',
-                '۲. خطاب آغازین (Anrede): غیررسمی: Liebe Anna, / Lieber Max, — رسمی: Sehr geehrte Frau Weber, / Sehr geehrter Herr Müller, / Sehr geehrte Damen und Herren,',
-                '۳. مقدمه (Einleitung): بیان هدف ایمیل (در رسمی با حرف کوچک بعد از کاما شروع می‌شود: ich schreibe Ihnen, weil ...).',
-                '۴. بدنه اصلی (Hauptteil): توضیح دقیق درخواست، پرسش‌ها، تاریخ‌ها یا دلایل.',
-                '۵. پایان و درخواست پاسخ (Schluss): تشکر و اقدام بعدی (Vielen Dank im Voraus für Ihre Rückmeldung.).',
-                '۶. عبارت خداحافظی (Grußformel): غیررسمی: Viele Grüße / Liebe Grüße — رسمی: Mit freundlichen Grüßen (بدون کاما بعد از آن، سپس نام در خط بعدی).'
+                '۱. موضوع (Betreff): واضح و مختصر بدون نقطه انتهایی.',
+                '۲. خطاب (Anrede): غیررسمی: Hallo / Liebe / Lieber + کاما — رسمی: Sehr geehrte Frau / Sehr geehrter Herr + کاما.',
+                '۳. مقدمه و بدنه (Einleitung & Hauptteil): بیان هدف، زمان، مکان یا درخواست به صورت منظم و محترمانه.',
+                '۴. پایان و خداحافظی (Schluss & Grußformel): غیررسمی: Viele Grüße / Liebe Grüße — رسمی: Mit freundlichen Grüßen (بدون کاما بعد از آن).'
             ],
-            templates: {
-                A1: {
-                    title: 'سطح A1 – ایمیل کوتاه و ساده (دعوت یا معرفی به دوست)',
-                    body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
-                },
-                A2: {
-                    title: 'سطح A2 – ایمیل روزمره / درخواست وقت یا اطلاعات',
-                    body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nVielen Dank für Ihre Antwort.\n\nFreundliche Grüße\nAsad Ahmadi'
-                },
-                B1: {
-                    title: 'سطح B1 – ایمیل رسمی با دلیل و پیشنهاد (weil / deshalb / Konjunktiv II)',
-                    body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nIch danke Ihnen im Voraus für Ihr Verständnis.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                },
-                B2: {
-                    title: 'سطح B2 – ایمیل استدلالی و اداری / شغلی',
-                    body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                },
-                C1: {
-                    title: 'سطح C1 – ایمیل آکادمیک یا رسمی پیشرفته با ظرافت زبانی',
-                    body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nFür Ihre Mühe und Zeit bedanke ich mich vielmals.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                }
+            byLevel: {
+                A1: [
+                    {
+                        category: '۱. دوست‌یابی و دعوت روزمره (Freundschaft & Treffen)',
+                        rule: 'قاعده A1: جملات کوتاه و ساده در زمان حال (Präsens)، فعل در جایگاه دوم و خطاب غیررسمی با «du» و «Hallo / Liebe …».',
+                        body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
+                    },
+                    {
+                        category: '۲. مدرسه یا دوره زبان (Sprachkurs / Schule)',
+                        rule: 'قاعده A1: استفاده از افعال پایه مثل «kommen, fragen, lernen» و پرسش ساده با «Wann / Wo / Wie».',
+                        body: 'Betreff: Frage zum Deutschkurs A1\n\nHallo Lukas,\n\nkommt der Lehrer heute? Ich bin um 09:00 Uhr im Kursraum. Bitte schreib mir kurz.\n\nLiebe Grüße\nAsad'
+                    },
+                    {
+                        category: '۳. خرید یا هم‌اتاقی / هم‌خانه (Wohnen & Einkaufen)',
+                        rule: 'قاعده A1: بیان نیاز با «brauchen / suchen / kaufen» و حروف تعریف اسم‌ها با حرف بزرگ.',
+                        body: 'Betreff: Einkauf für heute Abend\n\nHallo Ali,\n\nich gehe jetzt einkaufen. Brauchst du Brot, Milch oder Wasser? Sag mir bitte Bescheid.\n\nViele Grüße\nAsad'
+                    }
+                ],
+                A2: [
+                    {
+                        category: '۱. درخواست وقت و ثبت‌نام (Termin & Kursanmeldung)',
+                        rule: 'قاعده A2: استفاده از «möchte gern / können» برای درخواست مؤدبانه و بیان زمان و روز هفته.',
+                        body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. سفر، بلیت و رزرو (Reise & Reservierung)',
+                        rule: 'قاعده A2: کاربرد افعال جداشدنی و بیان زمان حرکت/رسیدن و تعداد افراد یا بلیت.',
+                        body: 'Betreff: Reservierung für zwei Plätze am Freitag\n\nGuten Tag,\n\nich möchte gern zwei Plätze für Freitag um 18:30 Uhr reservieren. Ist noch ein Tisch frei?\n\nVielen Dank im Voraus.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. اطلاع‌رسانی درباره گذشته / تأخیر (Perfekt & Verspätung)',
+                        rule: 'قاعده A2: استفاده صحیح از زمان گذشته کامل (Perfekt با haben یا sein) برای توضیح اتفاق گذشته.',
+                        body: 'Betreff: Entschuldigung für meine Verspätung gestern\n\nHallo Frau Weber,\n\ngestern hatte ich Probleme mit dem Zug und bin zwanzig Minuten zu spät gekommen. Das tut mir leid.\n\nViele Grüße\nAsad Ahmadi'
+                    }
+                ],
+                B1: [
+                    {
+                        category: '۱. لغو قرار و پیشنهاد زمان جایگزین (Absage & Vorschlag)',
+                        rule: 'قاعده B1: به‌کارگیری حروف ربط سببی «weil» (فعل در انتهای جمله پیرو) و شرطی مؤدبانه «Könnten wir …?».',
+                        body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. درخواست مرخصی یا توضیح در محل کار (Beruf & Urlaub)',
+                        rule: 'قاعده B1: لحن رسمی با «Sie»، استفاده از «deshalb / darum» و ساختارهای منظم در بدنه ایمیل.',
+                        body: 'Betreff: Antrag auf zwei Tage Urlaub im nächsten Monat\n\nSehr geehrter Herr Schneider,\n\nich möchte vom 12. bis zum 13. des nächsten Monats zwei Tage Urlaub nehmen, weil ich eine familiäre Angelegenheit regeln muss. Meine Aufgaben übernimmt in dieser Zeit Frau Meier.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. شکایت یا پیگیری خدمات (Beschwerde & Reklamation)',
+                        rule: 'قاعده B1: بیان مشکل به صورت مودبانه اما روشن و درخواست راه‌حل مشخص.',
+                        body: 'Betreff: Reklamation zu meiner Bestellung Nr. 4821\n\nSehr geehrte Damen und Herren,\n\nam 5. dieses Monats habe ich ein Paket bestellt, das leider beschädigt angekommen ist. Bitte senden Sie mir ein Ersatzprodukt oder erstatten Sie den Betrag.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                B2: [
+                    {
+                        category: '۱. درخواست کار یا کارآموزی (Bewerbung & Praktikum)',
+                        rule: 'قاعده B2: استفاده از جملات پیرو با «da / obwohl»، اسامی مصدری و لحن حرفه‌ای و دقیق.',
+                        body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. هماهنگی پروژه و استدلال کاری (Projekt & Argumentation)',
+                        rule: 'قاعده B2: به‌کارگیری افعال با حرف اضافه، ضمایر ترکیبی (darüber, dafür) و ساختارهای رسمی.',
+                        body: 'Betreff: Abstimmung zum Zeitplan und zur Priorisierung der Aufgaben\n\nLiebe Frau Berger,\n\nvielen Dank für den Entwurf. Um die Frist einhalten zu können, schlage ich vor, dass wir uns zuerst auf die Kernpunkte konzentrieren und die Zusatzaufgaben auf die nächste Woche verlegen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. مکاتبه با اداره، مسکن یا بیمه (Behörde / Vermieter / Versicherung)',
+                        rule: 'قاعده B2: شفافیت کامل در ذکر شماره پرونده/قرارداد، تاریخ‌ها و خواسته‌های قانونی یا اداری.',
+                        body: 'Betreff: Nachfrage zur Nebenkostenabrechnung für das vergangene Jahr\n\nSehr geehrter Herr Hoffmann,\n\nbezugnehmend auf den Mietvertrag für die Wohnung in der Hauptstraße 14 bitte ich um Zusendung der Belege zur aktuellen Nebenkostenabrechnung, damit ich die Positionen nachvollziehen kann.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                C1: [
+                    {
+                        category: '۱. مکاتبه دانشگاهی و پژوهشی (Universität & Forschung)',
+                        rule: 'قاعده C1: سبک آکادمیک دقیق، عبارات انتقالی سطح بالا (im Hinblick auf, inwiefern) و نگارش رسمی.',
+                        body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nFür Ihre Mühe und Zeit bedanke ich mich vielmals.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. موضع‌گیری تحلیلی و مذاکره رسمی (Stellungnahme & Verhandlung)',
+                        rule: 'قاعده C1: بیان ظرافت‌های معنایی، پرهیز از تکرار واژگان و رعایت انسجام منطقی بین بندها.',
+                        body: 'Betreff: Stellungnahme zum vorgeschlagenen Kooperationsmodell\n\nSehr geehrte Frau Dr. Neumann,\n\nnach eingehender Prüfung des Konzepts möchten wir zunächst die konstruktiven Ansätze hervorheben, zugleich aber auf offene Fragen hinsichtlich der Ressourcenverteilung hinweisen, die vor einer endgültigen Entscheidung geklärt werden sollten.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. گزارش رسمی یا درخواست توصیه‌نامه (Empfehlungsschreiben & Bericht)',
+                        rule: 'قاعده C1: لحن محترمانه، ساختارمند و موجز همراه با وجه شرطی مؤدبانه (würde mich freuen / wäre dankbar).',
+                        body: 'Betreff: Bitte um ein akademisches Empfehlungsschreiben\n\nSehr geehrter Herr Prof. Keller,\n\nda ich mich derzeit um ein Stipendium bewerbe, wollte ich höflich anfragen, ob Sie bereit wären, mir ein Empfehlungsschreiben auszustellen. Selbstverständlich stelle ich Ihnen gerne meine Unterlagen zur Verfügung.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ]
             }
         },
         changelog: [
-            { ver: 'v3.0 • Multi-Lang & E-Mail A1–C1', date: 'دسامبر ۲۰۲۶', title: 'ترجمه و همگام‌سازی کامل موضوعات با زبان سایت + بخش کامل ایمیل‌نویسی آلمانی (A1–C1)', items: ['با تغییر زبان سایت، عنوان‌ها، موضوعات روزمره ۵۰٬۰۰۰ جمله‌ای و محتوای بخش ایمیل‌نویسی به‌صورت خودکار با زبان انتخاب‌شده همگام می‌شوند.', 'بخش جدید قواعد، مشخصات و نمونه‌های ایمیل آلمانی از A1 تا C1 به همراه سازنده تعاملی ایمیل اضافه شد.', 'پشتیبانی کامل از نصب اپ و تمام بخش‌های قبلی حفظ شد.'] }
+            { ver: 'v3.1 • Multi-Email A1–C1 & Live Sentence Translation', date: 'دسامبر ۲۰۲۶', title: 'چند ایمیل متنوع با قواعد اختصاصی در هر سطح + ترجمه جملات روزمره با تغییر زبان سایت', items: ['در بخش ایمیل‌نویسی برای هر سطح (A1 تا C1) سه ایمیل در موضوعات متفاوت همراه با قواعد همان سطح اضافه شد.', 'در بخش ۵۰٬۰۰۰ جمله روزمره، ترجمه و معنای جملات و لغات با تغییر زبان سایت به همان زبان تغییر می‌کند.'] }
         ]
     },
     ar: {
@@ -1661,40 +1741,103 @@ var LOCALIZED_DATA = {
             C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
         },
         emailGuide: {
-            intro: 'تنقسم الرسائل الإلكترونية في الألمانية إلى غير رسمية (du) ورسمية (Sie). من المهم الالتزام ببنية البريد ومواصفات كل جزء وكتابة الأسماء بحروف كبيرة.',
+            intro: 'تنقسم الرسائل الإلكترونية في الألمانية إلى غير رسمية (du) ورسمية (Sie). يضم كل مستوى عدة نماذج لمجالات مختلفة مع قواعده الخاصة.',
             specs: [
-                '١. الموضوع (Betreff): قصير وواضح بدون نقطة في النهاية.',
-                '٢. التحية الافتتاحية (Anrede): غير رسمي: Liebe / Lieber — رسمي: Sehr geehrte Frau / Sehr geehrter Herr.',
-                '٣. المقدمة (Einleitung): توضيح سبب الكتابة.',
-                '٤. صلب الرسالة (Hauptteil): عرض التفاصيل والأسئلة والمواعيد.',
-                '٥. الخاتمة (Schluss): الشكر وطلب الرد.',
-                '٦. الختام (Grußformel): Viele Grüße / Mit freundlichen Grüßen متبوعاً بالاسم.'
+                '١. الموضوع (Betreff): واضح ومختصر بدون نقطة في النهاية.',
+                '٢. التحية (Anrede): غير رسمي: Hallo / Liebe / Lieber — رسمي: Sehr geehrte Frau / Sehr geehrter Herr.',
+                '٣. المقدمة والصلب: توضيح السبب والتفاصيل والمواعيد بدقة.',
+                '٤. الخاتمة (Grußformel): Viele Grüße (غير رسمي) / Mit freundlichen Grüßen (رسمي بدون فاصلة بعدها).'
             ],
-            templates: {
-                A1: {
-                    title: 'المستوى A1 – بريد إلكتروني قصير وبسيط',
-                    body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken?\n\nViele Grüße\nAsad'
-                },
-                A2: {
-                    title: 'المستوى A2 – بريد يومي / طلب موعد أو معلومات',
-                    body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs?\n\nFreundliche Grüße\nAsad Ahmadi'
-                },
-                B1: {
-                    title: 'المستوى B1 – بريد رسمي مع سبب واقتراح',
-                    body: 'Betreff: Absage des Termins am Dienstag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich einen wichtigen Termin habe. Könnten wir auf Donnerstag wechseln?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                },
-                B2: {
-                    title: 'المستوى B2 – بريد رسمي أو تقديم على تدريب',
-                    body: 'Betreff: Bewerbung um ein Praktikum\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Anzeige gelesen und bewerbe mich um das Praktikum.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                },
-                C1: {
-                    title: 'المستوى C1 – بريد أكاديمي أو رسمي متقدم',
-                    body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die Informationen. Ich wäre Ihnen für eine kurze Einschätzung dankbar.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
-                }
+            byLevel: {
+                A1: [
+                    {
+                        category: '١. دعوة وموعد ودي (Freundschaft & Treffen)',
+                        rule: 'قاعدة A1: جمل قصيرة في المضارع مع صيغة «du» والفعل في المرتبة الثانية.',
+                        body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
+                    },
+                    {
+                        category: '٢. دورة اللغة أو الصف (Sprachkurs)',
+                        rule: 'قاعدة A1: أسئلة بسيطة بأدوات الاستفهام مثل Wann / Wo وأفعال أساسية.',
+                        body: 'Betreff: Frage zum Deutschkurs A1\n\nHallo Lukas,\n\nkommt der Lehrer heute? Ich bin um 09:00 Uhr im Kursraum. Bitte schreib mir kurz.\n\nLiebe Grüße\nAsad'
+                    },
+                    {
+                        category: '٣. التسوق والمنزل (Alltag & Einkauf)',
+                        rule: 'قاعدة A1: كتابة الأسماء بحرف كبير واستخدام أفعال مثل kaufen و brauchen.',
+                        body: 'Betreff: Einkauf für heute Abend\n\nHallo Ali,\n\nich gehe jetzt einkaufen. Brauchst du Brot, Milch oder Wasser? Sag mir bitte Bescheid.\n\nViele Grüße\nAsad'
+                    }
+                ],
+                A2: [
+                    {
+                        category: '١. طلب موعد وتسجيل (Termin & Anmeldung)',
+                        rule: 'قاعدة A2: استخدام «möchte gern / können» لصياغة طلب مهذب مع ذكر الوقت.',
+                        body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٢. السفر والحجز (Reise & Reservierung)',
+                        rule: 'قاعدة A2: تحديد العدد والوقت والمكان بوضوح.',
+                        body: 'Betreff: Reservierung für zwei Plätze am Freitag\n\nGuten Tag,\n\nich möchte gern zwei Plätze für Freitag um 18:30 Uhr reservieren. Ist noch ein Tisch frei?\n\nVielen Dank im Voraus.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٣. الاعتذار عن تأخير (Perfekt & Entschuldigung)',
+                        rule: 'قاعدة A2: استخدام الماضي التام Perfekt لوصف ما حدث.',
+                        body: 'Betreff: Entschuldigung für meine Verspätung gestern\n\nHallo Frau Weber,\n\ngestern hatte ich Probleme mit dem Zug und bin zwanzig Minuten zu spät gekommen. Das tut mir leid.\n\nViele Grüße\nAsad Ahmadi'
+                    }
+                ],
+                B1: [
+                    {
+                        category: '١. إلغاء موعد واقتراح بديل (Absage & Vorschlag)',
+                        rule: 'قاعدة B1: ربط السبب بـ «weil» ووضع الفعل المصرّف في نهاية الجملة الفرعية.',
+                        body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٢. طلب إجازة في العمل (Beruf & Urlaub)',
+                        rule: 'قاعدة B1: أسلوب رسمي مع «Sie» وتوضيح المواعيد والبديل.',
+                        body: 'Betreff: Antrag auf zwei Tage Urlaub im nächsten Monat\n\nSehr geehrter Herr Schneider,\n\nich möchte vom 12. bis zum 13. des nächsten Monats zwei Tage Urlaub nehmen, weil ich eine familiäre Angelegenheit regeln muss. Meine Aufgaben übernimmt in dieser Zeit Frau Meier.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٣. شكوى أو متابعة طلب (Reklamation)',
+                        rule: 'قاعدة B1: ذكر رقم الطلب والمشكلة بوضوح وطلب الحل.',
+                        body: 'Betreff: Reklamation zu meiner Bestellung Nr. 4821\n\nSehr geehrte Damen und Herren,\n\nam 5. dieses Monats habe ich ein Paket bestellt, das leider beschädigt angekommen ist. Bitte senden Sie mir ein Ersatzprodukt oder erstatten Sie den Betrag.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                B2: [
+                    {
+                        category: '١. التقديم على تدريب أو عمل (Bewerbung)',
+                        rule: 'قاعدة B2: جمل ربط مثل «da / obwohl» وصياغة مهنية متماسكة.',
+                        body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٢. تنسيق العمل والمقترحات (Projekt & Abstimmung)',
+                        rule: 'قاعدة B2: أفعال بحروف الجر وضمائر مثل «darüber» وعرض المقترحات بشكل منطقي.',
+                        body: 'Betreff: Abstimmung zum Zeitplan und zur Priorisierung der Aufgaben\n\nLiebe Frau Berger,\n\nvielen Dank für den Entwurf. Um die Frist einhalten zu können, schlage ich vor, dass wir uns zuerst auf die Kernpunkte konzentrieren und die Zusatzaufgaben auf die nächste Woche verlegen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٣. مراسلة إدارية أو السكن (Verwaltung & Wohnen)',
+                        rule: 'قاعدة B2: الإشارة الدقيقة إلى العقد أو الفاتورة وطلب المستندات.',
+                        body: 'Betreff: Nachfrage zur Nebenkostenabrechnung für das vergangene Jahr\n\nSehr geehrter Herr Hoffmann,\n\nbezugnehmend auf den Mietvertrag für die Wohnung in der Hauptstraße 14 bitte ich um Zusendung der Belege zur aktuellen Nebenkostenabrechnung, damit ich die Positionen nachvollziehen kann.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                C1: [
+                    {
+                        category: '١. استفسار جامعي وأكاديمي (Universität & Studium)',
+                        rule: 'قاعدة C1: تراكيب رسمية متقدمة مثل «im Hinblick auf» و«inwiefern».',
+                        body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nFür Ihre Mühe und Zeit bedanke ich mich vielmals.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٢. رأي تحليلي ومناقشة رسمية (Stellungnahme)',
+                        rule: 'قاعدة C1: الموازنة بين النقاط الإيجابية والتحفظات بأسلوب أكاديمي متزن.',
+                        body: 'Betreff: Stellungnahme zum vorgeschlagenen Kooperationsmodell\n\nSehr geehrte Frau Dr. Neumann,\n\nnach eingehender Prüfung des Konzepts möchten wir zunächst die konstruktiven Ansätze hervorheben, zugleich aber auf offene Fragen hinsichtlich der Ressourcenverteilung hinweisen, die vor einer endgültigen Entscheidung geklärt werden sollten.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '٣. طلب خطاب توصية (Empfehlungsschreiben)',
+                        rule: 'قاعده C1: صياغة مهذبة ودقيقة مع صيغ شرطية رسمية.',
+                        body: 'Betreff: Bitte um ein akademisches Empfehlungsschreiben\n\nSehr geehrter Herr Prof. Keller,\n\nda ich mich derzeit um ein Stipendium bewerbe, wollte ich höflich anfragen, ob Sie bereit wären, mir ein Empfehlungsschreiben auszustellen. Selbstverständlich stelle ich Ihnen gerne meine Unterlagen zur Verfügung.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ]
             }
         },
         changelog: [
-            { ver: 'v3.0 • Multi-Lang & E-Mail A1–C1', date: 'ديسمبر ٢٠٢٦', title: 'مزامنة المواضيع مع لغة الموقع + قسم كتابة البريد الإلكتروني الألماني (A1–C1)', items: ['تتغير العناوين والمواضيع اليومية ومحتوى البريد الإلكتروني حسب لغة الموقع المختارة.', 'إضافة قواعد ومواصفات ونماذج البريد الإلكتروني من A1 إلى C1 مع أداة إنشاء البريد.'] }
+            { ver: 'v3.1 • Multi-Email A1–C1 & Live Sentence Translation', date: 'ديسمبر ٢٠٢٦', title: 'رسائل متعددة بقواعد لكل مستوى + ترجمة الجمل اليومية حسب لغة الموقع', items: ['إضافة ثلاثة نماذج بريدية متنوعة بقواعدها لكل مستوى من A1 إلى C1.', 'تحديث ترجمة الجمل والمفردات اليومية تلقائياً عند تغيير لغة الموقع.'] }
         ]
     }
 };
@@ -1932,17 +2075,26 @@ function hydrateLanguagePackIfNeeded(targetLang, onReady) {
                 var sIdx = 0;
                 function nextSpec() {
                     if (sIdx >= pack.emailGuide.specs.length) {
-                        var lvls = Object.keys(pack.emailGuide.templates);
-                        var tIdx = 0;
-                        function nextTpl() {
-                            if (tIdx >= lvls.length) { next(); return; }
-                            var tpl = pack.emailGuide.templates[lvls[tIdx++]];
-                            translateText(tpl.title, 'ar', targetLang, function(tt) {
-                                tpl.title = tt;
-                                nextTpl();
-                            });
+                        var lvls = Object.keys(pack.emailGuide.byLevel || {});
+                        var lIdx = 0;
+                        function nextLvl() {
+                            if (lIdx >= lvls.length) { next(); return; }
+                            var arr = pack.emailGuide.byLevel[lvls[lIdx++]] || [];
+                            var eIdx = 0;
+                            function nextEmailItem() {
+                                if (eIdx >= arr.length) { nextLvl(); return; }
+                                var item = arr[eIdx++];
+                                translateText(item.category, 'ar', targetLang, function(tc) {
+                                    item.category = tc;
+                                    translateText(item.rule, 'ar', targetLang, function(tr) {
+                                        item.rule = tr;
+                                        nextEmailItem();
+                                    });
+                                });
+                            }
+                            nextEmailItem();
                         }
-                        nextTpl();
+                        nextLvl();
                         return;
                     }
                     translateText(pack.emailGuide.specs[sIdx], 'ar', targetLang, function(ts) {
@@ -2107,88 +2259,110 @@ var EVERYDAY_TOPICS_BY_LEVEL = {
 var EVERYDAY_LEXICON = {
     A1: {
         subjects: [
-            { de: 'Ich', w: 'ich (من)' }, { de: 'Du', w: 'du (تو)' }, { de: 'Er', w: 'er (او)' },
-            { de: 'Sie', w: 'sie/Sie (او/شما)' }, { de: 'Wir', w: 'wir (ما)' }, { de: 'Mein Freund', w: 'Freund (دوست)' }
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Du', fa: 'تو', ar: 'أنتَ', en: 'You', tr: 'Sen' },
+            { de: 'Er', fa: 'او (مذکر)', ar: 'هو', en: 'He', tr: 'O' },
+            { de: 'Sie', fa: 'او (مؤنث) / شما', ar: 'هي / أنتم', en: 'She / You', tr: 'O / Siz' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Mein Freund', fa: 'دوست من', ar: 'صديقي', en: 'My friend', tr: 'Arkadaşım' }
         ],
         verbs: [
-            { base: 'lerne', inf: 'lernen (یاد گرفتن)', obj: 'Deutsch', objW: 'Deutsch (آلمانی)' },
-            { base: 'trinke', inf: 'trinken (نوشیدن)', obj: 'einen Kaffee', objW: 'Kaffee (قهوه)' },
-            { base: 'esse', inf: 'essen (خوردن)', obj: 'ein Brot', objW: 'Brot (نان)' },
-            { base: 'kaufe', inf: 'kaufen (خریدن)', obj: 'einen Apfel', objW: 'Apfel (سیب)' },
-            { base: 'suche', inf: 'suchen (جستجو کردن)', obj: 'ein Zimmer', objW: 'Zimmer (اتاق)' },
-            { base: 'brauche', inf: 'brauchen (نیاز داشتن)', obj: 'Hilfe', objW: 'Hilfe (کمک)' }
+            { base: 'lerne', inf: 'lernen', fa: 'یاد گرفتن', ar: 'تعلّم', en: 'learn', tr: 'öğrenmek', obj: 'Deutsch', objFa: 'آلمانی', objAr: 'الألمانية', objEn: 'German', objTr: 'Almanca' },
+            { base: 'trinke', inf: 'trinken', fa: 'نوشیدن', ar: 'شرب', en: 'drink', tr: 'içmek', obj: 'einen Kaffee', objFa: 'یک قهوه', objAr: 'قهوة', objEn: 'a coffee', objTr: 'bir kahve' },
+            { base: 'esse', inf: 'essen', fa: 'خوردن', ar: 'أكل', en: 'eat', tr: 'yemek', obj: 'ein Brot', objFa: 'یک نان', objAr: 'خبزاً', objEn: 'bread', objTr: 'ekmek' },
+            { base: 'kaufe', inf: 'kaufen', fa: 'خریدن', ar: 'شراء', en: 'buy', tr: 'satın almak', obj: 'einen Apfel', objFa: 'یک سیب', objAr: 'تفاحة', objEn: 'an apple', objTr: 'bir elma' },
+            { base: 'suche', inf: 'suchen', fa: 'جستجو کردن', ar: 'بحث عن', en: 'look for', tr: 'aramak', obj: 'ein Zimmer', objFa: 'یک اتاق', objAr: 'غرفة', objEn: 'a room', objTr: 'bir oda' },
+            { base: 'brauche', inf: 'brauchen', fa: 'نیاز داشتن', ar: 'احتياج إلى', en: 'need', tr: 'ihtiyaç duymak', obj: 'Hilfe', objFa: 'کمک', objAr: 'مساعدة', objEn: 'help', objTr: 'yardım' }
         ],
         places: [
-            { de: 'heute in Berlin', w: 'heute (امروز), Berlin (برلین)' },
-            { de: 'am Morgen zu Hause', w: 'Morgen (صبح), zu Hause (در خانه)' },
-            { de: 'im Supermarkt', w: 'Supermarkt (سوپرمارکت)' },
-            { de: 'im Kurs', w: 'Kurs (کلاس)' }
+            { de: 'heute in Berlin', fa: 'امروز در برلین', ar: 'اليوم في برلين', en: 'today in Berlin', tr: 'bugün Berlin’de' },
+            { de: 'am Morgen zu Hause', fa: 'صبح در خانه', ar: 'صباحاً في المنزل', en: 'in the morning at home', tr: 'sabah evde' },
+            { de: 'im Supermarkt', fa: 'در سوپرمارکت', ar: 'في المتجر', en: 'at the supermarket', tr: 'süpermarkette' },
+            { de: 'im Kurs', fa: 'در کلاس', ar: 'في الدورة', en: 'in class', tr: 'kursta' }
         ]
     },
     A2: {
         subjects: [
-            { de: 'Ich', w: 'ich' }, { de: 'Wir', w: 'wir' }, { de: 'Er', w: 'er' },
-            { de: 'Sie', w: 'sie' }, { de: 'Mein Kollege', w: 'Kollege (همکار)' }
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Er', fa: 'او', ar: 'هو', en: 'He', tr: 'O' },
+            { de: 'Sie', fa: 'او/آن‌ها', ar: 'هي/هم', en: 'She/They', tr: 'O/Onlar' },
+            { de: 'Mein Kollege', fa: 'همکار من', ar: 'زميلي', en: 'My colleague', tr: 'İş arkadaşım' }
         ],
         verbs: [
-            { base: 'fahre', inf: 'fahren', obj: 'mit dem Zug in die Stadt', objW: 'Zug (قطار), Stadt (شهر)' },
-            { base: 'buche', inf: 'buchen', obj: 'ein Ticket für morgen', objW: 'Ticket (بلیت)' },
-            { base: 'besuche', inf: 'besuchen', obj: 'den Arzt in der Praxis', objW: 'Arzt (پزشک), Praxis (مطب)' },
-            { base: 'überweise', inf: 'überweisen', obj: 'die Miete pünktlich', objW: 'Miete (اجاره)' }
+            { base: 'fahre', inf: 'fahren', fa: 'سفر کردن/راندن', ar: 'سفر/قيادة', en: 'travel/drive', tr: 'gitmek/sürmek', obj: 'mit dem Zug in die Stadt', objFa: 'با قطار به شهر', objAr: 'بالقطار إلى المدينة', objEn: 'by train to the city', objTr: 'trenle şehre' },
+            { base: 'buche', inf: 'buchen', fa: 'رزرو کردن', ar: 'حجز', en: 'book', tr: 'ayırtmak', obj: 'ein Ticket für morgen', objFa: 'یک بلیت برای فردا', objAr: 'تذكرة للغد', objEn: 'a ticket for tomorrow', objTr: 'yarın için bilet' },
+            { base: 'besuche', inf: 'besuchen', fa: 'ملاقات کردن', ar: 'زيارة', en: 'visit', tr: 'ziyaret etmek', obj: 'den Arzt in der Praxis', objFa: 'پزشک در مطب', objAr: 'الطبيب في العيادة', objEn: 'the doctor at the clinic', objTr: 'muayenehanede doktoru' },
+            { base: 'überweise', inf: 'überweisen', fa: 'واریز کردن', ar: 'تحويل', en: 'transfer', tr: 'havale etmek', obj: 'die Miete pünktlich', objFa: 'اجاره را به‌موقع', objAr: 'الإيجار في موعده', objEn: 'the rent on time', objTr: 'kirayı zamanında' }
         ],
         places: [
-            { de: 'pünktlich am Bahnhof', w: 'Bahnhof (ایستگاه)' },
-            { de: 'nach der Arbeit', w: 'Arbeit (کار)' },
-            { de: 'im Urlaub', w: 'Urlaub (تعطیلات)' }
+            { de: 'pünktlich am Bahnhof', fa: 'به‌موقع در ایستگاه قطار', ar: 'في الموعد في المحطة', en: 'on time at the station', tr: 'istasyonda tam vaktinde' },
+            { de: 'nach der Arbeit', fa: 'بعد از کار', ar: 'بعد العمل', en: 'after work', tr: 'işten sonra' },
+            { de: 'im Urlaub', fa: 'در مرخصی/تعطیلات', ar: 'في الإجازة', en: 'on vacation', tr: 'tatilde' }
         ]
     },
     B1: {
         subjects: [
-            { de: 'Ich', w: 'ich' }, { de: 'Wir', w: 'wir' }, { de: 'Viele Leute', w: 'Leute' }, { de: 'Meine Chefin', w: 'Chefin' }
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Viele Leute', fa: 'بسیاری از مردم', ar: 'كثير من الناس', en: 'Many people', tr: 'Birçok kişi' },
+            { de: 'Meine Chefin', fa: 'مدیر من', ar: 'مديرتي', en: 'My manager', tr: 'Yöneticim' }
         ],
         verbs: [
-            { base: 'diskutiere', inf: 'diskutieren', obj: 'über eine praktische Lösung', objW: 'Lösung (راه‌حل)' },
-            { base: 'vergleiche', inf: 'vergleichen', obj: 'die Angebote vor dem Kauf', objW: 'Angebot (پیشنهاد)' },
-            { base: 'plane', inf: 'planen', obj: 'den nächsten Projektschritt', objW: 'Projekt (پروژه)' },
-            { base: 'spare', inf: 'sparen', obj: 'Energie im Alltag', objW: 'Energie (انرژی)' }
+            { base: 'diskutiere', inf: 'diskutieren', fa: 'بحث کردن', ar: 'مناقشة', en: 'discuss', tr: 'tartışmak', obj: 'über eine praktische Lösung', objFa: 'درباره یک راه‌حل عملی', objAr: 'حول حل عملي', objEn: 'about a practical solution', objTr: 'pratik bir çözüm hakkında' },
+            { base: 'vergleiche', inf: 'vergleichen', fa: 'مقایسه کردن', ar: 'مقارنة', en: 'compare', tr: 'karşılaştırmak', obj: 'die Angebote vor dem Kauf', objFa: 'پیشنهادها پیش از خرید', objAr: 'العروض قبل الشراء', objEn: 'offers before buying', objTr: 'almadan önce teklifleri' },
+            { base: 'plane', inf: 'planen', fa: 'برنامه‌ریزی کردن', ar: 'تخطيط', en: 'plan', tr: 'planlamak', obj: 'den nächsten Projektschritt', objFa: 'گام بعدی پروژه', objAr: 'الخطوة التالية للمشروع', objEn: 'the next project step', objTr: 'sonraki proje adımını' },
+            { base: 'spare', inf: 'sparen', fa: 'صرفه‌جویی کردن', ar: 'توفير', en: 'save', tr: 'tasarruf etmek', obj: 'Energie im Alltag', objFa: 'انرژی در زندگی روزمره', objAr: 'الطاقة في الحياة اليومية', objEn: 'energy in daily life', objTr: 'günlük hayatta enerji' }
         ],
         places: [
-            { de: 'im Gespräch', w: 'Gespräch (گفت‌وگو)' },
-            { de: 'in der Besprechung', w: 'Besprechung (جلسه)' },
-            { de: 'im Alltag', w: 'Alltag (روزمره)' }
+            { de: 'im Gespräch', fa: 'در گفت‌وگو', ar: 'في الحوار', en: 'in conversation', tr: 'sohbette' },
+            { de: 'in der Besprechung', fa: 'در جلسه', ar: 'في الاجتماع', en: 'in the meeting', tr: 'toplantıda' },
+            { de: 'im Alltag', fa: 'در زندگی روزمره', ar: 'في الحياة اليومية', en: 'in everyday life', tr: 'günlük hayatta' }
         ]
     },
     B2: {
         subjects: [
-            { de: 'Wir', w: 'wir' }, { de: 'Das Team', w: 'Team' }, { de: 'Fachleute', w: 'Fachleute' }, { de: 'Ich', w: 'ich' }
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Das Team', fa: 'تیم', ar: 'الفريق', en: 'The team', tr: 'Ekip' },
+            { de: 'Fachleute', fa: 'متخصصان', ar: 'المختصون', en: 'Experts', tr: 'Uzmanlar' },
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' }
         ],
         verbs: [
-            { base: 'analysiere', inf: 'analysieren', obj: 'die aktuellen Entwicklungen', objW: 'Entwicklung (روند)' },
-            { base: 'argumentiere', inf: 'argumentieren', obj: 'sachlich mit klaren Beispielen', objW: 'Beispiel (مثال)' },
-            { base: 'koordiniere', inf: 'koordinieren', obj: 'die Aufgaben im Team', objW: 'Aufgabe (وظیفه)' }
+            { base: 'analysiere', inf: 'analysieren', fa: 'تحلیل کردن', ar: 'تحليل', en: 'analyze', tr: 'analiz etmek', obj: 'die aktuellen Entwicklungen', objFa: 'تحولات کنونی', objAr: 'التطورات الحالية', objEn: 'current developments', objTr: 'güncel gelişmeleri' },
+            { base: 'argumentiere', inf: 'argumentieren', fa: 'استدلال کردن', ar: 'تقديم الحجج', en: 'argue', tr: 'gerekçelendirmek', obj: 'sachlich mit klaren Beispielen', objFa: 'واقع‌بینانه با مثال‌های روشن', objAr: 'بموضوعية مع أمثلة واضحة', objEn: 'objectively with clear examples', objTr: 'net örneklerle nesnel biçimde' },
+            { base: 'koordiniere', inf: 'koordinieren', fa: 'هماهنگ کردن', ar: 'تنسيق', en: 'coordinate', tr: 'koordine etmek', obj: 'die Aufgaben im Team', objFa: 'وظایف در تیم', objAr: 'المهام ضمن الفريق', objEn: 'tasks in the team', objTr: 'ekipteki görevleri' }
         ],
         places: [
-            { de: 'im beruflichen Kontext', w: 'Kontext (زمینه)' },
-            { de: 'in der Öffentlichkeit', w: 'Öffentlichkeit (عموم)' }
+            { de: 'im beruflichen Kontext', fa: 'در بستر حرفه‌ای', ar: 'في السياق المهني', en: 'in a professional context', tr: 'mesleki bağlamda' },
+            { de: 'in der Öffentlichkeit', fa: 'در فضای عمومی', ar: 'في المجال العام', en: 'in public', tr: 'kamuoyunda' }
         ]
     },
     C1: {
         subjects: [
-            { de: 'Wir', w: 'wir' }, { de: 'Man', w: 'man' }, { de: 'Forschende', w: 'Forschende' }, { de: 'Ich', w: 'ich' }
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Man', fa: 'فرد / عموم', ar: 'المرء', en: 'One', tr: 'İnsan' },
+            { de: 'Forschende', fa: 'پژوهشگران', ar: 'الباحثون', en: 'Researchers', tr: 'Araştırmacılar' },
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' }
         ],
         verbs: [
-            { base: 'reflektiere', inf: 'reflektieren', obj: 'gesellschaftliche Veränderungen', objW: 'Veränderung (تغییر)' },
-            { base: 'differenziere', inf: 'differenzieren', obj: 'zwischen Ursache und Wirkung', objW: 'Ursache / Wirkung' },
-            { base: 'formuliere', inf: 'formulieren', obj: 'eine präzise Stellungnahme', objW: 'Stellungnahme' }
+            { base: 'reflektiere', inf: 'reflektieren', fa: 'تأمل و بررسی کردن', ar: 'تأمل ومراجعة', en: 'reflect on', tr: 'değerlendirmek', obj: 'gesellschaftliche Veränderungen', objFa: 'تغییرات اجتماعی', objAr: 'التغيرات المجتمعية', objEn: 'societal changes', objTr: 'toplumsal değişimleri' },
+            { base: 'differenziere', inf: 'differenzieren', fa: 'تفکیک دقیق کردن', ar: 'تمييز دقيق', en: 'differentiate', tr: 'ayırt etmek', obj: 'zwischen Ursache und Wirkung', objFa: 'میان علت و معلول', objAr: 'بين السبب والنتيجة', objEn: 'between cause and effect', objTr: 'neden ve sonuç arasında' },
+            { base: 'formuliere', inf: 'formulieren', fa: 'بیان دقیق کردن', ar: 'صياغة دقيقة', en: 'formulate', tr: 'ifade etmek', obj: 'eine präzise Stellungnahme', objFa: 'یک موضع‌گیری دقیق', objAr: 'موقفاً دقيقاً', objEn: 'a precise statement', objTr: 'net bir görüş' }
         ],
         places: [
-            { de: 'im gesellschaftlichen Diskurs', w: 'Diskurs (گفتمان)' },
-            { de: 'in anspruchsvollen Gesprächen', w: 'Gespräch' }
+            { de: 'im gesellschaftlichen Diskurs', fa: 'در گفتمان اجتماعی', ar: 'في الخطاب المجتمعي', en: 'in social discourse', tr: 'toplumsal söylemde' },
+            { de: 'in anspruchsvollen Gesprächen', fa: 'در گفت‌وگوهای سطح بالا', ar: 'في الحوارات المتقدمة', en: 'in demanding conversations', tr: 'üst düzey sohbetlerde' }
         ]
     }
 };
 
-function buildEverydaySentenceAt(level, lessonIdx, index) {
+function pickLangField(obj, langCode) {
+    if (!obj) return '';
+    return obj[langCode] || obj.fa || obj.en || obj.de || '';
+}
+
+function buildEverydaySentenceAt(level, lessonIdx, index, langCode) {
+    var activeCode = langCode || curLang || 'fa';
     var lex = EVERYDAY_LEXICON[level] || EVERYDAY_LEXICON.A1;
     var sList = lex.subjects;
     var vList = lex.verbs;
@@ -2199,9 +2373,15 @@ function buildEverydaySentenceAt(level, lessonIdx, index) {
     var v = vList[Math.floor(seed / sList.length) % vList.length];
     var p = pList[Math.floor(seed / (sList.length * vList.length)) % pList.length];
 
+    var sTr = pickLangField(s, activeCode);
+    var vTr = pickLangField(v, activeCode);
+    var objTr = pickLangField({ fa: v.objFa, ar: v.objAr, en: v.objEn, tr: v.objTr, de: v.obj }, activeCode);
+    var pTr = pickLangField(p, activeCode);
+
     return {
         de: s.de + ' ' + v.base + ' ' + v.obj + ' ' + p.de + ' (Nr. ' + (index + 1) + ').',
-        words: s.w + ' • ' + v.inf + ' • ' + v.objW + ' • ' + p.w
+        tr: sTr + ' ' + objTr + ' ' + pTr + ' (' + vTr + ')',
+        words: s.de + ' (' + sTr + ') • ' + v.inf + ' (' + vTr + ') • ' + p.de + ' (' + pTr + ')'
     };
 }
 
@@ -2390,10 +2570,11 @@ function getPack() {
 function paintEmailGuideSection(container) {
     var pack = getPack();
     var guide = pack.emailGuide || LOCALIZED_DATA.fa.emailGuide;
-    var tpl = (guide.templates && guide.templates[curEmailLevel]) ? guide.templates[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.templates.A1;
+    var levelEmails = (guide.byLevel && guide.byLevel[curEmailLevel]) ? guide.byLevel[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.byLevel.A1;
+    var firstBody = (levelEmails[0] && levelEmails[0].body) ? levelEmails[0].body : '';
 
     var html = '<div class="card-block">' +
-        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">✉️ ' + curLang.toUpperCase() + '</div>' +
+        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">✉️ ' + curEmailLevel + ' • ' + curLang.toUpperCase() + '</div>' +
         '<div style="font-size:13.5px;font-weight:700;color:#1e293b;margin-bottom:10px;">' + guide.intro + '</div>' +
         '<ul style="padding-inline-start:20px;font-size:13.5px;font-weight:700;color:#0f172a;">';
     guide.specs.forEach(function(sp) {
@@ -2407,14 +2588,18 @@ function paintEmailGuideSection(container) {
     });
     html += '</div>';
 
-    html += '<div class="card-block">' +
-        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:8px;">' + tpl.title + '</div>' +
-        '<div class="email-template-box" id="emailSampleBox" onclick="readOutLoud(this.innerText, \'de-DE\')">' + tpl.body + '</div>' +
-        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-            '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'emailSampleBox\').innerText, \'de-DE\')">🔊 DE</button>' +
-            '<button type="button" class="btn-teal" onclick="loadSampleIntoEmailBuilder()">⬇</button>' +
-        '</div>' +
-    '</div>';
+    levelEmails.forEach(function(em, idx) {
+        var boxId = 'emailSampleBox_' + idx;
+        html += '<div class="card-block">' +
+            '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' + em.category + '</div>' +
+            '<div class="email-rule-note">📌 ' + em.rule + '</div>' +
+            '<div class="email-template-box" id="' + boxId + '" onclick="readOutLoud(this.innerText, \'de-DE\')">' + em.body + '</div>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'' + boxId + '\').innerText, \'de-DE\')">🔊 DE</button>' +
+                '<button type="button" class="btn-teal" onclick="loadSampleIntoEmailBuilder(' + idx + ')">⬇</button>' +
+            '</div>' +
+        '</div>';
+    });
 
     html += '<div class="card-block">' +
         '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:8px;">✍️ Betreff / Anrede / Text (' + curEmailLevel + ')</div>' +
@@ -2426,7 +2611,7 @@ function paintEmailGuideSection(container) {
             '<button type="button" class="btn-green" onclick="buildCustomGermanEmail()">✔</button>' +
             '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'customEmailPreview\').innerText, \'de-DE\')">🔊</button>' +
         '</div>' +
-        '<div class="email-template-box" id="customEmailPreview" style="margin-top:12px;">' + tpl.body + '</div>' +
+        '<div class="email-template-box" id="customEmailPreview" style="margin-top:12px;">' + firstBody + '</div>' +
     '</div>';
 
     container.innerHTML = html;
@@ -2437,10 +2622,13 @@ window.pickEmailLevel = function(lvl) {
     paintEmailGuideSection(document.getElementById('drawerBody'));
 };
 
-window.loadSampleIntoEmailBuilder = function() {
+window.loadSampleIntoEmailBuilder = function(sampleIdx) {
     var guide = getPack().emailGuide || LOCALIZED_DATA.fa.emailGuide;
-    var tpl = guide.templates[curEmailLevel] || LOCALIZED_DATA.fa.emailGuide.templates.A1;
-    var lines = tpl.body.split('\n');
+    var arr = (guide.byLevel && guide.byLevel[curEmailLevel]) ? guide.byLevel[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.byLevel.A1;
+    var chosen = arr[sampleIdx] || arr[0];
+    if (!chosen) return;
+
+    var lines = chosen.body.split('\n');
     var subj = (lines[0] || '').replace(/^Betreff:\s*/i, '');
     var greet = lines[2] || '';
     var bodyTxt = lines.slice(4, lines.length - 2).join('\n');
@@ -2470,6 +2658,7 @@ function paintEverydaySection(container) {
     if (!lessons[curEverydayLessonIdx]) curEverydayLessonIdx = 0;
     var currentLesson = lessons[curEverydayLessonIdx];
     var grandTotal = getTotalEverydaySentencesCount();
+    var speechLoc = getSpeechLocaleForLang(curLang);
 
     var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
     LEVELS.forEach(function(lvl) {
@@ -2496,9 +2685,9 @@ function paintEverydaySection(container) {
     var matched = [];
     var qNorm = curEverydayQuery.trim().toLowerCase();
     for (var i = 0; i < currentLesson.count; i++) {
-        var item = buildEverydaySentenceAt(curEverydayLevel, curEverydayLessonIdx, i);
-        if (!qNorm || item.de.toLowerCase().indexOf(qNorm) !== -1 || item.words.toLowerCase().indexOf(qNorm) !== -1) {
-            matched.push({ num: i + 1, de: item.de, words: item.words });
+        var item = buildEverydaySentenceAt(curEverydayLevel, curEverydayLessonIdx, i, curLang);
+        if (!qNorm || item.de.toLowerCase().indexOf(qNorm) !== -1 || item.tr.toLowerCase().indexOf(qNorm) !== -1 || item.words.toLowerCase().indexOf(qNorm) !== -1) {
+            matched.push({ num: i + 1, de: item.de, tr: item.tr, words: item.words });
         }
         if (!qNorm && matched.length >= curEverydayPage * EVERYDAY_PAGE_SIZE) {
             break;
@@ -2518,8 +2707,12 @@ function paintEverydaySection(container) {
             html += '<div class="everyday-sentence-item">' +
                 '<div class="everyday-sentence-top">' +
                     '<div class="everyday-de-line" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">' + row.num + '. ' + row.de + '</div>' +
-                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">🔊</button>' +
+                    '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                        '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">🔊 DE</button>' +
+                        '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(row.tr) + '\', \'' + speechLoc + '\')">🔊 ' + curLang.toUpperCase() + '</button>' +
+                    '</div>' +
                 '</div>' +
+                '<div class="everyday-tr-line" onclick="readOutLoud(\'' + escapeQuote(row.tr) + '\', \'' + speechLoc + '\')">💬 ' + row.tr + '</div>' +
                 '<div class="everyday-vocab-line">📚 ' + row.words + '</div>' +
             '</div>';
         });
