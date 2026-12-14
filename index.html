@@ -522,7 +522,7 @@ body.theme-campus-horizon .hero-slogan-gold {
 
 .new-card-row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 14px;
     width: 100%;
 }
@@ -589,7 +589,8 @@ body.theme-campus-horizon .section-horiz-card.active-section-card {
 .sc-8 { background: linear-gradient(155deg, #4338ca 0%, #1e1b4b 100%); }
 .sc-9 { background: linear-gradient(155deg, #b91c1c 0%, #450a0a 100%); }
 .sc-10 { background: linear-gradient(155deg, #a16207 0%, #422006 100%); }
-.sc-11 { background: linear-gradient(135deg, #047857 0%, #1d4ed8 55%, #312e81 100%); min-height: 175px; }
+.sc-11 { background: linear-gradient(135deg, #047857 0%, #1d4ed8 55%, #312e81 100%); min-height: 195px; }
+.sc-12 { background: linear-gradient(135deg, #9333ea 0%, #be123c 55%, #78350f 100%); min-height: 195px; }
 
 .sc-icon {
     width: 60px;
@@ -603,7 +604,7 @@ body.theme-campus-horizon .section-horiz-card.active-section-card {
     flex-shrink: 0;
 }
 
-.sc-title-fa { font-size: 16.5px; font-weight: 900; line-height: 1.35; }
+.sc-title-fa { font-size: 16px; font-weight: 900; line-height: 1.35; }
 .sc-sub-de { font-size: 12px; font-weight: 800; color: #f8fafc; opacity: 0.92; }
 
 .sc-pill {
@@ -883,6 +884,19 @@ textarea { min-height: 95px; resize: vertical; }
     margin-top: 12px;
 }
 
+.email-template-box {
+    background: #ffffff;
+    border: 2px solid #9333ea;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 12px;
+    white-space: pre-line;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.8;
+}
+
 .quiz-option { display: flex; align-items: center; gap: 8px; padding: 9px 12px; margin: 6px 0; border-radius: 10px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-weight: 700; }
 .quiz-option.right { background: #2563eb; color: #ffffff; border-color: #1e40af; }
 .quiz-option.wrong { background: #dc2626; color: #ffffff; border-color: #991b1b; }
@@ -906,12 +920,12 @@ textarea { min-height: 95px; resize: vertical; }
     .hero-banner { grid-template-columns: 1fr; }
     .student-photo-box { max-width: 290px; margin: 0 auto; }
     .four-info-cols { grid-template-columns: repeat(2, 1fr); }
-    .horizontal-row-5 { grid-template-columns: repeat(2, 1fr); }
+    .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 600px) {
     .main-shell { padding: 12px 12px 40px; gap: 12px; }
-    .style-switcher-bar, .horizontal-row-5, .four-info-cols, .two-way-cols {
+    .style-switcher-bar, .horizontal-row-5, .new-card-row, .four-info-cols, .two-way-cols {
         grid-template-columns: 1fr;
         gap: 10px;
     }
@@ -945,6 +959,7 @@ textarea { min-height: 95px; resize: vertical; }
             <button type="button" class="nav-btn home-pill" onclick="closeDrawerPanel()" data-i18n="navHome">🏠 Home</button>
             <button type="button" class="nav-btn install-pill" onclick="triggerAppInstall()" data-i18n="navInstall">📲 نصب اپ</button>
             <button type="button" class="nav-btn" onclick="openSection('levels')" data-i18n="navLernen">📚 Lernen</button>
+            <button type="button" class="nav-btn" onclick="openSection('emails')" data-i18n="navEmails">✉️ E-Mail A1–C1</button>
             <button type="button" class="nav-btn" onclick="openSection('podcasts')" data-i18n="navPodcast">🎧 Podcast</button>
             <button type="button" class="nav-btn" onclick="openSection('solver')" data-i18n="navUebungen">🎮 Übungen</button>
             <button type="button" class="nav-btn" onclick="openSection('quiz')" data-i18n="navPruefung">🎓 Prüfung</button>
@@ -1101,12 +1116,19 @@ textarea { min-height: 95px; resize: vertical; }
         </button>
     </section>
 
-    <section class="new-card-row" aria-label="بخش جدید موضوعات روزمره آلمانی">
+    <section class="new-card-row" aria-label="بخش‌های ویژه جملات روزمره و نوشتن ایمیل آلمانی">
         <button type="button" class="section-horiz-card sc-11" id="mcard-everyday" onclick="openSection('everyday')">
             <div class="sc-icon">🗣️</div>
             <div class="sc-title-fa" data-i18n="c11Title">موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)</div>
-            <div class="sc-sub-de">Alltagsthemen A1–C1 • 50.000 Sätze &amp; Wörter (Bücher A1–C1)</div>
+            <div class="sc-sub-de">Alltagsthemen A1–C1 • 50.000 Sätze &amp; Wörter</div>
             <div class="sc-pill" data-i18n="c11Pill">▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره</div>
+        </button>
+
+        <button type="button" class="section-horiz-card sc-12" id="mcard-emails" onclick="openSection('emails')">
+            <div class="sc-icon">✉️</div>
+            <div class="sc-title-fa" data-i18n="c12Title">قواعد و روش نوشتن ایمیل آلمانی (A1 تا C1)</div>
+            <div class="sc-sub-de">E-Mail schreiben • Regeln, Aufbau &amp; Muster A1–C1</div>
+            <div class="sc-pill" data-i18n="c12Pill">▶ قواعد، ساختار و ساخت ایمیل A1–C1</div>
         </button>
     </section>
 
@@ -1177,7 +1199,7 @@ textarea { min-height: 95px; resize: vertical; }
 var UI_I18N = {
     fa: {
         dir: 'rtl', langTag: 'fa', brandSub: 'DEUTSCH LERNEN',
-        navHome: '🏠 Home', navInstall: '📲 نصب اپ', navLernen: '📚 Lernen', navPodcast: '🎧 Podcast',
+        navHome: '🏠 Home', navInstall: '📲 نصب اپ', navLernen: '📚 Lernen', navEmails: '✉️ E-Mail A1–C1', navPodcast: '🎧 Podcast',
         navUebungen: '🎮 Übungen', navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 صفحه تغییرات', navAdmin: '⚙ Admin',
         installTitle: '📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی',
         installDesc: 'این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.',
@@ -1202,6 +1224,7 @@ var UI_I18N = {
         c9Title: 'ویدیوهای آموزشی', c9Pill: '▶ تماشای ویدیو',
         c10Title: 'ساعت و تاریخ جهانی', c10Pill: '▶ مشاهده ساعت‌ها',
         c11Title: 'موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)', c11Pill: '▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره',
+        c12Title: 'قواعد و روش نوشتن ایمیل آلمانی (A1 تا C1)', c12Pill: '▶ قواعد، ساختار و ساخت ایمیل A1–C1',
         closeBtn: '✕ بستن و بازگشت به بخش',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (گرامر A1–C1)', ql2: '📚 Vokabeln & Kurse (درس‌ها)',
@@ -1225,12 +1248,13 @@ var UI_I18N = {
             videos: '🎬 مجموعه کامل ویدیوهای آموزش آلمانی',
             worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
             everyday: '🗣️ موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات)',
+            emails: '✉️ قواعد و مشخصات نوشتن ایمیل آلمانی (A1 تا C1)',
             changelog: '🆕 صفحه تغییرات سایت و اپلیکیشن (Changelog)'
         }
     },
     ar: {
         dir: 'rtl', langTag: 'ar', brandSub: 'تعلم اللغة الألمانية',
-        navHome: '🏠 الرئيسية', navInstall: '📲 تثبيت التطبيق', navLernen: '📚 الدروس', navPodcast: '🎧 بودكاست',
+        navHome: '🏠 الرئيسية', navInstall: '📲 تثبيت التطبيق', navLernen: '📚 الدروس', navEmails: '✉️ بريد A1–C1', navPodcast: '🎧 بودكاست',
         navUebungen: '🎮 تمارين', navPruefung: '🎓 اختبارات', navInfo: 'ℹ️ معلومات', navChangelog: '🆕 سجل التغييرات', navAdmin: '⚙ الإدارة',
         installTitle: '📲 تثبيت KING ASAD DEUTSCH LERNEN كتطبيق على هاتفك',
         installDesc: 'يمكنك إضافة هذا الموقع التعليمي إلى الشاشة الرئيسية كتطبيق مستقل.',
@@ -1255,6 +1279,7 @@ var UI_I18N = {
         c9Title: 'فيديوهات تعليمية', c9Pill: '▶ مشاهدة الفيديو',
         c10Title: 'الساعة والتاريخ العالمي', c10Pill: '▶ عرض الساعات',
         c11Title: 'مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة ومفردات من كتب A1–C1)', c11Pill: '▶ فتح 50,000 جملة ومفردات يومية',
+        c12Title: 'قواعد وطريقة كتابة البريد الإلكتروني بالألمانية (A1 إلى C1)', c12Pill: '▶ قواعد وبنية وإنشاء بريد A1–C1',
         closeBtn: '✕ إغلاق والعودة',
         col1Title: '⭐ روابط مهمة',
         ql1: '📐 القواعد (A1–C1)', ql2: '📚 المفردات والدروس',
@@ -1278,12 +1303,13 @@ var UI_I18N = {
             videos: '🎬 مكتبة فيديوهات تعليم الألمانية',
             worldinfo: '🕒 الساعات العالمية المباشرة والتاريخ',
             everyday: '🗣️ مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة)',
+            emails: '✉️ قواعد ومواصفات كتابة البريد الإلكتروني بالألمانية (A1 إلى C1)',
             changelog: '🆕 صفحة التغييرات والتحديثات (Changelog)'
         }
     },
     de: {
         dir: 'ltr', langTag: 'de', brandSub: 'DEUTSCH LERNEN',
-        navHome: '🏠 Start', navInstall: '📲 App installieren', navLernen: '📚 Lernen', navPodcast: '🎧 Podcast',
+        navHome: '🏠 Start', navInstall: '📲 App installieren', navLernen: '📚 Lernen', navEmails: '✉️ E-Mail A1–C1', navPodcast: '🎧 Podcast',
         navUebungen: '🎮 Übungen', navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 Änderungen', navAdmin: '⚙ Admin',
         installTitle: '📲 KING ASAD DEUTSCH LERNEN als App installieren',
         installDesc: 'Diese Lernplattform lässt sich wie eine App auf Ihrem Startbildschirm speichern.',
@@ -1308,6 +1334,7 @@ var UI_I18N = {
         c9Title: 'Lernvideos', c9Pill: '▶ Videos ansehen',
         c10Title: 'Weltzeit & Datum', c10Pill: '▶ Uhren anzeigen',
         c11Title: 'Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze & Wörter aus Lehrbüchern)', c11Pill: '▶ 50.000 Alltagssätze & Wörter öffnen',
+        c12Title: 'E-Mail schreiben auf Deutsch • Regeln & Aufbau (A1–C1)', c12Pill: '▶ Regeln, Aufbau & E-Mail-Generator A1–C1',
         closeBtn: '✕ Schließen & zurück',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammatik (A1–C1)', ql2: '📚 Vokabeln & Kurse',
@@ -1331,12 +1358,13 @@ var UI_I18N = {
             videos: '🎬 Alle Lernvideos A1–C1',
             worldinfo: '🕒 Live-Weltzeit & Datum',
             everyday: '🗣️ Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze)',
+            emails: '✉️ Regeln & Aufbau für E-Mails auf Deutsch (A1–C1)',
             changelog: '🆕 Änderungsseite (Changelog)'
         }
     },
     en: {
         dir: 'ltr', langTag: 'en', brandSub: 'GERMAN LEARNING HUB',
-        navHome: '🏠 Home', navInstall: '📲 Install App', navLernen: '📚 Learn', navPodcast: '🎧 Podcast',
+        navHome: '🏠 Home', navInstall: '📲 Install App', navLernen: '📚 Learn', navEmails: '✉️ Email A1–C1', navPodcast: '🎧 Podcast',
         navUebungen: '🎮 Practice', navPruefung: '🎓 Exams', navInfo: 'ℹ️ Info', navChangelog: '🆕 Changelog', navAdmin: '⚙ Admin',
         installTitle: '📲 Install KING ASAD DEUTSCH LERNEN on your phone',
         installDesc: 'Add this educational hub to your home screen like a standalone app.',
@@ -1361,6 +1389,7 @@ var UI_I18N = {
         c9Title: 'Training Videos', c9Pill: '▶ Watch Videos',
         c10Title: 'World Clocks & Date', c10Pill: '▶ View Clocks',
         c11Title: 'Everyday German Topics (A1–C1 • 50,000 Sentences & Vocab from A1–C1 Books)', c11Pill: '▶ Open 50,000 Everyday Sentences & Vocab',
+        c12Title: 'German Email Writing Rules & Specs (A1 to C1)', c12Pill: '▶ Rules, Structure & Email Builder A1–C1',
         closeBtn: '✕ Close & Return',
         col1Title: '⭐ Wichtige Links',
         ql1: '📐 Grammar (A1–C1)', ql2: '📚 Vocabulary & Courses',
@@ -1384,12 +1413,13 @@ var UI_I18N = {
             videos: '🎬 Complete German Video Library',
             worldinfo: '🕒 Live World Clocks & Date',
             everyday: '🗣️ Everyday German Topics (A1–C1 • 50,000 Sentences)',
+            emails: '✉️ German Email Writing Rules & Specs (A1–C1)',
             changelog: '🆕 Site & App Changelog'
         }
     },
     tr: {
         dir: 'ltr', langTag: 'tr', brandSub: 'ALMANCA ÖĞRENME',
-        navHome: '🏠 Ana Sayfa', navInstall: '📲 Uygulamayı Kur', navLernen: '📚 Dersler', navPodcast: '🎧 Podcast',
+        navHome: '🏠 Ana Sayfa', navInstall: '📲 Uygulamayı Kur', navLernen: '📚 Dersler', navEmails: '✉️ E-Posta A1–C1', navPodcast: '🎧 Podcast',
         navUebungen: '🎮 Alıştırma', navPruefung: '🎓 Sınav', navInfo: 'ℹ️ Bilgi', navChangelog: '🆕 Değişiklikler', navAdmin: '⚙ Admin',
         installTitle: '📲 KING ASAD DEUTSCH LERNEN uygulamasını telefona kur',
         installDesc: 'Bu eğitim sitesini ana ekranınıza uygulama gibi ekleyebilirsiniz.',
@@ -1414,6 +1444,7 @@ var UI_I18N = {
         c9Title: 'Eğitim Videoları', c9Pill: '▶ Videoları İzle',
         c10Title: 'Dünya Saatleri & Tarih', c10Pill: '▶ Saatleri Gör',
         c11Title: 'Günlük Almanca Konular (A1–C1 • A1–C1 Kitaplarından 50.000 Cümle ve Kelime)', c11Pill: '▶ 50.000 Günlük Cümle ve Kelimeyi Aç',
+        c12Title: 'Almanca E-Posta Yazma Kuralları & Yapısı (A1–C1)', c12Pill: '▶ Kurallar, Yapı & E-Posta Oluşturucu A1–C1',
         closeBtn: '✕ Kapat ve Geri Dön',
         col1Title: '⭐ Önemli Bağlantılar',
         ql1: '📐 Gramer (A1–C1)', ql2: '📚 Kelimeler & Dersler',
@@ -1437,6 +1468,7 @@ var UI_I18N = {
             videos: '🎬 Almanca Eğitim Videoları',
             worldinfo: '🕒 Canlı Dünya Saatleri & Tarih',
             everyday: '🗣️ Günlük Almanca Konular (A1–C1 • 50.000 Cümle)',
+            emails: '✉️ Almanca E-Posta Yazma Kuralları & Özellikleri (A1–C1)',
             changelog: '🆕 Değişiklik Sayfası (Changelog)'
         }
     }
@@ -1517,8 +1549,41 @@ var LOCALIZED_DATA = {
             B2: [{ q: 'معنی «verzichten auf» چیست؟', opts: ['صرف‌نظر کردن از', 'فکر کردن به', 'کمک کردن به'], ans: 0 }],
             C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
         },
+        emailGuide: {
+            intro: 'در زبان آلمانی، ایمیل‌ها به دو دسته غیررسمی (informell / du) و رسمی (formell / Sie) تقسیم می‌شوند. رعایت ساختار استاندارد، حروف بزرگ برای اسم‌ها و «Sie/Ihr» در خطاب رسمی، و علائم نگارشی درست بسیار مهم است.',
+            specs: [
+                '۱. موضوع ایمیل (Betreff): کوتاه، روشن و مشخص (بدون نقطه در پایان). مثال: Anfrage zum Deutschkurs A1',
+                '۲. خطاب آغازین (Anrede): غیررسمی: Liebe Anna, / Lieber Max, — رسمی: Sehr geehrte Frau Weber, / Sehr geehrter Herr Müller, / Sehr geehrte Damen und Herren,',
+                '۳. مقدمه (Einleitung): بیان هدف ایمیل (در رسمی با حرف کوچک بعد از کاما شروع می‌شود: ich schreibe Ihnen, weil ...).',
+                '۴. بدنه اصلی (Hauptteil): توضیح دقیق درخواست، پرسش‌ها، تاریخ‌ها یا دلایل.',
+                '۵. پایان و درخواست پاسخ (Schluss): تشکر و اقدام بعدی (Vielen Dank im Voraus für Ihre Rückmeldung.).',
+                '۶. عبارت خداحافظی (Grußformel): غیررسمی: Viele Grüße / Liebe Grüße — رسمی: Mit freundlichen Grüßen (بدون کاما بعد از آن، سپس نام در خط بعدی).'
+            ],
+            templates: {
+                A1: {
+                    title: 'سطح A1 – ایمیل کوتاه و ساده (دعوت یا معرفی به دوست)',
+                    body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
+                },
+                A2: {
+                    title: 'سطح A2 – ایمیل روزمره / درخواست وقت یا اطلاعات',
+                    body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nVielen Dank für Ihre Antwort.\n\nFreundliche Grüße\nAsad Ahmadi'
+                },
+                B1: {
+                    title: 'سطح B1 – ایمیل رسمی با دلیل و پیشنهاد (weil / deshalb / Konjunktiv II)',
+                    body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nIch danke Ihnen im Voraus für Ihr Verständnis.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                },
+                B2: {
+                    title: 'سطح B2 – ایمیل استدلالی و اداری / شغلی',
+                    body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                },
+                C1: {
+                    title: 'سطح C1 – ایمیل آکادمیک یا رسمی پیشرفته با ظرافت زبانی',
+                    body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nFür Ihre Mühe und Zeit bedanke ich mich vielmals.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                }
+            }
+        },
         changelog: [
-            { ver: 'v2.9 • PWA Ready', date: 'دسامبر ۲۰۲۶', title: 'فعال‌سازی نصب مستقیم روی گوشی + پنجره راهنمای نصب اندروید و آیفون', items: ['پشتیبانی از پنجره نصب مستقیم مرورگر و راهنمای گام‌به‌گام نصب در اندروید و آیفون.', 'اتصال سازگار به manifest.json و Service Worker برای تجربه اپ مستقل.', 'حفظ کامل تمام بخش‌ها، طراحی‌ها، ساعت جهانی، مترجم و آزمون‌ها.'] }
+            { ver: 'v3.0 • Multi-Lang & E-Mail A1–C1', date: 'دسامبر ۲۰۲۶', title: 'ترجمه و همگام‌سازی کامل موضوعات با زبان سایت + بخش کامل ایمیل‌نویسی آلمانی (A1–C1)', items: ['با تغییر زبان سایت، عنوان‌ها، موضوعات روزمره ۵۰٬۰۰۰ جمله‌ای و محتوای بخش ایمیل‌نویسی به‌صورت خودکار با زبان انتخاب‌شده همگام می‌شوند.', 'بخش جدید قواعد، مشخصات و نمونه‌های ایمیل آلمانی از A1 تا C1 به همراه سازنده تعاملی ایمیل اضافه شد.', 'پشتیبانی کامل از نصب اپ و تمام بخش‌های قبلی حفظ شد.'] }
         ]
     },
     ar: {
@@ -1585,7 +1650,7 @@ var LOCALIZED_DATA = {
             A1: [{ title: 'بودكاست A1 – التحية والتعريف', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', tr: 'مرحباً! اسمي أسد وأنا أتعلم الألمانية كل يوم.' }],
             A2: [{ title: 'بودكاست A2 – السفر بالقطار', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', tr: 'ينطلق القطار الساعة الثامنة ويصل في موعده.' }],
             B1: [{ title: 'بودكاست B1 – البيئة', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', tr: 'يركب كثير من الناس الدراجة لأنها مفيدة للبيئة.' }],
-            B2: [{ title: 'بودكاست B2 – التواصل', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'التواصل الواضح والاحترام المتبادل مهمان للنجاح.' }],
+            B2: [{ title: 'بودكاست B2 – التواصل', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'التواصل الواضح والاحترام متبادل مهمان للنجاح.' }],
             C1: [{ title: 'بودكاست C1 – اللغة والفكر', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', tr: 'تؤثر اللغة على التواصل وعلى إدراكنا أيضاً.' }]
         },
         quizzes: {
@@ -1595,8 +1660,41 @@ var LOCALIZED_DATA = {
             B2: [{ q: 'ما معنى «verzichten auf»؟', opts: ['التنازل عن / الاستغناء عن', 'التفكير في', 'المساعدة في'], ans: 0 }],
             C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
         },
+        emailGuide: {
+            intro: 'تنقسم الرسائل الإلكترونية في الألمانية إلى غير رسمية (du) ورسمية (Sie). من المهم الالتزام ببنية البريد ومواصفات كل جزء وكتابة الأسماء بحروف كبيرة.',
+            specs: [
+                '١. الموضوع (Betreff): قصير وواضح بدون نقطة في النهاية.',
+                '٢. التحية الافتتاحية (Anrede): غير رسمي: Liebe / Lieber — رسمي: Sehr geehrte Frau / Sehr geehrter Herr.',
+                '٣. المقدمة (Einleitung): توضيح سبب الكتابة.',
+                '٤. صلب الرسالة (Hauptteil): عرض التفاصيل والأسئلة والمواعيد.',
+                '٥. الخاتمة (Schluss): الشكر وطلب الرد.',
+                '٦. الختام (Grußformel): Viele Grüße / Mit freundlichen Grüßen متبوعاً بالاسم.'
+            ],
+            templates: {
+                A1: {
+                    title: 'المستوى A1 – بريد إلكتروني قصير وبسيط',
+                    body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken?\n\nViele Grüße\nAsad'
+                },
+                A2: {
+                    title: 'المستوى A2 – بريد يومي / طلب موعد أو معلومات',
+                    body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs?\n\nFreundliche Grüße\nAsad Ahmadi'
+                },
+                B1: {
+                    title: 'المستوى B1 – بريد رسمي مع سبب واقتراح',
+                    body: 'Betreff: Absage des Termins am Dienstag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich einen wichtigen Termin habe. Könnten wir auf Donnerstag wechseln?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                },
+                B2: {
+                    title: 'المستوى B2 – بريد رسمي أو تقديم على تدريب',
+                    body: 'Betreff: Bewerbung um ein Praktikum\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Anzeige gelesen und bewerbe mich um das Praktikum.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                },
+                C1: {
+                    title: 'المستوى C1 – بريد أكاديمي أو رسمي متقدم',
+                    body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die Informationen. Ich wäre Ihnen für eine kurze Einschätzung dankbar.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                }
+            }
+        },
         changelog: [
-            { ver: 'v2.9 • PWA Ready', date: 'ديسمبر ٢٠٢٦', title: 'تفعيل التثبيت المباشر على الهاتف + دليل التثبيت لأندرويد وآيفون', items: ['دعم نافذة التثبيت المباشرة للمتصفح ودليل التثبيت خطوة بخطوة.', 'ربط متوافق مع manifest.json و sw.js لتجربة تطبيق مستقلة.', 'الاحتفاظ بجميع الأقسام والساعات والترجمة والاختبارات.'] }
+            { ver: 'v3.0 • Multi-Lang & E-Mail A1–C1', date: 'ديسمبر ٢٠٢٦', title: 'مزامنة المواضيع مع لغة الموقع + قسم كتابة البريد الإلكتروني الألماني (A1–C1)', items: ['تتغير العناوين والمواضيع اليومية ومحتوى البريد الإلكتروني حسب لغة الموقع المختارة.', 'إضافة قواعد ومواصفات ونماذج البريد الإلكتروني من A1 إلى C1 مع أداة إنشاء البريد.'] }
         ]
     }
 };
@@ -1648,28 +1746,23 @@ function buildInstallGuideHtml() {
     var guides = {
         fa: [
             '<div class="install-step-item"><strong>📱 اندروید (Chrome / Edge):</strong> روی منوی سه‌نقطه (⋮) بالای مرورگر بزنید و گزینه <strong>«Install app»</strong> یا <strong>«Add to Home screen»</strong> را انتخاب کنید.</div>',
-            '<div class="install-step-item"><strong>🍎 آیفون (Safari):</strong> روی دکمه <strong>Share</strong> (مربع با فلش بالا) در پایین صفحه بزنید، گزینه <strong>«Add to Home Screen»</strong> را انتخاب کنید و <strong>Add</strong> را بزنید.</div>',
-            '<div class="install-step-item"><strong>💡 نکته مهم برای مالک سایت:</strong> فایل‌های <code>manifest.json</code> و <code>sw.js</code> را در پوشه اصلی ریپازیتوری <code>KING-ASAD-DEUTSCH-LERNEN</code> قرار دهید.</div>'
+            '<div class="install-step-item"><strong>🍎 آیفون (Safari):</strong> روی دکمه <strong>Share</strong> (مربع با فلش بالا) در پایین صفحه بزنید، گزینه <strong>«Add to Home Screen»</strong> را انتخاب کنید و <strong>Add</strong> را بزنید.</div>'
         ],
         ar: [
             '<div class="install-step-item"><strong>📱 أندرويد (Chrome):</strong> اضغط على قائمة النقاط الثلاث (⋮) واختر <strong>«تثبيت التطبيق»</strong> أو <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
-            '<div class="install-step-item"><strong>🍎 آيفون (Safari):</strong> اضغط على زر المشاركة <strong>Share</strong> ثم اختر <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 ملاحظة:</strong> تأكد من وجود <code>manifest.json</code> و <code>sw.js</code> في مجلد المشروع الرئيسي.</div>'
+            '<div class="install-step-item"><strong>🍎 آيفون (Safari):</strong> اضغط على زر المشاركة <strong>Share</strong> ثم اختر <strong>«إضافة إلى الشاشة الرئيسية»</strong>.</div>'
         ],
         de: [
-            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tippen Sie oben rechts auf das Menü (⋮) und wählen Sie <strong>„App installieren“</strong> oder <strong>„Zum Startbildschirm hinzufügen“</strong>.</div>',
-            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tippen Sie auf <strong>Teilen</strong> und wählen Sie <strong>„Zum Home-Bildschirm“</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 Hinweis:</strong> Stellen Sie sicher, dass <code>manifest.json</code> und <code>sw.js</code> im Hauptordner liegen.</div>'
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tippen Sie oben rechts auf das Menü (⋮) und wählen Sie <strong>„App installieren“</strong>.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tippen Sie auf <strong>Teilen</strong> und wählen Sie <strong>„Zum Home-Bildschirm“</strong>.</div>'
         ],
         en: [
-            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tap the three-dot menu (⋮) and choose <strong>“Install app”</strong> or <strong>“Add to Home screen”</strong>.</div>',
-            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tap <strong>Share</strong> and select <strong>“Add to Home Screen”</strong>.</div>',
-            '<div class="install-step-item"><strong>💡 Note:</strong> Keep <code>manifest.json</code> and <code>sw.js</code> in your repository root folder.</div>'
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Tap the three-dot menu (⋮) and choose <strong>“Install app”</strong>.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> Tap <strong>Share</strong> and select <strong>“Add to Home Screen”</strong>.</div>'
         ],
         tr: [
-            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Sağ üstteki menüye (⋮) dokunun ve <strong>“Uygulamayı yükle”</strong> veya <strong>“Ana ekrana ekle”</strong> seçeneğini seçin.</div>',
-            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> <strong>Paylaş</strong> simgesine dokunun ve <strong>“Ana Ekrana Ekle”</strong>yi seçin.</div>',
-            '<div class="install-step-item"><strong>💡 Not:</strong> <code>manifest.json</code> ve <code>sw.js</code> dosyalarının ana dizinde bulunduğundan emin olun.</div>'
+            '<div class="install-step-item"><strong>📱 Android (Chrome):</strong> Sağ üstteki menüye (⋮) dokunun ve <strong>“Uygulamayı yükle”</strong> seçeneğini seçin.</div>',
+            '<div class="install-step-item"><strong>🍎 iPhone (Safari):</strong> <strong>Paylaş</strong> simgesine dokunun ve <strong>“Ana Ekrana Ekle”</strong>yi seçin.</div>'
         ]
     };
     return (guides[curLang] || guides.fa).join('');
@@ -1711,16 +1804,6 @@ window.triggerAppInstall = function() {
         });
         return;
     }
-
-    var isIos = /iPad|iPhone|iPod/.test(navigator.userAgent);
-    var msgByLang = {
-        fa: isIos ? 'در Safari دکمه Share را بزنید و «Add to Home Screen» را انتخاب کنید.' : 'در منوی مرورگر (⋮) گزینه «Install app» یا «Add to Home screen» را بزنید.',
-        ar: isIos ? 'في Safari اضغط مشاركة واختر «إضافة إلى الشاشة الرئيسية».' : 'من قائمة المتصفح (⋮) اختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».',
-        de: isIos ? 'In Safari auf Teilen tippen und „Zum Home-Bildschirm“ wählen.' : 'Im Browser-Menü (⋮) „App installieren“ oder „Zum Startbildschirm“ wählen.',
-        en: isIos ? 'In Safari tap Share and choose “Add to Home Screen”.' : 'In browser menu (⋮) tap “Install app” or “Add to Home screen”.',
-        tr: isIos ? 'Safari’de Paylaş’a dokunun ve “Ana Ekrana Ekle” seçin.' : 'Tarayıcı menüsünden (⋮) “Uygulamayı yükle” veya “Ana ekrana ekle” seçin.'
-    };
-    if (noteEl) noteEl.textContent = msgByLang[curLang] || msgByLang.fa;
     openInstallGuideModal();
 };
 
@@ -1842,6 +1925,37 @@ function hydrateLanguagePackIfNeeded(targetLang, onReady) {
         });
     });
 
+    if (pack.emailGuide) {
+        tasks.push(function(next) {
+            translateText(pack.emailGuide.intro, 'ar', targetLang, function(tIntro) {
+                pack.emailGuide.intro = tIntro;
+                var sIdx = 0;
+                function nextSpec() {
+                    if (sIdx >= pack.emailGuide.specs.length) {
+                        var lvls = Object.keys(pack.emailGuide.templates);
+                        var tIdx = 0;
+                        function nextTpl() {
+                            if (tIdx >= lvls.length) { next(); return; }
+                            var tpl = pack.emailGuide.templates[lvls[tIdx++]];
+                            translateText(tpl.title, 'ar', targetLang, function(tt) {
+                                tpl.title = tt;
+                                nextTpl();
+                            });
+                        }
+                        nextTpl();
+                        return;
+                    }
+                    translateText(pack.emailGuide.specs[sIdx], 'ar', targetLang, function(ts) {
+                        pack.emailGuide.specs[sIdx] = ts;
+                        sIdx++;
+                        nextSpec();
+                    });
+                }
+                nextSpec();
+            });
+        });
+    }
+
     var idx = 0;
     function runNext() {
         if (idx >= tasks.length) {
@@ -1853,6 +1967,64 @@ function hydrateLanguagePackIfNeeded(targetLang, onReady) {
         fn(runNext);
     }
     runNext();
+}
+
+function localizeEverydayTopicsAndLabels(targetLang, onDone) {
+    var baseTopics = {
+        A1: [
+            { name: 'درس ۱: سلام، معرفی و زندگی روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', topic: 'Begrüßung, Vorstellung, Familie, Wohnung & Alltag' },
+            { name: 'درس ۲: خرید، غذا، قیمت‌ها و زمان روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', topic: 'Einkaufen, Lebensmittel, Preise, Uhrzeit & Termine' }
+        ],
+        A2: [
+            { name: 'درس ۱: سفر، حمل‌ونقل، کار و برنامه روزانه (۵٬۰۰۰ جمله + لغات • کتاب A2)', topic: 'Reisen, Verkehr, Beruf & Alltagsroutine' },
+            { name: 'درس ۲: خانه، پزشک، بانک و زندگی شهری (۵٬۰۰۰ جمله + لغات • کتاب A2)', topic: 'Wohnen, Gesundheit, Arzt, Bank & Stadt' }
+        ],
+        B1: [
+            { name: 'درس ۱: مکالمه روزمره، نظر دادن و مشکلات عملی (۴٬۰۰۰ جمله + لغات • کتاب B1)', topic: 'Meinung äußern, Alltagslösungen & Arbeitsleben' },
+            { name: 'درس ۲: قرارداد، تحصیل، فناوری و محیط زیست (۴٬۰۰۰ جمله + لغات • کتاب B1)', topic: 'Verträge, Bildung, Technik & Umwelt' }
+        ],
+        B2: [
+            { name: 'درس ۱: بحث‌های اجتماعی، کار تیمی و استدلال (۳٬۵۰۰ جمله + لغات • کتاب B2)', topic: 'Gesellschaft, Teamarbeit & Argumentation' },
+            { name: 'درس ۲: فرهنگ، رسانه، اقتصاد و حل تعارض (۳٬۵۰۰ جمله + لغات • کتاب B2)', topic: 'Kultur, Medien, Wirtschaft & Konfliktlösung' }
+        ],
+        C1: [
+            { name: 'درس ۱: بیان دقیق، ظرافت زبانی و تحلیل روزمره پیشرفته (۲٬۵۰۰ جمله + لغات • کتاب C1)', topic: 'Präzision, Nuancen & Gesellschaftsanalyse' },
+            { name: 'درس ۲: مذاکره، سخنرانی، نقد و سبک‌های زبانی (۲٬۵۰۰ جمله + لغات • کتاب C1)', topic: 'Verhandlung, Rhetorik, Kritik & Stilmittel' }
+        ]
+    };
+
+    if (targetLang === 'fa') {
+        LEVELS.forEach(function(lvl) {
+            EVERYDAY_TOPICS_BY_LEVEL[lvl].forEach(function(item, i) {
+                item.name = baseTopics[lvl][i].name;
+                item.topic = baseTopics[lvl][i].topic;
+            });
+        });
+        onDone();
+        return;
+    }
+
+    var queue = [];
+    LEVELS.forEach(function(lvl) {
+        EVERYDAY_TOPICS_BY_LEVEL[lvl].forEach(function(item, i) {
+            queue.push(function(next) {
+                translateText(baseTopics[lvl][i].name, 'fa', targetLang, function(trName) {
+                    item.name = trName;
+                    translateText(baseTopics[lvl][i].topic, 'de', targetLang, function(trTopic) {
+                        item.topic = trTopic;
+                        next();
+                    });
+                });
+            });
+        });
+    });
+
+    var idx = 0;
+    function step() {
+        if (idx >= queue.length) { onDone(); return; }
+        queue[idx++](step);
+    }
+    step();
 }
 
 window.setSiteLanguage = function(langCode) {
@@ -1871,17 +2043,19 @@ window.setSiteLanguage = function(langCode) {
     });
 
     hydrateLanguagePackIfNeeded(curLang, function() {
-        if (activeSectionId) {
-            var heading = document.getElementById('drawerHeading');
-            if (heading && dict.secTitles && dict.secTitles[activeSectionId]) {
-                heading.textContent = dict.secTitles[activeSectionId];
+        localizeEverydayTopicsAndLabels(curLang, function() {
+            if (activeSectionId) {
+                var heading = document.getElementById('drawerHeading');
+                if (heading && dict.secTitles && dict.secTitles[activeSectionId]) {
+                    heading.textContent = dict.secTitles[activeSectionId];
+                }
+                var panel = document.getElementById('drawerPanel');
+                if (panel && panel.classList.contains('open')) {
+                    renderActiveSectionContent(activeSectionId, document.getElementById('drawerBody'));
+                }
             }
-            var panel = document.getElementById('drawerPanel');
-            if (panel && panel.classList.contains('open')) {
-                renderActiveSectionContent(activeSectionId, document.getElementById('drawerBody'));
-            }
-        }
-        refreshClocks();
+            refreshClocks();
+        });
     });
 };
 
@@ -1933,127 +2107,83 @@ var EVERYDAY_TOPICS_BY_LEVEL = {
 var EVERYDAY_LEXICON = {
     A1: {
         subjects: [
-            { de: 'Ich', w: 'ich (من)' },
-            { de: 'Du', w: 'du (تو)' },
-            { de: 'Er', w: 'er (او - مذکر)' },
-            { de: 'Sie', w: 'sie (او - مؤنث / شما)' },
-            { de: 'Wir', w: 'wir (ما)' },
-            { de: 'Ihr', w: 'ihr (شما جمع)' },
-            { de: 'Mein Freund', w: 'Freund (دوست)' },
-            { de: 'Meine Schwester', w: 'Schwester (خواهر)' },
-            { de: 'Der Lehrer', w: 'Lehrer (معلم)' },
-            { de: 'Die Studentin', w: 'Studentin (دانشجو)' },
-            { de: 'Mein Bruder', w: 'Bruder (برادر)' },
-            { de: 'Die Familie', w: 'Familie (خانواده)' }
+            { de: 'Ich', w: 'ich (من)' }, { de: 'Du', w: 'du (تو)' }, { de: 'Er', w: 'er (او)' },
+            { de: 'Sie', w: 'sie/Sie (او/شما)' }, { de: 'Wir', w: 'wir (ما)' }, { de: 'Mein Freund', w: 'Freund (دوست)' }
         ],
         verbs: [
-            { base: 'lerne', inf: 'lernen (یاد گرفتن)', obj: 'Deutsch', objW: 'Deutsch (زبان آلمانی)' },
+            { base: 'lerne', inf: 'lernen (یاد گرفتن)', obj: 'Deutsch', objW: 'Deutsch (آلمانی)' },
             { base: 'trinke', inf: 'trinken (نوشیدن)', obj: 'einen Kaffee', objW: 'Kaffee (قهوه)' },
             { base: 'esse', inf: 'essen (خوردن)', obj: 'ein Brot', objW: 'Brot (نان)' },
             { base: 'kaufe', inf: 'kaufen (خریدن)', obj: 'einen Apfel', objW: 'Apfel (سیب)' },
-            { base: 'habe', inf: 'haben (داشتن)', obj: 'Zeit', objW: 'Zeit (وقت)' },
             { base: 'suche', inf: 'suchen (جستجو کردن)', obj: 'ein Zimmer', objW: 'Zimmer (اتاق)' },
-            { base: 'brauche', inf: 'brauchen (نیاز داشتن)', obj: 'Hilfe', objW: 'Hilfe (کمک)' },
-            { base: 'lese', inf: 'lesen (خواندن)', obj: 'ein Buch', objW: 'Buch (کتاب)' },
-            { base: 'schreibe', inf: 'schreiben (نوشتن)', obj: 'eine Nachricht', objW: 'Nachricht (پیام)' },
-            { base: 'öffne', inf: 'öffnen (باز کردن)', obj: 'das Fenster', objW: 'Fenster (پنجره)' },
-            { base: 'wohne', inf: 'wohnen (زندگی کردن/سکنى داشتن)', obj: 'in einer Wohnung', objW: 'Wohnung (آپارتمان)' },
-            { base: 'bezahle', inf: 'bezahlen (پرداخت کردن)', obj: 'die Rechnung', objW: 'Rechnung (صورتحساب)' }
+            { base: 'brauche', inf: 'brauchen (نیاز داشتن)', obj: 'Hilfe', objW: 'Hilfe (کمک)' }
         ],
         places: [
             { de: 'heute in Berlin', w: 'heute (امروز), Berlin (برلین)' },
             { de: 'am Morgen zu Hause', w: 'Morgen (صبح), zu Hause (در خانه)' },
-            { de: 'in der Schule', w: 'Schule (مدرسه)' },
             { de: 'im Supermarkt', w: 'Supermarkt (سوپرمارکت)' },
-            { de: 'am Tisch', w: 'Tisch (میز)' },
-            { de: 'im Kurs', w: 'Kurs (کلاس/دوره)' },
-            { de: 'in der Stadt', w: 'Stadt (شهر)' },
-            { de: 'jeden Tag', w: 'jeden Tag (هر روز)' },
-            { de: 'am Nachmittag', w: 'Nachmittag (بعدازظهر)' },
-            { de: 'im Büro', w: 'Büro (دفتر کار)' }
+            { de: 'im Kurs', w: 'Kurs (کلاس)' }
         ]
     },
     A2: {
         subjects: [
-            { de: 'Ich', w: 'ich (من)' },
-            { de: 'Wir', w: 'wir (ما)' },
-            { de: 'Er', w: 'er (او)' },
-            { de: 'Sie', w: 'sie (او/آن‌ها)' },
-            { de: 'Mein Kollege', w: 'Kollege (همکار)' },
-            { de: 'Die Nachbarin', w: 'Nachbarin (همسایه)' }
+            { de: 'Ich', w: 'ich' }, { de: 'Wir', w: 'wir' }, { de: 'Er', w: 'er' },
+            { de: 'Sie', w: 'sie' }, { de: 'Mein Kollege', w: 'Kollege (همکار)' }
         ],
         verbs: [
-            { base: 'fahre', inf: 'fahren (سفر کردن/راندن)', obj: 'mit dem Zug in die Stadt', objW: 'Zug (قطار), Stadt (شهر)' },
-            { base: 'buche', inf: 'buchen (رزرو کردن)', obj: 'ein Ticket für morgen', objW: 'Ticket (بلیت), morgen (فردا)' },
-            { base: 'räume', inf: 'aufräumen (مرتب کردن)', obj: 'die Wohnung am Wochenende', objW: 'Wohnung (آپارتمان), Wochenende (آخر هفته)' },
-            { base: 'besuche', inf: 'besuchen (ملاقات کردن)', obj: 'den Arzt in der Praxis', objW: 'Arzt (پزشک), Praxis (مطب)' },
-            { base: 'bereite', inf: 'vorbereiten (آماده کردن)', obj: 'das Abendessen für alle', objW: 'Abendessen (شام)' },
-            { base: 'überweise', inf: 'überweisen (واریز کردن)', obj: 'die Miete pünktlich', objW: 'Miete (اجاره), pünktlich (به‌موقع)' }
+            { base: 'fahre', inf: 'fahren', obj: 'mit dem Zug in die Stadt', objW: 'Zug (قطار), Stadt (شهر)' },
+            { base: 'buche', inf: 'buchen', obj: 'ein Ticket für morgen', objW: 'Ticket (بلیت)' },
+            { base: 'besuche', inf: 'besuchen', obj: 'den Arzt in der Praxis', objW: 'Arzt (پزشک), Praxis (مطب)' },
+            { base: 'überweise', inf: 'überweisen', obj: 'die Miete pünktlich', objW: 'Miete (اجاره)' }
         ],
         places: [
-            { de: 'pünktlich am Bahnhof', w: 'pünktlich (به‌موقع), Bahnhof (ایستگاه قطار)' },
+            { de: 'pünktlich am Bahnhof', w: 'Bahnhof (ایستگاه)' },
             { de: 'nach der Arbeit', w: 'Arbeit (کار)' },
-            { de: 'im Urlaub', w: 'Urlaub (مرخصی/تعطیلات)' },
-            { de: 'in der Nachbarschaft', w: 'Nachbarschaft (همسایگی)' }
+            { de: 'im Urlaub', w: 'Urlaub (تعطیلات)' }
         ]
     },
     B1: {
         subjects: [
-            { de: 'Ich', w: 'ich (من)' },
-            { de: 'Wir', w: 'wir (ما)' },
-            { de: 'Viele Leute', w: 'Leute (مردم)' },
-            { de: 'Meine Chefin', w: 'Chefin (مدیر)' }
+            { de: 'Ich', w: 'ich' }, { de: 'Wir', w: 'wir' }, { de: 'Viele Leute', w: 'Leute' }, { de: 'Meine Chefin', w: 'Chefin' }
         ],
         verbs: [
-            { base: 'diskutiere', inf: 'diskutieren (بحث کردن)', obj: 'über eine praktische Lösung', objW: 'Lösung (راه‌حل)' },
-            { base: 'vergleiche', inf: 'vergleichen (مقایسه کردن)', obj: 'die Angebote vor dem Kauf', objW: 'Angebot (پیشنهاد/تخفیف), Kauf (خرید)' },
-            { base: 'plane', inf: 'planen (برنامه‌ریزی کردن)', obj: 'den nächsten Projektschritt', objW: 'Projekt (پروژه), Schritt (گام)' },
-            { base: 'spare', inf: 'sparen (پس‌انداز کردن)', obj: 'Energie im Alltag', objW: 'Energie (انرژی), Alltag (روزمره)' },
-            { base: 'erkläre', inf: 'erklären (توضیح دادن)', obj: 'die Regeln im Gespräch', objW: 'Regel (قانون/قاعده)' }
+            { base: 'diskutiere', inf: 'diskutieren', obj: 'über eine praktische Lösung', objW: 'Lösung (راه‌حل)' },
+            { base: 'vergleiche', inf: 'vergleichen', obj: 'die Angebote vor dem Kauf', objW: 'Angebot (پیشنهاد)' },
+            { base: 'plane', inf: 'planen', obj: 'den nächsten Projektschritt', objW: 'Projekt (پروژه)' },
+            { base: 'spare', inf: 'sparen', obj: 'Energie im Alltag', objW: 'Energie (انرژی)' }
         ],
         places: [
             { de: 'im Gespräch', w: 'Gespräch (گفت‌وگو)' },
             { de: 'in der Besprechung', w: 'Besprechung (جلسه)' },
-            { de: 'im Alltag', w: 'Alltag (زندگی روزمره)' },
-            { de: 'bei der Arbeit', w: 'Arbeit (کار)' }
+            { de: 'im Alltag', w: 'Alltag (روزمره)' }
         ]
     },
     B2: {
         subjects: [
-            { de: 'Wir', w: 'wir (ما)' },
-            { de: 'Das Team', w: 'Team (تیم)' },
-            { de: 'Fachleute', w: 'Fachleute (متخصصان)' },
-            { de: 'Ich', w: 'ich (من)' }
+            { de: 'Wir', w: 'wir' }, { de: 'Das Team', w: 'Team' }, { de: 'Fachleute', w: 'Fachleute' }, { de: 'Ich', w: 'ich' }
         ],
         verbs: [
-            { base: 'analysiere', inf: 'analysieren (تحلیل کردن)', obj: 'die aktuellen Entwicklungen', objW: 'Entwicklung (روند/تحول)' },
-            { base: 'argumentiere', inf: 'argumentieren (استدلال کردن)', obj: 'sachlich mit klaren Beispielen', objW: 'Beispiel (مثال)' },
-            { base: 'koordiniere', inf: 'koordinieren (هماهنگ کردن)', obj: 'die Aufgaben im Team', objW: 'Aufgabe (وظیفه)' },
-            { base: 'bewerte', inf: 'bewerten (ارزیابی کردن)', obj: 'die Vor- und Nachteile', objW: 'Vorteil/Nachteil (مزایا و معایب)' }
+            { base: 'analysiere', inf: 'analysieren', obj: 'die aktuellen Entwicklungen', objW: 'Entwicklung (روند)' },
+            { base: 'argumentiere', inf: 'argumentieren', obj: 'sachlich mit klaren Beispielen', objW: 'Beispiel (مثال)' },
+            { base: 'koordiniere', inf: 'koordinieren', obj: 'die Aufgaben im Team', objW: 'Aufgabe (وظیفه)' }
         ],
         places: [
-            { de: 'im beruflichen Kontext', w: 'Kontext (زمینه/بستر)' },
-            { de: 'in der Öffentlichkeit', w: 'Öffentlichkeit (عموم جامعه)' },
-            { de: 'in der Diskussion', w: 'Diskussion (بحث)' }
+            { de: 'im beruflichen Kontext', w: 'Kontext (زمینه)' },
+            { de: 'in der Öffentlichkeit', w: 'Öffentlichkeit (عموم)' }
         ]
     },
     C1: {
         subjects: [
-            { de: 'Wir', w: 'wir (ما)' },
-            { de: 'Man', w: 'man (فرد/عموم)' },
-            { de: 'Forschende', w: 'Forschende (پژوهشگران)' },
-            { de: 'Ich', w: 'ich (من)' }
+            { de: 'Wir', w: 'wir' }, { de: 'Man', w: 'man' }, { de: 'Forschende', w: 'Forschende' }, { de: 'Ich', w: 'ich' }
         ],
         verbs: [
-            { base: 'reflektiere', inf: 'reflektieren (تأمل و بررسی کردن)', obj: 'gesellschaftliche Veränderungen', objW: 'Veränderung (تغییر)' },
-            { base: 'differenziere', inf: 'differenzieren (تفکیک دقیق کردن)', obj: 'zwischen Ursache und Wirkung', objW: 'Ursache (علت), Wirkung (اثر)' },
-            { base: 'formuliere', inf: 'formulieren (بیان دقیق کردن)', obj: 'eine präzise Stellungnahme', objW: 'Stellungnahme (موضع‌گیری)' },
-            { base: 'hinterfrage', inf: 'hinterfragen (نقد و واکاوی کردن)', obj: 'traditionelle Annahmen', objW: 'Annahme (فرضیه/برداشت)' }
+            { base: 'reflektiere', inf: 'reflektieren', obj: 'gesellschaftliche Veränderungen', objW: 'Veränderung (تغییر)' },
+            { base: 'differenziere', inf: 'differenzieren', obj: 'zwischen Ursache und Wirkung', objW: 'Ursache / Wirkung' },
+            { base: 'formuliere', inf: 'formulieren', obj: 'eine präzise Stellungnahme', objW: 'Stellungnahme' }
         ],
         places: [
             { de: 'im gesellschaftlichen Diskurs', w: 'Diskurs (گفتمان)' },
-            { de: 'in anspruchsvollen Gesprächen', w: 'Gespräch (گفت‌وگو)' },
-            { de: 'in Fachbeiträgen', w: 'Fachbeitrag (مقاله تخصصی)' }
+            { de: 'in anspruchsvollen Gesprächen', w: 'Gespräch' }
         ]
     }
 };
@@ -2069,28 +2199,16 @@ function buildEverydaySentenceAt(level, lessonIdx, index) {
     var v = vList[Math.floor(seed / sList.length) % vList.length];
     var p = pList[Math.floor(seed / (sList.length * vList.length)) % pList.length];
 
-    var variants = [
-        {
-            de: s.de + ' ' + v.base + ' ' + v.obj + ' ' + p.de + ' (Nr. ' + (index + 1) + ').',
-            words: s.w + ' • ' + v.inf + ' • ' + v.objW + ' • ' + p.w
-        },
-        {
-            de: 'Im Alltag ' + (s.de === 'Ich' ? 'habe ich oft: ' : 'sagt man: ') + s.de + ' ' + v.base + ' ' + v.obj + ' ' + p.de + '.',
-            words: s.w + ' • ' + v.inf + ' • ' + v.objW + ' • ' + p.w
-        },
-        {
-            de: p.de.charAt(0).toUpperCase() + p.de.slice(1) + ' ' + v.base + ' ' + s.de.toLowerCase() + ' ' + v.obj + '.',
-            words: p.w + ' • ' + v.inf + ' • ' + s.w + ' • ' + v.objW
-        }
-    ];
-    return variants[index % variants.length];
+    return {
+        de: s.de + ' ' + v.base + ' ' + v.obj + ' ' + p.de + ' (Nr. ' + (index + 1) + ').',
+        words: s.w + ' • ' + v.inf + ' • ' + v.objW + ' • ' + p.w
+    };
 }
 
 function getTotalEverydaySentencesCount() {
     var total = 0;
     LEVELS.forEach(function(lvl) {
-        var arr = EVERYDAY_TOPICS_BY_LEVEL[lvl] || [];
-        arr.forEach(function(les) {
+        (EVERYDAY_TOPICS_BY_LEVEL[lvl] || []).forEach(function(les) {
             total += (les.count || 0);
         });
     });
@@ -2103,6 +2221,7 @@ var curEverydayPage = 1;
 var curEverydayQuery = '';
 var EVERYDAY_PAGE_SIZE = 50;
 
+var curEmailLevel = 'A1';
 var activeSectionId = null;
 var activeLevel = null;
 var activeLessonIndex = null;
@@ -2232,6 +2351,7 @@ function renderActiveSectionContent(sec, bodyEl) {
     else if (sec === 'videos') paintVideosSection(bodyEl);
     else if (sec === 'worldinfo') paintWorldInfoSection(bodyEl);
     else if (sec === 'everyday') paintEverydaySection(bodyEl);
+    else if (sec === 'emails') paintEmailGuideSection(bodyEl);
     else if (sec === 'changelog') paintChangelogSection(bodyEl);
 }
 
@@ -2267,6 +2387,84 @@ function getPack() {
     return LOCALIZED_DATA[curLang] || LOCALIZED_DATA.fa;
 }
 
+function paintEmailGuideSection(container) {
+    var pack = getPack();
+    var guide = pack.emailGuide || LOCALIZED_DATA.fa.emailGuide;
+    var tpl = (guide.templates && guide.templates[curEmailLevel]) ? guide.templates[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.templates.A1;
+
+    var html = '<div class="card-block">' +
+        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">✉️ ' + curLang.toUpperCase() + '</div>' +
+        '<div style="font-size:13.5px;font-weight:700;color:#1e293b;margin-bottom:10px;">' + guide.intro + '</div>' +
+        '<ul style="padding-inline-start:20px;font-size:13.5px;font-weight:700;color:#0f172a;">';
+    guide.specs.forEach(function(sp) {
+        html += '<li style="margin-bottom:6px;">' + sp + '</li>';
+    });
+    html += '</ul></div>';
+
+    html += '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curEmailLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickEmailLevel(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    html += '<div class="card-block">' +
+        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:8px;">' + tpl.title + '</div>' +
+        '<div class="email-template-box" id="emailSampleBox" onclick="readOutLoud(this.innerText, \'de-DE\')">' + tpl.body + '</div>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'emailSampleBox\').innerText, \'de-DE\')">🔊 DE</button>' +
+            '<button type="button" class="btn-teal" onclick="loadSampleIntoEmailBuilder()">⬇</button>' +
+        '</div>' +
+    '</div>';
+
+    html += '<div class="card-block">' +
+        '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:8px;">✍️ Betreff / Anrede / Text (' + curEmailLevel + ')</div>' +
+        '<input type="text" id="customEmailSubject" placeholder="Betreff..." style="margin-bottom:8px;">' +
+        '<input type="text" id="customEmailGreeting" placeholder="Sehr geehrte(r) ... / Hallo ..." style="margin-bottom:8px;">' +
+        '<textarea id="customEmailBody" placeholder="Schreiben Sie hier Ihren Text..."></textarea>' +
+        '<input type="text" id="customEmailSign" placeholder="Mit freundlichen Grüßen / Viele Grüße + Name" style="margin-top:8px;">' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">' +
+            '<button type="button" class="btn-green" onclick="buildCustomGermanEmail()">✔</button>' +
+            '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'customEmailPreview\').innerText, \'de-DE\')">🔊</button>' +
+        '</div>' +
+        '<div class="email-template-box" id="customEmailPreview" style="margin-top:12px;">' + tpl.body + '</div>' +
+    '</div>';
+
+    container.innerHTML = html;
+}
+
+window.pickEmailLevel = function(lvl) {
+    curEmailLevel = lvl;
+    paintEmailGuideSection(document.getElementById('drawerBody'));
+};
+
+window.loadSampleIntoEmailBuilder = function() {
+    var guide = getPack().emailGuide || LOCALIZED_DATA.fa.emailGuide;
+    var tpl = guide.templates[curEmailLevel] || LOCALIZED_DATA.fa.emailGuide.templates.A1;
+    var lines = tpl.body.split('\n');
+    var subj = (lines[0] || '').replace(/^Betreff:\s*/i, '');
+    var greet = lines[2] || '';
+    var bodyTxt = lines.slice(4, lines.length - 2).join('\n');
+    var signTxt = lines.slice(lines.length - 2).join('\n');
+
+    if (document.getElementById('customEmailSubject')) document.getElementById('customEmailSubject').value = subj;
+    if (document.getElementById('customEmailGreeting')) document.getElementById('customEmailGreeting').value = greet;
+    if (document.getElementById('customEmailBody')) document.getElementById('customEmailBody').value = bodyTxt;
+    if (document.getElementById('customEmailSign')) document.getElementById('customEmailSign').value = signTxt;
+    buildCustomGermanEmail();
+};
+
+window.buildCustomGermanEmail = function() {
+    var subj = (document.getElementById('customEmailSubject') ? document.getElementById('customEmailSubject').value.trim() : '') || 'Anfrage';
+    var greet = (document.getElementById('customEmailGreeting') ? document.getElementById('customEmailGreeting').value.trim() : '') || 'Guten Tag,';
+    var body = (document.getElementById('customEmailBody') ? document.getElementById('customEmailBody').value.trim() : '') || 'ich möchte Ihnen eine kurze Nachricht schreiben.';
+    var sign = (document.getElementById('customEmailSign') ? document.getElementById('customEmailSign').value.trim() : '') || 'Mit freundlichen Grüßen\nAsad';
+
+    var out = document.getElementById('customEmailPreview');
+    if (out) {
+        out.textContent = 'Betreff: ' + subj + '\n\n' + greet + '\n\n' + body + '\n\n' + sign;
+    }
+};
+
 function paintEverydaySection(container) {
     var lessons = EVERYDAY_TOPICS_BY_LEVEL[curEverydayLevel] || EVERYDAY_TOPICS_BY_LEVEL.A1;
     if (!lessons[curEverydayLessonIdx]) curEverydayLessonIdx = 0;
@@ -2287,11 +2485,11 @@ function paintEverydaySection(container) {
 
     html += '<div class="card-block">' +
         '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' + currentLesson.name + '</div>' +
-        '<div style="font-size:13px;font-weight:700;color:#334155;margin-bottom:10px;">مرجع کتابی: <strong>' + currentLesson.bookRef + '</strong> • موضوعات روزمره: ' + currentLesson.topic + ' • جملات این درس: <strong>' + currentLesson.count.toLocaleString('en-US') + '</strong> • مجموع کل بخش: <strong>' + grandTotal.toLocaleString('en-US') + '</strong> جمله</div>' +
+        '<div style="font-size:13px;font-weight:700;color:#334155;margin-bottom:10px;"><strong>' + currentLesson.bookRef + '</strong> • ' + currentLesson.topic + ' • <strong>' + currentLesson.count.toLocaleString('en-US') + '</strong> / <strong>' + grandTotal.toLocaleString('en-US') + '</strong></div>' +
         '<div class="search-bar-grid">' +
-            '<input type="text" id="everydayFilterInp" value="' + curEverydayQuery.replace(/"/g, '&quot;') + '" placeholder="جستجو در جملات یا لغات آلمانی (مثلاً: Kaffee, Bahnhof, lernen, Alltag)...">' +
-            '<button type="button" class="btn-search-clear" onclick="applyEverydaySearch()">🔍 جستجو</button>' +
-            '<button type="button" class="btn-dark" onclick="clearEverydaySearch()">↺ همه</button>' +
+            '<input type="text" id="everydayFilterInp" value="' + curEverydayQuery.replace(/"/g, '&quot;') + '" placeholder="Kaffee / Bahnhof / lernen / Alltag...">' +
+            '<button type="button" class="btn-search-clear" onclick="applyEverydaySearch()">🔍</button>' +
+            '<button type="button" class="btn-dark" onclick="clearEverydaySearch()">↺</button>' +
         '</div>' +
     '</div>';
 
@@ -2314,28 +2512,28 @@ function paintEverydaySection(container) {
     var pageItems = qNorm ? matched.slice(0, 100) : matched.slice(sliceStart, sliceStart + EVERYDAY_PAGE_SIZE);
 
     if (!pageItems.length) {
-        html += '<div class="answer-banner">نتیجه‌ای برای «' + curEverydayQuery + '» پیدا نشد.</div>';
+        html += '<div class="answer-banner">' + curEverydayQuery + '</div>';
     } else {
         pageItems.forEach(function(row) {
             html += '<div class="everyday-sentence-item">' +
                 '<div class="everyday-sentence-top">' +
                     '<div class="everyday-de-line" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">' + row.num + '. ' + row.de + '</div>' +
-                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">🔊 تلفظ</button>' +
+                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">🔊</button>' +
                 '</div>' +
-                '<div class="everyday-vocab-line">📚 لغات: ' + row.words + '</div>' +
+                '<div class="everyday-vocab-line">📚 ' + row.words + '</div>' +
             '</div>';
         });
     }
 
     if (!qNorm) {
         html += '<div class="everyday-pager">' +
-            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.max(1, curEverydayPage - 1) + ')">‹ صفحه قبلی</button>' +
+            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.max(1, curEverydayPage - 1) + ')">‹</button>' +
             '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:900;color:#0b2144;">' +
-                '<span>صفحه ' + curEverydayPage + ' از ' + totalPages.toLocaleString('en-US') + '</span>' +
+                '<span>' + curEverydayPage + ' / ' + totalPages.toLocaleString('en-US') + '</span>' +
                 '<input type="number" id="jumpPageInp" min="1" max="' + totalPages + '" value="' + curEverydayPage + '" style="width:88px;padding:6px 8px;">' +
-                '<button type="button" class="btn-blue" onclick="jumpEverydayPage()">برو</button>' +
+                '<button type="button" class="btn-blue" onclick="jumpEverydayPage()">➔</button>' +
             '</div>' +
-            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.min(totalPages, curEverydayPage + 1) + ')">صفحه بعدی ›</button>' +
+            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.min(totalPages, curEverydayPage + 1) + ')">›</button>' +
         '</div>';
     }
 
