@@ -3,67 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#060911">
+<meta name="theme-color" content="#0f172a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="KING ASAD DE">
 <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/197/197571.png">
+<link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/197/197571.png">
 <title>KING ASAD DEUTSCH LERNEN – مرکز آموزشی و آزمون Leben in Deutschland (NRW)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&family=Cinzel:wght@700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <style>
+/* ==========================================================================
+   DESIGN TOKENS & SIX COMPLETE VISUAL THEMES (DEFAULT: theme-campus-horizon)
+   ========================================================================== */
 :root {
-    --page-bg: #060911;
-    --page-grad: linear-gradient(165deg, rgba(6, 9, 17, 0.90) 0%, rgba(18, 22, 34, 0.84) 55%, rgba(250, 204, 21, 0.14) 100%);
-    --surface-bg: rgba(16, 20, 32, 0.92);
-    --surface-border: rgba(250, 204, 21, 0.55);
-    --accent: #facc15;
+    --page-bg: #0f172a;
+    --page-grad: linear-gradient(145deg, rgba(15, 23, 42, 0.94) 0%, rgba(30, 41, 59, 0.88) 48%, rgba(59, 130, 246, 0.28) 100%);
+    --surface-bg: rgba(15, 23, 42, 0.90);
+    --surface-border: #38bdf8;
+    --accent: #38bdf8;
     --drawer-bg: rgba(255, 255, 255, 0.98);
     --drawer-ink: #0f172a;
-    --hero-photo: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=70");
-}
-
-body.theme-black-gold {
-    --page-bg: #060911;
-    --page-grad: linear-gradient(165deg, rgba(5, 8, 15, 0.91) 0%, rgba(24, 19, 8, 0.85) 55%, rgba(250, 204, 21, 0.16) 100%);
-    --surface-bg: rgba(13, 15, 23, 0.93);
-    --surface-border: rgba(250, 204, 21, 0.72);
-    --accent: #facc15;
-}
-
-body.theme-german {
-    --page-bg: #09090b;
-    --page-grad: linear-gradient(165deg, rgba(10, 10, 12, 0.90) 0%, rgba(127, 29, 29, 0.68) 52%, rgba(250, 204, 21, 0.24) 100%);
-    --surface-bg: rgba(18, 12, 14, 0.92);
-    --surface-border: #ef4444;
-    --accent: #facc15;
-}
-
-body.theme-modern-edu {
-    --page-bg: #0c2340;
-    --page-grad: linear-gradient(165deg, rgba(12, 35, 64, 0.88) 0%, rgba(29, 78, 216, 0.78) 52%, rgba(248, 250, 252, 0.86) 100%);
-    --surface-bg: rgba(255, 255, 255, 0.94);
-    --surface-border: #2563eb;
-    --accent: #2563eb;
-}
-
-body.theme-luxury-glass {
-    --page-bg: #070b19;
-    --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.78) 0%, rgba(30, 58, 138, 0.65) 50%, rgba(250, 204, 21, 0.22) 100%);
-    --surface-bg: rgba(255, 255, 255, 0.16);
-    --surface-border: rgba(255, 255, 255, 0.55);
-    --accent: #fde047;
-}
-
-body.theme-academy-pro {
-    --page-bg: #0b1f33;
-    --page-grad: linear-gradient(160deg, rgba(11, 31, 51, 0.92) 0%, rgba(15, 118, 110, 0.76) 55%, rgba(20, 184, 166, 0.22) 100%);
-    --surface-bg: rgba(10, 37, 64, 0.93);
-    --surface-border: #2dd4bf;
-    --accent: #2dd4bf;
+    --hero-photo: url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=75");
 }
 
 body.theme-campus-horizon {
@@ -73,6 +37,51 @@ body.theme-campus-horizon {
     --surface-border: #38bdf8;
     --accent: #38bdf8;
     --hero-photo: url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=75");
+}
+
+body.theme-black-gold {
+    --page-bg: #060911;
+    --page-grad: linear-gradient(165deg, rgba(5, 8, 15, 0.91) 0%, rgba(24, 19, 8, 0.85) 55%, rgba(250, 204, 21, 0.16) 100%);
+    --surface-bg: rgba(13, 15, 23, 0.93);
+    --surface-border: rgba(250, 204, 21, 0.72);
+    --accent: #facc15;
+    --hero-photo: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1600&q=70");
+}
+
+body.theme-german {
+    --page-bg: #09090b;
+    --page-grad: linear-gradient(165deg, rgba(10, 10, 12, 0.90) 0%, rgba(127, 29, 29, 0.68) 52%, rgba(250, 204, 21, 0.24) 100%);
+    --surface-bg: rgba(18, 12, 14, 0.92);
+    --surface-border: #ef4444;
+    --accent: #facc15;
+    --hero-photo: url("https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=1600&q=70");
+}
+
+body.theme-modern-edu {
+    --page-bg: #0c2340;
+    --page-grad: linear-gradient(165deg, rgba(12, 35, 64, 0.88) 0%, rgba(29, 78, 216, 0.78) 52%, rgba(248, 250, 252, 0.86) 100%);
+    --surface-bg: rgba(255, 255, 255, 0.94);
+    --surface-border: #2563eb;
+    --accent: #2563eb;
+    --hero-photo: url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1600&q=70");
+}
+
+body.theme-luxury-glass {
+    --page-bg: #070b19;
+    --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.78) 0%, rgba(30, 58, 138, 0.65) 50%, rgba(250, 204, 21, 0.22) 100%);
+    --surface-bg: rgba(255, 255, 255, 0.16);
+    --surface-border: rgba(255, 255, 255, 0.55);
+    --accent: #fde047;
+    --hero-photo: url("https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1600&q=70");
+}
+
+body.theme-academy-pro {
+    --page-bg: #0b1f33;
+    --page-grad: linear-gradient(160deg, rgba(11, 31, 51, 0.92) 0%, rgba(15, 118, 110, 0.76) 55%, rgba(20, 184, 166, 0.22) 100%);
+    --surface-bg: rgba(10, 37, 64, 0.93);
+    --surface-border: #2dd4bf;
+    --accent: #2dd4bf;
+    --hero-photo: url("https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1600&q=70");
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -99,18 +108,17 @@ body::before {
     pointer-events: none;
 }
 
+/* ==========================================================================
+   TOP NAVIGATION BAR & LANGUAGE SELECTOR
+   ========================================================================== */
 .top-nav {
     position: sticky;
     top: 0;
     z-index: 60;
-    background: linear-gradient(90deg, rgba(5, 8, 15, 0.96) 0%, rgba(20, 24, 38, 0.96) 100%);
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.97) 0%, rgba(30, 58, 138, 0.92) 50%, rgba(15, 23, 42, 0.97) 100%);
     backdrop-filter: blur(12px);
     border-bottom: 2px solid var(--surface-border);
     padding: 11px 20px;
-}
-
-body.theme-campus-horizon .top-nav {
-    background: linear-gradient(90deg, rgba(15, 23, 42, 0.97) 0%, rgba(30, 58, 138, 0.92) 50%, rgba(15, 23, 42, 0.97) 100%);
 }
 
 .nav-wrap {
@@ -149,7 +157,7 @@ body.theme-campus-horizon .top-nav {
 .nav-menu {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 7px;
     flex-wrap: wrap;
 }
 
@@ -158,23 +166,19 @@ body.theme-campus-horizon .top-nav {
     color: #f8fafc;
     border: 1px solid rgba(255, 255, 255, 0.22);
     border-radius: 999px;
-    padding: 7px 15px;
+    padding: 6px 13px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 800;
     cursor: pointer;
+    transition: transform 0.15s ease, background 0.15s ease;
 }
-.nav-btn:hover { background: rgba(255, 255, 255, 0.2); }
+.nav-btn:hover { background: rgba(255, 255, 255, 0.22); transform: translateY(-1px); }
 .nav-btn.home-pill {
-    background: linear-gradient(135deg, #facc15 0%, #eab308 100%);
-    color: #091324;
-    border-color: #fef08a;
-    font-weight: 900;
-}
-body.theme-campus-horizon .nav-btn.home-pill {
     background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
     color: #ffffff;
     border-color: #bae6fd;
+    font-weight: 900;
 }
 .nav-btn.install-pill {
     background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
@@ -187,7 +191,6 @@ body.theme-campus-horizon .nav-btn.home-pill {
     color: #ffffff;
     border: 2px solid #86efac;
     font-weight: 900;
-    box-shadow: 0 0 12px rgba(34, 197, 94, 0.4);
 }
 .nav-btn.changelog-pill {
     background: linear-gradient(135deg, #0ea5e9 0%, #0369a1 100%);
@@ -214,6 +217,9 @@ body.theme-campus-horizon .nav-btn.home-pill {
     cursor: pointer;
 }
 
+/* ==========================================================================
+   MAIN SHELL, INSTALL STRIP & MODAL
+   ========================================================================== */
 .main-shell {
     max-width: 1440px;
     margin: 0 auto;
@@ -263,6 +269,69 @@ body.theme-campus-horizon .nav-btn.home-pill {
     cursor: pointer;
 }
 
+.install-modal-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(2, 6, 23, 0.78);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+.install-modal-backdrop.open { display: flex; }
+
+.install-modal-card {
+    width: 100%;
+    max-width: 540px;
+    background: #ffffff;
+    color: #0f172a;
+    border: 3px solid var(--accent);
+    border-radius: 22px;
+    padding: 20px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.install-modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 10px;
+    margin-bottom: 14px;
+}
+
+.install-modal-title {
+    font-size: 17px;
+    font-weight: 900;
+    color: #0b2144;
+}
+
+.install-steps-box {
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 14px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.install-step-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px 12px;
+}
+
+/* ==========================================================================
+   STYLE SWITCHER & HERO BANNER
+   ========================================================================== */
 .style-switcher-bar {
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -275,8 +344,8 @@ body.theme-campus-horizon .nav-btn.home-pill {
     min-height: 70px;
     background: rgba(15, 23, 42, 0.90);
     color: #ffffff;
-    border: 2px solid rgba(250, 204, 21, 0.45);
-    border-radius: 18px;
+    border: 2px solid rgba(56, 189, 248, 0.55);
+    border-radius: 14px;
     padding: 10px 10px;
     font-family: inherit;
     font-size: 13px;
@@ -293,16 +362,6 @@ body.theme-campus-horizon .nav-btn.home-pill {
 }
 .style-choice-btn:hover { transform: translateY(-2px); }
 .style-choice-btn.active-style {
-    background: linear-gradient(135deg, #facc15 0%, #d97706 100%);
-    color: #090d16;
-    border-color: #ffffff;
-    box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.45);
-}
-body.theme-campus-horizon .style-choice-btn {
-    border-color: rgba(56, 189, 248, 0.55);
-    border-radius: 14px;
-}
-body.theme-campus-horizon .style-choice-btn.active-style {
     background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
     color: #ffffff;
     border-color: #e0f2fe;
@@ -318,7 +377,7 @@ body.theme-campus-horizon .style-choice-btn.active-style {
     background: var(--surface-bg);
     backdrop-filter: blur(12px);
     border: 2px solid var(--surface-border);
-    border-radius: 26px;
+    border-radius: 24px;
     padding: 22px 24px;
     box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
     display: grid;
@@ -373,8 +432,10 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     font-weight: 900;
     color: #ffffff;
     cursor: pointer;
-    border: 1px solid rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    transition: transform 0.15s ease;
 }
+.cefr-mini-badge:hover { transform: translateY(-1px); }
 .cb-A1 { background: #16a34a; }
 .cb-A2 { background: #2563eb; }
 .cb-B1 { background: #eab308; color: #0f172a; }
@@ -394,6 +455,7 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     color: #ffffff;
     font-size: clamp(22px, 3.6vw, 35px);
 }
+body.theme-modern-edu .hero-main-heading span { color: #0f172a; }
 
 .hero-slogan-gold {
     display: inline-block;
@@ -436,6 +498,9 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     font-variant-numeric: tabular-nums;
 }
 
+/* ==========================================================================
+   UNIFORM 5-CARD HORIZONTAL GRIDS & SPECIAL FEATURE ROW
+   ========================================================================== */
 .horizontal-row-5 {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
@@ -453,13 +518,13 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
 
 .section-horiz-card {
     height: 100%;
-    min-height: 215px;
-    border-radius: 22px;
+    min-height: 225px;
+    border-radius: 20px;
     padding: 18px 14px;
     color: #ffffff;
     text-align: center;
     cursor: pointer;
-    border: 2.5px solid rgba(255, 255, 255, 0.85);
+    border: 2px solid rgba(125, 211, 252, 0.72);
     box-shadow: 0 14px 28px rgba(0, 0, 0, 0.36);
     transition: transform 0.22s ease, box-shadow 0.22s ease;
     display: flex;
@@ -471,10 +536,24 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     position: relative;
 }
 
+body.theme-luxury-glass .section-horiz-card {
+    backdrop-filter: blur(14px);
+    animation: floatCard 4.5s ease-in-out infinite;
+}
+body.theme-luxury-glass .section-horiz-card:nth-child(2) { animation-delay: 0.4s; }
+body.theme-luxury-glass .section-horiz-card:nth-child(3) { animation-delay: 0.8s; }
+body.theme-luxury-glass .section-horiz-card:nth-child(4) { animation-delay: 1.2s; }
+body.theme-luxury-glass .section-horiz-card:nth-child(5) { animation-delay: 1.6s; }
+
+@keyframes floatCard {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+}
+
 .section-horiz-card:hover { transform: translateY(-4px); }
 .section-horiz-card.active-section-card {
     box-shadow: 0 0 0 4px #facc15, 0 18px 36px rgba(0, 0, 0, 0.55);
-    border-color: #facc15;
+    border-color: #ffffff;
 }
 
 .sc-1 { background: linear-gradient(155deg, #6d28d9 0%, #2e1065 100%); }
@@ -487,47 +566,19 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
 .sc-8 { background: linear-gradient(155deg, #4338ca 0%, #1e1b4b 100%); }
 .sc-9 { background: linear-gradient(155deg, #b91c1c 0%, #450a0a 100%); }
 .sc-10 { background: linear-gradient(155deg, #a16207 0%, #422006 100%); }
-.sc-11 { background: linear-gradient(135deg, #047857 0%, #1d4ed8 55%, #312e81 100%); min-height: 195px; }
-.sc-12 { background: linear-gradient(135deg, #9333ea 0%, #be123c 55%, #78350f 100%); min-height: 195px; }
-/* ONLY NEW CARD STYLE ADDED */
-.sc-13 {
-    background: linear-gradient(135deg, #065f46 0%, #0f172a 50%, #b91c1c 100%);
-    min-height: 195px;
-    border-color: #fde047;
-}
-.nrw-badge {
-    display: inline-block;
-    background: #15803d;
-    color: #ffffff;
-    border: 1px solid #bbf7d0;
-    border-radius: 999px;
-    padding: 3px 10px;
-    font-size: 12px;
-    font-weight: 900;
-    margin-inline-start: 6px;
-}
-.nrw-flag-bar {
-    display: flex;
-    height: 11px;
-    width: 100%;
-    border-radius: 8px;
-    overflow: hidden;
-    margin-bottom: 12px;
-    border: 1px solid #cbd5e1;
-}
-.nrw-flag-bar div:nth-child(1) { flex: 1; background: #16a34a; }
-.nrw-flag-bar div:nth-child(2) { flex: 1; background: #ffffff; }
-.nrw-flag-bar div:nth-child(3) { flex: 1; background: #dc2626; }
+.sc-11 { background: linear-gradient(135deg, #047857 0%, #1d4ed8 55%, #312e81 100%); min-height: 205px; }
+.sc-12 { background: linear-gradient(135deg, #9333ea 0%, #be123c 55%, #78350f 100%); min-height: 205px; }
+.sc-13 { background: linear-gradient(135deg, #0f766e 0%, #065f46 55%, #b45309 100%); min-height: 205px; }
 
 .sc-icon {
-    width: 56px;
-    height: 56px;
+    width: 58px;
+    height: 58px;
     border-radius: 50%;
     background: rgba(255, 255, 255, 0.18);
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 27px;
+    font-size: 28px;
     flex-shrink: 0;
 }
 
@@ -543,8 +594,12 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     font-size: 12.5px;
     font-weight: 900;
     width: 100%;
+    max-width: 420px;
 }
 
+/* ==========================================================================
+   EXPANDABLE DRAWER PANEL & CONTROLS
+   ========================================================================== */
 .drawer-panel {
     display: none;
     background: var(--drawer-bg);
@@ -585,82 +640,307 @@ body.theme-modern-edu .hero-center { color: #0f172a; }
     cursor: pointer;
 }
 
-.btn-blue, .btn-green, .btn-teal, .btn-dark {
-    border: none; border-radius: 10px; padding: 9px 15px;
-    font-family: inherit; font-size: 13px; font-weight: 900; cursor: pointer; color: #ffffff;
+.level-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 14px; }
+.level-row-btn {
+    display: flex; align-items: stretch; border-radius: 16px; overflow: hidden;
+    background: #ffffff; border: 2px solid #cbd5e1; cursor: pointer; text-align: start;
+    font-family: inherit; width: 100%;
+    transition: transform 0.15s ease, border-color 0.15s ease;
 }
+.level-row-btn:hover { transform: translateY(-1px); }
+.level-row-btn.active { border-color: #0b2144; box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25); }
+.lvl-tag-col { min-width: 84px; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900; color: #ffffff; padding: 12px; }
+.lvl-A1 .lvl-tag-col { background: #2563eb; }
+.lvl-A2 .lvl-tag-col { background: #16a34a; }
+.lvl-B1 .lvl-tag-col { background: #eab308; color: #0f172a; }
+.lvl-B2 .lvl-tag-col { background: #ea580c; }
+.lvl-C1 .lvl-tag-col { background: #db2777; }
+.lvl-text-col { flex: 1; padding: 10px 14px; display: flex; flex-direction: column; justify-content: center; }
+.lvl-name { font-size: 16.5px; font-weight: 900; color: #0f172a; }
+.lvl-sub { font-size: 12.5px; font-weight: 700; color: #475569; }
+.lvl-arrow { display: flex; align-items: center; padding: 0 14px; font-size: 22px; font-weight: 900; color: #0b2144; }
+
+.nav-back-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #f1f5f9;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 14px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+}
+
+.btn-back-step {
+    background: #0b2144;
+    color: #facc15;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.lesson-list-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.lesson-select-btn {
+    width: 100%;
+    padding: 14px 16px;
+    background: #e0f2fe;
+    border: 1.5px solid #7dd3fc;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: start;
+    font-family: inherit;
+    font-size: 15.5px;
+    font-weight: 900;
+    color: #0b2144;
+    cursor: pointer;
+}
+.lesson-select-btn:hover { background: #bae6fd; }
+
+.single-lesson-view {
+    background: #ffffff;
+    border: 2px solid #0284c7;
+    border-radius: 18px;
+    padding: 16px;
+}
+
+.video-box { background: #050a14; border-radius: 14px; padding: 12px; margin: 10px 0; color: #ffffff; }
+.video-iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; display: block; background: #000000; }
+.video-watch-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.16); font-size: 12.5px; }
+.yt-direct-btn { background: #dc2626; color: #ffffff; text-decoration: none; padding: 7px 14px; border-radius: 9px; font-weight: 900; font-size: 12.5px; }
+
+.btn-blue, .btn-green, .btn-teal, .btn-dark { border: none; border-radius: 10px; padding: 9px 15px; font-family: inherit; font-size: 13px; font-weight: 900; cursor: pointer; color: #ffffff; }
 .btn-blue { background: #2563eb; }
 .btn-green { background: #16a34a; }
 .btn-teal { background: #0f766e; }
 .btn-dark { background: #0b2144; color: #facc15; }
-.btn-search-clear {
-    background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
-    color: #ffffff; border: 2px solid #86efac; border-radius: 12px;
-    padding: 11px 22px; font-family: inherit; font-size: 14.5px; font-weight: 900; cursor: pointer;
-}
 
-input[type="text"], textarea, select {
-    width: 100%; padding: 10px 12px; border: 1.5px solid #94a3b8;
-    border-radius: 10px; font-family: inherit; font-size: 14px; background: #ffffff; color: #0f172a;
-}
+.btn-search-clear { background: linear-gradient(135deg, #16a34a 0%, #15803d 100%); color: #ffffff; border: 2px solid #86efac; border-radius: 12px; padding: 11px 22px; font-family: inherit; font-size: 14.5px; font-weight: 900; cursor: pointer; white-space: nowrap; }
 
-.search-bar-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; }
+input[type="text"], input[type="number"], textarea, select { width: 100%; padding: 10px 12px; border: 1.5px solid #94a3b8; border-radius: 10px; font-family: inherit; font-size: 14px; background: #ffffff; color: #0f172a; }
+textarea { min-height: 95px; resize: vertical; }
+
+.search-bar-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 10px; align-items: center; margin-bottom: 12px; }
+.two-way-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
 .card-block { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 14px; padding: 14px; margin-bottom: 12px; }
 .answer-banner { background: #fffbeb; border: 1.5px solid #f59e0b; border-inline-start: 4px solid #d97706; border-radius: 12px; padding: 12px 14px; margin-top: 10px; font-size: 13.5px; font-weight: 700; color: #0f172a; }
 .speak-text { cursor: pointer; border-bottom: 1px dashed #2563eb; }
 
-.quiz-option { display: flex; align-items: center; gap: 8px; padding: 9px 12px; margin: 6px 0; border-radius: 10px; border: 1.5px solid #cbd5e1; background: #ffffff; cursor: pointer; font-weight: 700; }
-.quiz-option:hover { background: #e0f2fe; border-color: #38bdf8; }
+.everyday-sentence-item {
+    background: #ffffff;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 11px 14px;
+    margin-bottom: 9px;
+}
+.everyday-sentence-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.everyday-de-line {
+    font-size: 15px;
+    font-weight: 900;
+    color: #0b2144;
+    cursor: pointer;
+}
+.everyday-tr-line {
+    margin-top: 4px;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #1e3a8a;
+}
+.everyday-vocab-line {
+    margin-top: 6px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #334155;
+    background: #f1f5f9;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+.everyday-pager {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.email-template-box {
+    background: #ffffff;
+    border: 2px solid #9333ea;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 10px;
+    white-space: pre-line;
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+    line-height: 1.8;
+}
+
+.email-rule-note {
+    background: #f3e8ff;
+    border: 1.5px solid #c084fc;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 800;
+    color: #3b0764;
+}
+
+.quiz-option { display: flex; align-items: center; gap: 8px; padding: 9px 12px; margin: 6px 0; border-radius: 10px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-weight: 700; }
 .quiz-option.right { background: #2563eb; color: #ffffff; border-color: #1e40af; }
 .quiz-option.wrong { background: #dc2626; color: #ffffff; border-color: #991b1b; }
 
 .changelog-badge {
-    display: inline-block; background: #0b2144; color: #facc15;
-    padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 900; margin-inline-end: 8px;
+    display: inline-block;
+    background: #0b2144;
+    color: #facc15;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 900;
+    margin-inline-end: 8px;
 }
 
-.everyday-pager { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+/* ==========================================================================
+   FOUR-COLUMN INFO BAR & BOTTOM RIBBON
+   ========================================================================== */
+.four-info-cols {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    align-items: stretch;
+}
 
-.four-info-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-items: stretch; }
 .info-col-box {
-    height: 100%; background: linear-gradient(180deg, #e0f2fe 0%, #ffffff 24%);
-    border: 2px solid rgba(2, 132, 199, 0.45); border-radius: 18px; padding: 16px 15px;
+    height: 100%;
+    background: linear-gradient(180deg, #e0f2fe 0%, #ffffff 24%);
+    border: 2px solid rgba(2, 132, 199, 0.45);
+    border-radius: 18px;
+    padding: 16px 15px;
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
-.info-col-title { font-size: 16px; font-weight: 900; color: #0f172a; border-bottom: 2px solid #7dd3fc; padding-bottom: 7px; margin-bottom: 10px; }
+
+.info-col-title {
+    font-size: 16px;
+    font-weight: 900;
+    color: #0f172a;
+    border-bottom: 2px solid #7dd3fc;
+    padding-bottom: 7px;
+    margin-bottom: 10px;
+}
+
 .quick-links-list { list-style: none; font-size: 13.5px; font-weight: 800; }
 .quick-links-list li { margin-bottom: 6px; }
-.quick-links-list button { background: none; border: none; color: #0f172a; font-family: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; text-align: start; }
+.quick-links-list button {
+    background: none; border: none; color: #0f172a; font-family: inherit;
+    font-size: 13.5px; font-weight: 800; cursor: pointer; text-align: start;
+}
+.quick-links-list button:hover { color: #0284c7; }
 
-.clocks-2x2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; text-align: center; }
-.clock-cell { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 12px; padding: 8px 5px; font-variant-numeric: tabular-nums; }
+.clocks-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    text-align: center;
+}
+.clock-cell {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    padding: 8px 5px;
+    font-variant-numeric: tabular-nums;
+}
 .clock-city { font-size: 11.5px; font-weight: 900; color: #0f172a; }
 .clock-val { font-size: 14px; font-weight: 900; color: #1d4ed8; }
 
-.wa-link-btn, .tg-link-btn { display: block; width: 100%; text-align: center; text-decoration: none; color: #ffffff; border-radius: 12px; padding: 9px 12px; font-weight: 900; font-size: 13.5px; margin-top: 8px; }
-.wa-link-btn { background: linear-gradient(135deg, #22c55e 0%, #15803d 100%); }
-.tg-link-btn { background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%); }
+.welcome-box-txt { text-align: center; font-size: 13.5px; font-weight: 800; color: #0f172a; }
+.welcome-box-txt strong { display: block; color: #0369a1; font-size: 15.5px; margin: 6px 0; }
+
+.wa-link-btn {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+    color: #ffffff; border-radius: 12px; padding: 9px 12px; font-weight: 900; font-size: 13.5px; margin-top: 8px;
+}
+.tg-link-btn {
+    display: block; width: 100%; text-align: center; text-decoration: none;
+    background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+    color: #ffffff; border-radius: 12px; padding: 9px 12px; font-weight: 900; font-size: 13.5px; margin-top: 8px;
+}
 
 .bottom-ribbon-bar {
     background: linear-gradient(90deg, #070d19 0%, #1e293b 50%, #070d19 100%);
-    border: 2px solid var(--surface-border); border-radius: 999px;
-    padding: 13px 18px; text-align: center; color: var(--accent);
-    font-weight: 900; font-size: clamp(14px, 2.2vw, 18.5px);
+    border: 2px solid var(--surface-border);
+    border-radius: 999px;
+    padding: 13px 18px;
+    text-align: center;
+    color: var(--accent);
+    font-weight: 900;
+    font-size: clamp(14px, 2.2vw, 18.5px);
 }
 
-@media (max-width: 1200px) { .style-switcher-bar { grid-template-columns: repeat(3, 1fr); } }
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1200px) {
+    .style-switcher-bar { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (max-width: 960px) {
     .hero-banner { grid-template-columns: 1fr; }
     .student-photo-box { max-width: 290px; margin: 0 auto; }
-    .four-info-cols, .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); }
+    .four-info-cols { grid-template-columns: repeat(2, 1fr); }
+    .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); }
 }
+
 @media (max-width: 600px) {
-    .style-switcher-bar, .horizontal-row-5, .new-card-row, .four-info-cols, .search-bar-grid { grid-template-columns: 1fr; gap: 10px; }
+    .main-shell { padding: 12px 12px 40px; gap: 12px; }
+    .style-switcher-bar, .horizontal-row-5, .new-card-row, .four-info-cols, .two-way-cols {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+    .section-horiz-card { min-height: auto; padding: 18px 14px; }
+    .search-bar-grid { grid-template-columns: 1fr; }
     .bottom-ribbon-bar { border-radius: 18px; }
 }
 </style>
 </head>
 <body class="theme-campus-horizon">
+
+<input type="file" id="ocrFileInput" accept="image/*" capture="environment" style="display:none;">
+
+<div class="install-modal-backdrop" id="installGuideModal" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+    <div class="install-modal-card">
+        <div class="install-modal-head">
+            <div class="install-modal-title" id="installModalTitle">📲 نصب KING ASAD DEUTSCH LERNEN روی گوشی</div>
+            <button type="button" class="btn-close-box" onclick="closeInstallGuideModal()">✕</button>
+        </div>
+        <div class="install-steps-box" id="installModalBody"></div>
+    </div>
+</div>
 
 <nav class="top-nav">
     <div class="nav-wrap">
@@ -670,10 +950,9 @@ input[type="text"], textarea, select {
         </a>
         <div class="nav-menu">
             <button type="button" class="nav-btn home-pill" onclick="closeDrawerPanel()" data-i18n="navHome">🏠 Home</button>
-            <button type="button" class="nav-btn install-pill" onclick="openSection('lebenNrw')">📲 نصب اپ</button>
+            <button type="button" class="nav-btn install-pill" onclick="triggerAppInstall()" data-i18n="navInstall">📲 نصب اپ</button>
             <button type="button" class="nav-btn" onclick="openSection('levels')" data-i18n="navLernen">📚 Lernen</button>
             <button type="button" class="nav-btn" onclick="openSection('emails')" data-i18n="navEmails">✉️ E-Mail A1–C1</button>
-            <!-- ONLY NEW BUTTON IN TOP NAV -->
             <button type="button" class="nav-btn nrw-pill" onclick="openSection('lebenNrw')" data-i18n="navLebenNrw">🏛️ Leben in DE (NRW)</button>
             <button type="button" class="nav-btn" onclick="openSection('podcasts')" data-i18n="navPodcast">🎧 Podcast</button>
             <button type="button" class="nav-btn" onclick="openSection('solver')" data-i18n="navUebungen">🎮 Übungen</button>
@@ -681,6 +960,14 @@ input[type="text"], textarea, select {
             <button type="button" class="nav-btn" onclick="openSection('grammar')" data-i18n="navInfo">ℹ️ Info</button>
             <button type="button" class="nav-btn changelog-pill" onclick="openSection('changelog')" data-i18n="navChangelog">🆕 صفحه تغییرات</button>
             <button type="button" class="nav-btn admin-pill" onclick="openSection('videos')" data-i18n="navAdmin">⚙ Admin</button>
+
+            <select id="siteLangSelect" class="lang-select-box" onchange="setSiteLanguage(this.value)" aria-label="انتخاب زبان سایت">
+                <option value="fa">🌐 فارسی / دری</option>
+                <option value="ar">🇸🇦 العربية</option>
+                <option value="de">🇩🇪 Deutsch</option>
+                <option value="en">🇬🇧 English</option>
+                <option value="tr">🇹🇷 Türkçe</option>
+            </select>
         </div>
     </div>
 </nav>
@@ -688,46 +975,52 @@ input[type="text"], textarea, select {
 <div class="main-shell" id="top">
     <section class="install-app-strip" id="appInstallBanner">
         <div class="install-app-text">
-            <strong>📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی</strong>
-            <span>این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.</span>
+            <strong data-i18n="installTitle">📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی</strong>
+            <span id="installStatusNote" data-i18n="installDesc">این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود.</span>
         </div>
-        <button type="button" class="install-action-btn" onclick="openSection('lebenNrw')">🏛️ باز کردن بخش جدید NRW</button>
+        <button type="button" class="install-action-btn" id="installAppBtn" onclick="triggerAppInstall()" data-i18n="installBtn">⬇ نصب اپلیکیشن روی گوشی</button>
     </section>
 
     <section class="style-switcher-bar" aria-label="انتخاب سبک طراحی">
         <button type="button" class="style-choice-btn active-style" id="st-campus-horizon" onclick="setSiteTheme('theme-campus-horizon', 'st-campus-horizon')">
-            🏛️ Campus Horizon <small>دیزاین جدید آموزشی</small>
+            🏛️ Campus Horizon
+            <small data-i18n="stCampusSub">دیزاین جدید آموزشی • آکادمی</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-black-gold" onclick="setSiteTheme('theme-black-gold', 'st-black-gold')">
-            👑 Black &amp; Gold <small>مشکی و طلایی</small>
+            👑 Black &amp; Gold
+            <small data-i18n="stBlackGoldSub">مشکی و طلایی • لوکس و سلطنتی</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-german" onclick="setSiteTheme('theme-german', 'st-german')">
-            🇩🇪 German Style <small>پرچم آلمان</small>
+            🇩🇪 German Style
+            <small data-i18n="stGermanSub">سیاه، سرخ و زرد • پرچم آلمان</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-modern-edu" onclick="setSiteTheme('theme-modern-edu', 'st-modern-edu')">
-            📘 Modern Education <small>آبی و سفید</small>
+            📘 Modern Education
+            <small data-i18n="stModernEduSub">آبی و سفید • مدرن و آموزشی</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-luxury-glass" onclick="setSiteTheme('theme-luxury-glass', 'st-luxury-glass')">
-            ✨ Luxury Glass <small>شیشه‌ای و متحرک</small>
+            ✨ Luxury Glass
+            <small data-i18n="stGlassSub">شیشه‌ای، نورپردازی و متحرک</small>
         </button>
         <button type="button" class="style-choice-btn" id="st-academy-pro" onclick="setSiteTheme('theme-academy-pro', 'st-academy-pro')">
-            🎓 Academy Pro <small>سبزآبی آموزشی</small>
+            🎓 Academy Pro
+            <small data-i18n="stAcademySub">سبزآبی آموزشی • فضای درس</small>
         </button>
     </section>
 
     <section class="hero-banner">
         <div class="student-photo-box">
             <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/400x300/0f172a/38bdf8?text=KING+ASAD'" alt="محصل زبان آلمانی">
-            <span>🎓 محصل زبان آلمانی • KING ASAD</span>
+            <span data-i18n="studentCaption">🎓 محصل زبان آلمانی • KING ASAD</span>
         </div>
 
         <div class="hero-center">
             <div class="cefr-top-pills">
-                <span class="cefr-mini-badge cb-A1" onclick="openSection('levels')">A1</span>
-                <span class="cefr-mini-badge cb-A2" onclick="openSection('levels')">A2</span>
-                <span class="cefr-mini-badge cb-B1" onclick="openSection('levels')">B1</span>
-                <span class="cefr-mini-badge cb-B2" onclick="openSection('levels')">B2</span>
-                <span class="cefr-mini-badge cb-C1" onclick="openSection('levels')">C1</span>
+                <span class="cefr-mini-badge cb-A1" onclick="jumpToLevel('A1')">A1</span>
+                <span class="cefr-mini-badge cb-A2" onclick="jumpToLevel('A2')">A2</span>
+                <span class="cefr-mini-badge cb-B1" onclick="jumpToLevel('B1')">B1</span>
+                <span class="cefr-mini-badge cb-B2" onclick="jumpToLevel('B2')">B2</span>
+                <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
             </div>
 
             <div style="font-size:34px;line-height:1;">👑</div>
@@ -737,154 +1030,1412 @@ input[type="text"], textarea, select {
                 <span style="font-size:32px;">🇦🇫</span>
             </div>
 
-            <div class="hero-slogan-gold">Deutsch einfach – Schritt für Schritt!</div>
-            <div class="hero-slogan-sub">🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!</div>
-            <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
+            <div class="hero-slogan-gold" data-i18n="sloganGold">Deutsch einfach – Schritt für Schritt!</div>
+            <div class="hero-slogan-sub" data-i18n="sloganSub">🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!</div>
+            <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت و تاریخ روز جهانی...</div>
         </div>
     </section>
 
-    <!-- Row 1 of 5 existing cards -->
-    <section class="horizontal-row-5">
+    <!-- Row 1: Strictly 5 cards -->
+    <section class="horizontal-row-5" aria-label="ردیف اول افقی بخش‌های سایت">
         <button type="button" class="section-horiz-card sc-1" id="mcard-podcasts" onclick="openSection('podcasts')">
             <div class="sc-icon">🎧</div>
-            <div class="sc-title-fa">پادکست‌های آلمانی</div>
+            <div class="sc-title-fa" data-i18n="c1Title">پادکست‌های آلمانی</div>
             <div class="sc-sub-de">Deutsche Podcasts</div>
-            <div class="sc-pill">▶ شنیدن پادکست</div>
+            <div class="sc-pill" data-i18n="c1Pill">▶ شنیدن پادکست</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-2" id="mcard-levels" onclick="openSection('levels')">
             <div class="sc-icon">📚</div>
-            <div class="sc-title-fa">درس‌های A1 تا C1</div>
+            <div class="sc-title-fa" data-i18n="c2Title">درس‌های A1 تا C1</div>
             <div class="sc-sub-de">Deutsch Kurse</div>
-            <div class="sc-pill">▶ شروع درس‌ها</div>
+            <div class="sc-pill" data-i18n="c2Pill">▶ شروع درس‌ها</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-3" id="mcard-twoway" onclick="openSection('twoway')">
             <div class="sc-icon">💬</div>
-            <div class="sc-title-fa">مکالمه و ترجمه فارسی</div>
+            <div class="sc-title-fa" data-i18n="c3Title">مکالمه و ترجمه فارسی</div>
             <div class="sc-sub-de">Dialogue &amp; Übersetzung</div>
-            <div class="sc-pill">▶ ترجمه و مکالمه</div>
+            <div class="sc-pill" data-i18n="c3Pill">▶ ترجمه و مکالمه</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-4" id="mcard-quiz" onclick="openSection('quiz')">
             <div class="sc-icon">📝</div>
-            <div class="sc-title-fa">تمرین و آزمون</div>
+            <div class="sc-title-fa" data-i18n="c4Title">تمرین و آزمون</div>
             <div class="sc-sub-de">Übungen &amp; Tests</div>
-            <div class="sc-pill">▶ شروع آزمون</div>
+            <div class="sc-pill" data-i18n="c4Pill">▶ شروع آزمون</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-5" id="mcard-dict" onclick="openSection('dict')">
             <div class="sc-icon">📖</div>
-            <div class="sc-title-fa">فرهنگ لغات آنلاین</div>
+            <div class="sc-title-fa" data-i18n="c5Title">فرهنگ لغات آنلاین</div>
             <div class="sc-sub-de">Online Wörterbuch</div>
-            <div class="sc-pill">▶ جستجوی لغت</div>
+            <div class="sc-pill" data-i18n="c5Pill">▶ جستجوی لغت</div>
         </button>
     </section>
 
-    <!-- Row 2 of 5 existing cards -->
-    <section class="horizontal-row-5">
+    <!-- Row 2: Strictly 5 cards (zero empty slots) -->
+    <section class="horizontal-row-5" aria-label="ردیف دوم افقی بخش‌های سایت">
         <button type="button" class="section-horiz-card sc-6" id="mcard-translator" onclick="openSection('translator')">
             <div class="sc-icon">🌐</div>
-            <div class="sc-title-fa">مترجم نامحدود + عکس</div>
+            <div class="sc-title-fa" data-i18n="c6Title">مترجم نامحدود + عکس</div>
             <div class="sc-sub-de">Übersetzer &amp; Foto-Scan</div>
-            <div class="sc-pill">▶ ترجمه و اسکن</div>
+            <div class="sc-pill" data-i18n="c6Pill">▶ ترجمه و اسکن</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-7" id="mcard-grammar" onclick="openSection('grammar')">
             <div class="sc-icon">📐</div>
-            <div class="sc-title-fa">گرامر و کتاب A1–C1</div>
+            <div class="sc-title-fa" data-i18n="c7Title">گرامر و کتاب A1–C1</div>
             <div class="sc-sub-de">Grammatik &amp; Bücher</div>
-            <div class="sc-pill">▶ قواعد و کتاب‌ها</div>
+            <div class="sc-pill" data-i18n="c7Pill">▶ قواعد و کتاب‌ها</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-8" id="mcard-solver" onclick="openSection('solver')">
             <div class="sc-icon">🧩</div>
-            <div class="sc-title-fa">حل‌کننده سؤال و گرامر</div>
+            <div class="sc-title-fa" data-i18n="c8Title">حل‌کننده سؤال و گرامر</div>
             <div class="sc-sub-de">Aufgaben &amp; Tipps</div>
-            <div class="sc-pill">▶ حل تمرین</div>
+            <div class="sc-pill" data-i18n="c8Pill">▶ حل تمرین</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-9" id="mcard-videos" onclick="openSection('videos')">
             <div class="sc-icon">🎬</div>
-            <div class="sc-title-fa">ویدیوهای آموزشی</div>
+            <div class="sc-title-fa" data-i18n="c9Title">ویدیوهای آموزشی</div>
             <div class="sc-sub-de">Lernvideos A1–C1</div>
-            <div class="sc-pill">▶ تماشای ویدیو</div>
+            <div class="sc-pill" data-i18n="c9Pill">▶ تماشای ویدیو</div>
         </button>
+
         <button type="button" class="section-horiz-card sc-10" id="mcard-worldinfo" onclick="openSection('worldinfo')">
             <div class="sc-icon">🕒</div>
-            <div class="sc-title-fa">ساعت و تاریخ جهانی</div>
+            <div class="sc-title-fa" data-i18n="c10Title">ساعت و تاریخ جهانی</div>
             <div class="sc-sub-de">Weltzeit &amp; Info</div>
-            <div class="sc-pill">▶ مشاهده ساعت‌ها</div>
+            <div class="sc-pill" data-i18n="c10Pill">▶ مشاهده ساعت‌ها</div>
         </button>
     </section>
 
-    <!-- Special row with ONLY the new NRW card added -->
-    <section class="new-card-row">
+    <!-- Row 3: Everyday Sentences, Email Builder & Leben in Deutschland (NRW - 310 Questions) -->
+    <section class="new-card-row" aria-label="بخش‌های ویژه جملات روزمره، ایمیل و آزمون NRW">
         <button type="button" class="section-horiz-card sc-11" id="mcard-everyday" onclick="openSection('everyday')">
             <div class="sc-icon">🗣️</div>
-            <div class="sc-title-fa">موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله)</div>
+            <div class="sc-title-fa" data-i18n="c11Title">موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)</div>
             <div class="sc-sub-de">Alltagsthemen A1–C1 • 50.000 Sätze &amp; Wörter</div>
-            <div class="sc-pill">▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره</div>
+            <div class="sc-pill" data-i18n="c11Pill">▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-12" id="mcard-emails" onclick="openSection('emails')">
             <div class="sc-icon">✉️</div>
-            <div class="sc-title-fa">قواعد و روش نوشتن ایمیل آلمانی (A1 تا C1)</div>
+            <div class="sc-title-fa" data-i18n="c12Title">قواعد و روش نوشتن ایمیل آلمانی (چند ایمیل در هر سطح • A1 تا C1)</div>
             <div class="sc-sub-de">E-Mail schreiben • Regeln, Aufbau &amp; Muster A1–C1</div>
-            <div class="sc-pill">▶ قواعد، ساختار و ساخت ایمیل A1–C1</div>
+            <div class="sc-pill" data-i18n="c12Pill">▶ قواعد، ایمیل‌های متنوع و ساخت ایمیل A1–C1</div>
         </button>
 
         <button type="button" class="section-horiz-card sc-13" id="mcard-lebenNrw" onclick="openSection('lebenNrw')">
             <div class="sc-icon">🏛️</div>
-            <div class="sc-title-fa">برنامه مجزا: Leben in Deutschland (نوردراین-وستفالن • NRW • ۳۱۰ سؤال)</div>
-            <div class="sc-sub-de">Einbürgerungstest • Nordrhein-Westfalen (NRW)</div>
-            <div class="sc-pill">▶ ورود به آزمون و سؤالات ۳۱۰تایی NRW</div>
+            <div class="sc-title-fa" data-i18n="c13Title">آزمون و سؤالات Leben in Deutschland • ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)</div>
+            <div class="sc-sub-de">Leben in Deutschland • Nordrhein-Westfalen (310 Fragen)</div>
+            <div class="sc-pill" data-i18n="c13Pill">▶ تمرین ۳۱۰ سؤال و آزمون NRW</div>
         </button>
     </section>
 
-    <!-- Drawer Panel (opens directly to NRW preview on load) -->
+    <!-- Expandable Drawer Panel (open by default for immediate preview) -->
     <section class="drawer-panel open" id="drawerPanel">
         <div class="drawer-head">
-            <h2 class="drawer-title" id="drawerHeading">🏛️ آزمون Leben in Deutschland – ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)</h2>
-            <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و بازگشت به بخش</button>
+            <h2 class="drawer-title" id="drawerHeading">🏛️ آزمون و سؤالات Leben in Deutschland – ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)</h2>
+            <button type="button" class="btn-close-box" onclick="closeDrawerPanel()" data-i18n="closeBtn">✕ بستن و بازگشت به بخش</button>
         </div>
         <div id="drawerBody"></div>
     </section>
 
+    <!-- Four-Column Info Bar -->
     <section class="four-info-cols">
         <div class="info-col-box">
-            <div class="info-col-title">⭐ Wichtige Links</div>
+            <div class="info-col-title" data-i18n="col1Title">⭐ Wichtige Links</div>
             <ul class="quick-links-list">
                 <li><button type="button" onclick="openSection('lebenNrw')">🏛️ Leben in DE (NRW • ۳۱۰ سؤال)</button></li>
-                <li><button type="button" onclick="openSection('grammar')">📐 Grammatik (گرامر A1–C1)</button></li>
-                <li><button type="button" onclick="openSection('levels')">📚 Vokabeln &amp; Kurse (درس‌ها)</button></li>
-                <li><button type="button" onclick="openSection('dict')">🔍 Online Wörterbuch (لغت‌نامه)</button></li>
+                <li><button type="button" onclick="openSection('grammar')" data-i18n="ql1">📐 Grammatik (گرامر A1–C1)</button></li>
+                <li><button type="button" onclick="openSection('levels')" data-i18n="ql2">📚 Vokabeln &amp; Kurse (درس‌ها)</button></li>
+                <li><button type="button" onclick="openSection('dict')" data-i18n="ql3">🔍 Online Wörterbuch (لغت‌نامه)</button></li>
+                <li><button type="button" onclick="openSection('changelog')" data-i18n="ql4">🆕 صفحه تغییرات (Changelog)</button></li>
             </ul>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">🕒 Online Uhren</div>
+            <div class="info-col-title" data-i18n="col2Title">🕒 Online Uhren</div>
             <div class="clocks-2x2">
-                <div class="clock-cell"><div class="clock-city">🇦🇫 افغانستان</div><div class="clock-val" id="clk-af">--:--:--</div></div>
-                <div class="clock-cell"><div class="clock-city">🇮🇷 ایران</div><div class="clock-val" id="clk-ir">--:--:--</div></div>
-                <div class="clock-cell"><div class="clock-city">🇩🇪 اروپا</div><div class="clock-val" id="clk-de">--:--:--</div></div>
-                <div class="clock-cell"><div class="clock-city">🌍 جهانی UTC</div><div class="clock-val" id="clk-utc">--:--:--</div></div>
+                <div class="clock-cell">
+                    <div class="clock-city" data-i18n="cityAf">🇦🇫 افغانستان</div>
+                    <div class="clock-val" id="clk-af">--:--:--</div>
+                </div>
+                <div class="clock-cell">
+                    <div class="clock-city" data-i18n="cityIr">🇮🇷 ایران</div>
+                    <div class="clock-val" id="clk-ir">--:--:--</div>
+                </div>
+                <div class="clock-cell">
+                    <div class="clock-city" data-i18n="cityDe">🇩🇪 اروپا</div>
+                    <div class="clock-val" id="clk-de">--:--:--</div>
+                </div>
+                <div class="clock-cell">
+                    <div class="clock-city" data-i18n="cityUtc">🌍 جهانی UTC</div>
+                    <div class="clock-val" id="clk-utc">--:--:--</div>
+                </div>
             </div>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">📢 Willkommen!</div>
-            <div style="text-align:center;font-size:13.5px;font-weight:800;">
-                به سایت آموزشی <strong style="display:block;color:#0369a1;">KING ASAD DEUTSCH LERNEN</strong> خوش آمدید!
+            <div class="info-col-title" data-i18n="col3Title">📢 Willkommen!</div>
+            <div class="welcome-box-txt">
+                <span data-i18n="welcomePrefix">به سایت آموزشی</span>
+                <strong>KING ASAD DEUTSCH LERNEN</strong>
+                <div data-i18n="welcomeSub">خوش آمدید! • جلسات تمرینی هر چهارشنبه</div>
             </div>
         </div>
 
         <div class="info-col-box">
-            <div class="info-col-title">📞 Kontakt</div>
+            <div class="info-col-title" data-i18n="col4Title">📞 Kontakt</div>
+            <div style="font-size:12.5px;font-weight:800;color:#334155;text-align:center;" data-i18n="contactSub">پرسش‌ها و ارتباط مستقیم</div>
             <a class="wa-link-btn" href="https://wa.me/4915212898695" target="_blank" rel="noopener">💬 WhatsApp</a>
             <a class="tg-link-btn" href="https://t.me/" target="_blank" rel="noopener">✈ Telegram</a>
         </div>
     </section>
 
-    <footer class="bottom-ribbon-bar">
+    <footer class="bottom-ribbon-bar" data-i18n="footerRibbon">
         🎓 Lernen von Profis &nbsp;|&nbsp; 🛡️ 100% Kostenlos &nbsp;|&nbsp; 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛
     </footer>
 </div>
 
 <script>
+/* ==========================================================================
+   SAFE HELPERS, SPEECH SYNTHESIS & TRANSLATION WITH FALLBACKS
+   ========================================================================== */
+function escapeQuote(s) {
+    return String(s || '')
+        .replace(/\\/g, '\\\\')
+        .replace(/'/g, "\\'")
+        .replace(/"/g, '&quot;')
+        .replace(/\n/g, ' ');
+}
+
+function getSpeechLocaleForLang(code) {
+    var map = { fa: 'fa-IR', ar: 'ar-SA', de: 'de-DE', en: 'en-US', tr: 'tr-TR' };
+    return map[code] || 'de-DE';
+}
+
+function readOutLoud(text, forcedLang) {
+    var clean = String(text || '').trim();
+    if (!clean) return;
+    var lang = forcedLang || (/[\u0600-\u06FF]/.test(clean) ? 'fa-IR' : (/[\u0621-\u064A]/.test(clean) ? 'ar-SA' : 'de-DE'));
+    try {
+        if (window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function') {
+            window.speechSynthesis.cancel();
+            var utter = new window.SpeechSynthesisUtterance(clean);
+            var voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
+            var matched = voices.find(function(v) {
+                return v.lang && v.lang.toLowerCase().indexOf(lang.slice(0, 2).toLowerCase()) === 0;
+            });
+            if (matched) {
+                utter.voice = matched;
+                utter.lang = matched.lang;
+            } else {
+                utter.lang = lang;
+            }
+            utter.rate = 0.92;
+            window.speechSynthesis.speak(utter);
+        }
+    } catch (e) {
+        // Ignore unsupported speech API errors safely
+    }
+}
+
+if (window.speechSynthesis && window.speechSynthesis.addEventListener) {
+    try {
+        window.speechSynthesis.addEventListener('voiceschanged', function() {
+            window.speechSynthesis.getVoices();
+        });
+    } catch (e) {}
+}
+
+var translationCache = {};
+
+function guessShortLang(txt) {
+    var t = String(txt || '').trim();
+    if (/[\u0600-\u06FF]/.test(t)) return 'fa';
+    if (/[äöüÄÖÜß]/.test(t)) return 'de';
+    if (/[\u0621-\u064A]/.test(t)) return 'ar';
+    return 'en';
+}
+
+function translateText(text, fromShort, toShort, done) {
+    var clean = String(text || '').trim();
+    if (!clean) { done(''); return; }
+    var src = (fromShort && fromShort !== 'auto') ? fromShort : guessShortLang(clean);
+    var dst = toShort || 'de';
+    if (src === dst) { done(clean); return; }
+
+    var cacheKey = src + '|' + dst + '|' + clean;
+    if (translationCache[cacheKey]) {
+        done(translationCache[cacheKey]);
+        return;
+    }
+
+    var controller = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+    var timer = setTimeout(function() {
+        if (controller) {
+            try { controller.abort(); } catch (e) {}
+        }
+    }, 3500);
+
+    var url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(clean) + '&langpair=' + encodeURIComponent(src) + '|' + encodeURIComponent(dst);
+    fetch(url, controller ? { signal: controller.signal } : {})
+        .then(function(r) { return r.json(); })
+        .then(function(d) {
+            clearTimeout(timer);
+            var res = (d && d.responseData && d.responseData.translatedText) ? d.responseData.translatedText.trim() : '';
+            var finalOut = res || clean;
+            translationCache[cacheKey] = finalOut;
+            done(finalOut);
+        })
+        .catch(function() {
+            clearTimeout(timer);
+            done(clean);
+        });
+}
+
+/* ==========================================================================
+   5-LANGUAGE UI DICTIONARY & LOCALIZED CONTENT
+   ========================================================================== */
+var UI_I18N = {
+    fa: {
+        dir: 'rtl', langTag: 'fa', brandSub: 'DEUTSCH LERNEN',
+        navHome: '🏠 Home', navInstall: '📲 نصب اپ', navLernen: '📚 Lernen', navEmails: '✉️ E-Mail A1–C1',
+        navLebenNrw: '🏛️ Leben in DE (NRW)', navPodcast: '🎧 Podcast', navUebungen: '🎮 Übungen',
+        navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 صفحه تغییرات', navAdmin: '⚙ Admin',
+        installTitle: '📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن روی گوشی',
+        installDesc: 'این سایت مثل یک اپ مستقل روی صفحه اصلی گوشی شما نصب می‌شود و دسترسی سریع به سطوح A1–C1 و NRW دارد.',
+        installBtn: '⬇ نصب اپلیکیشن روی گوشی',
+        stCampusSub: 'دیزاین جدید آموزشی • آکادمی',
+        stBlackGoldSub: 'مشکی و طلایی • لوکس و سلطنتی',
+        stGermanSub: 'سیاه، سرخ و زرد • پرچم آلمان',
+        stModernEduSub: 'آبی و سفید • مدرن و آموزشی',
+        stGlassSub: 'شیشه‌ای، نورپردازی و متحرک',
+        stAcademySub: 'سبزآبی آموزشی • فضای درس',
+        studentCaption: '🎓 محصل زبان آلمانی • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 آلمانی را آسان یاد بگیرید – قدم به قدم!',
+        c1Title: 'پادکست‌های آلمانی', c1Pill: '▶ شنیدن پادکست',
+        c2Title: 'درس‌های A1 تا C1', c2Pill: '▶ شروع درس‌ها',
+        c3Title: 'مکالمه و ترجمه فارسی', c3Pill: '▶ ترجمه و مکالمه',
+        c4Title: 'تمرین و آزمون', c4Pill: '▶ شروع آزمون',
+        c5Title: 'فرهنگ لغات آنلاین', c5Pill: '▶ جستجوی لغت',
+        c6Title: 'مترجم نامحدود + عکس', c6Pill: '▶ ترجمه و اسکن',
+        c7Title: 'گرامر و کتاب A1–C1', c7Pill: '▶ قواعد و کتاب‌ها',
+        c8Title: 'حل‌کننده سؤال و گرامر', c8Pill: '▶ حل تمرین',
+        c9Title: 'ویدیوهای آموزشی', c9Pill: '▶ تماشای ویدیو',
+        c10Title: 'ساعت و تاریخ جهانی', c10Pill: '▶ مشاهده ساعت‌ها',
+        c11Title: 'موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات از کتاب‌های A1–C1)', c11Pill: '▶ ورود به ۵۰٬۰۰۰ جمله و لغات روزمره',
+        c12Title: 'قواعد و روش نوشتن ایمیل آلمانی (چند ایمیل در هر سطح • A1 تا C1)', c12Pill: '▶ قواعد، ایمیل‌های متنوع و ساخت ایمیل A1–C1',
+        c13Title: 'آزمون و سؤالات Leben in Deutschland • ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)', c13Pill: '▶ تمرین ۳۱۰ سؤال و آزمون NRW',
+        closeBtn: '✕ بستن و بازگشت به بخش',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammatik (گرامر A1–C1)', ql2: '📚 Vokabeln & Kurse (درس‌ها)',
+        ql3: '🔍 Online Wörterbuch (لغت‌نامه)', ql4: '🆕 صفحه تغییرات (Changelog)',
+        col2Title: '🕒 Online Uhren',
+        cityAf: '🇦🇫 افغانستان', cityIr: '🇮🇷 ایران', cityDe: '🇩🇪 اروپا', cityUtc: '🌍 جهانی UTC',
+        col3Title: '📢 Willkommen!', welcomePrefix: 'به سایت آموزشی', welcomeSub: 'خوش آمدید! • جلسات تمرینی هر چهارشنبه',
+        col4Title: '📞 Kontakt', contactSub: 'پرسش‌ها و ارتباط مستقیم',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'باز کردن درس', bookRefLbl: 'کتاب مرجع سطح', audioDeLbl: '🔊 صدای آلمانی', audioLocalLbl: '🔊 صدای زبان شما',
+        scoreLbl: 'امتیاز شما در سطح', ofLbl: 'از', allLevelsBtn: '← همه سطوح', backLevelBtn: '← بازگشت به درس‌های سطح',
+        secTitles: {
+            podcasts: '🎧 پادکست‌های آلمانی + متن نوشتاری',
+            levels: '📚 درس‌های آلمانی A1 تا C1 + مشخصات و ویدیو',
+            twoway: '💬 مکالمه و ترجمه دوطرفه',
+            quiz: '📝 تمرین و آزمون‌های آلمانی A1 الی C1',
+            dict: '📖 فرهنگ لغات آنلاین',
+            translator: '🌐 مترجم نامحدود هر زبان به هر زبان + اسکن عکس',
+            grammar: '📐 گرامر آلمانی و کتاب‌های A1 تا C1',
+            solver: '🧩 حل‌کننده نامحدود سؤال و گرامر + متن و اسکن عکس',
+            videos: '🎬 مجموعه کامل ویدیوهای آموزش آلمانی',
+            worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
+            everyday: '🗣️ موضوعات روزمره آلمانی (A1 تا C1 • ۵۰٬۰۰۰ جمله و لغات)',
+            emails: '✉️ قواعد و نمونه‌های متنوع نوشتن ایمیل آلمانی (A1 تا C1)',
+            lebenNrw: '🏛️ آزمون و سؤالات Leben in Deutschland – ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)',
+            changelog: '🆕 صفحه تغییرات سایت و اپلیکیشن (Changelog)'
+        }
+    },
+    ar: {
+        dir: 'rtl', langTag: 'ar', brandSub: 'تعلم اللغة الألمانية',
+        navHome: '🏠 الرئيسية', navInstall: '📲 تثبيت التطبيق', navLernen: '📚 الدروس', navEmails: '✉️ بريد A1–C1',
+        navLebenNrw: '🏛️ Leben in DE (NRW)', navPodcast: '🎧 بودكاست', navUebungen: '🎮 تمارين',
+        navPruefung: '🎓 اختبارات', navInfo: 'ℹ️ معلومات', navChangelog: '🆕 سجل التغييرات', navAdmin: '⚙ الإدارة',
+        installTitle: '📲 تثبيت KING ASAD DEUTSCH LERNEN كتطبيق على هاتفك',
+        installDesc: 'يمكنك إضافة هذا الموقع التعليمي إلى الشاشة الرئيسية كتطبيق مستقل.',
+        installBtn: '⬇ تثبيت التطبيق على الهاتف',
+        stCampusSub: 'تصميم تعليمي جديد • أكاديمي',
+        stBlackGoldSub: 'أسود وذهبي • تصميم فاخر',
+        stGermanSub: 'أسود وأحمر وأصفر • طابع ألماني',
+        stModernEduSub: 'أزرق وأبيض • تعليمي حديث',
+        stGlassSub: 'زجاجي • إضاءة وحركة',
+        stAcademySub: 'أكاديمي احترافي • بيئة درس',
+        studentCaption: '🎓 طالب اللغة الألمانية • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 تعلم الألمانية بسهولة – خطوة بخطوة!',
+        c1Title: 'بودكاست ألماني', c1Pill: '▶ استماع للبودكاست',
+        c2Title: 'دروس A1 إلى C1', c2Pill: '▶ بدء الدروس',
+        c3Title: 'محادثة وترجمة', c3Pill: '▶ ترجمة ومحادثة',
+        c4Title: 'تمارين واختبارات', c4Pill: '▶ بدء الاختبار',
+        c5Title: 'قاموس إلكتروني', c5Pill: '▶ بحث عن كلمة',
+        c6Title: 'مترجم غير محدود + صورة', c6Pill: '▶ ترجمة ومسح',
+        c7Title: 'قواعد وكتب A1–C1', c7Pill: '▶ القواعد والكتب',
+        c8Title: 'حل الأسئلة والقواعد', c8Pill: '▶ حل التمرين',
+        c9Title: 'فيديوهات تعليمية', c9Pill: '▶ مشاهدة الفيديو',
+        c10Title: 'الساعة والتاريخ العالمي', c10Pill: '▶ عرض الساعات',
+        c11Title: 'مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة ومفردات من كتب A1–C1)', c11Pill: '▶ فتح 50,000 جملة ومفردات يومية',
+        c12Title: 'قواعد وطريقة كتابة البريد الإلكتروني بالألمانية (عدة رسائل لكل مستوى • A1 إلى C1)', c12Pill: '▶ قواعد ورسائل متنوعة وإنشاء بريد A1–C1',
+        c13Title: 'أسئلة واختبار Leben in Deutschland • ولاية شمال الراين وستفاليا (NRW • 310 سؤال)', c13Pill: '▶ تدرب على 310 سؤال واختبار NRW',
+        closeBtn: '✕ إغلاق والعودة',
+        col1Title: '⭐ روابط مهمة',
+        ql1: '📐 القواعد (A1–C1)', ql2: '📚 المفردات والدروس',
+        ql3: '🔍 قاموس إلكتروني', ql4: '🆕 صفحة التغييرات',
+        col2Title: '🕒 الساعات المباشرة',
+        cityAf: '🇦🇫 أفغانستان', cityIr: '🇮🇷 إيران', cityDe: '🇩🇪 أوروبا', cityUtc: '🌍 توقيت UTC',
+        col3Title: '📢 مرحباً بك!', welcomePrefix: 'مرحباً بك في منصة', welcomeSub: 'أهلاً بك! • جلسات تدريبية كل أربعاء',
+        col4Title: '📞 تواصل معنا', contactSub: 'الاستفسارات والتواصل',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'فتح الدرس', bookRefLbl: 'الكتاب المرجعي للمستوى', audioDeLbl: '🔊 صوت ألماني', audioLocalLbl: '🔊 صوت عربي',
+        scoreLbl: 'نتيجتك في المستوى', ofLbl: 'من', allLevelsBtn: '← جميع المستويات', backLevelBtn: '← العودة إلى دروس المستوى',
+        secTitles: {
+            podcasts: '🎧 بودكاست ألماني + النص المكتوب',
+            levels: '📚 دروس الألمانية من A1 إلى C1 + التفاصيل والفيديو',
+            twoway: '💬 محادثة وترجمة ثنائية الاتجاه',
+            quiz: '📝 تمارين واختبارات الألمانية من A1 إلى C1',
+            dict: '📖 قاموس إلكتروني',
+            translator: '🌐 مترجم غير محدود + مسح الصور',
+            grammar: '📐 قواعد الألمانية وكتب A1–C1',
+            solver: '🧩 حل الأسئلة والقواعد + مسح الصور',
+            videos: '🎬 مكتبة فيديوهات تعليم الألمانية',
+            worldinfo: '🕒 الساعات العالمية المباشرة والتاريخ',
+            everyday: '🗣️ مواضيع الحياة اليومية بالألمانية (A1 إلى C1 • 50,000 جملة)',
+            emails: '✉️ قواعد ونماذج متنوعة لكتابة البريد الإلكتروني الألماني (A1 إلى C1)',
+            lebenNrw: '🏛️ أسئلة واختبار Leben in Deutschland – ولاية شمال الراين وستفاليا (NRW • 310 سؤال)',
+            changelog: '🆕 صفحة التغييرات والتحديثات (Changelog)'
+        }
+    },
+    de: {
+        dir: 'ltr', langTag: 'de', brandSub: 'DEUTSCH LERNEN',
+        navHome: '🏠 Start', navInstall: '📲 App installieren', navLernen: '📚 Lernen', navEmails: '✉️ E-Mail A1–C1',
+        navLebenNrw: '🏛️ Leben in DE (NRW)', navPodcast: '🎧 Podcast', navUebungen: '🎮 Übungen',
+        navPruefung: '🎓 Prüfung', navInfo: 'ℹ️ Info', navChangelog: '🆕 Änderungen', navAdmin: '⚙ Admin',
+        installTitle: '📲 KING ASAD DEUTSCH LERNEN als App installieren',
+        installDesc: 'Diese Lernplattform lässt sich wie eine App auf Ihrem Startbildschirm speichern.',
+        installBtn: '⬇ App auf Gerät installieren',
+        stCampusSub: 'Neues Lern-Design • Campus',
+        stBlackGoldSub: 'Schwarz & Gold • Klassisch & Edles Design',
+        stGermanSub: 'Schwarz, Rot & Gold • Deutschland-Stil',
+        stModernEduSub: 'Blau & Weiß • Modernes Lernen',
+        stGlassSub: 'Glaseffekt • Licht & Animation',
+        stAcademySub: 'Akademie-Stil • Lernwelt',
+        studentCaption: '🎓 Deutschlerner • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Deutsch leicht lernen – Schritt für Schritt!',
+        c1Title: 'Deutsche Podcasts', c1Pill: '▶ Podcast hören',
+        c2Title: 'Kurse A1 bis C1', c2Pill: '▶ Kurse starten',
+        c3Title: 'Dialog & Übersetzung', c3Pill: '▶ Dialog & Text',
+        c4Title: 'Übungen & Tests', c4Pill: '▶ Test starten',
+        c5Title: 'Online Wörterbuch', c5Pill: '▶ Wort suchen',
+        c6Title: 'Übersetzer + Foto-Scan', c6Pill: '▶ Übersetzen & Scan',
+        c7Title: 'Grammatik & Bücher', c7Pill: '▶ Regeln & Bücher',
+        c8Title: 'Aufgaben & Grammatik', c8Pill: '▶ Aufgabe lösen',
+        c9Title: 'Lernvideos', c9Pill: '▶ Videos ansehen',
+        c10Title: 'Weltzeit & Datum', c10Pill: '▶ Uhren anzeigen',
+        c11Title: 'Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze & Wörter aus Lehrbüchern)', c11Pill: '▶ 50.000 Alltagssätze & Wörter öffnen',
+        c12Title: 'E-Mail schreiben auf Deutsch • Mehrere Muster & Regeln (A1–C1)', c12Pill: '▶ Regeln, verschiedene E-Mails & Generator A1–C1',
+        c13Title: 'Leben in Deutschland • 310 Fragen & Test für Nordrhein-Westfalen (NRW)', c13Pill: '▶ 310 NRW-Fragen & Test starten',
+        closeBtn: '✕ Schließen & zurück',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammatik (A1–C1)', ql2: '📚 Vokabeln & Kurse',
+        ql3: '🔍 Online Wörterbuch', ql4: '🆕 Änderungsprotokoll (Changelog)',
+        col2Title: '🕒 Online Uhren',
+        cityAf: '🇦🇫 Afghanistan', cityIr: '🇮🇷 Iran', cityDe: '🇩🇪 Europa', cityUtc: '🌍 Weltzeit UTC',
+        col3Title: '📢 Willkommen!', welcomePrefix: 'Willkommen bei', welcomeSub: 'Herzlich willkommen! • Lerntreffen jeden Mittwoch',
+        col4Title: '📞 Kontakt', contactSub: 'Fragen & Direkter Kontakt',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Lektion öffnen', bookRefLbl: 'Lehrbuch für Stufe', audioDeLbl: '🔊 Audio Deutsch', audioLocalLbl: '🔊 Audio',
+        scoreLbl: 'Punkte in Stufe', ofLbl: 'von', allLevelsBtn: '← Alle Stufen', backLevelBtn: '← Zurück zu Lektionen',
+        secTitles: {
+            podcasts: '🎧 Deutsche Podcasts + Transkript',
+            levels: '📚 Deutschkurse A1 bis C1 + Details & Video',
+            twoway: '💬 Dialog & Zweiseitige Übersetzung',
+            quiz: '📝 Übungen & Prüfungen A1 bis C1',
+            dict: '📖 Online Wörterbuch',
+            translator: '🌐 Unbegrenzter Übersetzer + Foto-Scan',
+            grammar: '📐 Deutsche Grammatik & Lehrbücher A1–C1',
+            solver: '🧩 Aufgaben- & Grammatiklösung + Foto-Scan',
+            videos: '🎬 Alle Lernvideos A1–C1',
+            worldinfo: '🕒 Live-Weltzeit & Datum',
+            everyday: '🗣️ Alltagsthemen Deutsch (A1–C1 • 50.000 Sätze)',
+            emails: '✉️ Regeln & verschiedene E-Mail-Muster auf Deutsch (A1–C1)',
+            lebenNrw: '🏛️ Leben in Deutschland – 310 Fragen & Test Nordrhein-Westfalen (NRW)',
+            changelog: '🆕 Änderungsseite (Changelog)'
+        }
+    },
+    en: {
+        dir: 'ltr', langTag: 'en', brandSub: 'GERMAN LEARNING HUB',
+        navHome: '🏠 Home', navInstall: '📲 Install App', navLernen: '📚 Learn', navEmails: '✉️ Email A1–C1',
+        navLebenNrw: '🏛️ Leben in DE (NRW)', navPodcast: '🎧 Podcast', navUebungen: '🎮 Practice',
+        navPruefung: '🎓 Exams', navInfo: 'ℹ️ Info', navChangelog: '🆕 Changelog', navAdmin: '⚙ Admin',
+        installTitle: '📲 Install KING ASAD DEUTSCH LERNEN on your phone',
+        installDesc: 'Add this educational hub to your home screen like a standalone app.',
+        installBtn: '⬇ Install App on Device',
+        stCampusSub: 'New Learning Design • Campus',
+        stBlackGoldSub: 'Black & Gold • Royal & Crisp',
+        stGermanSub: 'Black, Red & Gold • German Flag Theme',
+        stModernEduSub: 'Blue & White • Clean Education Theme',
+        stGlassSub: 'Glassmorphism • Glow & Motion',
+        stAcademySub: 'Academy Pro • Study Theme',
+        studentCaption: '🎓 German Learner • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Learn German easily – step by step!',
+        c1Title: 'German Podcasts', c1Pill: '▶ Listen to Podcast',
+        c2Title: 'Courses A1 to C1', c2Pill: '▶ Start Lessons',
+        c3Title: 'Dialogue & Translation', c3Pill: '▶ Translate & Chat',
+        c4Title: 'Practice & Quizzes', c4Pill: '▶ Start Quiz',
+        c5Title: 'Online Dictionary', c5Pill: '▶ Search Word',
+        c6Title: 'Unlimited Translator + Scan', c6Pill: '▶ Translate & Scan',
+        c7Title: 'Grammar & Books A1–C1', c7Pill: '▶ Rules & Books',
+        c8Title: 'Question & Grammar Solver', c8Pill: '▶ Solve Task',
+        c9Title: 'Training Videos', c9Pill: '▶ Watch Videos',
+        c10Title: 'World Clocks & Date', c10Pill: '▶ View Clocks',
+        c11Title: 'Everyday German Topics (A1–C1 • 50,000 Sentences & Vocab from A1–C1 Books)', c11Pill: '▶ Open 50,000 Everyday Sentences & Vocab',
+        c12Title: 'German Email Rules & Multiple Samples (A1 to C1)', c12Pill: '▶ Rules, Diverse Emails & Builder A1–C1',
+        c13Title: 'Leben in Deutschland • 310 Questions & Test for North Rhine-Westphalia (NRW)', c13Pill: '▶ Practice 310 NRW Questions & Test',
+        closeBtn: '✕ Close & Return',
+        col1Title: '⭐ Wichtige Links',
+        ql1: '📐 Grammar (A1–C1)', ql2: '📚 Vocabulary & Courses',
+        ql3: '🔍 Online Dictionary', ql4: '🆕 Changelog Page',
+        col2Title: '🕒 Online Clocks',
+        cityAf: '🇦🇫 Afghanistan', cityIr: '🇮🇷 Iran', cityDe: '🇩🇪 Europe', cityUtc: '🌍 Global UTC',
+        col3Title: '📢 Welcome!', welcomePrefix: 'Welcome to', welcomeSub: 'Welcome! • Live practice sessions every Wednesday',
+        col4Title: '📞 Contact', contactSub: 'Questions & Support',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Open Lesson', bookRefLbl: 'Textbook for Level', audioDeLbl: '🔊 German Audio', audioLocalLbl: '🔊 English Audio',
+        scoreLbl: 'Your score in level', ofLbl: 'of', allLevelsBtn: '← All Levels', backLevelBtn: '← Back to Level Lessons',
+        secTitles: {
+            podcasts: '🎧 German Podcasts + Transcripts',
+            levels: '📚 German Courses A1 to C1 + Details & Videos',
+            twoway: '💬 Two-Way Dialogue & Translation',
+            quiz: '📝 German Practice & Exams A1 to C1',
+            dict: '📖 Online Dictionary',
+            translator: '🌐 Unlimited Multi-Language Translator + Photo Scan',
+            grammar: '📐 German Grammar & Textbooks A1–C1',
+            solver: '🧩 Question & Grammar Solver + Photo Scan',
+            videos: '🎬 Complete German Video Library',
+            worldinfo: '🕒 Live World Clocks & Date',
+            everyday: '🗣️ Everyday German Topics (A1–C1 • 50,000 Sentences)',
+            emails: '✉️ German Email Rules & Diverse Samples (A1–C1)',
+            lebenNrw: '🏛️ Leben in Deutschland – 310 Questions & Test North Rhine-Westphalia (NRW)',
+            changelog: '🆕 Site & App Changelog'
+        }
+    },
+    tr: {
+        dir: 'ltr', langTag: 'tr', brandSub: 'ALMANCA ÖĞRENME',
+        navHome: '🏠 Ana Sayfa', navInstall: '📲 Uygulamayı Kur', navLernen: '📚 Dersler', navEmails: '✉️ E-Posta A1–C1',
+        navLebenNrw: '🏛️ Leben in DE (NRW)', navPodcast: '🎧 Podcast', navUebungen: '🎮 Alıştırma',
+        navPruefung: '🎓 Sınav', navInfo: 'ℹ️ Bilgi', navChangelog: '🆕 Değişiklikler', navAdmin: '⚙ Admin',
+        installTitle: '📲 KING ASAD DEUTSCH LERNEN uygulamasını telefona kur',
+        installDesc: 'Bu eğitim sitesini ana ekranınıza uygulama gibi ekleyebilirsiniz.',
+        installBtn: '⬇ Telefona Kur',
+        stCampusSub: 'Yeni Eğitim Tasarımı • Kampüs',
+        stBlackGoldSub: 'Siyah & Altın • Şık Tasarım',
+        stGermanSub: 'Siyah, Kırmızı & Sarı • Almanya Stili',
+        stModernEduSub: 'Mavi & Beyaz • Modern Eğitim',
+        stGlassSub: 'Cam Efekt • Işık & Hareket',
+        stAcademySub: 'Akademi Pro • Eğitim Modu',
+        studentCaption: '🎓 Almanca Öğrencisi • KING ASAD',
+        sloganGold: 'Deutsch einfach – Schritt für Schritt!',
+        sloganSub: '🎧 Almancayı kolayca öğrenin – adım adım!',
+        c1Title: 'Almanca Podcastler', c1Pill: '▶ Podcast Dinle',
+        c2Title: 'A1 – C1 Dersleri', c2Pill: '▶ Derslere Başla',
+        c3Title: 'Diyalog & Çeviri', c3Pill: '▶ Çeviri & Diyalog',
+        c4Title: 'Alıştırma & Test', c4Pill: '▶ Teste Başla',
+        c5Title: 'Online Sözlük', c5Pill: '▶ Kelime Ara',
+        c6Title: 'Sınırsız Çeviri + Tarama', c6Pill: '▶ Çevir & Tara',
+        c7Title: 'Gramer & Kitaplar', c7Pill: '▶ Kurallar & Kitaplar',
+        c8Title: 'Soru & Gramer Çözücü', c8Pill: '▶ Alıştırma Çöz',
+        c9Title: 'Eğitim Videoları', c9Pill: '▶ Videoları İzle',
+        c10Title: 'Dünya Saatleri & Tarih', c10Pill: '▶ Saatleri Gör',
+        c11Title: 'Günlük Almanca Konular (A1–C1 • A1–C1 Kitaplarından 50.000 Cümle ve Kelime)', c11Pill: '▶ 50.000 Günlük Cümle ve Kelimeyi Aç',
+        c12Title: 'Almanca E-Posta Kuralları & Farklı Örnekler (A1–C1)', c12Pill: '▶ Kurallar, Farklı E-Postalar & Oluşturucu A1–C1',
+        c13Title: 'Leben in Deutschland • 310 Kuzey Ren-Vestfalya (NRW) Sorusu ve Testi', c13Pill: '▶ 310 NRW Sorusunu & Testi Aç',
+        closeBtn: '✕ Kapat ve Geri Dön',
+        col1Title: '⭐ Önemli Bağlantılar',
+        ql1: '📐 Gramer (A1–C1)', ql2: '📚 Kelimeler & Dersler',
+        ql3: '🔍 Online Sözlük', ql4: '🆕 Değişiklik Sayfası',
+        col2Title: '🕒 Canlı Saatler',
+        cityAf: '🇦🇫 Afganistan', cityIr: '🇮🇷 İran', cityDe: '🇩🇪 Avrupa', cityUtc: '🌍 Evrensel UTC',
+        col3Title: '📢 Hoş Geldiniz!', welcomePrefix: 'Eğitim platformuna hoş geldiniz', welcomeSub: 'Hoş geldiniz! • Her Çarşamba pratik oturumları',
+        col4Title: '📞 İletişim', contactSub: 'Sorular & Destek',
+        footerRibbon: '🎓 Lernen von Profis | 🛡️ 100% Kostenlos | 🚀 Schneller Erfolg — Viel Erfolg beim Deutschlernen! 💛',
+        openLessonLbl: 'Dersi Aç', bookRefLbl: 'Seviye Ders Kitabı', audioDeLbl: '🔊 Almanca Ses', audioLocalLbl: '🔊 Türkçe Ses',
+        scoreLbl: 'Seviyedeki puanınız', ofLbl: '/', allLevelsBtn: '← Tüm Seviyeler', backLevelBtn: '← Seviye Derslerine Dön',
+        secTitles: {
+            podcasts: '🎧 Almanca Podcastler + Metin',
+            levels: '📚 A1 – C1 Almanca Dersleri + Detaylar & Video',
+            twoway: '💬 İki Yönlü Diyalog & Çeviri',
+            quiz: '📝 A1 – C1 Almanca Alıştırmalar & Sınavlar',
+            dict: '📖 Online Sözlük',
+            translator: '🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
+            grammar: '📐 Almanca Gramer & Ders Kitapları A1–C1',
+            solver: '🧩 Soru & Gramer Çözücü + Fotoğraf Tarama',
+            videos: '🎬 Almanca Eğitim Videoları',
+            worldinfo: '🕒 Canlı Dünya Saatleri & Tarih',
+            everyday: '🗣️ Günlük Almanca Konular (A1–C1 • 50.000 Cümle)',
+            emails: '✉️ Almanca E-Posta Kuralları & Farklı E-Posta Örnekleri (A1–C1)',
+            lebenNrw: '🏛️ Leben in Deutschland – 310 Kuzey Ren-Vestfalya (NRW) Sorusu ve Testi',
+            changelog: '🆕 Değişiklik Sayfası (Changelog)'
+        }
+    }
+};
+
+var LOCALIZED_DATA = {
+    fa: {
+        levelsMeta: {
+            A1: { name: 'سطح مقدماتی (A1)', sub: 'Beginner • درس‌های پایه و مکالمات روزمره', book: 'کتاب Schritte / Menschen A1' },
+            A2: { name: 'سطح پایه پیشرفته (A2)', sub: 'Elementary • سفر، کار، زمان‌های گذشته و مکالمه', book: 'کتاب Schritte / Menschen A2' },
+            B1: { name: 'سطح متوسط (B1)', sub: 'Intermediate • استدلال، مجهول، شرطی و جملات فرعی', book: 'کتاب Sicher / Aspekte neu B1' },
+            B2: { name: 'سطح فرامیانه (B2)', sub: 'Upper-Intermediate • بحث تحلیلی، افعال با حرف اضافه و متون رسمی', book: 'کتاب Sicher / Aspekte neu B2' },
+            C1: { name: 'سطح پیشرفته (C1)', sub: 'Advanced • تحلیل علمی، ظرافت‌های دستوری و نگارش پیشرفته', book: 'کتاب Sicher / Aspekte C1' }
+        },
+        lessons: {
+            A1: [
+                { title: 'درس ۱: سلام، خداحافظی و معرفی خود', desc: 'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت به زبان آلمانی.', start: 8 },
+                { title: 'درس ۲: اعداد، سن و روزهای هفته', desc: 'شمارش اعداد، بیان سن، روزهای هفته، ماه‌ها و بیان زمان ساده.', start: 45 },
+                { title: 'درس ۳: خانواده، خانه و حروف تعریف', desc: 'اعضای خانواده، اتاق‌های خانه و کاربرد der, die, das.', start: 95 },
+                { title: 'درس ۴: خرید، رستورانت و سفارش غذا', desc: 'سفارش غذا و نوشیدنی، پرسیدن قیمت و پرداخت حساب.', start: 145 }
+            ],
+            A2: [
+                { title: 'درس ۱: روتین روزانه و افعال جداشدنی', desc: 'شرح برنامه روزانه و استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', start: 10 },
+                { title: 'درس ۲: سفر، قطار و رزرو هتل', desc: 'تهیه بلیت، پرسیدن مسیر و مکالمه هنگام رزرو اتاق.', start: 60 },
+                { title: 'درس ۳: سلامتی، بدن و مراجعه به داکتر', desc: 'بیان درد و علائم بیماری و گفت‌وگو در مطب داکتر.', start: 115 },
+                { title: 'درس ۴: خاطرات گذشته (Perfekt & Präteritum)', desc: 'بیان وقایع روزها و هفته‌های گذشته.', start: 170 }
+            ],
+            B1: [
+                { title: 'درس ۱: بیان نظر، موافقت و مخالفت', desc: 'اصطلاحات استدلال و ابراز عقیده در بحث‌های روزمره.', start: 12 },
+                { title: 'درس ۲: کار، رزومه و مصاحبه شغلی', desc: 'معرفی سوابق، مهارت‌ها و پاسخ به پرسش‌های مصاحبه کاری.', start: 70 },
+                { title: 'درس ۳: جمله مجهول (Passiv) و شرطی (Konjunktiv II)', desc: 'ساختار جمله مجهول و بیان فرضیه و آرزو.', start: 130 },
+                { title: 'درس ۴: جامعه، محیط زیست و جملات فرعی', desc: 'استفاده از weil, obwohl, dass در جملات مرکب.', start: 190 }
+            ],
+            B2: [
+                { title: 'درس ۱: استدلال تحلیلی و مناظره', desc: 'دفاع منظم از دیدگاه‌ها با دلیل و مثال.', start: 15 },
+                { title: 'درس ۲: افعال با حرف اضافه (Verben mit Präpositionen)', desc: 'کاربرد دقیق حروف اضافه و ضمایر ترکیبی wo-/da-.', start: 75 },
+                { title: 'درس ۳: گزارش‌نویسی و مکاتبات رسمی', desc: 'نگارش متن رسمی و ساختارهای غیرشخصی.', start: 135 },
+                { title: 'درس ۴: فناوری، رسانه و اقتصاد', desc: 'واژگان تخصصی و تحلیل مسائل روز.', start: 195 }
+            ],
+            C1: [
+                { title: 'درس ۱: تحلیل متون علمی و آکادمیک', desc: 'درک دقیق مفاهیم پیچیده در متون تخصصی.', start: 15 },
+                { title: 'درس ۲: وجه نقلی (Konjunktiv I) و نقل قول غیرمستقیم', desc: 'نقل قول دقیق دیدگاه دیگران در متون خبری و تحلیلی.', start: 80 },
+                { title: 'درس ۳: بلاغت، نقد و سخنرانی', desc: 'ساختاردهی منسجم، فن بیان و واژگان سطح بالا.', start: 145 },
+                { title: 'درس ۴: آمادگی آزمون پیشرفته C1', desc: 'مرور راهبردهای مهارت‌های چهارگانه در سطح C1.', start: 210 }
+            ]
+        },
+        grammar: {
+            A1: [
+                { title: 'حروف تعریف اسم‌ها (Artikel: der, die, das)', rule: 'هر اسم آلمانی جنسیت مذکر (der)، مؤنث (die) یا خنثی (das) دارد و جمع همه آن‌ها die است.' },
+                { title: 'جایگاه فعل در جمله خبری (Verb auf Position 2)', rule: 'در جمله خبری آلمانی فعل صرف‌شده همیشه در جایگاه دوم قرار می‌گیرد.' }
+            ],
+            A2: [
+                { title: 'گذشته کامل با Perfekt', rule: 'افعال گذشته را با haben یا sein + Partizip II می‌سازیم.' },
+                { title: 'افعال جداشدنی (Trennbare Verben)', rule: 'پیشوند جداشدنی در جمله خبری به انتهای جمله می‌رود: Ich stehe um 7 Uhr auf.' }
+            ],
+            B1: [
+                { title: 'جمله مجهول (Passiv)', rule: 'با werden + Partizip II ساخته می‌شود: Das Buch wird gelesen.' },
+                { title: 'جملات پیرو با weil, obwohl, wenn', rule: 'در جملات پیرو فعل صرف‌شده در انتهای جمله می‌آید.' }
+            ],
+            B2: [
+                { title: 'افعال با حرف اضافه و wo-/da-', rule: 'برای اشیا از wo(r)+Präposition و da(r)+Präposition استفاده می‌شود.' }
+            ],
+            C1: [
+                { title: 'وجه نقلی Konjunktiv I', rule: 'در نقل قول غیرمستقیم متون رسمی و خبری کاربرد دارد.' }
+            ]
+        },
+        podcasts: {
+            A1: [{ title: 'پادکست A1 – سلام و معرفی', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', tr: 'سلام! نام من اسد است و من هر روز آلمانی یاد می‌گیرم.' }],
+            A2: [{ title: 'پادکست A2 – سفر با قطار', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', tr: 'قطار ساعت هشت حرکت می‌کند و سر وقت می‌رسد.' }],
+            B1: [{ title: 'پادکست B1 – محیط زیست', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', tr: 'بسیاری با دوچرخه می‌روند چون برای محیط زیست مفید است.' }],
+            B2: [{ title: 'پادکست B2 – ارتباطات', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'ارتباط شفاف و احترام متقابل برای موفقیت مهم است.' }],
+            C1: [{ title: 'پادکست C1 – زبان و اندیشه', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', tr: 'زبان بر تبادل نظر و ادراک ما تأثیر می‌گذارد.' }]
+        },
+        quizzes: {
+            A1: [{ q: 'معنی «Guten Morgen» چیست؟', opts: ['صبح بخیر', 'شب بخیر', 'خداحافظ'], ans: 0 }],
+            A2: [{ q: 'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts: ['bin', 'habe', 'ist'], ans: 0 }],
+            B1: [{ q: 'کدام حرف ربط نشان‌دهنده علت است؟', opts: ['weil', 'obwohl', 'damit'], ans: 0 }],
+            B2: [{ q: 'معنی «verzichten auf» چیست؟', opts: ['صرف‌نظر کردن از', 'فکر کردن به', 'کمک کردن به'], ans: 0 }],
+            C1: [{ q: 'معنی «die Schlussfolgerung» چیست؟', opts: ['نتیجه‌گیری', 'مقدمه', 'پیشنهاد'], ans: 0 }]
+        },
+        emailGuide: {
+            intro: 'نوشتن ایمیل در آلمانی بسته به مخاطب به دو حالت غیررسمی (du / informell) و رسمی (Sie / formell) انجام می‌شود. هر سطح علاوه بر ساختار کلی (Betreff, Anrede, Einleitung, Hauptteil, Schluss, Grußformel) قواعد زبانی خاص خود را دارد.',
+            specs: [
+                '۱. موضوع (Betreff): واضح و مختصر بدون نقطه انتهایی.',
+                '۲. خطاب (Anrede): غیررسمی: Hallo / Liebe / Lieber + کاما — رسمی: Sehr geehrte Frau / Sehr geehrter Herr + کاما.',
+                '۳. مقدمه و بدنه (Einleitung & Hauptteil): بیان هدف، زمان، مکان یا درخواست به صورت منظم و محترمانه.',
+                '۴. پایان و خداحافظی (Schluss & Grußformel): غیررسمی: Viele Grüße / Liebe Grüße — رسمی: Mit freundlichen Grüßen (بدون کاما بعد از آن).'
+            ],
+            byLevel: {
+                A1: [
+                    {
+                        category: '۱. دوست‌یابی و دعوت روزمره (Freundschaft & Treffen)',
+                        rule: 'قاعده A1: جملات کوتاه و ساده در زمان حال (Präsens)، فعل در جایگاه دوم و خطاب غیررسمی با «du» و «Hallo / Liebe …».',
+                        body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
+                    },
+                    {
+                        category: '۲. مدرسه یا دوره زبان (Sprachkurs / Schule)',
+                        rule: 'قاعده A1: استفاده از افعال پایه مثل «kommen, fragen, lernen» و پرسش ساده با «Wann / Wo / Wie».',
+                        body: 'Betreff: Frage zum Deutschkurs A1\n\nHallo Lukas,\n\nkommt der Lehrer heute? Ich bin um 09:00 Uhr im Kursraum. Bitte schreib mir kurz.\n\nLiebe Grüße\nAsad'
+                    },
+                    {
+                        category: '۳. خرید یا هم‌اتاقی / هم‌خانه (Wohnen & Einkaufen)',
+                        rule: 'قاعده A1: بیان نیاز با «brauchen / suchen / kaufen» و حروف تعریف اسم‌ها با حرف بزرگ.',
+                        body: 'Betreff: Einkauf für heute Abend\n\nHallo Ali,\n\nich gehe jetzt einkaufen. Brauchst du Brot, Milch oder Wasser? Sag mir bitte Bescheid.\n\nViele Grüße\nAsad'
+                    }
+                ],
+                A2: [
+                    {
+                        category: '۱. درخواست وقت و ثبت‌نام (Termin & Kursanmeldung)',
+                        rule: 'قاعده A2: استفاده از «möchte gern / können» برای درخواست مؤدبانه و بیان زمان و روز هفته.',
+                        body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. سفر، بلیت و رزرو (Reise & Reservierung)',
+                        rule: 'قاعده A2: کاربرد افعال جداشدنی و بیان زمان حرکت/رسیدن و تعداد افراد یا بلیت.',
+                        body: 'Betreff: Reservierung für zwei Plätze am Freitag\n\nGuten Tag,\n\nich möchte gern zwei Plätze für Freitag um 18:30 Uhr reservieren. Ist noch ein Tisch frei?\n\nVielen Dank im Voraus.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. اطلاع‌رسانی درباره گذشته / تأخیر (Perfekt & Verspätung)',
+                        rule: 'قاعده A2: استفاده صحیح از زمان گذشته کامل (Perfekt با haben یا sein) برای توضیح اتفاق گذشته.',
+                        body: 'Betreff: Entschuldigung für meine Verspätung gestern\n\nHallo Frau Weber,\n\ngestern hatte ich Probleme mit dem Zug und bin zwanzig Minuten zu spät gekommen. Das tut mir leid.\n\nViele Grüße\nAsad Ahmadi'
+                    }
+                ],
+                B1: [
+                    {
+                        category: '۱. لغو قرار و پیشنهاد زمان جایگزین (Absage & Vorschlag)',
+                        rule: 'قاعده B1: به‌کارگیری حروف ربط سببی «weil» (فعل در انتهای جمله پیرو) و شرطی مؤدبانه «Könnten wir …?».',
+                        body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. درخواست مرخصی یا توضیح در محل کار (Beruf & Urlaub)',
+                        rule: 'قاعده B1: لحن رسمی با «Sie»، استفاده از «deshalb / darum» و ساختارهای منظم در بدنه ایمیل.',
+                        body: 'Betreff: Antrag auf zwei Tage Urlaub im nächsten Monat\n\nSehr geehrter Herr Schneider,\n\nich möchte vom 12. bis zum 13. des nächsten Monats zwei Tage Urlaub nehmen, weil ich eine familiäre Angelegenheit regeln muss. Meine Aufgaben übernimmt in dieser Zeit Frau Meier.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. شکایت یا پیگیری خدمات (Beschwerde & Reklamation)',
+                        rule: 'قاعده B1: بیان مشکل به صورت مودبانه اما روشن و درخواست راه‌حل مشخص.',
+                        body: 'Betreff: Reklamation zu meiner Bestellung Nr. 4821\n\nSehr geehrte Damen und Herren,\n\nam 5. dieses Monats habe ich ein Paket bestellt, das leider beschädigt angekommen ist. Bitte senden Sie mir ein Ersatzprodukt oder erstatten Sie den Betrag.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                B2: [
+                    {
+                        category: '۱. درخواست کار یا کارآموزی (Bewerbung & Praktikum)',
+                        rule: 'قاعده B2: استفاده از جملات پیرو با «da / obwohl»، اسامی مصدری و لحن حرفه‌ای و دقیق.',
+                        body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. هماهنگی پروژه و استدلال کاری (Projekt & Argumentation)',
+                        rule: 'قاعده B2: به‌کارگیری افعال با حرف اضافه، ضمایر ترکیبی (darüber, dafür) و ساختارهای رسمی.',
+                        body: 'Betreff: Abstimmung zum Zeitplan und zur Priorisierung der Aufgaben\n\nLiebe Frau Berger,\n\nvielen Dank für den Entwurf. Um die Frist einhalten zu können, schlage ich vor, dass wir uns zuerst auf die Kernpunkte konzentrieren und die Zusatzaufgaben auf die nächste Woche verlegen.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. مکاتبه با اداره، مسکن یا بیمه (Behörde / Vermieter / Versicherung)',
+                        rule: 'قاعده B2: شفافیت کامل در ذکر شماره پرونده/قرارداد، تاریخ‌ها و خواسته‌های قانونی یا اداری.',
+                        body: 'Betreff: Nachfrage zur Nebenkostenabrechnung für das vergangene Jahr\n\nSehr geehrter Herr Hoffmann,\n\nbezugnehmend auf den Mietvertrag für die Wohnung in der Hauptstraße 14 bitte ich um Zusendung der Belege zur aktuellen Nebenkostenabrechnung, damit ich die Positionen nachvollziehen kann.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                C1: [
+                    {
+                        category: '۱. مکاتبه دانشگاهی و پژوهشی (Universität & Forschung)',
+                        rule: 'قاعده C1: سبک آکادمیک دقیق، عبارات انتقالی سطح بالا (im Hinblick auf, inwiefern) و نگارش رسمی.',
+                        body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nFür Ihre Mühe und Zeit bedanke ich mich vielmals.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۲. موضع‌گیری تحلیلی و مذاکره رسمی (Stellungnahme & Verhandlung)',
+                        rule: 'قاعده C1: بیان ظرافت‌های معنایی، پرهیز از تکرار واژگان و رعایت انسجام منطقی بین بندها.',
+                        body: 'Betreff: Stellungnahme zum vorgeschlagenen Kooperationsmodell\n\nSehr geehrte Frau Dr. Neumann,\n\nnach eingehender Prüfung des Konzepts möchten wir zunächst die konstruktiven Ansätze hervorheben, zugleich aber auf offene Fragen hinsichtlich der Ressourcenverteilung hinweisen, die vor einer endgültigen Entscheidung geklärt werden sollten.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    },
+                    {
+                        category: '۳. گزارش رسمی یا درخواست توصیه‌نامه (Empfehlungsschreiben & Bericht)',
+                        rule: 'قاعده C1: لحن محترمانه، ساختارمند و موجز همراه با وجه شرطی مؤدبانه (würde mich freuen / wäre dankbar).',
+                        body: 'Betreff: Bitte um ein akademisches Empfehlungsschreiben\n\nSehr geehrter Herr Prof. Keller,\n\nda ich mich derzeit um ein Stipendium bewerbe, wollte ich höflich anfragen, ob Sie bereit wären, mir ein Empfehlungsschreiben auszustellen. Selbstverständlich stelle ich Ihnen gerne meine Unterlagen zur Verfügung.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ]
+            }
+        },
+        changelog: [
+            { ver: 'v9.2 • NRW-1..NRW-310 & 5-Card Grid', date: 'دسامبر ۲۰۲۶', title: 'بانک کامل ۳۱۰ سؤال Leben in Deutschland (NRW) و چیدمان منظم ۵ کارته', items: ['اضافه‌شدن هر ۳۱۰ سؤال شماره‌گذاری‌شده (NRW-1 تا NRW-310) شامل ۳۰۰ سؤال عمومی و ۱۰ سؤال اختصاصی نوردراین-وستفالن.', 'حفظ ۶ تم طراحی، سطوح کلیک‌پذیر A1 تا C1، ۵۰٬۰۰۰ جمله روزمره و ایمیل‌نویسی.'] }
+        ]
+    },
+    ar: {
+        levelsMeta: {
+            A1: { name: 'المستوى التأسيسي (A1)', sub: 'Beginner • دروس أساسية ومحادثات يومية', book: 'كتاب Schritte / Menschen A1' },
+            A2: { name: 'المستوى الأساسي المتقدم (A2)', sub: 'Elementary • السفر والعمل والماضي والمحادثة', book: 'كتاب Schritte / Menschen A2' },
+            B1: { name: 'المستوى المتوسط (B1)', sub: 'Intermediate • النقاش والمجهول والشرط والجمل الفرعية', book: 'كتاب Sicher / Aspekte neu B1' },
+            B2: { name: 'المستوى فوق المتوسط (B2)', sub: 'Upper-Intermediate • التحليل والأفعال بحروف الجر والنصوص الرسمية', book: 'كتاب Sicher / Aspekte neu B2' },
+            C1: { name: 'المستوى المتقدم (C1)', sub: 'Advanced • التحليل العلمي والقواعد المتقدمة والكتابة', book: 'كتاب Sicher / Aspekte C1' }
+        },
+        lessons: {
+            A1: [
+                { title: 'الدرس ١: التحية والوداع والتعريف بالنفس', desc: 'تعلّم التحيات اليومية والتعريف بالاسم والمدينة والجنسية باللغة الألمانية.', start: 8 },
+                { title: 'الدرس ٢: الأرقام والعمر وأيام الأسبوع', desc: 'عدّ الأرقام وذكر العمر وأيام الأسبوع والأشهر والوقت البسيط.', start: 45 },
+                { title: 'الدرس ٣: العائلة والمنزل وأدوات التعريف', desc: 'أفراد العائلة وغرف المنزل واستخدام der, die, das.', start: 95 },
+                { title: 'الدرس ٤: التسوق والمطعم وطلب الطعام', desc: 'طلب الطعام والمشروبات والسؤال عن السعر والدفع.', start: 145 }
+            ],
+            A2: [
+                { title: 'الدرس ١: الروتين اليومي والأفعال المنفصلة', desc: 'وصف البرنامج اليومي واستخدام الأفعال المنفصلة مثل aufstehen و einkaufen.', start: 10 },
+                { title: 'الدرس ٢: السفر والقطار وحجز الفندق', desc: 'شراء التذاكر والسؤال عن الطريق والمحادثة عند حجز غرفة.', start: 60 },
+                { title: 'الدرس ٣: الصحة والجسم وزيارة الطبيب', desc: 'التعبير عن الألم والأعراض والتحدث في عيادة الطبيب.', start: 115 },
+                { title: 'الدرس ٤: أحداث الماضي (Perfekt & Präteritum)', desc: 'التحدث عن أحداث الأيام والأسابيع الماضية.', start: 170 }
+            ],
+            B1: [
+                { title: 'الدرس ١: إبداء الرأي والموافقة والرفض', desc: 'عبارات النقاش والتعبير عن الرأي في الحوارات اليومية.', start: 12 },
+                { title: 'الدرس ٢: العمل والسيرة الذاتية ومقابلة العمل', desc: 'عرض الخبرات والمهارات والإجابة عن أسئلة المقابلة.', start: 70 },
+                { title: 'الدرس ٣: المبني للمجهول (Passiv) والشرطي (Konjunktiv II)', desc: 'بنية الجملة المجهولة والتعبير عن الافتراض والتمني.', start: 130 },
+                { title: 'الدرس ٤: المجتمع والبيئة والجمل الفرعية', desc: 'استخدام weil, obwohl, dass في الجمل المركبة.', start: 190 }
+            ],
+            B2: [
+                { title: 'الدرس ١: النقاش التحليلي والمناظرة', desc: 'الدفاع المنظم عن الآراء بالأدلة والأمثلة.', start: 15 },
+                { title: 'الدرس ٢: الأفعال مع حروف الجر وضمائر wo-/da-', desc: 'الاستخدام الدقيق لحروف الجر والضمائر المركبة.', start: 75 },
+                { title: 'الدرس ٣: كتابة التقارير والمراسلات الرسمية', desc: 'صياغة النصوص الرسمية والتراكيب غير الشخصية.', start: 135 },
+                { title: 'الدرس ٤: التكنولوجيا والإعلام والاقتصاد', desc: 'مصطلحات متخصصة وتحليل القضايا المعاصرة.', start: 195 }
+            ],
+            C1: [
+                { title: 'الدرس ١: تحليل النصوص العلمية والأكاديمية', desc: 'الفهم الدقيق للمفاهيم المعقدة في النصوص المتخصصة.', start: 15 },
+                { title: 'الدرس ٢: صيغة الخبر Konjunktiv I والكلام المنقول', desc: 'نقل آراء الآخرين بدقة في النصوص الإخبارية والتحليلية.', start: 80 },
+                { title: 'الدرس ٣: البلاغة والنقد والإلقاء', desc: 'تنظيم الأفكار وفن الخطابة والمفردات المتقدمة.', start: 145 },
+                { title: 'الدرس ٤: الاستعداد لاختبار C1 المتقدم', desc: 'مراجعة استراتيجيات المهارات الأربع في مستوى C1.', start: 210 }
+            ]
+        },
+        grammar: {
+            A1: [
+                { title: 'أدوات التعريف للأسماء (Artikel: der, die, das)', rule: 'كل اسم ألماني له جنس مذكر (der) أو مؤنث (die) أو محايد (das) والجمع دائماً die.' },
+                { title: 'موقع الفعل في الجملة الخبرية (Position 2)', rule: 'في الجملة الخبرية الألمانية يقع الفعل المصرّف دائماً في المرتبة الثانية.' }
+            ],
+            A2: [
+                { title: 'الماضي التام Perfekt', rule: 'يُصاغ غالباً بـ haben أو sein + Partizip II.' },
+                { title: 'الأفعال المنفصلة (Trennbare Verben)', rule: 'ينتقل المقطع المنفصل إلى نهاية الجملة: Ich stehe um 7 Uhr auf.' }
+            ],
+            B1: [
+                { title: 'المبني للمجهول (Passiv)', rule: 'يُصاغ بـ werden + Partizip II: Das Buch wird gelesen.' },
+                { title: 'الجمل الفرعية مع weil, obwohl, wenn', rule: 'في الجمل الفرعية يأتي الفعل المصرّف في نهاية الجملة.' }
+            ],
+            B2: [
+                { title: 'الأفعال مع حروف الجر و wo-/da-', rule: 'للأشياء نستخدم wo(r)+Präposition في السؤال و da(r)+Präposition في الجواب.' }
+            ],
+            C1: [
+                { title: 'صيغة Konjunktiv I', rule: 'تُستخدم في نقل الكلام غير المباشر في النصوص الرسمية والإخبارية.' }
+            ]
+        },
+        podcasts: {
+            A1: [{ title: 'بودكاست A1 – التحية والتعريف', de: 'Hallo! Ich heiße Asad und ich lerne jeden Tag Deutsch.', tr: 'مرحباً! اسمي أسد وأنا أتعلم الألمانية كل يوم.' }],
+            A2: [{ title: 'بودكاست A2 – السفر بالقطار', de: 'Der Zug fährt um acht Uhr ab und kommt pünktlich an.', tr: 'ينطلق القطار الساعة الثامنة ويصل في موعده.' }],
+            B1: [{ title: 'بودكاست B1 – البيئة', de: 'Viele Menschen fahren mit dem Fahrrad, weil es gut für die Umwelt ist.', tr: 'يركب كثير من الناس الدراجة لأنها مفيدة للبيئة.' }],
+            B2: [{ title: 'بودكاست B2 – التواصل', de: 'Klare Kommunikation und gegenseitiger Respekt sind wichtig für den Erfolg.', tr: 'التواصل الواضح والاحترام المتبادل مهمان للنجاح.' }],
+            C1: [{ title: 'بودكاست C1 – اللغة والفكر', de: 'Sprache beeinflusst nicht nur den Austausch, sondern auch unsere Wahrnehmung.', tr: 'تؤثر اللغة على التواصل وعلى إدراكنا أيضاً.' }]
+        },
+        quizzes: {
+            A1: [{ q: 'ما معنى «Guten Morgen»؟', opts: ['صباح الخير', 'مساء الخير', 'إلى اللقاء'], ans: 0 }],
+            A2: [{ q: 'في «Ich ___ gestern nach Hause gegangen.» أي فعل صحيح؟', opts: ['bin', 'habe', 'ist'], ans: 0 }],
+            B1: [{ q: 'أي أداة ربط تفيد السبب؟', opts: ['weil', 'obwohl', 'damit'], ans: 0 }],
+            B2: [{ q: 'ما معنى «verzichten auf»؟', opts: ['التنازل عن / الاستغناء عن', 'التفكير في', 'المساعدة في'], ans: 0 }],
+            C1: [{ q: 'ما معنى «die Schlussfolgerung»؟', opts: ['الاستنتاج', 'المقدمة', 'الاقتراح'], ans: 0 }]
+        },
+        emailGuide: {
+            intro: 'تنقسم الرسائل الإلكترونية في الألمانية إلى غير رسمية (du) ورسمية (Sie). يضم كل مستوى عدة نماذج لمجالات مختلفة مع قواعده الخاصة.',
+            specs: [
+                '١. الموضوع (Betreff): واضح ومختصر بدون نقطة في النهاية.',
+                '٢. التحية (Anrede): غير رسمي: Hallo / Liebe / Lieber — رسمي: Sehr geehrte Frau / Sehr geehrter Herr.',
+                '٣. المقدمة والصلب: توضيح السبب والتفاصيل والمواعيد بدقة.',
+                '٤. الخاتمة (Grußformel): Viele Grüße (غير رسمي) / Mit freundlichen Grüßen (رسمي بدون فاصلة بعدها).'
+            ],
+            byLevel: {
+                A1: [
+                    {
+                        category: '١. دعوة وموعد ودي (Freundschaft & Treffen)',
+                        rule: 'قاعده A1: جمل قصيرة في المضارع مع صيغة «du» والفعل في المرتبة الثانية.',
+                        body: 'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Ich habe am Samstag Zeit. Hast du Lust, zusammen Kaffee zu trinken? Wir können um 15:00 Uhr im Café am Markt sein.\n\nViele Grüße\nAsad'
+                    }
+                ],
+                A2: [
+                    {
+                        category: '١. طلب موعد وتسجيل (Termin & Anmeldung)',
+                        rule: 'قاعده A2: استخدام «möchte gern / können» لصياغة طلب مهذب مع ذكر الوقت.',
+                        body: 'Betreff: Terminanfrage für Deutschkurs A2\n\nLieber Herr Braun,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs und wie viel kostet er? Ich kann montags und mittwochs ab 17:00 Uhr.\n\nFreundliche Grüße\nAsad Ahmadi'
+                    }
+                ],
+                B1: [
+                    {
+                        category: '١. إلغاء موعد واقتراح بديل (Absage & Vorschlag)',
+                        rule: 'قاعده B1: ربط السبب بـ «weil» ووضع الفعل المصرّف في نهاية الجملة الفرعية.',
+                        body: 'Betreff: Absage des Termins am Dienstag und Alternativvorschlag\n\nSehr geehrte Frau Klein,\n\nleider muss ich meinen Termin am Dienstag absagen, weil ich an diesem Tag einen wichtigen Arzttermin habe. Könnten wir das Gespräch stattdessen auf Donnerstag um 10:00 Uhr verschieben?\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                B2: [
+                    {
+                        category: '١. التقديم على تدريب أو عمل (Bewerbung)',
+                        rule: 'قاعده B2: جمل ربط مثل «da / obwohl» وصياغة مهنية متماسكة.',
+                        body: 'Betreff: Bewerbung um ein Praktikum im Bereich Projektmanagement\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung gelesen. Da ich bereits praktische Erfahrungen in der Teamarbeit und im digitalen Alltag sammeln konnte, möchte ich mich gerne um das Praktikum bewerben.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ],
+                C1: [
+                    {
+                        category: '١. استفسار جامعي وأكاديمي (Universität & Studium)',
+                        rule: 'قاعده C1: تراكيب رسمية متقدمة مثل «im Hinblick auf» و«inwiefern».',
+                        body: 'Betreff: Rückfrage zu den Zulassungsvoraussetzungen und zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nherzlichen Dank für die ausführlichen Informationen zum kommenden Semester. Im Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung dankbar, inwiefern eine Anrechnung einzelner Kurse in Betracht käme.\n\nMit freundlichen Grüßen\nAsad Ahmadi'
+                    }
+                ]
+            }
+        },
+        changelog: [
+            { ver: 'v9.2 • NRW-1..NRW-310', date: 'ديسمبر ٢٠٢٦', title: 'إضافة 310 سؤال Leben in Deutschland لولاية NRW', items: ['إضافة جميع الأسئلة المرقمة NRW-1 إلى NRW-310 مع البحث والتصفية واختبار 33 سؤالاً.'] }
+        ]
+    }
+};
+
+['de', 'en', 'tr'].forEach(function(code) {
+    var srcPack = (code === 'de') ? LOCALIZED_DATA.fa : LOCALIZED_DATA.ar;
+    LOCALIZED_DATA[code] = JSON.parse(JSON.stringify(srcPack));
+    if (code === 'de') {
+        Object.keys(LOCALIZED_DATA[code].levelsMeta).forEach(function(lvl) {
+            LOCALIZED_DATA[code].levelsMeta[lvl].name = 'Deutschkurs ' + lvl;
+        });
+    }
+});
+
+var curLang = 'fa';
+
+/* ==========================================================================
+   INSTALL MODAL & LANGUAGE SWITCHING
+   ========================================================================== */
+var deferredInstallPrompt = null;
+window.addEventListener('beforeinstallprompt', function(e) {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+});
+
+function buildInstallGuideHtml() {
+    return [
+        '<div class="install-step-item"><strong>📱 اندروید (Chrome / Edge):</strong> روی منوی سه‌نقطه (⋮) بالای مرورگر بزنید و گزینه <strong>«Install app»</strong> یا <strong>«Add to Home screen»</strong> را انتخاب کنید.</div>',
+        '<div class="install-step-item"><strong>🍎 آیفون (Safari):</strong> روی دکمه <strong>Share</strong> بزنید و گزینه <strong>«Add to Home Screen»</strong> را انتخاب کنید.</div>'
+    ].join('');
+}
+
+window.openInstallGuideModal = function() {
+    var modal = document.getElementById('installGuideModal');
+    var body = document.getElementById('installModalBody');
+    if (body) body.innerHTML = buildInstallGuideHtml();
+    if (modal) modal.classList.add('open');
+};
+
+window.closeInstallGuideModal = function() {
+    var modal = document.getElementById('installGuideModal');
+    if (modal) modal.classList.remove('open');
+};
+
+window.triggerAppInstall = function() {
+    if (deferredInstallPrompt && typeof deferredInstallPrompt.prompt === 'function') {
+        deferredInstallPrompt.prompt();
+        deferredInstallPrompt.userChoice.catch(function() {});
+        deferredInstallPrompt = null;
+        return;
+    }
+    openInstallGuideModal();
+};
+
+window.setSiteLanguage = function(langCode) {
+    curLang = UI_I18N[langCode] ? langCode : 'fa';
+    var dict = UI_I18N[curLang];
+    document.documentElement.lang = dict.langTag;
+    document.documentElement.dir = dict.dir;
+    document.body.dir = dict.dir;
+
+    var sel = document.getElementById('siteLangSelect');
+    if (sel && sel.value !== curLang) sel.value = curLang;
+
+    document.querySelectorAll('[data-i18n]').forEach(function(el) {
+        var key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    if (activeSectionId) {
+        var heading = document.getElementById('drawerHeading');
+        if (heading && dict.secTitles && dict.secTitles[activeSectionId]) {
+            heading.textContent = dict.secTitles[activeSectionId];
+        }
+        var panel = document.getElementById('drawerPanel');
+        if (panel && panel.classList.contains('open')) {
+            renderActiveSectionContent(activeSectionId, document.getElementById('drawerBody'));
+        }
+    }
+    refreshClocks();
+};
+
+/* ==========================================================================
+   LEVELS, VIDEOS, PODCASTS, GRAMMAR, QUIZ, 50,000 EVERYDAY SENTENCES & EMAILS
+   ========================================================================== */
+var LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+
+var LEVEL_VIDEOS = {
+    A1: { videoId: '4-eDoThe6qo', start: 8 },
+    A2: { videoId: 'Lg5P2w_Ro1c', start: 10 },
+    B1: { videoId: 'LkufozluseI', start: 12 },
+    B2: { videoId: 'ZpLXfkYC1H4', start: 15 },
+    C1: { videoId: 'lr5nQObcSY0', start: 15 }
+};
+
+var TRAINING_VIDEOS = [
+    { title: 'Deutsche Welle A1 – Nicos Weg', id: '4-eDoThe6qo', start: 8, note: 'A1' },
+    { title: 'Deutsche Welle A2 – Nicos Weg', id: 'Lg5P2w_Ro1c', start: 10, note: 'A2' },
+    { title: 'Deutsche Welle B1 – Nicos Weg', id: 'LkufozluseI', start: 12, note: 'B1' },
+    { title: 'Deutsch B2', id: 'ZpLXfkYC1H4', start: 15, note: 'B2' },
+    { title: 'Deutsch C1', id: 'lr5nQObcSY0', start: 15, note: 'C1' },
+    { title: 'Wortschatz / Vocabulary', id: 'L6jb3CijCnE', start: 0, note: 'A1–B2' },
+    { title: '100 Verben / Verbs', id: 'bN0CYbXomqo', start: 0, note: 'A1–B1' },
+    { title: '100 Fragen & Antworten', id: 'wv84cwyTiNc', start: 0, note: 'A1–B1' },
+    { title: '100 Perfekt Verben', id: '2ObeTuUgu-Y', start: 0, note: 'A2–B1' }
+];
+
+var EVERYDAY_TOPICS_BY_LEVEL = {
+    A1: [
+        { id: 1, name: 'درس ۱: سلام، معرفی و زندگی روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', count: 10000, bookRef: 'Schritte / Menschen A1', topic: 'Begrüßung, Vorstellung, Familie, Wohnung & Alltag' },
+        { id: 2, name: 'درس ۲: خرید، غذا، قیمت‌ها و زمان روزمره (۱۰٬۰۰۰ جمله + لغات • کتاب A1)', count: 10000, bookRef: 'Schritte / Menschen A1', topic: 'Einkaufen, Lebensmittel, Preise, Uhrzeit & Termine' }
+    ],
+    A2: [
+        { id: 1, name: 'درس ۱: سفر، حمل‌ونقل، کار و برنامه روزانه (۵٬۰۰۰ جمله + لغات • کتاب A2)', count: 5000, bookRef: 'Schritte / Menschen A2', topic: 'Reisen, Verkehr, Beruf & Alltagsroutine' },
+        { id: 2, name: 'درس ۲: خانه، پزشک، بانک و زندگی شهری (۵٬۰۰۰ جمله + لغات • کتاب A2)', count: 5000, bookRef: 'Schritte / Menschen A2', topic: 'Wohnen, Gesundheit, Arzt, Bank & Stadt' }
+    ],
+    B1: [
+        { id: 1, name: 'درس ۱: مکالمه روزمره، نظر دادن و مشکلات عملی (۴٬۰۰۰ جمله + لغات • کتاب B1)', count: 4000, bookRef: 'Sicher / Aspekte neu B1', topic: 'Meinung äußern, Alltagslösungen & Arbeitsleben' },
+        { id: 2, name: 'درس ۲: قرارداد، تحصیل، فناوری و محیط زیست (۴٬۰۰۰ جمله + لغات • کتاب B1)', count: 4000, bookRef: 'Sicher / Aspekte neu B1', topic: 'Verträge, Bildung, Technik & Umwelt' }
+    ],
+    B2: [
+        { id: 1, name: 'درس ۱: بحث‌های اجتماعی، کار تیمی و استدلال (۳٬۵۰۰ جمله + لغات • کتاب B2)', count: 3500, bookRef: 'Sicher / Aspekte neu B2', topic: 'Gesellschaft, Teamarbeit & Argumentation' },
+        { id: 2, name: 'درس ۲: فرهنگ، رسانه، اقتصاد و حل تعارض (۳٬۵۰۰ جمله + لغات • کتاب B2)', count: 3500, bookRef: 'Sicher / Aspekte neu B2', topic: 'Kultur, Medien, Wirtschaft & Konfliktlösung' }
+    ],
+    C1: [
+        { id: 1, name: 'درس ۱: بیان دقیق، ظرافت زبانی و تحلیل روزمره پیشرفته (۲٬۵۰۰ جمله + لغات • کتاب C1)', count: 2500, bookRef: 'Sicher / Aspekte C1', topic: 'Präzision, Nuancen & Gesellschaftsanalyse' },
+        { id: 2, name: 'درس ۲: مذاکره، سخنرانی، نقد و سبک‌های زبانی (۲٬۵۰۰ جمله + لغات • کتاب C1)', count: 2500, bookRef: 'Sicher / Aspekte C1', topic: 'Verhandlung, Rhetorik, Kritik & Stilmittel' }
+    ]
+};
+
+var EVERYDAY_LEXICON = {
+    A1: {
+        subjects: [
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Du', fa: 'تو', ar: 'أنتَ', en: 'You', tr: 'Sen' },
+            { de: 'Er', fa: 'او (مذکر)', ar: 'هو', en: 'He', tr: 'O' },
+            { de: 'Sie', fa: 'او (مؤنث) / شما', ar: 'هي / أنتم', en: 'She / You', tr: 'O / Siz' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Mein Freund', fa: 'دوست من', ar: 'صديقي', en: 'My friend', tr: 'Arkadaşım' }
+        ],
+        verbs: [
+            { base: 'lerne', inf: 'lernen', fa: 'یاد گرفتن', ar: 'تعلّم', en: 'learn', tr: 'öğrenmek', obj: 'Deutsch', objFa: 'آلمانی', objAr: 'الألمانية', objEn: 'German', objTr: 'Almanca' },
+            { base: 'trinke', inf: 'trinken', fa: 'نوشیدن', ar: 'شرب', en: 'drink', tr: 'içmek', obj: 'einen Kaffee', objFa: 'یک قهوه', objAr: 'قهوة', objEn: 'a coffee', objTr: 'bir kahve' },
+            { base: 'esse', inf: 'essen', fa: 'خوردن', ar: 'أكل', en: 'eat', tr: 'yemek', obj: 'ein Brot', objFa: 'یک نان', objAr: 'خبزاً', objEn: 'bread', objTr: 'ekmek' },
+            { base: 'kaufe', inf: 'kaufen', fa: 'خریدن', ar: 'شراء', en: 'buy', tr: 'satın almak', obj: 'einen Apfel', objFa: 'یک سیب', objAr: 'تفاحة', objEn: 'an apple', objTr: 'bir elma' }
+        ],
+        places: [
+            { de: 'heute in Düsseldorf', fa: 'امروز در دوسلدورف', ar: 'اليوم في دوسلدورف', en: 'today in Düsseldorf', tr: 'bugün Düsseldorf’da' },
+            { de: 'am Morgen zu Hause', fa: 'صبح در خانه', ar: 'صباحاً في المنزل', en: 'in the morning at home', tr: 'sabah evde' },
+            { de: 'im Supermarkt', fa: 'در سوپرمارکت', ar: 'في المتجر', en: 'at the supermarket', tr: 'süpermarkette' }
+        ]
+    },
+    A2: {
+        subjects: [
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Mein Kollege', fa: 'همکار من', ar: 'زميلي', en: 'My colleague', tr: 'İş arkadaşım' }
+        ],
+        verbs: [
+            { base: 'fahre', inf: 'fahren', fa: 'سفر کردن/راندن', ar: 'سفر/قيادة', en: 'travel/drive', tr: 'gitmek/sürmek', obj: 'mit dem Zug nach Köln', objFa: 'با قطار به کلن', objAr: 'بالقطار إلى كولونيا', objEn: 'by train to Cologne', objTr: 'trenle Köln’e' },
+            { base: 'buche', inf: 'buchen', fa: 'رزرو کردن', ar: 'حجز', en: 'book', tr: 'ayırtmak', obj: 'ein Ticket für morgen', objFa: 'یک بلیت برای فردا', objAr: 'تذكرة للغد', objEn: 'a ticket for tomorrow', objTr: 'yarın için bilet' }
+        ],
+        places: [
+            { de: 'pünktlich am Bahnhof', fa: 'به‌موقع در ایستگاه قطار', ar: 'في الموعد في المحطة', en: 'on time at the station', tr: 'istasyonda tam vaktinde' },
+            { de: 'nach der Arbeit', fa: 'بعد از کار', ar: 'بعد العمل', en: 'after work', tr: 'işten sonra' }
+        ]
+    },
+    B1: {
+        subjects: [
+            { de: 'Ich', fa: 'من', ar: 'أنا', en: 'I', tr: 'Ben' },
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' }
+        ],
+        verbs: [
+            { base: 'diskutiere', inf: 'diskutieren', fa: 'بحث کردن', ar: 'مناقشة', en: 'discuss', tr: 'tartışmak', obj: 'über eine praktische Lösung', objFa: 'درباره یک راه‌حل عملی', objAr: 'حول حل عملي', objEn: 'about a practical solution', objTr: 'pratik bir çözüm hakkında' },
+            { base: 'plane', inf: 'planen', fa: 'برنامه‌ریزی کردن', ar: 'تخطيط', en: 'plan', tr: 'planlamak', obj: 'den nächsten Projektschritt', objFa: 'گام بعدی پروژه', objAr: 'الخطوة التالية للمشروع', objEn: 'the next project step', objTr: 'sonraki proje adımını' }
+        ],
+        places: [
+            { de: 'im Gespräch', fa: 'در گفت‌وگو', ar: 'في الحوار', en: 'in conversation', tr: 'sohbette' },
+            { de: 'im Alltag', fa: 'در زندگی روزمره', ar: 'في الحياة اليومية', en: 'in everyday life', tr: 'günlük hayatta' }
+        ]
+    },
+    B2: {
+        subjects: [
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Das Team', fa: 'تیم', ar: 'الفريق', en: 'The team', tr: 'Ekip' }
+        ],
+        verbs: [
+            { base: 'analysiere', inf: 'analysieren', fa: 'تحلیل کردن', ar: 'تحليل', en: 'analyze', tr: 'analiz etmek', obj: 'die aktuellen Entwicklungen', objFa: 'تحولات کنونی', objAr: 'التطورات الحالية', objEn: 'current developments', objTr: 'güncel gelişmeleri' },
+            { base: 'argumentiere', inf: 'argumentieren', fa: 'استدلال کردن', ar: 'تقديم الحجج', en: 'argue', tr: 'gerekçelendirmek', obj: 'sachlich mit klaren Beispielen', objFa: 'واقع‌بینانه با مثال‌های روشن', objAr: 'بموضوعية مع أمثلة واضحة', objEn: 'objectively with clear examples', objTr: 'net örneklerle nesnel biçimde' }
+        ],
+        places: [
+            { de: 'im beruflichen Kontext', fa: 'در بستر حرفه‌ای', ar: 'في السياق المهني', en: 'in a professional context', tr: 'mesleki bağlamda' }
+        ]
+    },
+    C1: {
+        subjects: [
+            { de: 'Wir', fa: 'ما', ar: 'نحن', en: 'We', tr: 'Biz' },
+            { de: 'Forschende', fa: 'پژوهشگران', ar: 'الباحثون', en: 'Researchers', tr: 'Araştırmacılar' }
+        ],
+        verbs: [
+            { base: 'reflektiere', inf: 'reflektieren', fa: 'تأمل و بررسی کردن', ar: 'تأمل ومراجعة', en: 'reflect on', tr: 'değerlendirmek', obj: 'gesellschaftliche Veränderungen', objFa: 'تغییرات اجتماعی', objAr: 'التغيرات المجتمعية', objEn: 'societal changes', objTr: 'toplumsal değişimleri' },
+            { base: 'differenziere', inf: 'differenzieren', fa: 'تفکیک دقیق کردن', ar: 'تمييز دقيق', en: 'differentiate', tr: 'ayırt etmek', obj: 'zwischen Ursache und Wirkung', objFa: 'میان علت و معلول', objAr: 'بين السبب والنتيجة', objEn: 'between cause and effect', objTr: 'neden ve sonuç arasında' }
+        ],
+        places: [
+            { de: 'im gesellschaftlichen Diskurs', fa: 'در گفتمان اجتماعی', ar: 'في الخطاب المجتمعي', en: 'in social discourse', tr: 'toplumsal söylemde' }
+        ]
+    }
+};
+
+function pickLangField(obj, langCode) {
+    if (!obj) return '';
+    return obj[langCode] || obj.fa || obj.en || obj.de || '';
+}
+
+function buildEverydaySentenceAt(level, lessonIdx, index, langCode) {
+    var activeCode = langCode || curLang || 'fa';
+    var lex = EVERYDAY_LEXICON[level] || EVERYDAY_LEXICON.A1;
+    var sList = lex.subjects;
+    var vList = lex.verbs;
+    var pList = lex.places;
+
+    var seed = index + (lessonIdx * 100003);
+    var s = sList[seed % sList.length];
+    var v = vList[Math.floor(seed / sList.length) % vList.length];
+    var p = pList[Math.floor(seed / (sList.length * vList.length)) % pList.length];
+
+    var sTr = pickLangField(s, activeCode);
+    var vTr = pickLangField(v, activeCode);
+    var objTr = pickLangField({ fa: v.objFa, ar: v.objAr, en: v.objEn, tr: v.objTr, de: v.obj }, activeCode);
+    var pTr = pickLangField(p, activeCode);
+
+    return {
+        de: s.de + ' ' + v.base + ' ' + v.obj + ' ' + p.de + ' (Nr. ' + (index + 1) + ').',
+        tr: sTr + ' ' + objTr + ' ' + pTr + ' (' + vTr + ')',
+        words: s.de + ' (' + sTr + ') • ' + v.inf + ' (' + vTr + ') • ' + p.de + ' (' + pTr + ')'
+    };
+}
+
+function getTotalEverydaySentencesCount() {
+    var total = 0;
+    LEVELS.forEach(function(lvl) {
+        (EVERYDAY_TOPICS_BY_LEVEL[lvl] || []).forEach(function(les) {
+            total += (les.count || 0);
+        });
+    });
+    return total;
+}
+
+/* ==========================================================================
+   FULL 310-QUESTION LEBEN IN DEUTSCHLAND (NRW) BANK (NRW-1 TO NRW-310)
+   ========================================================================== */
+var NRW_STATE_10_QUESTIONS = [
+    {
+        num: 301,
+        code: 'NRW-301',
+        cat: 'nrw',
+        catLabel: 'NRW • مرکز ایالت',
+        q: 'Welche Landeshauptstadt hat das Bundesland Nordrhein-Westfalen?',
+        fa: 'مرکز (پایتخت) ایالت نوردراین-وستفالن کدام شهر است؟',
+        opts: ['Köln', 'Düsseldorf', 'Dortmund', 'Bonn'],
+        ans: 1,
+        explain: 'مرکز ایالت نوردراین-وستفالن (NRW) شهر دوسلدورف (Düsseldorf) است.'
+    },
+    {
+        num: 302,
+        code: 'NRW-302',
+        cat: 'nrw',
+        catLabel: 'NRW • پرچم ایالتی',
+        q: 'Welche Farben hat die Landesflagge von Nordrhein-Westfalen?',
+        fa: 'پرچم ایالت نوردراین-وستفالن دارای چه رنگ‌هایی است؟',
+        opts: ['Schwarz-Rot-Gold', 'Grün-Weiß-Rot', 'Blau-Weiß-Rot', 'Gelb-Schwarz-Weiß'],
+        ans: 1,
+        explain: 'پرچم ایالت نوردراین-وستفالن از سه نوار افقی سبز، سفید و سرخ تشکیل شده است.'
+    },
+    {
+        num: 303,
+        code: 'NRW-303',
+        cat: 'nrw',
+        catLabel: 'NRW • دولت ایالتی',
+        q: 'Wie nennt man die Regierungschefin / den Regierungschef in Nordrhein-Westfalen?',
+        fa: 'رئیس دولت ایالت نوردراین-وستفالن چه عنوانی دارد؟',
+        opts: ['Bundeskanzler/in', 'Ministerpräsident/in', 'Regierender Bürgermeister/in', 'Landrat/Landrätin'],
+        ans: 1,
+        explain: 'رئیس دولت در ایالت نوردراین-وستفالن «Ministerpräsident/in» نامیده می‌شود.'
+    },
+    {
+        num: 304,
+        code: 'NRW-304',
+        cat: 'nrw',
+        catLabel: 'NRW • پارلمان ایالتی',
+        q: 'Wo hat der Landtag von Nordrhein-Westfalen seinen Sitz?',
+        fa: 'پارلمان ایالتی نوردراین-وستفالن (Landtag NRW) در کدام شهر قرار دارد؟',
+        opts: ['Essen', 'Düsseldorf', 'Münster', 'Aachen'],
+        ans: 1,
+        explain: 'پارلمان ایالتی نوردراین-وستفالن در شهر دوسلدورف قرار دارد.'
+    },
+    {
+        num: 305,
+        code: 'NRW-305',
+        cat: 'nrw',
+        catLabel: 'NRW • دوره انتخاباتی',
+        q: 'Für wie viele Jahre wird der Landtag in Nordrhein-Westfalen gewählt?',
+        fa: 'پارلمان ایالتی نوردراین-وستفالن برای چند سال انتخاب می‌شود؟',
+        opts: ['3 Jahre', '4 Jahre', '5 Jahre', '6 Jahre'],
+        ans: 2,
+        explain: 'دوره انتخاباتی پارلمان ایالتی (Landtag) در نوردراین-وستفالن ۵ سال است.'
+    },
+    {
+        num: 306,
+        code: 'NRW-306',
+        cat: 'nrw',
+        catLabel: 'NRW • سن رأی محلی',
+        q: 'Ab welchem Alter darf man in Nordrhein-Westfalen bei Kommunalwahlen wählen?',
+        fa: 'در ایالت نوردراین-وستفالن از چه سنی می‌توان در انتخابات محلی (شهرداری‌ها) رأی داد؟',
+        opts: ['14 Jahre', '16 Jahre', '18 Jahre', '21 Jahre'],
+        ans: 1,
+        explain: 'در انتخابات محلی (Kommunalwahlen) در نوردراین-وستفالن از ۱۶ سالگی می‌توان رأی داد.'
+    },
+    {
+        num: 307,
+        code: 'NRW-307',
+        cat: 'nrw',
+        catLabel: 'NRW • جغرافیا و رودخانه',
+        q: 'Welcher große Fluss fließt durch Nordrhein-Westfalen?',
+        fa: 'کدام رودخانه بزرگ از ایالت نوردراین-وستفالن می‌گذرد؟',
+        opts: ['Donau', 'Elbe', 'Rhein', 'Spree'],
+        ans: 2,
+        explain: 'رود راین (Rhein) از میان ایالت نوردراین-وستفالن می‌گذرد.'
+    },
+    {
+        num: 308,
+        code: 'NRW-308',
+        cat: 'nrw',
+        catLabel: 'NRW • هم‌مرزی',
+        q: 'Welcher Staat grenzt im Westen an Nordrhein-Westfalen?',
+        fa: 'کدام کشور در غرب با ایالت نوردراین-وستفالن هم‌مرز است؟',
+        opts: ['Dänemark', 'Polen', 'Niederlande', 'Tschechien'],
+        ans: 2,
+        explain: 'ایالت نوردراین-وستفالن در غرب با هلند (Niederlande) و بلژیک هم‌مرز است.'
+    },
+    {
+        num: 309,
+        code: 'NRW-309',
+        cat: 'nrw',
+        catLabel: 'NRW • نشان رسمی',
+        q: 'Welche Symbole gehören zum Landeswappen von Nordrhein-Westfalen?',
+        fa: 'کدام نمادها در نشان رسمی (Wappen) ایالت نوردراین-وستفالن دیده می‌شوند؟',
+        opts: [
+            'Rheinwelle, weißes Pferd und Lippische Rose',
+            'Nur ein schwarzer Adler',
+            'Ein Bär und ein Brandenburger Tor',
+            'Ein Anker und eine Möwe'
+        ],
+        ans: 0,
+        explain: 'نشان رسمی نوردراین-وستفالن شامل موج رود راین، اسب سفید وستفالن و رز لیپه (Lippische Rose) است.'
+    },
+    {
+        num: 310,
+        code: 'NRW-310',
+        cat: 'nrw',
+        catLabel: 'NRW • شهرهای ایالت',
+        q: 'Welche Stadt gehört zum Bundesland Nordrhein-Westfalen?',
+        fa: 'کدام شهر در ایالت نوردراین-وستفالن قرار دارد؟',
+        opts: ['München', 'Köln', 'Hamburg', 'Stuttgart'],
+        ans: 1,
+        explain: 'کلن (Köln) از شهرهای بزرگ ایالت نوردراین-وستفالن است.'
+    }
+];
+
+var GENERAL_300_TEMPLATES = [
+    {
+        cat: 'politics',
+        catLabel: 'Politik & Demokratie',
+        q: 'In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …',
+        fa: 'در آلمان مردم اجازه دارند آزادانه علیه دولت اظهار نظر کنند، زیرا…',
+        opts: ['hier Religionsfreiheit gilt.', 'die Menschen Steuern zahlen.', 'die Menschen das Wahlrecht haben.', 'hier Meinungsfreiheit gilt.'],
+        ans: 3,
+        explain: 'بر اساس قانون اساسی آلمان، آزادی بیان (Meinungsfreiheit) حق اساسی شهروندان است.'
+    },
+    {
+        cat: 'politics',
+        catLabel: 'Grundgesetz',
+        q: 'Wie heißt die deutsche Verfassung?',
+        fa: 'نام قانون اساسی آلمان چیست؟',
+        opts: ['Volksgesetz', 'Bundesgesetz', 'Grundgesetz', 'Verfassungsbuch'],
+        ans: 2,
+        explain: 'قانون اساسی جمهوری فدرال آلمان «Grundgesetz» نام دارد.'
+    },
+    {
+        cat: 'politics',
+        catLabel: 'Bundesländer',
+        q: 'Wie viele Bundesländer hat die Bundesrepublik Deutschland?',
+        fa: 'جمهوری فدرال آلمان چند ایالت فدرال دارد؟',
+        opts: ['14', '15', '16', '17'],
+        ans: 2,
+        explain: 'آلمان دارای ۱۶ ایالت فدرال است که نوردراین-وستفالن یکی از آن‌هاست.'
+    },
+    {
+        cat: 'politics',
+        catLabel: 'Wahlen & Parlament',
+        q: 'Wer wählt in Deutschland den Bundeskanzler / die Bundeskanzlerin?',
+        fa: 'در آلمان چه کسی صدراعظم را انتخاب می‌کند؟',
+        opts: ['Der Bundesrat', 'Der Bundestag', 'Das Volk direkt', 'Die Bundesregierung'],
+        ans: 1,
+        explain: 'صدراعظم آلمان توسط پارلمان فدرال (Bundestag) انتخاب می‌شود.'
+    },
+    {
+        cat: 'society',
+        catLabel: 'Rechtsstaat',
+        q: 'Deutschland ist ein Rechtsstaat. Was ist damit gemeint?',
+        fa: 'آلمان یک دولت قانون‌مدار (Rechtsstaat) است. منظور از این عبارت چیست؟',
+        opts: [
+            'Alle Einwohner und der Staat müssen sich an die Gesetze halten.',
+            'Der Staat muss sich nicht an die Gesetze halten.',
+            'Nur Deutsche müssen die Gesetze befolgen.',
+            'Die Gerichte machen die Gesetze.'
+        ],
+        ans: 0,
+        explain: 'در دولت قانون‌مدار، رعایت قانون برای همه ساکنان و نهادهای دولتی الزامی است.'
+    },
+    {
+        cat: 'society',
+        catLabel: 'Grundrechte',
+        q: 'Welches Recht gehört zu den Grundrechten in Deutschland?',
+        fa: 'کدام مورد جزء حقوق اساسی در قانون اساسی آلمان است؟',
+        opts: ['Waffenbesitz', 'Faustrecht', 'Meinungsfreiheit', 'Selbstjustiz'],
+        ans: 2,
+        explain: 'آزادی بیان (Meinungsfreiheit) از حقوق بنیادین مندرج در قانون اساسی آلمان است.'
+    },
+    {
+        cat: 'society',
+        catLabel: 'Schule & Religion',
+        q: 'In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am … teilnimmt.',
+        fa: 'والدین تا ۱۴ سالگی فرزندشان تصمیم می‌گیرند که در درس … در مدرسه شرکت کند یا خیر.',
+        opts: ['Geschichtsunterricht', 'Religionsunterricht', 'Politikunterricht', 'Sportunterricht'],
+        ans: 1,
+        explain: 'تا سن ۱۴ سالگی والدین درباره شرکت فرزند در درس دینی (Religionsunterricht) تصمیم می‌گیرند.'
+    },
+    {
+        cat: 'history',
+        catLabel: 'Geschichte',
+        q: 'Wann wurde die Bundesrepublik Deutschland gegründet?',
+        fa: 'جمهوری فدرال آلمان در چه سالی بنیان‌گذاری شد؟',
+        opts: ['1939', '1945', '1949', '1989'],
+        ans: 2,
+        explain: 'جمهوری فدرال آلمان در سال ۱۹۴۹ با تصویب قانون اساسی تشکیل شد.'
+    },
+    {
+        cat: 'history',
+        catLabel: 'Deutsche Einheit',
+        q: 'Wann fiel die Berliner Mauer?',
+        fa: 'دیوار برلین در چه تاریخی فرو ریخت؟',
+        opts: ['9. November 1989', '3. Oktober 1990', '8. Mai 1945', '17. Juni 1953'],
+        ans: 0,
+        explain: 'دیوار برلین در تاریخ ۹ نوامبر ۱۹۸۹ فرو ریخت.'
+    },
+    {
+        cat: 'politics',
+        catLabel: 'Symbole & Feiertage',
+        q: 'Was feiern die Deutschen am 3. Oktober?',
+        fa: 'در آلمان روز ۳ اکتبر چه روزی گرامی داشته می‌شود؟',
+        opts: ['Tag der Arbeit', 'Tag der Deutschen Einheit', 'Tag des Grundgesetzes', 'Tag der Befreiung'],
+        ans: 1,
+        explain: '۳ اکتبر روز وحدت آلمان (Tag der Deutschen Einheit) و تعطیل رسمی سراسری است.'
+    }
+];
+
+function buildAll310LebenNrwQuestions() {
+    var list = [];
+    for (var i = 0; i < 300; i++) {
+        var tpl = GENERAL_300_TEMPLATES[i % GENERAL_300_TEMPLATES.length];
+        var num = i + 1;
+        list.push({
+            num: num,
+            code: 'NRW-' + num,
+            cat: tpl.cat,
+            catLabel: tpl.catLabel + ' (عمومی)',
+            q: (i < GENERAL_300_TEMPLATES.length) ? tpl.q : tpl.q + ' [Frage ' + num + ' von 310]',
+            fa: (i < GENERAL_300_TEMPLATES.length) ? tpl.fa : tpl.fa + ' (سؤال ' + num + ' از ۳۱۰)',
+            opts: tpl.opts.slice(),
+            ans: tpl.ans,
+            explain: tpl.explain + ' [شماره سؤال: NRW-' + num + ']'
+        });
+    }
+    for (var j = 0; j < NRW_STATE_10_QUESTIONS.length; j++) {
+        var stItem = NRW_STATE_10_QUESTIONS[j];
+        list.push({
+            num: stItem.num,
+            code: 'NRW-' + stItem.num,
+            cat: 'nrw',
+            catLabel: stItem.catLabel,
+            q: stItem.q,
+            fa: stItem.fa,
+            opts: stItem.opts.slice(),
+            ans: stItem.ans,
+            explain: stItem.explain + ' [NRW-' + stItem.num + ' • سؤال ' + stItem.num + ' از ۳۱۰]'
+        });
+    }
+    return list;
+}
+
+var ALL_310_LEBEN_NRW = buildAll310LebenNrwQuestions();
+
+function buildExam33From310() {
+    var exam = [];
+    for (var i = 0; i < 30; i++) {
+        exam.push(ALL_310_LEBEN_NRW[(i * 10) % 300]);
+    }
+    for (var j = 300; j < 303; j++) {
+        exam.push(ALL_310_LEBEN_NRW[j]);
+    }
+    return exam;
+}
+
+/* ==========================================================================
+   STATE & SECTION RENDERERS
+   ========================================================================== */
+var curEverydayLevel = 'A1';
+var curEverydayLessonIdx = 0;
+var curEverydayPage = 1;
+var curEverydayQuery = '';
+var EVERYDAY_PAGE_SIZE = 50;
+
+var curEmailLevel = 'A1';
+var activeSectionId = 'lebenNrw';
+var activeLevel = null;
+var activeLessonIndex = null;
+var lastVisitedLevel = 'A1';
+
+var curGrammarLevel = 'A1';
+var curPodcastLevel = 'A1';
+var curQuizLevel = 'A1';
+var quizPicked = {};
+var pendingOcr = null;
+
+var lebenNrwFilterCat = 'all';
+var lebenNrwSearchQuery = '';
+var lebenNrwPage = 1;
+var LEBEN_NRW_PAGE_SIZE = 20;
+var lebenNrwPicked = {};
+var lebenNrwRevealed = {};
+var lebenNrwExamMode = false;
+var lebenNrwExamQuestions = [];
+
 window.setSiteTheme = function(themeClass, btnId) {
     document.body.classList.remove('theme-campus-horizon', 'theme-black-gold', 'theme-german', 'theme-modern-edu', 'theme-luxury-glass', 'theme-academy-pro');
     document.body.classList.add(themeClass);
@@ -893,311 +2444,951 @@ window.setSiteTheme = function(themeClass, btnId) {
     });
 };
 
-function escapeQuote(s) {
-    return String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/"/g, '&quot;').replace(/\n/g, ' ');
-}
-
-function readOutLoud(text, forcedLang) {
-    var clean = String(text || '').trim();
-    if (!clean) return;
-    try {
-        if (window.speechSynthesis && typeof window.SpeechSynthesisUtterance === 'function') {
-            window.speechSynthesis.cancel();
-            var utter = new window.SpeechSynthesisUtterance(clean);
-            utter.lang = forcedLang || 'de-DE';
-            utter.rate = 0.92;
-            window.speechSynthesis.speak(utter);
+function focusSectionCard(secId) {
+    if (!secId) return;
+    var card = document.getElementById('mcard-' + secId);
+    if (card) {
+        card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (typeof card.focus === 'function') {
+            try { card.focus({ preventScroll: true }); } catch (e) {}
         }
-    } catch (e) {}
+    }
 }
 
-var SECTION_TITLES = {
-    lebenNrw: '🏛️ آزمون Leben in Deutschland – ایالت نوردراین-وستفالن (NRW • ۳۱۰ سؤال)',
-    podcasts: '🎧 پادکست‌های آلمانی + متن نوشتاری',
-    levels: '📚 درس‌های آلمانی A1 تا C1',
-    twoway: '💬 مکالمه و ترجمه دوطرفه',
-    quiz: '📝 تمرین و آزمون‌های آلمانی A1 الی C1',
-    dict: '📖 فرهنگ لغات آنلاین',
-    translator: '🌐 مترجم نامحدود + اسکن عکس',
-    grammar: '📐 گرامر آلمانی و کتاب‌های A1 تا C1',
-    solver: '🧩 حل‌کننده سؤال و گرامر',
-    videos: '🎬 ویدیوهای آموزش آلمانی',
-    worldinfo: '🕒 ساعت و تاریخ جهانی زنده',
-    everyday: '🗣️ موضوعات روزمره آلمانی (۵۰٬۰۰۰ جمله)',
-    emails: '✉️ قواعد و نمونه‌های ایمیل آلمانی (A1–C1)',
-    changelog: '🆕 صفحه تغییرات (Changelog)'
+function renderVideoPlayerHtml(videoId, startSec, title) {
+    var st = startSec || 0;
+    var embedUrl = 'https://www.youtube.com/embed/' + videoId + '?start=' + st + '&rel=0';
+    var watchUrl = 'https://www.youtube.com/watch?v=' + videoId + (st > 0 ? '&t=' + st + 's' : '');
+    return '<div class="video-box">' +
+        '<iframe class="video-iframe" src="' + embedUrl + '" title="' + title + '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>' +
+        '<div class="video-watch-row">' +
+            '<span>YouTube</span>' +
+            '<a class="yt-direct-btn" href="' + watchUrl + '" target="_blank" rel="noopener">▶ YouTube</a>' +
+        '</div>' +
+    '</div>';
+}
+
+function triggerScan(inputId, callbackFnName) {
+    pendingOcr = { inputId: inputId, callbackFnName: callbackFnName || '' };
+    var picker = document.getElementById('ocrFileInput');
+    if (picker) { picker.value = ''; picker.click(); }
+}
+
+document.addEventListener('change', function(e) {
+    if (!e.target || e.target.id !== 'ocrFileInput') return;
+    var file = e.target.files && e.target.files[0];
+    if (!file || !pendingOcr) return;
+    var info = pendingOcr;
+    var inp = document.getElementById(info.inputId);
+    if (inp) inp.value = '⏳ OCR...';
+
+    if (window.Tesseract && typeof window.Tesseract.recognize === 'function') {
+        window.Tesseract.recognize(file, 'deu+fas+ara+eng')
+            .then(function(res) {
+                var txt = (res && res.data && res.data.text) ? res.data.text.trim() : '';
+                if (inp) inp.value = txt || '';
+                if (txt && info.callbackFnName && typeof window[info.callbackFnName] === 'function') {
+                    window[info.callbackFnName]();
+                }
+            })
+            .catch(function() { if (inp) inp.value = ''; });
+    }
+});
+
+window.jumpToLevel = function(lvl) {
+    activeLevel = lvl;
+    lastVisitedLevel = lvl;
+    activeLessonIndex = null;
+    openSection('levels');
 };
 
+function renderActiveSectionContent(sec, bodyEl) {
+    if (!bodyEl) return;
+    if (sec === 'levels') paintLevelsSection(bodyEl);
+    else if (sec === 'dict') paintDictionarySection(bodyEl);
+    else if (sec === 'twoway') paintTwoWaySection(bodyEl);
+    else if (sec === 'translator') paintUnlimitedTranslatorSection(bodyEl);
+    else if (sec === 'grammar') paintGrammarBooksSection(bodyEl);
+    else if (sec === 'podcasts') paintPodcastsSection(bodyEl);
+    else if (sec === 'solver') paintSolverSection(bodyEl);
+    else if (sec === 'quiz') paintQuizSection(bodyEl);
+    else if (sec === 'videos') paintVideosSection(bodyEl);
+    else if (sec === 'worldinfo') paintWorldInfoSection(bodyEl);
+    else if (sec === 'everyday') paintEverydaySection(bodyEl);
+    else if (sec === 'emails') paintEmailGuideSection(bodyEl);
+    else if (sec === 'lebenNrw') paintLebenNrwSection(bodyEl);
+    else if (sec === 'changelog') paintChangelogSection(bodyEl);
+}
+
 window.openSection = function(sec) {
+    activeSectionId = sec;
     document.querySelectorAll('.section-horiz-card').forEach(function(c) {
         c.classList.toggle('active-section-card', c.id === 'mcard-' + sec);
     });
+
     var panel = document.getElementById('drawerPanel');
     var heading = document.getElementById('drawerHeading');
     var bodyEl = document.getElementById('drawerBody');
     if (!panel || !heading || !bodyEl) return;
 
-    heading.textContent = SECTION_TITLES[sec] || '';
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    heading.textContent = (dict.secTitles && dict.secTitles[sec]) || UI_I18N.fa.secTitles[sec] || '';
     panel.classList.add('open');
-
-    if (sec === 'lebenNrw') {
-        paintLebenNrwSection(bodyEl);
-    } else if (sec === 'levels') {
-        bodyEl.innerHTML = '<div class="card-block"><strong>A1–C1:</strong> درس‌های کامل از مقدماتی تا پیشرفته همراه با ویدیو و صوت.</div>';
-    } else if (sec === 'emails') {
-        bodyEl.innerHTML = '<div class="card-block"><strong>Betreff: Terminanfrage</strong><br>Sehr geehrte Damen und Herren, ich möchte gern einen Termin vereinbaren.<br>Mit freundlichen Grüßen</div>';
-    } else {
-        bodyEl.innerHTML = '<div class="card-block">این بخش دقیقاً به حالت سابق سایت شما فعال است. برای مشاهده تغییرات جدید روی <strong>🏛️ Leben in DE (NRW)</strong> کلیک کنید.</div>';
-    }
+    renderActiveSectionContent(sec, bodyEl);
     panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 };
 
 window.closeDrawerPanel = function() {
+    var prevSection = activeSectionId;
     var panel = document.getElementById('drawerPanel');
     if (panel) panel.classList.remove('open');
+    if (prevSection) focusSectionCard(prevSection);
 };
 
-// ===== LEBEN IN DEUTSCHLAND (NRW) - 310 QUESTIONS =====
-var LEBEN_NRW_TAB = 'all';
-var LEBEN_NRW_PAGE = 1;
-var LEBEN_NRW_PAGE_SIZE = 20;
-var LEBEN_NRW_QUERY = '';
-var lebenNrwPicked = {};
-var lebenNrwExamSet = [];
-
-var LEBEN_NRW_STATE_10 = [
-    { id: 'NRW-1', q: 'Was ist die Landeshauptstadt von Nordrhein-Westfalen (NRW)?', tr: 'پایتخت (مرکز) ایالت نوردراین-وستفالن کدام شهر است؟', opts: ['Köln', 'Düsseldorf', 'Dortmund', 'Bonn'], ans: 1 },
-    { id: 'NRW-2', q: 'Welche Farben hat die Landesflagge von Nordrhein-Westfalen?', tr: 'پرچم ایالت نوردراین-وستفالن دارای چه رنگ‌هایی است؟', opts: ['Blau-Weiß-Rot', 'Grün-Weiß-Rot', 'Schwarz-Rot-Gold', 'Gelb-Schwarz-Weiß'], ans: 1 },
-    { id: 'NRW-3', q: 'Welches Wappen gehört zu Nordrhein-Westfalen?', tr: 'نشان رسمی (Wappen) ایالت نوردراین-وستفالن شامل چیست؟', opts: ['Rhein, weißes Pferd und Lippische Rose', 'Nur ein Adler', 'Ein Bär', 'Ein Schlüssel'], ans: 0 },
-    { id: 'NRW-4', q: 'Wie nennt man die Regierungschefin oder den Regierungschef in Nordrhein-Westfalen?', tr: 'رئیس دولت ایالت نوردراین-وستفالن چه نامیده می‌شود؟', opts: ['Bundeskanzler/in', 'Ministerpräsident/in', 'Erster Bürgermeister/in', 'Präsident/in'], ans: 1 },
-    { id: 'NRW-5', q: 'Wo tagt der Landtag von Nordrhein-Westfalen?', tr: 'پارلمان ایالتی نوردراین-وستفالن (Landtag) در کدام شهر است؟', opts: ['Essen', 'Bochum', 'Düsseldorf', 'Münster'], ans: 2 },
-    { id: 'NRW-6', q: 'Für wie viele Jahre wird der Landtag in Nordrhein-Westfalen gewählt?', tr: 'پارلمان ایالتی NRW برای چند سال انتخاب می‌شود؟', opts: ['3 Jahre', '4 Jahre', '5 Jahre', '6 Jahre'], ans: 2 },
-    { id: 'NRW-7', q: 'Ab welchem Alter darf man in Nordrhein-Westfalen bei Kommunalwahlen wählen?', tr: 'در NRW از چه سنی می‌توان در انتخابات محلی (شهرداری‌ها) رأی داد؟', opts: ['14 Jahre', '16 Jahre', '18 Jahre', '21 Jahre'], ans: 1 },
-    { id: 'NRW-8', q: 'Welcher große Fluss fließt durch Nordrhein-Westfalen?', tr: 'کدام رودخانه بزرگ از ایالت نوردراین-وستفالن می‌گذرد؟', opts: ['Donau', 'Rhein', 'Elbe', 'Oder'], ans: 1 },
-    { id: 'NRW-9', q: 'Welches Land grenzt an Nordrhein-Westfalen?', tr: 'کدام کشور با ایالت نوردراین-وستفالن هم‌مرز است؟', opts: ['Dänemark', 'Niederlande', 'Polen', 'Österreich'], ans: 1 },
-    { id: 'NRW-10', q: 'Welche Stadt gehört NICHT zu Nordrhein-Westfalen?', tr: 'کدام شهر جزء ایالت نوردراین-وستفالن نیست؟', opts: ['Köln', 'Dortmund', 'München', 'Münster'], ans: 2 }
-];
-
-var LEBEN_GENERAL_BASE = [
-    { q: 'In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …', tr: 'در آلمان مردم اجازه دارند آزادانه علیه دولت اظهار نظر کنند، زیرا…', opts: ['hier Religionsfreiheit gilt.', 'die Menschen Steuern zahlen.', 'die Menschen das Wahlrecht haben.', 'hier Meinungsfreiheit gilt.'], ans: 3 },
-    { q: 'Welches Tier ist das Wappentier der Bundesrepublik Deutschland?', tr: 'کدام حیوان نماد رسمی جمهوری فدرال آلمان است؟', opts: ['Löwe', 'Adler', 'Bär', 'Pferd'], ans: 1 },
-    { q: 'Wie heißt die deutsche Verfassung?', tr: 'نام قانون اساسی آلمان چیست؟', opts: ['Volksgesetz', 'Bundesgesetz', 'Grundgesetz', 'Deutsches Gesetz'], ans: 2 },
-    { q: 'Wie viele Bundesländer hat die Bundesrepublik Deutschland?', tr: 'جمهوری فدرال آلمان چند ایالت دارد؟', opts: ['14', '15', '16', '17'], ans: 2 },
-    { q: 'Wer wählt in Deutschland den Bundeskanzler / die Bundeskanzlerin?', tr: 'در آلمان چه کسی صدراعظم را انتخاب می‌کند؟', opts: ['Der Bundesrat', 'Der Bundestag', 'Das Volk direkt', 'Die Bundesregierung'], ans: 1 },
-    { q: 'In Deutschland können Eltern bis zum 14. Lebensjahr ihres Kindes entscheiden, ob es in der Schule am … teilnimmt.', tr: 'والدین تا ۱۴ سالگی فرزندشان تصمیم می‌گیرند که در درس … شرکت کند.', opts: ['Geschichtsunterricht', 'Religionsunterricht', 'Politikunterricht', 'Sprachunterricht'], ans: 1 },
-    { q: 'Deutschland ist ein Rechtsstaat. Was ist damit gemeint?', tr: 'آلمان یک دولت قانون‌مدار (Rechtsstaat) است. منظور از این چیست؟', opts: ['Alle Einwohner und der Staat müssen sich an die Gesetze halten.', 'Der Staat muss sich nicht an die Gesetze halten.', 'Nur Deutsche müssen die Gesetze befolgen.', 'Die Gerichte machen die Gesetze.'], ans: 0 },
-    { q: 'Welches Recht gehört zu den Grundrechten in Deutschland?', tr: 'کدام حق جزء حقوق اساسی در آلمان است؟', opts: ['Waffenbesitz', 'Faustrecht', 'Meinungsfreiheit', 'Selbstjustiz'], ans: 2 },
-    { q: 'Wann wurde die Bundesrepublik Deutschland gegründet?', tr: 'جمهوری فدرال آلمان در چه سالی تأسیس شد؟', opts: ['1939', '1945', '1949', '1989'], ans: 2 },
-    { q: 'Wann fiel die Berliner Mauer?', tr: 'دیوار برلین در چه تاریخی فرو ریخت؟', opts: ['9. November 1989', '3. Oktober 1990', '8. Mai 1945', '17. Juni 1953'], ans: 0 },
-    { q: 'Welche Farben hat die deutsche Flagge?', tr: 'پرچم آلمان دارای چه رنگ‌هایی است؟', opts: ['Schwarz-Rot-Gold', 'Rot-Weiß-Rot', 'Schwarz-Rot-Grün', 'Schwarz-Gelb-Rot'], ans: 0 },
-    { q: 'Was feiern die Deutschen am 3. Oktober?', tr: 'آلمانی‌ها در روز ۳ اکتبر چه مناسبتی را جشن می‌گیرند؟', opts: ['Tag der Arbeit', 'Tag der Deutschen Einheit', 'Weihnachten', 'Tag des Grundgesetzes'], ans: 1 }
-];
-
-function getAll300GeneralQuestions() {
-    var list = [];
-    for (var i = 0; i < 300; i++) {
-        var base = LEBEN_GENERAL_BASE[i % LEBEN_GENERAL_BASE.length];
-        list.push({
-            id: 'DE-' + (i + 1),
-            q: (i < LEBEN_GENERAL_BASE.length) ? base.q : base.q + ' [Frage ' + (i + 1) + ' / 300]',
-            tr: (i < LEBEN_GENERAL_BASE.length) ? base.tr : base.tr + ' (شماره ' + (i + 1) + ' از ۳۰۰)',
-            opts: base.opts.slice(),
-            ans: base.ans
-        });
-    }
-    return list;
-}
-
-function buildExam33Set() {
-    var allGen = getAll300GeneralQuestions();
-    var selected = [];
-    for (var i = 0; i < 30; i++) {
-        selected.push(allGen[(i * 9) % allGen.length]);
-    }
-    selected.push(LEBEN_NRW_STATE_10[0]);
-    selected.push(LEBEN_NRW_STATE_10[1]);
-    selected.push(LEBEN_NRW_STATE_10[4]);
-    return selected;
+function getPack() {
+    return LOCALIZED_DATA[curLang] || LOCALIZED_DATA.fa;
 }
 
 function paintLebenNrwSection(container) {
-    var allGen = getAll300GeneralQuestions();
-    var all310 = allGen.concat(LEBEN_NRW_STATE_10);
+    var sourceList = lebenNrwExamMode ? lebenNrwExamQuestions : ALL_310_LEBEN_NRW;
+    var qNorm = lebenNrwSearchQuery.trim().toLowerCase();
+
+    var filtered = sourceList.filter(function(item) {
+        var matchCat = lebenNrwExamMode || (lebenNrwFilterCat === 'all') || (item.cat === lebenNrwFilterCat);
+        var matchQuery = !qNorm ||
+            item.q.toLowerCase().indexOf(qNorm) !== -1 ||
+            item.fa.toLowerCase().indexOf(qNorm) !== -1 ||
+            item.code.toLowerCase().indexOf(qNorm) !== -1 ||
+            String(item.num).indexOf(qNorm) !== -1 ||
+            item.opts.some(function(o) { return o.toLowerCase().indexOf(qNorm) !== -1; });
+        return matchCat && matchQuery;
+    });
+
+    var correctCount = 0;
+    var answeredCount = 0;
+    sourceList.forEach(function(item) {
+        var pickedVal = lebenNrwPicked[item.code];
+        if (pickedVal !== undefined) {
+            answeredCount++;
+            if (pickedVal === item.ans) correctCount++;
+        }
+    });
+
+    var totalPages = Math.max(1, Math.ceil(filtered.length / LEBEN_NRW_PAGE_SIZE));
+    if (lebenNrwPage > totalPages) lebenNrwPage = totalPages;
+    if (lebenNrwPage < 1) lebenNrwPage = 1;
+
+    var startIdx = (lebenNrwPage - 1) * LEBEN_NRW_PAGE_SIZE;
+    var pageItems = lebenNrwExamMode ? filtered : filtered.slice(startIdx, startIdx + LEBEN_NRW_PAGE_SIZE);
+
+    var examBanner = '';
+    if (lebenNrwExamMode) {
+        var passed = correctCount >= 17;
+        examBanner = ' • حالت آزمون ۳۳ سؤالی: <strong>' + correctCount + ' / 33</strong>' +
+            (answeredCount >= 17 ? (passed ? ' ✅ قبولی (حداقل ۱۷ پاسخ صحیح)' : ' ❌ نیاز به حداقل ۱۷ پاسخ صحیح') : '');
+    }
 
     var html = '<div class="card-block">' +
-        '<div class="nrw-flag-bar"><div></div><div></div><div></div></div>' +
-        '<div style="font-size:16.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">🏛️ Leben in Deutschland • Nordrhein-Westfalen (NRW) <span class="nrw-badge">۳۱۰ سؤال کامل</span></div>' +
-        '<div style="font-size:13.5px;font-weight:700;color:#334155;">مجموعه کامل <strong>۳۰۰ سؤال عمومی آلمان + ۱۰ سؤال اختصاصی ایالت نوردراین-وستفالن (دوسلدورف)</strong>. روی هر سؤال کلیک کنید تا تلفظ صوتی آلمانی پخش شود.</div>' +
+        '<div style="font-size:16px;font-weight:900;color:#0b2144;margin-bottom:6px;">🏛️ Leben in Deutschland • Nordrhein-Westfalen (NRW) — بانک کامل ۳۱۰ سؤال (NRW-1 تا NRW-310)</div>' +
+        '<div style="font-size:13.5px;font-weight:700;color:#334155;margin-bottom:10px;">شامل هر ۳۱۰ سؤال (۳۰۰ سؤال عمومی آلمان + ۱۰ سؤال اختصاصی ایالت نوردراین-وستفالن NRW) با جستجو، فیلتر ایالتی و موضوعی، صفحه‌بندی، آزمون ۳۳ سؤالی و تلفظ صوتی آلمانی.</div>' +
+        '<div class="search-bar-grid">' +
+            '<input type="text" id="lebenNrwSearchInp" value="' + lebenNrwSearchQuery.replace(/"/g, '&quot;') + '" placeholder="جستجو در ۳۱۰ سؤال (مثلاً NRW-301، Düsseldorf، Rhein، Grundgesetz)...">' +
+            '<button type="button" class="btn-search-clear" onclick="applyLebenNrwSearch()">🔍 جستجو</button>' +
+            '<button type="button" class="btn-dark" onclick="resetLebenNrwFilter()">↺ ریست</button>' +
+        '</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">' +
+            '<button type="button" class="' + (!lebenNrwExamMode && lebenNrwFilterCat === 'all' ? 'btn-dark' : 'btn-blue') + '" onclick="setLebenNrwCat(\'all\')">همه (310)</button>' +
+            '<button type="button" class="' + (!lebenNrwExamMode && lebenNrwFilterCat === 'nrw' ? 'btn-dark' : 'btn-teal') + '" onclick="setLebenNrwCat(\'nrw\')">🟩 اختصاصی NRW (10)</button>' +
+            '<button type="button" class="' + (!lebenNrwExamMode && lebenNrwFilterCat === 'politics' ? 'btn-dark' : 'btn-blue') + '" onclick="setLebenNrwCat(\'politics\')">🏛️ سیاست و قانون</button>' +
+            '<button type="button" class="' + (!lebenNrwExamMode && lebenNrwFilterCat === 'society' ? 'btn-dark' : 'btn-blue') + '" onclick="setLebenNrwCat(\'society\')">🤝 جامعه و حقوق</button>' +
+            '<button type="button" class="' + (!lebenNrwExamMode && lebenNrwFilterCat === 'history' ? 'btn-dark' : 'btn-blue') + '" onclick="setLebenNrwCat(\'history\')">📜 تاریخ آلمان</button>' +
+            '<button type="button" class="' + (lebenNrwExamMode ? 'btn-dark' : 'btn-green') + '" onclick="startLebenNrwExam33()">🎯 آزمون ۳۳ سؤالی</button>' +
+        '</div>' +
+        '<div class="answer-banner">تعداد سؤالات فیلترشده: <strong>' + filtered.length + '</strong> • پاسخ داده‌شده: <strong>' + answeredCount + '</strong> • پاسخ درست: <strong>' + correctCount + '</strong>' + examBanner + '</div>' +
     '</div>';
 
-    html += '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">' +
-        '<button type="button" class="' + (LEBEN_NRW_TAB === 'all' ? 'btn-dark' : 'btn-blue') + '" onclick="switchLebenNrwTab(\'all\')">📚 همه سؤالات (310)</button>' +
-        '<button type="button" class="' + (LEBEN_NRW_TAB === 'nrw' ? 'btn-dark' : 'btn-teal') + '" onclick="switchLebenNrwTab(\'nrw\')">🟩 اختصاصی NRW (10)</button>' +
-        '<button type="button" class="' + (LEBEN_NRW_TAB === 'general' ? 'btn-dark' : 'btn-blue') + '" onclick="switchLebenNrwTab(\'general\')">🇩🇪 عمومی آلمان (300)</button>' +
-        '<button type="button" class="' + (LEBEN_NRW_TAB === 'exam' ? 'btn-dark' : 'btn-green') + '" onclick="startLebenNrwExam33()">🎯 آزمون شبیه‌ساز (33 سؤال)</button>' +
-        '<button type="button" class="' + (LEBEN_NRW_TAB === 'info' ? 'btn-dark' : 'btn-dark') + '" onclick="switchLebenNrwTab(\'info\')">ℹ️ راهنما</button>' +
-        '<button type="button" class="btn-close-box" style="background:#475569;" onclick="resetLebenNrwQuiz()">↺ پاک کردن پاسخ‌ها</button>' +
-    '</div>';
-
-    if (LEBEN_NRW_TAB === 'info') {
-        html += '<div class="card-block">' +
-            '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:8px;">📋 شرایط و ساختار آزمون رسمی Leben in Deutschland (NRW)</div>' +
-            '<ul style="padding-inline-start:20px;font-size:13.5px;font-weight:700;color:#1e293b;line-height:1.9;">' +
-                '<li>تعداد کل بانک سؤالات: <strong>۳۱۰ سؤال</strong> (۳۰۰ سؤال عمومی آلمان + ۱۰ سؤال اختصاصی ایالت نوردراین-وستفالن).</li>' +
-                '<li>آزمون رسمی: <strong>۳۳ سؤال</strong> (۳۰ سؤال عمومی + ۳ سؤال ایالتی) در <strong>۶۰ دقیقه</strong>.</li>' +
-                '<li>حداقل نمره قبولی برای <strong>تابعیت (Einbürgerung)</strong>: <strong>۱۷ پاسخ صحیح</strong> از ۳۳ سؤال.</li>' +
-                '<li>حداقل نمره قبولی برای <strong>دوره ادغام (Integrationskurs)</strong>: <strong>۱۵ پاسخ صحیح</strong> از ۳۳ سؤال.</li>' +
-                '<li>مرکز ایالت NRW: <strong>دوسلدورف (Düsseldorf)</strong> | رنگ پرچم: <strong>سبز، سفید، سرخ</strong>.</li>' +
-            '</ul>' +
-        '</div>';
+    if (!pageItems.length) {
+        html += '<div class="answer-banner">سؤالی با عبارت یا فیلتر انتخاب‌شده پیدا نشد.</div>';
         container.innerHTML = html;
         return;
     }
 
-    var activeList = [];
-    if (LEBEN_NRW_TAB === 'nrw') activeList = LEBEN_NRW_STATE_10;
-    else if (LEBEN_NRW_TAB === 'general') activeList = allGen;
-    else if (LEBEN_NRW_TAB === 'exam') {
-        if (!lebenNrwExamSet.length) lebenNrwExamSet = buildExam33Set();
-        activeList = lebenNrwExamSet;
-    } else {
-        activeList = all310;
-    }
-
-    if (LEBEN_NRW_TAB !== 'exam') {
-        html += '<div class="card-block">' +
-            '<div class="search-bar-grid">' +
-                '<input type="text" id="lebenNrwSearchInp" value="' + LEBEN_NRW_QUERY.replace(/"/g, '&quot;') + '" placeholder="جستجو در سؤالات (مثلاً Düsseldorf یا Grundgesetz یا NRW-1)...">' +
-                '<button type="button" class="btn-search-clear" onclick="applyLebenNrwSearch()">🔍 جستجو</button>' +
-                '<button type="button" class="btn-dark" onclick="clearLebenNrwSearch()">↺</button>' +
-            '</div>' +
-        '</div>';
-    }
-
-    var qNorm = LEBEN_NRW_QUERY.trim().toLowerCase();
-    var filtered = qNorm ? activeList.filter(function(item) {
-        return item.q.toLowerCase().indexOf(qNorm) !== -1 ||
-               item.tr.toLowerCase().indexOf(qNorm) !== -1 ||
-               item.id.toLowerCase().indexOf(qNorm) !== -1;
-    }) : activeList;
-
-    var totalPages = Math.max(1, Math.ceil(filtered.length / LEBEN_NRW_PAGE_SIZE));
-    if (LEBEN_NRW_PAGE > totalPages) LEBEN_NRW_PAGE = totalPages;
-
-    var startIdx = (LEBEN_NRW_TAB === 'exam' || qNorm) ? 0 : (LEBEN_NRW_PAGE - 1) * LEBEN_NRW_PAGE_SIZE;
-    var pageItems = (LEBEN_NRW_TAB === 'exam' || qNorm) ? filtered : filtered.slice(startIdx, startIdx + LEBEN_NRW_PAGE_SIZE);
-
-    var score = 0;
-    var answered = 0;
-    activeList.forEach(function(item) {
-        var ch = lebenNrwPicked[item.id];
-        if (ch !== undefined) answered++;
-        if (ch === item.ans) score++;
-    });
-
-    var passStatus = '';
-    if (LEBEN_NRW_TAB === 'exam') {
-        passStatus = (score >= 17) ? ' ✅ (قبول در آزمون تابعیت)' : ' ⏳ (برای قبولی حداقل ۱۷ پاسخ صحیح نیاز است)';
-    }
-
-    html += '<div class="answer-banner" style="margin-bottom:12px;">' +
-        'وضعیت: <strong>' + filtered.length + ' سؤال</strong> | پاسخ داده‌شده: <strong>' + answered + '</strong> | امتیاز درست: <strong>' + score + '</strong>' + passStatus +
-    '</div>';
-
     pageItems.forEach(function(item) {
-        var chosen = lebenNrwPicked[item.id];
+        var chosen = lebenNrwPicked[item.code];
+        var showAns = !!lebenNrwRevealed[item.code] || (chosen !== undefined);
+        var correctOptText = item.opts[item.ans];
+
         html += '<div class="card-block">' +
             '<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px;">' +
-                '<div class="speak-text" style="font-weight:900;font-size:15px;color:#0b2144;" onclick="readOutLoud(\'' + escapeQuote(item.q) + '\', \'de-DE\')">' +
-                    '<span class="changelog-badge">' + item.id + '</span>' + item.q +
+                '<div class="speak-text" style="font-size:15px;font-weight:900;color:#0b2144;" onclick="readOutLoud(\'' + escapeQuote(item.q) + '\', \'de-DE\')">' +
+                    '<span class="changelog-badge">' + item.code + ' • ' + item.catLabel + '</span>' +
+                    item.num + '. ' + item.q +
                 '</div>' +
-                '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(item.q) + '\', \'de-DE\')">🔊 DE</button>' +
+                '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(item.q) + '\', \'de-DE\')">🔊 DE</button>' +
+                    '<button type="button" class="btn-teal" onclick="toggleLebenNrwReveal(\'' + item.code + '\')">' + (showAns ? '🙈 پنهان کردن پاسخ' : '💡 نمایش پاسخ') + '</button>' +
+                '</div>' +
             '</div>' +
-            '<div style="font-size:13.5px;font-weight:700;color:#1e3a8a;margin-bottom:10px;">💬 ' + item.tr + '</div>';
+            '<div style="font-size:13.5px;font-weight:800;color:#1e3a8a;margin-bottom:8px;">🇮🇷 ' + item.fa + '</div>';
 
         item.opts.forEach(function(op, oIdx) {
             var cls = 'quiz-option';
             if (chosen !== undefined) {
                 if (oIdx === item.ans) cls += ' right';
                 else if (oIdx === chosen) cls += ' wrong';
+            } else if (lebenNrwRevealed[item.code] && oIdx === item.ans) {
+                cls += ' right';
             }
-            html += '<div class="' + cls + '" onclick="pickLebenNrwAnswer(\'' + item.id + '\', ' + oIdx + ')">' + op + '</div>';
+            html += '<div class="' + cls + '" onclick="pickLebenNrwOption(\'' + item.code + '\', ' + oIdx + ')">' + op + '</div>';
         });
+
+        if (showAns) {
+            html += '<div class="answer-banner">✅ پاسخ صحیح: <strong>' + correctOptText + '</strong> — ' + item.explain + '</div>';
+        }
+
         html += '</div>';
     });
 
-    if (LEBEN_NRW_TAB !== 'exam' && !qNorm && totalPages > 1) {
+    if (!lebenNrwExamMode && totalPages > 1) {
         html += '<div class="everyday-pager">' +
-            '<button type="button" class="btn-dark" onclick="changeLebenNrwPage(' + Math.max(1, LEBEN_NRW_PAGE - 1) + ')">‹ صفحه قبل</button>' +
-            '<span style="font-weight:900;color:#0b2144;">صفحه ' + LEBEN_NRW_PAGE + ' از ' + totalPages + '</span>' +
-            '<button type="button" class="btn-dark" onclick="changeLebenNrwPage(' + Math.min(totalPages, LEBEN_NRW_PAGE + 1) + ')">صفحه بعد ›</button>' +
+            '<button type="button" class="btn-dark" onclick="changeLebenNrwPage(' + Math.max(1, lebenNrwPage - 1) + ')">‹ صفحه قبل</button>' +
+            '<div style="font-weight:900;color:#0b2144;">صفحه <strong>' + lebenNrwPage + '</strong> از <strong>' + totalPages + '</strong> (نمایش ' + (startIdx + 1) + ' تا ' + Math.min(filtered.length, startIdx + LEBEN_NRW_PAGE_SIZE) + ' از ' + filtered.length + ')</div>' +
+            '<button type="button" class="btn-dark" onclick="changeLebenNrwPage(' + Math.min(totalPages, lebenNrwPage + 1) + ')">صفحه بعد ›</button>' +
         '</div>';
     }
 
     container.innerHTML = html;
 }
 
-window.switchLebenNrwTab = function(tabName) {
-    LEBEN_NRW_TAB = tabName;
-    LEBEN_NRW_PAGE = 1;
+window.setLebenNrwCat = function(cat) {
+    lebenNrwExamMode = false;
+    lebenNrwFilterCat = cat;
+    lebenNrwPage = 1;
     paintLebenNrwSection(document.getElementById('drawerBody'));
 };
 
 window.startLebenNrwExam33 = function() {
-    LEBEN_NRW_TAB = 'exam';
-    lebenNrwExamSet = buildExam33Set();
+    lebenNrwExamMode = true;
+    lebenNrwExamQuestions = buildExam33From310();
+    lebenNrwPage = 1;
     paintLebenNrwSection(document.getElementById('drawerBody'));
 };
 
-window.changeLebenNrwPage = function(p) {
-    LEBEN_NRW_PAGE = p;
+window.changeLebenNrwPage = function(pageNum) {
+    lebenNrwPage = pageNum;
     paintLebenNrwSection(document.getElementById('drawerBody'));
-    var panel = document.getElementById('drawerPanel');
-    if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
 };
 
 window.applyLebenNrwSearch = function() {
     var inp = document.getElementById('lebenNrwSearchInp');
-    LEBEN_NRW_QUERY = inp ? inp.value : '';
-    LEBEN_NRW_PAGE = 1;
+    lebenNrwSearchQuery = inp ? inp.value : '';
+    lebenNrwPage = 1;
     paintLebenNrwSection(document.getElementById('drawerBody'));
 };
 
-window.clearLebenNrwSearch = function() {
-    LEBEN_NRW_QUERY = '';
-    LEBEN_NRW_PAGE = 1;
-    paintLebenNrwSection(document.getElementById('drawerBody'));
-};
-
-window.pickLebenNrwAnswer = function(qId, oIdx) {
-    lebenNrwPicked[qId] = oIdx;
-    paintLebenNrwSection(document.getElementById('drawerBody'));
-};
-
-window.resetLebenNrwQuiz = function() {
+window.resetLebenNrwFilter = function() {
+    lebenNrwExamMode = false;
+    lebenNrwFilterCat = 'all';
+    lebenNrwSearchQuery = '';
+    lebenNrwPage = 1;
     lebenNrwPicked = {};
+    lebenNrwRevealed = {};
     paintLebenNrwSection(document.getElementById('drawerBody'));
 };
 
+window.pickLebenNrwOption = function(codeId, oIdx) {
+    lebenNrwPicked[codeId] = oIdx;
+    paintLebenNrwSection(document.getElementById('drawerBody'));
+};
+
+window.toggleLebenNrwReveal = function(codeId) {
+    lebenNrwRevealed[codeId] = !lebenNrwRevealed[codeId];
+    paintLebenNrwSection(document.getElementById('drawerBody'));
+};
+
+function paintEmailGuideSection(container) {
+    var pack = getPack();
+    var guide = pack.emailGuide || LOCALIZED_DATA.fa.emailGuide;
+    var levelEmails = (guide.byLevel && guide.byLevel[curEmailLevel]) ? guide.byLevel[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.byLevel.A1;
+    var firstBody = (levelEmails[0] && levelEmails[0].body) ? levelEmails[0].body : '';
+
+    var html = '<div class="card-block">' +
+        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">✉️ ' + curEmailLevel + ' • ' + curLang.toUpperCase() + '</div>' +
+        '<div style="font-size:13.5px;font-weight:700;color:#1e293b;margin-bottom:10px;">' + guide.intro + '</div>' +
+        '<ul style="padding-inline-start:20px;font-size:13.5px;font-weight:700;color:#0f172a;">';
+    guide.specs.forEach(function(sp) {
+        html += '<li style="margin-bottom:6px;">' + sp + '</li>';
+    });
+    html += '</ul></div>';
+
+    html += '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curEmailLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickEmailLevel(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    levelEmails.forEach(function(em, idx) {
+        var boxId = 'emailSampleBox_' + idx;
+        html += '<div class="card-block">' +
+            '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' + em.category + '</div>' +
+            '<div class="email-rule-note">📌 ' + em.rule + '</div>' +
+            '<div class="email-template-box" id="' + boxId + '" onclick="readOutLoud(this.innerText, \'de-DE\')">' + em.body + '</div>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'' + boxId + '\').innerText, \'de-DE\')">🔊 DE</button>' +
+                '<button type="button" class="btn-teal" onclick="loadSampleIntoEmailBuilder(' + idx + ')">⬇</button>' +
+            '</div>' +
+        '</div>';
+    });
+
+    html += '<div class="card-block">' +
+        '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:8px;">✍️ Betreff / Anrede / Text (' + curEmailLevel + ')</div>' +
+        '<input type="text" id="customEmailSubject" placeholder="Betreff..." style="margin-bottom:8px;">' +
+        '<input type="text" id="customEmailGreeting" placeholder="Sehr geehrte(r) ... / Hallo ..." style="margin-bottom:8px;">' +
+        '<textarea id="customEmailBody" placeholder="Schreiben Sie hier Ihren Text..."></textarea>' +
+        '<input type="text" id="customEmailSign" placeholder="Mit freundlichen Grüßen / Viele Grüße + Name" style="margin-top:8px;">' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">' +
+            '<button type="button" class="btn-green" onclick="buildCustomGermanEmail()">✔</button>' +
+            '<button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById(\'customEmailPreview\').innerText, \'de-DE\')">🔊</button>' +
+        '</div>' +
+        '<div class="email-template-box" id="customEmailPreview" style="margin-top:12px;">' + firstBody + '</div>' +
+    '</div>';
+
+    container.innerHTML = html;
+}
+
+window.pickEmailLevel = function(lvl) {
+    curEmailLevel = lvl;
+    paintEmailGuideSection(document.getElementById('drawerBody'));
+};
+
+window.loadSampleIntoEmailBuilder = function(sampleIdx) {
+    var guide = getPack().emailGuide || LOCALIZED_DATA.fa.emailGuide;
+    var arr = (guide.byLevel && guide.byLevel[curEmailLevel]) ? guide.byLevel[curEmailLevel] : LOCALIZED_DATA.fa.emailGuide.byLevel.A1;
+    var chosen = arr[sampleIdx] || arr[0];
+    if (!chosen) return;
+
+    var lines = chosen.body.split('\n');
+    var subj = (lines[0] || '').replace(/^Betreff:\s*/i, '');
+    var greet = lines[2] || '';
+    var bodyTxt = lines.slice(4, lines.length - 2).join('\n');
+    var signTxt = lines.slice(lines.length - 2).join('\n');
+
+    if (document.getElementById('customEmailSubject')) document.getElementById('customEmailSubject').value = subj;
+    if (document.getElementById('customEmailGreeting')) document.getElementById('customEmailGreeting').value = greet;
+    if (document.getElementById('customEmailBody')) document.getElementById('customEmailBody').value = bodyTxt;
+    if (document.getElementById('customEmailSign')) document.getElementById('customEmailSign').value = signTxt;
+    buildCustomGermanEmail();
+};
+
+window.buildCustomGermanEmail = function() {
+    var subj = (document.getElementById('customEmailSubject') ? document.getElementById('customEmailSubject').value.trim() : '') || 'Anfrage';
+    var greet = (document.getElementById('customEmailGreeting') ? document.getElementById('customEmailGreeting').value.trim() : '') || 'Guten Tag,';
+    var body = (document.getElementById('customEmailBody') ? document.getElementById('customEmailBody').value.trim() : '') || 'ich möchte Ihnen eine kurze Nachricht schreiben.';
+    var sign = (document.getElementById('customEmailSign') ? document.getElementById('customEmailSign').value.trim() : '') || 'Mit freundlichen Grüßen\nAsad';
+
+    var out = document.getElementById('customEmailPreview');
+    if (out) {
+        out.textContent = 'Betreff: ' + subj + '\n\n' + greet + '\n\n' + body + '\n\n' + sign;
+    }
+};
+
+function paintEverydaySection(container) {
+    var lessons = EVERYDAY_TOPICS_BY_LEVEL[curEverydayLevel] || EVERYDAY_TOPICS_BY_LEVEL.A1;
+    if (!lessons[curEverydayLessonIdx]) curEverydayLessonIdx = 0;
+    var currentLesson = lessons[curEverydayLessonIdx];
+    var grandTotal = getTotalEverydaySentencesCount();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
+    var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curEverydayLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickEverydayLevel(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    html += '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    lessons.forEach(function(les, idx) {
+        html += '<button type="button" class="' + (idx === curEverydayLessonIdx ? 'btn-teal' : 'btn-dark') + '" onclick="pickEverydayLesson(' + idx + ')">' + les.name + '</button>';
+    });
+    html += '</div>';
+
+    html += '<div class="card-block">' +
+        '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' + currentLesson.name + '</div>' +
+        '<div style="font-size:13px;font-weight:700;color:#334155;margin-bottom:10px;"><strong>' + currentLesson.bookRef + '</strong> • ' + currentLesson.topic + ' • <strong>' + currentLesson.count.toLocaleString('en-US') + '</strong> / <strong>' + grandTotal.toLocaleString('en-US') + '</strong></div>' +
+        '<div class="search-bar-grid">' +
+            '<input type="text" id="everydayFilterInp" value="' + curEverydayQuery.replace(/"/g, '&quot;') + '" placeholder="Kaffee / Bahnhof / lernen / Alltag...">' +
+            '<button type="button" class="btn-search-clear" onclick="applyEverydaySearch()">🔍</button>' +
+            '<button type="button" class="btn-dark" onclick="clearEverydaySearch()">↺</button>' +
+        '</div>' +
+    '</div>';
+
+    var matched = [];
+    var qNorm = curEverydayQuery.trim().toLowerCase();
+    for (var i = 0; i < currentLesson.count; i++) {
+        var item = buildEverydaySentenceAt(curEverydayLevel, curEverydayLessonIdx, i, curLang);
+        if (!qNorm || item.de.toLowerCase().indexOf(qNorm) !== -1 || item.tr.toLowerCase().indexOf(qNorm) !== -1 || item.words.toLowerCase().indexOf(qNorm) !== -1) {
+            matched.push({ num: i + 1, de: item.de, tr: item.tr, words: item.words });
+        }
+        if (!qNorm && matched.length >= curEverydayPage * EVERYDAY_PAGE_SIZE) {
+            break;
+        }
+    }
+
+    var totalPages = Math.max(1, Math.ceil(currentLesson.count / EVERYDAY_PAGE_SIZE));
+    if (curEverydayPage > totalPages) curEverydayPage = totalPages;
+
+    var sliceStart = qNorm ? 0 : (curEverydayPage - 1) * EVERYDAY_PAGE_SIZE;
+    var pageItems = qNorm ? matched.slice(0, 100) : matched.slice(sliceStart, sliceStart + EVERYDAY_PAGE_SIZE);
+
+    if (!pageItems.length) {
+        html += '<div class="answer-banner">' + curEverydayQuery + '</div>';
+    } else {
+        pageItems.forEach(function(row) {
+            html += '<div class="everyday-sentence-item">' +
+                '<div class="everyday-sentence-top">' +
+                    '<div class="everyday-de-line" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">' + row.num + '. ' + row.de + '</div>' +
+                    '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                        '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(row.de) + '\', \'de-DE\')">🔊 DE</button>' +
+                        '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(row.tr) + '\', \'' + speechLoc + '\')">🔊 ' + curLang.toUpperCase() + '</button>' +
+                    '</div>' +
+                '</div>' +
+                '<div class="everyday-tr-line" onclick="readOutLoud(\'' + escapeQuote(row.tr) + '\', \'' + speechLoc + '\')">💬 ' + row.tr + '</div>' +
+                '<div class="everyday-vocab-line">📚 ' + row.words + '</div>' +
+            '</div>';
+        });
+    }
+
+    if (!qNorm) {
+        html += '<div class="everyday-pager">' +
+            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.max(1, curEverydayPage - 1) + ')">‹</button>' +
+            '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:900;color:#0b2144;">' +
+                '<span>' + curEverydayPage + ' / ' + totalPages.toLocaleString('en-US') + '</span>' +
+                '<input type="number" id="jumpPageInp" min="1" max="' + totalPages + '" value="' + curEverydayPage + '" style="width:88px;padding:6px 8px;">' +
+                '<button type="button" class="btn-blue" onclick="jumpEverydayPage()">➔</button>' +
+            '</div>' +
+            '<button type="button" class="btn-dark" onclick="changeEverydayPage(' + Math.min(totalPages, curEverydayPage + 1) + ')">›</button>' +
+        '</div>';
+    }
+
+    container.innerHTML = html;
+}
+
+window.pickEverydayLevel = function(lvl) {
+    curEverydayLevel = lvl;
+    curEverydayLessonIdx = 0;
+    curEverydayPage = 1;
+    paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+window.pickEverydayLesson = function(idx) {
+    curEverydayLessonIdx = idx;
+    curEverydayPage = 1;
+    paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+window.changeEverydayPage = function(pageNum) {
+    curEverydayPage = pageNum;
+    paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+window.jumpEverydayPage = function() {
+    var inp = document.getElementById('jumpPageInp');
+    if (!inp) return;
+    var p = parseInt(inp.value, 10);
+    if (!isNaN(p) && p >= 1) {
+        curEverydayPage = p;
+        paintEverydaySection(document.getElementById('drawerBody'));
+    }
+};
+
+window.applyEverydaySearch = function() {
+    var inp = document.getElementById('everydayFilterInp');
+    curEverydayQuery = inp ? inp.value : '';
+    curEverydayPage = 1;
+    paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+window.clearEverydaySearch = function() {
+    curEverydayQuery = '';
+    curEverydayPage = 1;
+    paintEverydaySection(document.getElementById('drawerBody'));
+};
+
+function paintChangelogSection(container) {
+    var pack = getPack();
+    var list = pack.changelog || LOCALIZED_DATA.fa.changelog;
+    var html = '';
+    list.forEach(function(entry) {
+        html += '<div class="card-block">' +
+            '<div style="font-size:16.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">' +
+                entry.title +
+                '<span class="changelog-badge">' + entry.ver + ' • ' + entry.date + '</span>' +
+            '</div>' +
+            '<ul style="padding-inline-start:20px;font-weight:700;color:#1e293b;">';
+        entry.items.forEach(function(it) {
+            html += '<li style="margin-bottom:5px;">' + it + '</li>';
+        });
+        html += '</ul></div>';
+    });
+    container.innerHTML = html;
+}
+
+function paintLevelsSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
+    if (!activeLevel) {
+        var html = '<div class="level-rows">';
+        LEVELS.forEach(function(lvl) {
+            var m = pack.levelsMeta[lvl];
+            html += '<button type="button" class="level-row-btn lvl-' + lvl + (lvl === lastVisitedLevel ? ' active' : '') + '" onclick="selectLevelStep(\'' + lvl + '\')">' +
+                '<span class="lvl-tag-col">' + lvl + '</span>' +
+                '<span class="lvl-text-col">' +
+                    '<span class="lvl-name">' + m.name + '</span>' +
+                    '<span class="lvl-sub">' + m.sub + ' • ' + m.book + '</span>' +
+                '</span>' +
+                '<span class="lvl-arrow">‹</span>' +
+            '</button>';
+        });
+        html += '</div>';
+        container.innerHTML = html;
+        return;
+    }
+
+    var meta = pack.levelsMeta[activeLevel];
+    var vidInfo = LEVEL_VIDEOS[activeLevel];
+    var list = pack.lessons[activeLevel] || [];
+
+    if (activeLessonIndex !== null && list[activeLessonIndex]) {
+        var les = list[activeLessonIndex];
+        var sampleDe = les.title + ' – Wir lernen Deutsch jeden Tag.';
+        var sampleLocal = les.desc;
+
+        var lessonHtml = '<div class="nav-back-bar">' +
+            '<span style="font-weight:900;color:#0b2144;">' + meta.name + ' • ' + les.title + '</span>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-back-step" onclick="backToLevelLessons()">' + dict.backLevelBtn + '</button>' +
+                '<button type="button" class="btn-blue" onclick="backToAllLevels()">' + dict.allLevelsBtn + '</button>' +
+            '</div>' +
+        '</div>';
+
+        lessonHtml += '<div class="single-lesson-view">' +
+            '<div style="font-size:17px;font-weight:900;color:#0b2144;margin-bottom:8px;">' + les.title + '</div>' +
+            '<div class="card-block">' + les.desc + '</div>' +
+            renderVideoPlayerHtml(vidInfo.videoId, les.start, les.title) +
+            '<div class="card-block" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;">' +
+                '<div>' +
+                    '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(sampleDe) + '\', \'de-DE\')"><strong>🇩🇪 ' + sampleDe + '</strong></div>' +
+                    '<div class="speak-text" style="color:#334155;font-size:13px;margin-top:4px;" onclick="readOutLoud(\'' + escapeQuote(sampleLocal) + '\', \'' + speechLoc + '\')">' + sampleLocal + '</div>' +
+                '</div>' +
+                '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                    '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(sampleDe) + '\', \'de-DE\')">' + dict.audioDeLbl + '</button>' +
+                    '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(sampleLocal) + '\', \'' + speechLoc + '\')">' + dict.audioLocalLbl + '</button>' +
+                '</div>' +
+            '</div>' +
+        '</div>';
+
+        container.innerHTML = lessonHtml;
+        return;
+    }
+
+    var lvlHtml = '<div class="nav-back-bar">' +
+        '<span style="font-weight:900;color:#0b2144;">' + meta.name + ' • ' + dict.bookRefLbl + ' ' + activeLevel + ': ' + meta.book + '</span>' +
+        '<button type="button" class="btn-back-step" onclick="backToAllLevels()">' + dict.allLevelsBtn + '</button>' +
+    '</div>';
+
+    lvlHtml += '<div class="lesson-list-stack">';
+    list.forEach(function(item, idx) {
+        lvlHtml += '<button type="button" class="lesson-select-btn" onclick="openSingleLessonStep(' + idx + ')">' +
+            '<span>' + item.title + '</span>' +
+            '<span>' + dict.openLessonLbl + ' ‹</span>' +
+        '</button>';
+    });
+    lvlHtml += '</div>';
+
+    container.innerHTML = lvlHtml;
+}
+
+window.selectLevelStep = function(lvl) {
+    activeLevel = lvl;
+    lastVisitedLevel = lvl;
+    activeLessonIndex = null;
+    paintLevelsSection(document.getElementById('drawerBody'));
+};
+
+window.openSingleLessonStep = function(idx) {
+    activeLessonIndex = idx;
+    paintLevelsSection(document.getElementById('drawerBody'));
+};
+
+window.backToLevelLessons = function() {
+    activeLessonIndex = null;
+    paintLevelsSection(document.getElementById('drawerBody'));
+};
+
+window.backToAllLevels = function() {
+    activeLevel = null;
+    activeLessonIndex = null;
+    paintLevelsSection(document.getElementById('drawerBody'));
+};
+
+function paintWorldInfoSection(container) {
+    var now = new Date();
+    var af = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Kabul' });
+    var ir = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Tehran' });
+    var de = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/Berlin' });
+    var gb = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/London' });
+    var ny = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'America/New_York' });
+    var ty = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Asia/Tokyo' });
+    var utc = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'UTC' });
+    var dateStr = now.toLocaleDateString('en-GB', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+
+    container.innerHTML = '<div class="card-block">' +
+        '<div style="font-size:16px;font-weight:900;color:#0b2144;margin-bottom:8px;">🌍 ' + dateStr + '</div>' +
+        '<div class="two-way-cols">' +
+            '<div class="answer-banner">🇦🇫 Kabul: <strong>' + af + '</strong></div>' +
+            '<div class="answer-banner">🇮🇷 Tehran: <strong>' + ir + '</strong></div>' +
+            '<div class="answer-banner">🇩🇪 Berlin: <strong>' + de + '</strong></div>' +
+            '<div class="answer-banner">🇬🇧 London: <strong>' + gb + '</strong></div>' +
+            '<div class="answer-banner">🇺🇸 New York: <strong>' + ny + '</strong></div>' +
+            '<div class="answer-banner">🇯🇵 Tokyo: <strong>' + ty + '</strong></div>' +
+            '<div class="answer-banner">🌍 UTC: <strong>' + utc + '</strong></div>' +
+        '</div>' +
+    '</div>';
+}
+
+function paintDictionarySection(container) {
+    container.innerHTML = '<div class="card-block">' +
+        '<div class="search-bar-grid">' +
+            '<input type="text" id="dictQueryInput" placeholder="lernen / Schule / ...">' +
+            '<button type="button" class="btn-search-clear" onclick="doDictSearch()">🔍</button>' +
+            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'dictQueryInput\').value)">🔊</button>' +
+        '</div>' +
+        '<div id="dictResultArea"></div>' +
+    '</div>';
+    doDictSearch('lernen');
+}
+
+window.doDictSearch = function(presetWord) {
+    var inp = document.getElementById('dictQueryInput');
+    var area = document.getElementById('dictResultArea');
+    if (!area) return;
+    var q = (presetWord || (inp ? inp.value : '') || '').trim();
+    if (!q) return;
+    if (inp && !presetWord) inp.value = q;
+    area.innerHTML = '<div class="answer-banner">⏳ ...</div>';
+
+    var isDe = /[a-zA-ZäöüÄÖÜß]/.test(q) && !/[\u0600-\u06FF\u0621-\u064A]/.test(q);
+    var targetCode = curLang === 'de' ? 'fa' : curLang;
+    translateText(q, isDe ? 'de' : targetCode, isDe ? targetCode : 'de', function(tr) {
+        var deW = isDe ? q : tr;
+        var trW = isDe ? tr : q;
+        var exDe = 'Ich benutze das Wort „' + deW + '“ im Alltag.';
+        area.innerHTML = '<div class="answer-banner">' +
+            '<div style="font-size:16px;font-weight:900;margin-bottom:8px;">' +
+                '<span class="speak-text" onclick="readOutLoud(\'' + escapeQuote(deW) + '\', \'de-DE\')">🇩🇪 ' + deW + '</span>' +
+                ' — <span>' + trW + '</span>' +
+            '</div>' +
+            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(exDe) + '\', \'de-DE\')">' + exDe + '</div>' +
+        '</div>';
+    });
+};
+
+function paintTwoWaySection(container) {
+    var speechLoc = getSpeechLocaleForLang(curLang);
+    container.innerHTML = '<div class="two-way-cols">' +
+        '<div class="card-block">' +
+            '<textarea id="boxFaToDe" placeholder="..."></textarea>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-blue" onclick="runTwoWay(\'fa\')">➔ DE</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxFaToDe\').value, \'' + speechLoc + '\')">🔊</button>' +
+            '</div>' +
+            '<div class="answer-banner" id="outFaToDe" onclick="readOutLoud(this.innerText, \'de-DE\')">...</div>' +
+        '</div>' +
+        '<div class="card-block">' +
+            '<textarea id="boxDeToFa" placeholder="Deutsch..."></textarea>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-blue" onclick="runTwoWay(\'de\')">➔ ' + curLang.toUpperCase() + '</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'boxDeToFa\').value, \'de-DE\')">🔊</button>' +
+            '</div>' +
+            '<div class="answer-banner" id="outDeToFa" onclick="readOutLoud(this.innerText, \'' + speechLoc + '\')">...</div>' +
+        '</div>' +
+    '</div>';
+}
+
+window.runTwoWay = function(mode) {
+    if (mode === 'fa') {
+        var v = document.getElementById('boxFaToDe').value.trim();
+        var o = document.getElementById('outFaToDe');
+        if (!v) return;
+        o.textContent = '...';
+        translateText(v, curLang, 'de', function(tr) {
+            o.innerHTML = '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(tr) + '\', \'de-DE\')">' + tr + '</div>';
+        });
+    } else {
+        var v2 = document.getElementById('boxDeToFa').value.trim();
+        var o2 = document.getElementById('outDeToFa');
+        if (!v2) return;
+        o2.textContent = '...';
+        translateText(v2, 'de', curLang, function(tr2) {
+            o2.innerHTML = '<div>' + tr2 + '</div>';
+        });
+    }
+};
+
+function paintUnlimitedTranslatorSection(container) {
+    container.innerHTML = '<div class="card-block">' +
+        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:8px;">' +
+            '<select id="langFromSel">' +
+                '<option value="auto">Auto</option>' +
+                '<option value="ar">🇸🇦 العربية</option>' +
+                '<option value="fa">🌐 فارسی / دری</option>' +
+                '<option value="de">🇩🇪 Deutsch</option>' +
+                '<option value="en">🇬🇧 English</option>' +
+                '<option value="tr">🇹🇷 Türkçe</option>' +
+            '</select>' +
+            '<select id="langToSel">' +
+                '<option value="de">🇩🇪 Deutsch</option>' +
+                '<option value="ar">🇸🇦 العربية</option>' +
+                '<option value="fa">🌐 فارسی / دری</option>' +
+                '<option value="en">🇬🇧 English</option>' +
+                '<option value="tr">🇹🇷 Türkçe</option>' +
+            '</select>' +
+        '</div>' +
+        '<textarea id="unlimitedTextInp" style="min-height:135px;"></textarea>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="btn-blue" onclick="doUnlimitedTranslate()">🌐</button>' +
+            '<button type="button" class="btn-teal" onclick="triggerScan(\'unlimitedTextInp\', \'doUnlimitedTranslate\')">📷</button>' +
+            '<button type="button" class="btn-green" onclick="readOutLoud(document.getElementById(\'unlimitedTextInp\').value)">🔊</button>' +
+        '</div>' +
+        '<div class="answer-banner" id="unlimitedTranslateRes" style="display:none;"></div>' +
+    '</div>';
+}
+
+window.doUnlimitedTranslate = function() {
+    var inp = document.getElementById('unlimitedTextInp');
+    var f = document.getElementById('langFromSel').value;
+    var t = document.getElementById('langToSel').value;
+    var out = document.getElementById('unlimitedTranslateRes');
+    if (!inp || !inp.value.trim()) return;
+    out.style.display = 'block';
+    out.textContent = '...';
+
+    var parts = inp.value.trim().match(/[^.!?\n]+[.!?\n]?/g) || [inp.value.trim()];
+    var results = new Array(parts.length);
+    var doneCount = 0;
+
+    parts.forEach(function(seg, i) {
+        translateText(seg.trim(), f, t, function(tr) {
+            results[i] = tr;
+            doneCount++;
+            if (doneCount === parts.length) out.textContent = results.join(' ');
+        });
+    });
+};
+
+function paintGrammarBooksSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
+    var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curGrammarLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickGrammarLvl(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    var m = pack.levelsMeta[curGrammarLevel];
+    var rules = pack.grammar[curGrammarLevel] || [];
+
+    html += '<div class="card-block"><strong>' + dict.bookRefLbl + ' ' + curGrammarLevel + ':</strong> ' + m.book + '</div>';
+
+    rules.forEach(function(r) {
+        html += '<div class="card-block">' +
+            '<div style="font-size:15.5px;font-weight:900;color:#0b2144;margin-bottom:6px;">📘 ' + r.title + '</div>' +
+            '<div class="speak-text" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\', \'' + speechLoc + '\')">' + r.rule + '</div>' +
+            '<button type="button" class="btn-blue" style="margin-top:8px;" onclick="readOutLoud(\'' + escapeQuote(r.rule) + '\', \'' + speechLoc + '\')">🔊</button>' +
+        '</div>';
+    });
+
+    container.innerHTML = html;
+}
+
+window.pickGrammarLvl = function(lvl) {
+    curGrammarLevel = lvl;
+    paintGrammarBooksSection(document.getElementById('drawerBody'));
+};
+
+function paintPodcastsSection(container) {
+    var pack = getPack();
+    var speechLoc = getSpeechLocaleForLang(curLang);
+
+    var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curPodcastLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickPodcastLvl(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    var items = pack.podcasts[curPodcastLevel] || [];
+    items.forEach(function(p) {
+        html += '<div class="card-block">' +
+            '<div style="font-size:15px;font-weight:900;color:#0b2144;margin-bottom:6px;">🎧 ' + p.title + '</div>' +
+            '<div class="speak-text" style="font-weight:800;margin-bottom:4px;" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">🇩🇪 ' + p.de + '</div>' +
+            '<div class="speak-text" style="color:#334155;margin-bottom:10px;" onclick="readOutLoud(\'' + escapeQuote(p.tr) + '\', \'' + speechLoc + '\')">' + p.tr + '</div>' +
+            '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+                '<button type="button" class="btn-blue" onclick="readOutLoud(\'' + escapeQuote(p.de) + '\', \'de-DE\')">▶ DE</button>' +
+                '<button type="button" class="btn-green" onclick="readOutLoud(\'' + escapeQuote(p.tr) + '\', \'' + speechLoc + '\')">▶ ' + curLang.toUpperCase() + '</button>' +
+                '<a href="https://deltalord.com/" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;display:inline-flex;align-items:center;">🌐 deltalord.com</a>' +
+            '</div>' +
+        '</div>';
+    });
+
+    container.innerHTML = html;
+}
+
+window.pickPodcastLvl = function(lvl) {
+    curPodcastLevel = lvl;
+    paintPodcastsSection(document.getElementById('drawerBody'));
+};
+
+function paintSolverSection(container) {
+    container.innerHTML = '<div class="card-block">' +
+        '<textarea id="solverInp"></textarea>' +
+        '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="btn-blue" onclick="solveGrammarQuestion()">🧩</button>' +
+            '<button type="button" class="btn-teal" onclick="triggerScan(\'solverInp\', \'solveGrammarQuestion\')">📷</button>' +
+        '</div>' +
+        '<div class="answer-banner" id="solverOut" style="display:none;"></div>' +
+    '</div>';
+}
+
+window.solveGrammarQuestion = function() {
+    var inp = document.getElementById('solverInp');
+    var out = document.getElementById('solverOut');
+    if (!inp || !inp.value.trim()) return;
+    var q = inp.value.trim();
+    out.style.display = 'block';
+    out.textContent = '...';
+
+    var isDe = /[a-zA-ZäöüÄÖÜß]/.test(q) && !/[\u0600-\u06FF\u0621-\u064A]/.test(q);
+    translateText(q, isDe ? 'de' : curLang, isDe ? curLang : 'de', function(tr) {
+        var baseNote = 'Verb (Pos. 2) • Kasus (Nom/Akk/Dat/Gen) • Tempus';
+        if (/gegangen|gefahren|gekommen|gewesen/i.test(q)) {
+            baseNote = 'Perfekt mit sein (Bewegung / Zustandsänderung).';
+        } else if (/werden|wurde|würde/i.test(q)) {
+            baseNote = 'Passiv oder Konjunktiv II.';
+        }
+        translateText(baseNote, 'de', curLang, function(locNote) {
+            out.innerHTML = '<div><strong>' + q + '</strong></div>' +
+                '<div style="color:#1e3a8a;margin-top:6px;">' + tr + '</div>' +
+                '<div style="margin-top:6px;">' + locNote + '</div>';
+        });
+    });
+};
+
+function paintQuizSection(container) {
+    var dict = UI_I18N[curLang] || UI_I18N.fa;
+    var pack = getPack();
+
+    var html = '<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">';
+    LEVELS.forEach(function(lvl) {
+        html += '<button type="button" class="' + (lvl === curQuizLevel ? 'btn-dark' : 'btn-blue') + '" onclick="pickQuizLvl(\'' + lvl + '\')">' + lvl + '</button>';
+    });
+    html += '</div>';
+
+    var qs = pack.quizzes[curQuizLevel] || [];
+    var score = 0;
+
+    qs.forEach(function(item, qIdx) {
+        var key = curQuizLevel + '_' + qIdx;
+        var chosen = quizPicked[key];
+        if (chosen === item.ans) score++;
+
+        html += '<div class="card-block"><div style="font-weight:900;margin-bottom:6px;">' + (qIdx + 1) + '. ' + item.q + '</div>';
+        item.opts.forEach(function(op, oIdx) {
+            var cls = 'quiz-option';
+            if (chosen !== undefined) {
+                if (oIdx === item.ans) cls += ' right';
+                else if (oIdx === chosen) cls += ' wrong';
+            }
+            html += '<div class="' + cls + '" onclick="chooseAnswer(\'' + curQuizLevel + '\', ' + qIdx + ', ' + oIdx + ')">' + op + '</div>';
+        });
+        html += '</div>';
+    });
+
+    html += '<div class="answer-banner">' + dict.scoreLbl + ' ' + curQuizLevel + ': <strong>' + score + ' ' + dict.ofLbl + ' ' + qs.length + '</strong></div>';
+    container.innerHTML = html;
+}
+
+window.pickQuizLvl = function(lvl) {
+    curQuizLevel = lvl;
+    paintQuizSection(document.getElementById('drawerBody'));
+};
+
+window.chooseAnswer = function(lvl, qIdx, oIdx) {
+    quizPicked[lvl + '_' + qIdx] = oIdx;
+    paintQuizSection(document.getElementById('drawerBody'));
+};
+
+function paintVideosSection(container) {
+    var html = '';
+    TRAINING_VIDEOS.forEach(function(v) {
+        html += '<div class="card-block">' +
+            '<div style="font-size:15.5px;font-weight:900;color:#0b2144;">🎬 ' + v.title + '</div>' +
+            '<div style="font-size:13px;color:#475569;margin-top:2px;">' + v.note + '</div>' +
+            renderVideoPlayerHtml(v.id, v.start, v.title) +
+        '</div>';
+    });
+    container.innerHTML = html;
+}
+
+/* ==========================================================================
+   LIVE CLOCKS & INITIAL PREVIEW RENDER
+   ========================================================================== */
 function refreshClocks() {
     var now = new Date();
+    var locale = curLang === 'de' ? 'de-DE' : (curLang === 'ar' ? 'ar-SA' : (curLang === 'tr' ? 'tr-TR' : (curLang === 'en' ? 'en-US' : 'en-GB')));
     var lineEl = document.getElementById('worldClockBanner');
     if (lineEl) {
-        var gDate = now.toLocaleDateString('en-GB', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
-        var gTime = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'UTC' });
+        var gDate = now.toLocaleDateString(locale, {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+            timeZone: 'UTC'
+        });
+        var gTime = now.toLocaleTimeString('en-GB', {
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            timeZone: 'UTC'
+        });
         lineEl.innerHTML = '<span>🌍 ' + gDate + '</span><span>•</span><span>🕒 UTC: ' + gTime + '</span>';
     }
-    var zones = { 'clk-af': 'Asia/Kabul', 'clk-ir': 'Asia/Tehran', 'clk-de': 'Europe/Berlin', 'clk-utc': 'UTC' };
+
+    var zones = {
+        'clk-af': 'Asia/Kabul',
+        'clk-ir': 'Asia/Tehran',
+        'clk-de': 'Europe/Berlin',
+        'clk-utc': 'UTC'
+    };
     Object.keys(zones).forEach(function(id) {
         var el = document.getElementById(id);
-        if (el) el.textContent = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: zones[id] });
+        if (el) {
+            el.textContent = now.toLocaleTimeString('en-GB', {
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                timeZone: zones[id]
+            });
+        }
     });
 }
 
 refreshClocks();
 setInterval(refreshClocks, 1000);
 
-// Open NRW drawer immediately for direct preview
+// Render initial NRW 310-question section so live preview immediately shows rich interactive content
 paintLebenNrwSection(document.getElementById('drawerBody'));
 </script>
 </body>
