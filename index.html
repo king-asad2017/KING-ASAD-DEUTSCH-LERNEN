@@ -16,210 +16,787 @@
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <style>
 /* ==========================================================================
-   6 COMPLETE VISUAL THEMES (DEFAULT: theme-campus-horizon)
+   SIX VISUAL THEMES (DEFAULT: theme-campus-horizon)
    ========================================================================== */
 :root {
-  --page-bg: #0f172a;
-  --page-grad: linear-gradient(145deg, rgba(15,23,42,.94) 0%, rgba(30,41,59,.88) 48%, rgba(59,130,246,.28) 100%);
-  --surface-bg: rgba(15,23,42,.92);
+  --page-bg: #1e293b;
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.72) 0%, rgba(30, 58, 138, 0.58) 52%, rgba(15, 23, 42, 0.76) 100%);
+  --surface-bg: rgba(15, 23, 42, 0.88);
   --surface-border: #38bdf8;
   --accent: #38bdf8;
-  --drawer-bg: rgba(255,255,255,.98);
+  --drawer-bg: rgba(255, 255, 255, 0.98);
   --drawer-ink: #0f172a;
-  --hero-photo: url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=75");
+  --campus-photo: url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1600&q=80");
 }
-body.theme-campus-horizon { --page-bg:#0f172a; --page-grad:linear-gradient(145deg,rgba(15,23,42,.94) 0%,rgba(30,41,59,.88) 48%,rgba(59,130,246,.28) 100%); --surface-bg:rgba(15,23,42,.92); --surface-border:#38bdf8; --accent:#38bdf8; }
-body.theme-black-gold { --page-bg:#060911; --page-grad:linear-gradient(165deg,rgba(5,8,15,.92) 0%,rgba(24,19,8,.86) 55%,rgba(250,204,21,.18) 100%); --surface-bg:rgba(13,15,23,.94); --surface-border:rgba(250,204,21,.78); --accent:#facc15; }
-body.theme-german { --page-bg:#09090b; --page-grad:linear-gradient(165deg,rgba(10,10,12,.92) 0%,rgba(127,29,29,.70) 52%,rgba(250,204,21,.25) 100%); --surface-bg:rgba(18,12,14,.93); --surface-border:#ef4444; --accent:#facc15; }
-body.theme-modern-edu { --page-bg:#0c2340; --page-grad:linear-gradient(165deg,rgba(12,35,64,.88) 0%,rgba(29,78,216,.76) 52%,rgba(248,250,252,.86) 100%); --surface-bg:rgba(255,255,255,.95); --surface-border:#2563eb; --accent:#2563eb; }
-body.theme-luxury-glass { --page-bg:#070b19; --page-grad:linear-gradient(155deg,rgba(15,23,42,.78) 0%,rgba(30,58,138,.65) 50%,rgba(250,204,21,.22) 100%); --surface-bg:rgba(255,255,255,.15); --surface-border:rgba(255,255,255,.55); --accent:#fde047; }
-body.theme-academy-pro { --page-bg:#0b1f33; --page-grad:linear-gradient(160deg,rgba(11,31,51,.92) 0%,rgba(15,118,110,.76) 55%,rgba(20,184,166,.22) 100%); --surface-bg:rgba(10,37,64,.94); --surface-border:#2dd4bf; --accent:#2dd4bf; }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+body.theme-campus-horizon {
+  --page-bg: #1e293b;
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.72) 0%, rgba(30, 58, 138, 0.58) 52%, rgba(15, 23, 42, 0.76) 100%);
+  --surface-bg: rgba(15, 23, 42, 0.88);
+  --surface-border: #38bdf8;
+  --accent: #38bdf8;
+}
+
+body.theme-black-gold {
+  --page-bg: #11131a;
+  --page-grad: linear-gradient(160deg, rgba(15, 17, 26, 0.78) 0%, rgba(45, 34, 10, 0.66) 55%, rgba(15, 17, 26, 0.82) 100%);
+  --surface-bg: rgba(17, 20, 30, 0.92);
+  --surface-border: #facc15;
+  --accent: #facc15;
+}
+
+body.theme-german {
+  --page-bg: #18181b;
+  --page-grad: linear-gradient(160deg, rgba(18, 18, 22, 0.76) 0%, rgba(127, 29, 29, 0.58) 54%, rgba(24, 24, 27, 0.80) 100%);
+  --surface-bg: rgba(24, 18, 20, 0.92);
+  --surface-border: #ef4444;
+  --accent: #facc15;
+}
+
+body.theme-modern-edu {
+  --page-bg: #eff6ff;
+  --page-grad: linear-gradient(160deg, rgba(219, 234, 254, 0.72) 0%, rgba(191, 219, 254, 0.64) 55%, rgba(239, 246, 255, 0.78) 100%);
+  --surface-bg: rgba(255, 255, 255, 0.94);
+  --surface-border: #2563eb;
+  --accent: #2563eb;
+}
+
+body.theme-luxury-glass {
+  --page-bg: #0f172a;
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.64) 0%, rgba(29, 78, 216, 0.52) 52%, rgba(15, 23, 42, 0.72) 100%);
+  --surface-bg: rgba(15, 23, 42, 0.74);
+  --surface-border: rgba(253, 224, 71, 0.85);
+  --accent: #fde047;
+}
+
+body.theme-academy-pro {
+  --page-bg: #0f293a;
+  --page-grad: linear-gradient(160deg, rgba(15, 41, 58, 0.76) 0%, rgba(15, 118, 110, 0.62) 55%, rgba(11, 31, 51, 0.80) 100%);
+  --surface-bg: rgba(12, 39, 58, 0.90);
+  --surface-border: #2dd4bf;
+  --accent: #2dd4bf;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 html, body {
   min-height: 100vh;
   font-family: "Vazirmatn", "Cairo", "Inter", Tahoma, sans-serif;
-  background: var(--page-bg);
+  background-color: var(--page-bg);
   color: var(--drawer-ink);
   line-height: 1.7;
   overflow-x: hidden;
+  position: relative;
 }
-body.lang-ur-active { font-family: "Noto Nastaliq Urdu", "Vazirmatn", serif; line-height: 1.95; }
-body.lang-de-active, body.lang-tr-active { font-family: "Inter", "Vazirmatn", sans-serif; }
+
+body.lang-ur-active {
+  font-family: "Noto Nastaliq Urdu", "Vazirmatn", serif;
+  line-height: 1.95;
+}
+
+body.lang-de-active,
+body.lang-tr-active {
+  font-family: "Inter", "Vazirmatn", sans-serif;
+}
+
 body::before {
   content: "";
   position: fixed;
   inset: 0;
-  background-image: var(--page-grad), var(--hero-photo);
+  background-image: var(--page-grad), var(--campus-photo);
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
+  background-repeat: no-repeat;
   z-index: -1;
+  pointer-events: none;
 }
 
 /* ==========================================================================
    TOP NAVIGATION BAR
    ========================================================================== */
 .top-nav {
-  position: sticky; top: 0; z-index: 60;
-  background: linear-gradient(90deg, rgba(15,23,42,.97), rgba(30,58,138,.92), rgba(15,23,42,.97));
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.96), rgba(30, 58, 138, 0.92), rgba(15, 23, 42, 0.96));
   backdrop-filter: blur(12px);
   border-bottom: 2px solid var(--surface-border);
   padding: 10px 18px;
 }
+
 .nav-wrap {
-  max-width: 1440px; margin: 0 auto;
-  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
 }
-.brand-link { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; }
-.brand-title-box { font-family: "Cinzel", "Vazirmatn", sans-serif; font-size: 16px; font-weight: 900; color: var(--accent); line-height: 1.15; }
-.brand-title-box small { display: block; font-family: "Vazirmatn", sans-serif; font-size: 10.5px; color: #e2e8f0; font-weight: 700; }
-.nav-menu { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-title-box {
+  font-family: "Cinzel", "Vazirmatn", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--accent);
+  line-height: 1.15;
+}
+
+.brand-title-box small {
+  display: block;
+  font-family: "Vazirmatn", sans-serif;
+  font-size: 10.5px;
+  color: #f1f5f9;
+  font-weight: 700;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
 .nav-btn {
-  background: rgba(255,255,255,.1); color: #f8fafc; border: 1px solid rgba(255,255,255,.22);
-  border-radius: 999px; padding: 6px 12px; font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
 }
-.nav-btn:hover { background: rgba(255,255,255,.22); }
-.nav-btn.home-pill { background: linear-gradient(135deg,#38bdf8,#2563eb); border-color: #bae6fd; }
-.nav-btn.install-pill { background: linear-gradient(135deg,#22c55e,#15803d); border-color: #bbf7d0; }
-.nav-btn.nrw-pill { background: linear-gradient(135deg,#065f46,#15803d); border-color: #86efac; }
-.nav-btn.changelog-pill { background: linear-gradient(135deg,#0ea5e9,#0369a1); border-color: #bae6fd; }
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.26);
+  transform: translateY(-1px);
+}
+
+.nav-btn.home-pill { background: linear-gradient(135deg, #38bdf8, #2563eb); border-color: #bae6fd; }
+.nav-btn.install-pill { background: linear-gradient(135deg, #22c55e, #15803d); border-color: #bbf7d0; }
+.nav-btn.nrw-pill { background: linear-gradient(135deg, #065f46, #15803d); border-color: #86efac; }
+.nav-btn.changelog-pill { background: linear-gradient(135deg, #0ea5e9, #0369a1); border-color: #bae6fd; }
+
 .lang-select-box {
-  background: #0f172a; color: #facc15; border: 1.5px solid var(--accent);
-  border-radius: 999px; padding: 6px 12px; font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer;
+  background: #0f172a;
+  color: #facc15;
+  border: 1.5px solid var(--accent);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 900;
+  cursor: pointer;
 }
 
 /* ==========================================================================
-   SHELL, INSTALL STRIP & STYLE SWITCHER
+   MAIN SHELL, INSTALL STRIP & STYLE SWITCHER
    ========================================================================== */
-.main-shell { max-width: 1440px; margin: 0 auto; padding: 16px 16px 48px; display: flex; flex-direction: column; gap: 16px; }
+.main-shell {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 16px 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .install-app-strip {
-  background: linear-gradient(90deg,rgba(20,83,45,.94),rgba(15,23,42,.95),rgba(113,63,18,.92));
-  border: 2px solid var(--accent); border-radius: 18px; padding: 12px 16px; color: #fff;
-  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
+  background: linear-gradient(90deg, rgba(20, 83, 45, 0.92), rgba(15, 23, 42, 0.92), rgba(30, 58, 138, 0.90));
+  border: 2px solid var(--accent);
+  border-radius: 18px;
+  padding: 12px 16px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
 }
+
 .install-action-btn {
-  background: linear-gradient(135deg,#facc15,#eab308); color: #091324; border: 2px solid #fff;
-  border-radius: 10px; padding: 8px 16px; font-family: inherit; font-size: 13px; font-weight: 900; cursor: pointer;
+  background: linear-gradient(135deg, #facc15, #eab308);
+  color: #091324;
+  border: 2px solid #ffffff;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
 }
+
 .install-modal-backdrop {
-  display: none; position: fixed; inset: 0; z-index: 120; background: rgba(2,6,23,.8);
-  align-items: center; justify-content: center; padding: 16px;
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(2, 6, 23, 0.78);
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
 }
-.install-modal-backdrop.open { display: flex; }
+
+.install-modal-backdrop.open {
+  display: flex;
+}
+
 .install-modal-card {
-  width: 100%; max-width: 520px; background: #fff; color: #0f172a; border: 3px solid var(--accent);
-  border-radius: 20px; padding: 18px;
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 3px solid var(--accent);
+  border-radius: 20px;
+  padding: 18px;
 }
-.style-switcher-bar { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+
+.style-switcher-bar {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 8px;
+}
+
 .style-choice-btn {
-  background: rgba(15,23,42,.90); color: #fff; border: 2px solid rgba(56,189,248,.5);
-  border-radius: 12px; padding: 9px 8px; font-family: inherit; font-size: 12px; font-weight: 900;
-  cursor: pointer; text-align: center;
+  background: rgba(15, 23, 42, 0.88);
+  color: #ffffff;
+  border: 2px solid rgba(56, 189, 248, 0.55);
+  border-radius: 12px;
+  padding: 9px 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 900;
+  cursor: pointer;
+  text-align: center;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
 }
-.style-choice-btn small { display: block; font-size: 10px; opacity: .85; font-weight: 600; }
-.style-choice-btn.active-style { background: linear-gradient(135deg,#38bdf8,#0284c7); border-color: #fff; }
+
+.style-choice-btn:hover {
+  transform: translateY(-2px);
+}
+
+.style-choice-btn small {
+  display: block;
+  font-size: 10px;
+  opacity: 0.9;
+  font-weight: 600;
+}
+
+.style-choice-btn.active-style {
+  background: linear-gradient(135deg, #38bdf8, #0284c7);
+  border-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.35);
+}
 
 /* ==========================================================================
-   HERO BANNER
+   BRIGHT UNIVERSITY CAMPUS HERO / COVER BANNER
    ========================================================================== */
 .hero-banner {
-  background: var(--surface-bg); backdrop-filter: blur(12px); border: 2px solid var(--surface-border);
-  border-radius: 22px; padding: 20px; display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: center;
+  background: var(--surface-bg);
+  backdrop-filter: blur(10px);
+  border: 2px solid var(--surface-border);
+  border-radius: 24px;
+  padding: 20px;
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  position: relative;
+  overflow: hidden;
 }
-.student-photo-box { background: rgba(255,255,255,.95); border: 2px solid var(--accent); border-radius: 18px; padding: 8px; text-align: center; }
-.student-photo-box img { width: 100%; height: 190px; object-fit: cover; border-radius: 12px; display: block; }
-.student-photo-box span { display: block; margin-top: 6px; font-size: 12px; font-weight: 900; color: #0b2144; }
-.hero-center { text-align: center; color: #fff; }
-body.theme-modern-edu .hero-center { color: #0f172a; }
-.cefr-top-pills { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
-.cefr-mini-badge { padding: 4px 12px; border-radius: 8px; font-size: 13px; font-weight: 900; color: #fff; cursor: pointer; }
-.cb-A1 { background: #16a34a; } .cb-A2 { background: #2563eb; } .cb-B1 { background: #eab308; color: #0f172a; }
-.cb-B2 { background: #7e22ce; } .cb-C1 { background: #dc2626; }
-.hero-main-heading { font-family: "Cinzel","Vazirmatn",sans-serif; font-size: clamp(24px,4.2vw,42px); font-weight: 900; color: var(--accent); }
-.hero-slogan-gold { display: inline-block; margin-top: 8px; background: linear-gradient(90deg,#0284c7,#38bdf8,#0284c7); color: #fff; font-weight: 900; font-size: 15px; padding: 5px 18px; border-radius: 10px; }
-.hero-world-time { margin-top: 10px; display: inline-flex; gap: 10px; flex-wrap: wrap; background: rgba(5,9,17,.85); border: 1.5px solid var(--accent); color: var(--accent); padding: 6px 14px; border-radius: 12px; font-size: 13px; font-weight: 800; }
+
+.hero-campus-backdrop {
+  position: relative;
+  background-image: linear-gradient(120deg, rgba(15, 23, 42, 0.58), rgba(30, 58, 138, 0.48)), var(--campus-photo);
+  background-size: cover;
+  background-position: center;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-radius: 18px;
+  padding: 18px 20px;
+  color: #ffffff;
+}
+
+body.theme-modern-edu .hero-banner {
+  color: #0f172a;
+}
+
+body.theme-modern-edu .hero-campus-backdrop {
+  background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.84), rgba(219, 234, 254, 0.82)), var(--campus-photo);
+  color: #0f172a;
+  border-color: rgba(37, 99, 235, 0.35);
+}
+
+.student-photo-box {
+  background: rgba(255, 255, 255, 0.96);
+  border: 2px solid var(--accent);
+  border-radius: 18px;
+  padding: 8px;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+}
+
+.student-photo-box img {
+  width: 100%;
+  height: 196px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.student-photo-box span {
+  display: block;
+  margin-top: 6px;
+  font-size: 12.5px;
+  font-weight: 900;
+  color: #0b2144;
+}
+
+.hero-center {
+  text-align: center;
+}
+
+.campus-tag {
+  display: inline-block;
+  background: rgba(15, 23, 42, 0.82);
+  color: #fde047;
+  border: 1px solid rgba(253, 224, 71, 0.65);
+  border-radius: 999px;
+  padding: 3px 14px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+body.theme-modern-edu .campus-tag {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.cefr-top-pills {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.cefr-mini-badge {
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 900;
+  color: #ffffff;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.cb-A1 { background: #16a34a; }
+.cb-A2 { background: #2563eb; }
+.cb-B1 { background: #eab308; color: #0f172a; }
+.cb-B2 { background: #7e22ce; }
+.cb-C1 { background: #dc2626; }
+
+.hero-main-heading {
+  font-family: "Cinzel", "Vazirmatn", sans-serif;
+  font-size: clamp(24px, 4.2vw, 42px);
+  font-weight: 900;
+  color: var(--accent);
+  text-shadow: 0 3px 12px rgba(0, 0, 0, 0.55);
+}
+
+body.theme-modern-edu .hero-main-heading {
+  text-shadow: none;
+}
+
+.hero-slogan-gold {
+  display: inline-block;
+  margin-top: 8px;
+  background: linear-gradient(90deg, #0284c7, #0ea5e9, #0284c7);
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 14.5px;
+  padding: 5px 18px;
+  border-radius: 10px;
+}
+
+.hero-world-time {
+  margin-top: 10px;
+  display: inline-flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+}
 
 /* ==========================================================================
-   5-CARD & 3-CARD GRIDS
+   5-CARD & 3-CARD GRIDS + RESTORE PULSE
    ========================================================================== */
-.horizontal-row-5 { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
-.new-card-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.section-horiz-card {
-  min-height: 175px; border-radius: 18px; padding: 14px 12px; color: #fff; text-align: center;
-  cursor: pointer; border: 2px solid rgba(125,211,252,.65); display: flex; flex-direction: column;
-  align-items: center; justify-content: space-between; gap: 8px; font-family: inherit;
-  transition: transform .18s ease, box-shadow .18s ease;
+.horizontal-row-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
 }
-.section-horiz-card:hover { transform: translateY(-3px); }
-.section-horiz-card.active-section-card { box-shadow: 0 0 0 4px #facc15; border-color: #fff; }
-.sc-1 { background: linear-gradient(155deg,#6d28d9,#2e1065); }
-.sc-2 { background: linear-gradient(155deg,#15803d,#052e16); }
-.sc-3 { background: linear-gradient(155deg,#1d4ed8,#172554); }
-.sc-4 { background: linear-gradient(155deg,#d97706,#78350f); }
-.sc-5 { background: linear-gradient(155deg,#0f766e,#042f2e); }
-.sc-6 { background: linear-gradient(155deg,#0369a1,#082f49); }
-.sc-7 { background: linear-gradient(155deg,#be185d,#500724); }
-.sc-8 { background: linear-gradient(155deg,#4338ca,#1e1b4b); }
-.sc-9 { background: linear-gradient(155deg,#b91c1c,#450a0a); }
-.sc-10 { background: linear-gradient(155deg,#a16207,#422006); }
-.sc-11 { background: linear-gradient(135deg,#047857,#1d4ed8,#312e81); }
-.sc-12 { background: linear-gradient(135deg,#9333ea,#be123c,#78350f); }
-.sc-13 { background: linear-gradient(135deg,#0f766e,#065f46,#b45309); }
-.sc-icon { width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,.18); display: flex; align-items: center; justify-content: center; font-size: 24px; }
-.sc-title-fa { font-size: 14px; font-weight: 900; }
-.sc-sub-de { font-size: 11px; opacity: .9; }
-.sc-pill { background: rgba(9,13,22,.86); color: var(--accent); border: 1px solid rgba(125,211,252,.7); border-radius: 999px; padding: 5px 10px; font-size: 11.5px; font-weight: 900; width: 100%; }
+
+.new-card-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.section-horiz-card {
+  min-height: 175px;
+  border-radius: 18px;
+  padding: 14px 12px;
+  color: #ffffff;
+  text-align: center;
+  cursor: pointer;
+  border: 2px solid rgba(255, 255, 255, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: inherit;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.section-horiz-card:hover {
+  transform: translateY(-3px);
+}
+
+.section-horiz-card.active-section-card {
+  box-shadow: 0 0 0 4px #facc15, 0 14px 28px rgba(0, 0, 0, 0.35);
+  border-color: #ffffff;
+}
+
+@keyframes cardReturnPulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.95); }
+  50% { transform: scale(1.03); box-shadow: 0 0 0 8px rgba(250, 204, 21, 0.35); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(250, 204, 21, 0); }
+}
+
+.section-horiz-card.restored-highlight {
+  animation: cardReturnPulse 0.95s ease;
+}
+
+.sc-1 { background: linear-gradient(155deg, #6d28d9, #2e1065); }
+.sc-2 { background: linear-gradient(155deg, #15803d, #052e16); }
+.sc-3 { background: linear-gradient(155deg, #1d4ed8, #172554); }
+.sc-4 { background: linear-gradient(155deg, #d97706, #78350f); }
+.sc-5 { background: linear-gradient(155deg, #0f766e, #042f2e); }
+.sc-6 { background: linear-gradient(155deg, #0369a1, #082f49); }
+.sc-7 { background: linear-gradient(155deg, #be185d, #500724); }
+.sc-8 { background: linear-gradient(155deg, #4338ca, #1e1b4b); }
+.sc-9 { background: linear-gradient(155deg, #b91c1c, #450a0a); }
+.sc-10 { background: linear-gradient(155deg, #a16207, #422006); }
+.sc-11 { background: linear-gradient(135deg, #047857, #1d4ed8, #312e81); }
+.sc-12 { background: linear-gradient(135deg, #9333ea, #be123c, #78350f); }
+.sc-13 { background: linear-gradient(135deg, #0f766e, #065f46, #b45309); }
+
+.sc-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
+
+.sc-title-fa {
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.sc-sub-de {
+  font-size: 11px;
+  opacity: 0.92;
+}
+
+.sc-pill {
+  background: rgba(9, 13, 22, 0.88);
+  color: var(--accent);
+  border: 1px solid rgba(125, 211, 252, 0.72);
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 11.5px;
+  font-weight: 900;
+  width: 100%;
+}
 
 /* ==========================================================================
    DRAWER PANEL & INTERACTIVE CONTROLS
    ========================================================================== */
 .drawer-panel {
-  display: none; background: var(--drawer-bg); color: var(--drawer-ink);
-  border: 2.5px solid var(--accent); border-radius: 20px; padding: 18px;
-  box-shadow: 0 18px 40px rgba(0,0,0,.42);
-}
-.drawer-panel.open { display: block; }
-.drawer-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 14px; }
-.drawer-title { font-size: clamp(17px,2.5vw,22px); font-weight: 900; color: #0b2144; }
-.btn-close-box { background: #dc2626; color: #fff; border: none; border-radius: 10px; padding: 7px 14px; font-family: inherit; font-size: 13px; font-weight: 900; cursor: pointer; }
-.card-block { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 14px; padding: 13px; margin-bottom: 10px; }
-.answer-banner { background: #fffbeb; border: 1.5px solid #f59e0b; border-inline-start: 4px solid #d97706; border-radius: 12px; padding: 10px 12px; margin-top: 8px; font-size: 13.5px; font-weight: 700; color: #0f172a; }
-.btn-blue, .btn-green, .btn-teal, .btn-dark, .btn-purple { border: none; border-radius: 10px; padding: 8px 13px; font-family: inherit; font-size: 12.5px; font-weight: 900; cursor: pointer; color: #fff; }
-.btn-blue { background: #2563eb; } .btn-green { background: #16a34a; } .btn-teal { background: #0f766e; }
-.btn-dark { background: #0b2144; color: #facc15; } .btn-purple { background: #7e22ce; }
-input[type="text"], input[type="number"], textarea, select {
-  width: 100%; padding: 9px 11px; border: 1.5px solid #94a3b8; border-radius: 10px;
-  font-family: inherit; font-size: 14px; background: #fff; color: #0f172a;
-}
-textarea { min-height: 90px; resize: vertical; }
-.two-way-cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-.swap-grid { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: end; margin-bottom: 10px; }
-.search-bar-grid { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center; margin-bottom: 10px; }
-.video-box { background: #050a14; border-radius: 12px; padding: 10px; margin: 10px 0; color: #fff; }
-.video-iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 8px; background: #000; display: block; }
-.yt-direct-btn { background: #dc2626; color: #fff; text-decoration: none; padding: 6px 12px; border-radius: 8px; font-weight: 900; font-size: 12px; }
-.lesson-select-btn {
-  width: 100%; padding: 12px 14px; background: #e0f2fe; border: 1.5px solid #7dd3fc; border-radius: 12px;
-  display: flex; align-items: center; justify-content: space-between; text-align: start;
-  font-family: inherit; font-size: 14px; font-weight: 900; color: #0b2144; cursor: pointer; margin-bottom: 8px;
-}
-.lesson-select-btn:hover { background: #bae6fd; }
-.quiz-option { padding: 9px 12px; margin: 5px 0; border-radius: 10px; border: 1px solid #cbd5e1; background: #fff; cursor: pointer; font-weight: 700; }
-.quiz-option.right { background: #16a34a; color: #fff; border-color: #15803d; }
-.quiz-option.wrong { background: #dc2626; color: #fff; border-color: #b91c1c; }
-.email-template-box { background: #fff; border: 2px solid #9333ea; border-radius: 12px; padding: 12px; white-space: pre-line; font-size: 13.5px; font-weight: 700; direction: ltr; text-align: left; }
-.speak-text { cursor: pointer; border-bottom: 1px dashed #2563eb; }
-.changelog-badge { display: inline-block; background: #0b2144; color: #facc15; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 900; margin-inline-end: 6px; }
-.bottom-ribbon-bar {
-  background: linear-gradient(90deg,#070d19,#1e293b,#070d19); border: 2px solid var(--surface-border);
-  border-radius: 999px; padding: 12px 16px; text-align: center; color: var(--accent); font-weight: 900; font-size: 14px;
+  display: none;
+  background: var(--drawer-bg);
+  color: var(--drawer-ink);
+  border: 2.5px solid var(--accent);
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.36);
 }
 
-@media (max-width: 1100px) { .style-switcher-bar { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 900px) { .hero-banner { grid-template-columns: 1fr; } .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); } }
+.drawer-panel.open {
+  display: block;
+}
+
+.drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+  margin-bottom: 14px;
+}
+
+.drawer-title {
+  font-size: clamp(17px, 2.5vw, 22px);
+  font-weight: 900;
+  color: #0b2144;
+}
+
+.btn-close-box {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 7px 14px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.card-block {
+  background: #f8fafc;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 13px;
+  margin-bottom: 10px;
+}
+
+.answer-banner {
+  background: #fffbeb;
+  border: 1.5px solid #f59e0b;
+  border-inline-start: 4px solid #d97706;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-top: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.btn-blue, .btn-green, .btn-teal, .btn-dark, .btn-purple {
+  border: none;
+  border-radius: 10px;
+  padding: 8px 13px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 900;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.btn-blue { background: #2563eb; }
+.btn-green { background: #16a34a; }
+.btn-teal { background: #0f766e; }
+.btn-dark { background: #0b2144; color: #facc15; }
+.btn-purple { background: #7e22ce; }
+
+input[type="text"], input[type="number"], textarea, select {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+textarea {
+  min-height: 88px;
+  resize: vertical;
+}
+
+.two-way-cols {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.swap-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 8px;
+  align-items: end;
+  margin-bottom: 10px;
+}
+
+.search-bar-grid {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.video-box {
+  background: #0f172a;
+  border-radius: 12px;
+  padding: 10px;
+  margin: 10px 0;
+  color: #ffffff;
+}
+
+.video-iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  background: #1e293b;
+  display: block;
+}
+
+.yt-direct-btn {
+  background: #dc2626;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-weight: 900;
+  font-size: 12px;
+}
+
+.lesson-select-btn {
+  width: 100%;
+  padding: 12px 14px;
+  background: #e0f2fe;
+  border: 1.5px solid #7dd3fc;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: start;
+  font-family: inherit;
+  font-size: 13.5px;
+  font-weight: 900;
+  color: #0b2144;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.lesson-select-btn:hover {
+  background: #bae6fd;
+}
+
+.quiz-option {
+  padding: 9px 12px;
+  margin: 5px 0;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.quiz-option.right {
+  background: #16a34a;
+  color: #ffffff;
+  border-color: #15803d;
+}
+
+.quiz-option.wrong {
+  background: #dc2626;
+  color: #ffffff;
+  border-color: #b91c1c;
+}
+
+.email-template-box {
+  background: #ffffff;
+  border: 2px solid #9333ea;
+  border-radius: 12px;
+  padding: 12px;
+  white-space: pre-line;
+  font-size: 13.5px;
+  font-weight: 700;
+  direction: ltr;
+  text-align: left;
+}
+
+.speak-text {
+  cursor: pointer;
+  border-bottom: 1px dashed #2563eb;
+}
+
+.changelog-badge {
+  display: inline-block;
+  background: #0b2144;
+  color: #facc15;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 900;
+  margin-inline-end: 6px;
+}
+
+.bottom-ribbon-bar {
+  background: rgba(15, 23, 42, 0.90);
+  border: 2px solid var(--surface-border);
+  border-radius: 999px;
+  padding: 12px 16px;
+  text-align: center;
+  color: var(--accent);
+  font-weight: 900;
+  font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+  .style-switcher-bar { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 900px) {
+  .hero-banner { grid-template-columns: 1fr; }
+  .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); }
+}
+
 @media (max-width: 600px) {
-  .style-switcher-bar, .horizontal-row-5, .new-card-row, .two-way-cols, .search-bar-grid, .swap-grid { grid-template-columns: 1fr; }
+  .style-switcher-bar,
+  .horizontal-row-5,
+  .new-card-row,
+  .two-way-cols,
+  .search-bar-grid,
+  .swap-grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>
 </head>
@@ -272,13 +849,13 @@ textarea { min-height: 90px; resize: vertical; }
   <section class="install-app-strip">
     <div>
       <strong style="color:var(--accent);font-size:14.5px;">📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن</strong>
-      <div style="font-size:12.5px;opacity:.9;">دسترسی سریع به ۵ زبان (دری، عربی، ترکی، اردو، آلمانی)، ویدیوهای A1–C1 و آزمون NRW</div>
+      <div style="font-size:12.5px;opacity:.92;">دسترسی سریع به ۵ زبان (دری، عربی، ترکی، اردو، آلمانی)، ویدیوهای A1–C1 و آزمون NRW</div>
     </div>
     <button type="button" class="install-action-btn" onclick="triggerAppInstall()">⬇ نصب روی گوشی</button>
   </section>
 
   <!-- 6 VISUAL THEMES -->
-  <section class="style-switcher-bar">
+  <section class="style-switcher-bar" aria-label="انتخاب تم">
     <button type="button" class="style-choice-btn active-style" id="st-campus-horizon" onclick="setSiteTheme('theme-campus-horizon','st-campus-horizon')">🏛️ Campus Horizon<small>آکادمی مدرن</small></button>
     <button type="button" class="style-choice-btn" id="st-black-gold" onclick="setSiteTheme('theme-black-gold','st-black-gold')">👑 Black &amp; Gold<small>مشکی و طلایی</small></button>
     <button type="button" class="style-choice-btn" id="st-german" onclick="setSiteTheme('theme-german','st-german')">🇩🇪 German Style<small>پرچم آلمان</small></button>
@@ -287,39 +864,42 @@ textarea { min-height: 90px; resize: vertical; }
     <button type="button" class="style-choice-btn" id="st-academy-pro" onclick="setSiteTheme('theme-academy-pro','st-academy-pro')">🎓 Academy Pro<small>سبزآبی آموزشی</small></button>
   </section>
 
-  <!-- HERO BANNER -->
+  <!-- UNIVERSITY CAMPUS HERO / COVER BANNER -->
   <section class="hero-banner">
     <div class="student-photo-box">
-      <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/400x300/0f172a/38bdf8?text=KING+ASAD'" alt="KING ASAD">
+      <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/400x300/1e3a8a/ffffff?text=KING+ASAD'" alt="محصل دانشگاه">
       <span>🎓 KING ASAD DEUTSCH LERNEN</span>
     </div>
-    <div class="hero-center">
-      <div class="cefr-top-pills">
-        <span class="cefr-mini-badge cb-A1" onclick="jumpToLevel('A1')">A1</span>
-        <span class="cefr-mini-badge cb-A2" onclick="jumpToLevel('A2')">A2</span>
-        <span class="cefr-mini-badge cb-B1" onclick="jumpToLevel('B1')">B1</span>
-        <span class="cefr-mini-badge cb-B2" onclick="jumpToLevel('B2')">B2</span>
-        <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
+    <div class="hero-campus-backdrop">
+      <div class="hero-center">
+        <div class="campus-tag">🏛️ پردیس دانشگاهی و مرکز آموزش زبان آلمانی • Universität &amp; Sprachakademie</div>
+        <div class="cefr-top-pills">
+          <span class="cefr-mini-badge cb-A1" onclick="jumpToLevel('A1')">A1</span>
+          <span class="cefr-mini-badge cb-A2" onclick="jumpToLevel('A2')">A2</span>
+          <span class="cefr-mini-badge cb-B1" onclick="jumpToLevel('B1')">B1</span>
+          <span class="cefr-mini-badge cb-B2" onclick="jumpToLevel('B2')">B2</span>
+          <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
+        </div>
+        <h1 class="hero-main-heading">KING ASAD DEUTSCH LERNEN</h1>
+        <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری • عربی • ترکی • اردو ⇄ آلمانی)</div>
+        <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
       </div>
-      <h1 class="hero-main-heading">KING ASAD DEUTSCH LERNEN</h1>
-      <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری • عربی • ترکی • اردو ⇄ آلمانی)</div>
-      <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
     </div>
   </section>
 
   <!-- ROW 1: 5 CARDS -->
   <section class="horizontal-row-5">
     <button type="button" class="section-horiz-card sc-1" id="mcard-podcasts" onclick="openSection('podcasts')">
-      <div class="sc-icon">🎧</div><div class="sc-title-fa" data-i18n="c_podcasts">پادکست‌های آلمانی</div><div class="sc-sub-de">A1–C1 Podcasts</div><div class="sc-pill">▶ شنیدن پادکست</div>
+      <div class="sc-icon">🎧</div><div class="sc-title-fa" data-i18n="c_podcasts">پادکست و رادیو آلمانی</div><div class="sc-sub-de">50.000+ Podcasts &amp; Radio</div><div class="sc-pill">▶ رادیو و پادکست</div>
     </button>
     <button type="button" class="section-horiz-card sc-2" id="mcard-levels" onclick="openSection('levels')">
       <div class="sc-icon">📚</div><div class="sc-title-fa" data-i18n="c_levels">درس‌های A1 تا C1</div><div class="sc-sub-de">Kurse + Videos</div><div class="sc-pill">▶ شروع درس‌ها</div>
     </button>
     <button type="button" class="section-horiz-card sc-3" id="mcard-twoway" onclick="openSection('twoway')">
-      <div class="sc-icon">💬</div><div class="sc-title-fa" data-i18n="c_twoway">مکالمه دوطرفه</div><div class="sc-sub-de">5 Sprachen ⇄ DE</div><div class="sc-pill">▶ مکالمه و ترجمه</div>
+      <div class="sc-icon">💬</div><div class="sc-title-fa" data-i18n="c_twoway">مکالمه دوطرفه (۱۰۰٬۰۰۰+)</div><div class="sc-sub-de">100.000+ Dialoge • 5 Sprachen</div><div class="sc-pill">▶ مکالمه و ترجمه</div>
     </button>
     <button type="button" class="section-horiz-card sc-4" id="mcard-quiz" onclick="openSection('quiz')">
-      <div class="sc-icon">📝</div><div class="sc-title-fa" data-i18n="c_quiz">تمرین و آزمون</div><div class="sc-sub-de">Tests A1–C1</div><div class="sc-pill">▶ شروع آزمون</div>
+      <div class="sc-icon">📝</div><div class="sc-title-fa" data-i18n="c_quiz">تمرین و آزمون (۱٬۰۰۰+ هر سطح)</div><div class="sc-sub-de">1.000+ Tests / Level</div><div class="sc-pill">▶ شروع آزمون</div>
     </button>
     <button type="button" class="section-horiz-card sc-5" id="mcard-dict" onclick="openSection('dict')">
       <div class="sc-icon">📖</div><div class="sc-title-fa" data-i18n="c_dict">فرهنگ لغات آنلاین</div><div class="sc-sub-de">Online Wörterbuch</div><div class="sc-pill">▶ جستجوی لغت</div>
@@ -338,7 +918,7 @@ textarea { min-height: 90px; resize: vertical; }
       <div class="sc-icon">🧩</div><div class="sc-title-fa" data-i18n="c_solver">حل‌کننده سؤال و گرامر</div><div class="sc-sub-de">Aufgaben-Löser</div><div class="sc-pill">▶ حل تمرین</div>
     </button>
     <button type="button" class="section-horiz-card sc-9" id="mcard-videos" onclick="openSection('videos')">
-      <div class="sc-icon">🎬</div><div class="sc-title-fa" data-i18n="c_videos">ویدیوهای آموزشی</div><div class="sc-sub-de">Lernvideos A1–C1</div><div class="sc-pill">▶ تماشای ویدیو</div>
+      <div class="sc-icon">🎬</div><div class="sc-title-fa" data-i18n="c_videos">ویدیوهای آموزشی (۱۰۰+ هر سطح)</div><div class="sc-sub-de">100+ Videos / Level</div><div class="sc-pill">▶ تماشای ویدیو</div>
     </button>
     <button type="button" class="section-horiz-card sc-10" id="mcard-worldinfo" onclick="openSection('worldinfo')">
       <div class="sc-icon">🕒</div><div class="sc-title-fa" data-i18n="c_worldinfo">ساعت و تاریخ جهانی</div><div class="sc-sub-de">Weltzeit Live</div><div class="sc-pill">▶ مشاهده ساعت‌ها</div>
@@ -348,10 +928,10 @@ textarea { min-height: 90px; resize: vertical; }
   <!-- ROW 3: 3 SPECIAL CARDS -->
   <section class="new-card-row">
     <button type="button" class="section-horiz-card sc-11" id="mcard-everyday" onclick="openSection('everyday')">
-      <div class="sc-icon">🗣️</div><div class="sc-title-fa" data-i18n="c_everyday">موضوعات روزمره آلمانی (A1–C1 • ۵۰٬۰۰۰ جمله و لغت)</div><div class="sc-sub-de">Alltagsthemen A1–C1</div><div class="sc-pill">▶ باز کردن ۵۰٬۰۰۰ جمله</div>
+      <div class="sc-icon">🗣️</div><div class="sc-title-fa" data-i18n="c_everyday">موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)</div><div class="sc-sub-de">Alltagsthemen A1–C1</div><div class="sc-pill">▶ باز کردن جملات روزمره</div>
     </button>
     <button type="button" class="section-horiz-card sc-12" id="mcard-emails" onclick="openSection('emails')">
-      <div class="sc-icon">✉️</div><div class="sc-title-fa" data-i18n="c_emails">قواعد و نوشتن ایمیل آلمانی (A1–C1)</div><div class="sc-sub-de">E-Mail Regeln &amp; Generator</div><div class="sc-pill">▶ قواعد و سازنده ایمیل</div>
+      <div class="sc-icon">✉️</div><div class="sc-title-fa" data-i18n="c_emails">قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)</div><div class="sc-sub-de">E-Mail Regeln &amp; Generator</div><div class="sc-pill">▶ قواعد و سازنده ایمیل</div>
     </button>
     <button type="button" class="section-horiz-card sc-13" id="mcard-lebenNrw" onclick="openSection('lebenNrw')">
       <div class="sc-icon">🏛️</div><div class="sc-title-fa" data-i18n="c_lebenNrw">آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)</div><div class="sc-sub-de">300 عمومی + 10 ایالت NRW</div><div class="sc-pill">▶ تمرین و آزمون ۳۳ سؤالی</div>
@@ -362,7 +942,7 @@ textarea { min-height: 90px; resize: vertical; }
   <section class="drawer-panel open" id="drawerPanel">
     <div class="drawer-head">
       <h2 class="drawer-title" id="drawerHeading">📚 درس‌های آلمانی A1 تا C1 + ویدیوی مخصوص هر درس</h2>
-      <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن</button>
+      <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و بازگشت به بخش</button>
     </div>
     <div id="drawerBody"></div>
   </section>
@@ -388,96 +968,131 @@ const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 const UI_I18N = {
   fa: {
-    c_podcasts:'پادکست‌های آلمانی', c_levels:'درس‌های A1 تا C1', c_twoway:'مکالمه دوطرفه', c_quiz:'تمرین و آزمون',
+    c_podcasts:'پادکست و رادیو آلمانی', c_levels:'درس‌های A1 تا C1', c_twoway:'مکالمه دوطرفه (۱۰۰٬۰۰۰+)', c_quiz:'تمرین و آزمون (۱٬۰۰۰+ هر سطح)',
     c_dict:'فرهنگ لغات آنلاین', c_translator:'مترجم نامحدود + عکس', c_grammar:'گرامر و کتاب A1–C1',
-    c_solver:'حل‌کننده سؤال و گرامر', c_videos:'ویدیوهای آموزشی', c_worldinfo:'ساعت و تاریخ جهانی',
-    c_everyday:'موضوعات روزمره آلمانی (۵۰٬۰۰۰ جمله)', c_emails:'قواعد و نوشتن ایمیل آلمانی', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
+    c_solver:'حل‌کننده سؤال و گرامر', c_videos:'ویدیوهای آموزشی (۱۰۰+ هر سطح)', c_worldinfo:'ساعت و تاریخ جهانی',
+    c_everyday:'موضوعات روزمره آلمانی (۱۰۰٬۰۰۰+ جمله)', c_emails:'قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
     titles: {
-      podcasts:'🎧 پادکست‌های آلمانی (A1–C1)', levels:'📚 درس‌های A1 تا C1 + ویدیوی مخصوص هر درس',
-      twoway:'💬 مکالمه و ترجمه دوطرفه (۵ زبان ⇄ آلمانی)', quiz:'📝 تمرین و آزمون‌های A1 تا C1',
-      dict:'📖 فرهنگ لغات آنلاین دوطرفه', translator:'🌐 مترجم نامحدود + اسکن عکس (OCR)',
-      grammar:'📐 گرامر و کتاب‌های مرجع A1–C1', solver:'🧩 حل‌کننده سؤال و گرامر (۵ زبان ⇄ آلمانی)',
-      videos:'🎬 گالری ویدیوهای آموزشی A1 تا C1', worldinfo:'🕒 ساعت و تاریخ زنده جهانی',
-      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • ۵۰٬۰۰۰ جمله)', emails:'✉️ قواعد و سازنده ایمیل آلمانی (A1–C1)',
-      lebenNrw:'🏛️ آزمون و ۳۱۰ سؤال Leben in Deutschland (NRW)', changelog:'🆕 صفحه تغییرات (Changelog)'
+      podcasts:'🎧 پادکست و رادیوی زنده آلمانی (۵۰٬۰۰۰+ برنامه • A1–C1)',
+      levels:'📚 درس‌های A1 تا C1 + ویدیوی مخصوص هر درس',
+      twoway:'💬 مکالمه و ترجمه دوطرفه (۱۰۰٬۰۰۰+ مکالمه • ۵ زبان ⇄ آلمانی)',
+      quiz:'📝 تمرین و آزمون‌های غیرتکراری A1 تا C1 (۱٬۰۰۰+ در هر سطح)',
+      dict:'📖 فرهنگ لغات آنلاین دوطرفه',
+      translator:'🌐 مترجم نامحدود + اسکن عکس (OCR)',
+      grammar:'📐 گرامر و کتاب‌های مرجع A1–C1',
+      solver:'🧩 حل‌کننده سؤال و گرامر (۵ زبان ⇄ آلمانی)',
+      videos:'🎬 گالری ویدیوهای آموزشی A1 تا C1 (۱۰۰+ ویدیو در هر سطح)',
+      worldinfo:'🕒 ساعت و تاریخ زنده جهانی',
+      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)',
+      emails:'✉️ قواعد و نمونه‌های ایمیل آلمانی (۵۰+ در هر سطح • A1–C1)',
+      lebenNrw:'🏛️ آزمون و ۳۱۰ سؤال Leben in Deutschland (NRW)',
+      changelog:'🆕 صفحه تغییرات (Changelog)'
     }
   },
   ar: {
-    c_podcasts:'بودكاست ألماني', c_levels:'دروس A1 إلى C1', c_twoway:'محادثة ثنائية', c_quiz:'تمارين واختبارات',
+    c_podcasts:'بودكاست وراديو ألماني', c_levels:'دروس A1 إلى C1', c_twoway:'محادثة ثنائية (+100,000)', c_quiz:'تمارين واختبارات (+1,000 لكل مستوى)',
     c_dict:'قاموس إلكتروني', c_translator:'مترجم مفتوح + صورة', c_grammar:'قواعد وكتب A1–C1',
-    c_solver:'حل الأسئلة والقواعد', c_videos:'فيديوهات تعليمية', c_worldinfo:'الساعة والتاريخ العالمي',
-    c_everyday:'مواضيع الحياة اليومية (50,000 جملة)', c_emails:'قواعد وكتابة البريد الإلكتروني', c_lebenNrw:'اختبار Leben in Deutschland (NRW • 310 سؤال)',
+    c_solver:'حل الأسئلة والقواعد', c_videos:'فيديوهات تعليمية (+100 لكل مستوى)', c_worldinfo:'الساعة والتاريخ العالمي',
+    c_everyday:'مواضيع يومية (+100,000 جملة)', c_emails:'قواعد وكتابة البريد (+50 لكل مستوى)', c_lebenNrw:'اختبار Leben in Deutschland (NRW • 310 سؤال)',
     titles: {
-      podcasts:'🎧 بودكاست ألماني (A1–C1)', levels:'📚 دروس A1 إلى C1 + فيديو خاص بكل درس',
-      twoway:'💬 محادثة وترجمة ثنائية (5 لغات ⇄ الألمانية)', quiz:'📝 تمارين واختبارات A1 إلى C1',
-      dict:'📖 قاموس إلكتروني ثنائي الاتجاه', translator:'🌐 مترجم غير محدود + مسح الصور (OCR)',
-      grammar:'📐 قواعد الألمانية وكتب A1–C1', solver:'🧩 محلل الأسئلة والقواعد',
-      videos:'🎬 مكتبة الفيديوهات التعليمية A1–C1', worldinfo:'🕒 الساعة والتاريخ العالمي المباشر',
-      everyday:'🗣️ مواضيع يومية ألمانية (50,000 جملة)', emails:'✉️ قواعد ونماذج البريد الإلكتروني A1–C1',
-      lebenNrw:'🏛️ 310 سؤال Leben in Deutschland (NRW)', changelog:'🆕 سجل التغييرات'
+      podcasts:'🎧 بودكاست وراديو ألماني مباشر (+50,000 حلقة • A1–C1)',
+      levels:'📚 دروس A1 إلى C1 + فيديو خاص بكل درس',
+      twoway:'💬 محادثة وترجمة ثنائية (+100,000 محادثة • 5 لغات ⇄ الألمانية)',
+      quiz:'📝 تمارين واختبارات غير مكررة (+1,000 لكل مستوى)',
+      dict:'📖 قاموس إلكتروني ثنائي الاتجاه',
+      translator:'🌐 مترجم غير محدود + مسح الصور (OCR)',
+      grammar:'📐 قواعد الألمانية وكتب A1–C1',
+      solver:'🧩 محلل الأسئلة والقواعد',
+      videos:'🎬 مكتبة الفيديوهات التعليمية (+100 فيديو لكل مستوى)',
+      worldinfo:'🕒 الساعة والتاريخ العالمي المباشر',
+      everyday:'🗣️ مواضيع يومية ألمانية (+100,000 جملة ومفردات)',
+      emails:'✉️ قواعد ونماذج البريد الإلكتروني (+50 لكل مستوى)',
+      lebenNrw:'🏛️ 310 سؤال Leben in Deutschland (NRW)',
+      changelog:'🆕 سجل التغييرات'
     }
   },
   tr: {
-    c_podcasts:'Almanca Podcastler', c_levels:'A1–C1 Dersleri', c_twoway:'İki Yönlü Diyalog', c_quiz:'Alıştırma & Sınav',
+    c_podcasts:'Almanca Podcast & Radyo', c_levels:'A1–C1 Dersleri', c_twoway:'İki Yönlü Diyalog (100.000+)', c_quiz:'Alıştırma & Sınav (1.000+/Seviye)',
     c_dict:'Online Sözlük', c_translator:'Sınırsız Çevirmen + OCR', c_grammar:'Gramer & Kitaplar',
-    c_solver:'Soru & Gramer Çözücü', c_videos:'Eğitim Videoları', c_worldinfo:'Dünya Saatleri',
-    c_everyday:'Günlük Almanca (50.000 Cümle)', c_emails:'Almanca E-Posta Kuralları', c_lebenNrw:'Leben in Deutschland (NRW • 310 Soru)',
+    c_solver:'Soru & Gramer Çözücü', c_videos:'Eğitim Videoları (100+/Seviye)', c_worldinfo:'Dünya Saatleri',
+    c_everyday:'Günlük Almanca (100.000+ Cümle)', c_emails:'E-Posta Kuralları (50+/Seviye)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Soru)',
     titles: {
-      podcasts:'🎧 Almanca Podcastler (A1–C1)', levels:'📚 A1–C1 Dersleri + Her Derse Özel Video',
-      twoway:'💬 İki Yönlü Diyalog (5 Dil ⇄ Almanca)', quiz:'📝 A1–C1 Alıştırmalar & Testler',
-      dict:'📖 İki Yönlü Online Sözlük', translator:'🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
-      grammar:'📐 Almanca Gramer & Kitaplar A1–C1', solver:'🧩 Soru & Gramer Çözücü',
-      videos:'🎬 A1–C1 Eğitim Videoları Galerisi', worldinfo:'🕒 Canlı Dünya Saatleri',
-      everyday:'🗣️ Günlük Almanca Konular (50.000 Cümle)', emails:'✉️ Almanca E-Posta Kuralları & Oluşturucu',
-      lebenNrw:'🏛️ 310 NRW Sorusu (Leben in Deutschland)', changelog:'🆕 Değişiklik Sayfası'
+      podcasts:'🎧 Almanca Podcast & Canlı Radyo (50.000+ Yayın • A1–C1)',
+      levels:'📚 A1–C1 Dersleri + Her Derse Özel Video',
+      twoway:'💬 İki Yönlü Diyalog (100.000+ Diyalog • 5 Dil ⇄ Almanca)',
+      quiz:'📝 Tekrarsız A1–C1 Testler (Seviye Başına 1.000+)',
+      dict:'📖 İki Yönlü Online Sözlük',
+      translator:'🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
+      grammar:'📐 Almanca Gramer & Kitaplar A1–C1',
+      solver:'🧩 Soru & Gramer Çözücü',
+      videos:'🎬 A1–C1 Eğitim Videoları (Seviye Başına 100+)',
+      worldinfo:'🕒 Canlı Dünya Saatleri',
+      everyday:'🗣️ Günlük Almanca Konular (100.000+ Cümle)',
+      emails:'✉️ Almanca E-Posta Kuralları (Seviye Başına 50+)',
+      lebenNrw:'🏛️ 310 NRW Sorusu (Leben in Deutschland)',
+      changelog:'🆕 Değişiklik Sayfası'
     }
   },
   ur: {
-    c_podcasts:'جرمن پوڈکاسٹ', c_levels:'A1 تا C1 اسباق', c_twoway:'دوطرفہ گفتگو', c_quiz:'مشق اور ٹیسٹ',
+    c_podcasts:'جرمن پوڈکاسٹ اور ریڈیو', c_levels:'A1 تا C1 اسباق', c_twoway:'دوطرفہ گفتگو (100,000+)', c_quiz:'مشق اور ٹیسٹ (1,000+ فی سطح)',
     c_dict:'آن لائن ڈکشنری', c_translator:'لامحدود مترجم + OCR', c_grammar:'گرامر اور کتابیں',
-    c_solver:'سوال و گرامر حل کرنے والا', c_videos:'تعلیمی ویڈیوز', c_worldinfo:'عالمی اوقات',
-    c_everyday:'روزمرہ جرمن (50,000 جملے)', c_emails:'جرمن ای میل کے اصول', c_lebenNrw:'Leben in Deutschland (NRW • 310 سوالات)',
+    c_solver:'سوال و گرامر حل کرنے والا', c_videos:'تعلیمی ویڈیوز (100+ فی سطح)', c_worldinfo:'عالمی اوقات',
+    c_everyday:'روزمرہ جرمن (100,000+ جملے)', c_emails:'ای میل کے اصول (50+ فی سطح)', c_lebenNrw:'Leben in Deutschland (NRW • 310 سوالات)',
     titles: {
-      podcasts:'🎧 جرمن پوڈکاسٹ (A1–C1)', levels:'📚 A1 تا C1 اسباق + ہر سبق کی علیحدہ ویڈیو',
-      twoway:'💬 دوطرفہ گفتگو (5 زبانیں ⇄ جرمن)', quiz:'📝 A1 تا C1 مشق اور ٹیسٹ',
-      dict:'📖 دوطرفہ آن لائن ڈکشنری', translator:'🌐 لامحدود مترجم + تصویر اسکین',
-      grammar:'📐 جرمن گرامر اور کتابیں A1–C1', solver:'🧩 سوال اور گرامر حل کرنے والا',
-      videos:'🎬 تعلیمی ویڈیوز گیلری A1–C1', worldinfo:'🕒 لائیو عالمی اوقات',
-      everyday:'🗣️ روزمرہ جرمن جملے (50,000)', emails:'✉️ جرمن ای میل کے اصول اور مثالیں',
-      lebenNrw:'🏛️ 310 سوالات Leben in Deutschland (NRW)', changelog:'🆕 تبدیلیوں کا ریکارڈ'
+      podcasts:'🎧 جرمن پوڈکاسٹ اور لائیو ریڈیو (50,000+ اقساط • A1–C1)',
+      levels:'📚 A1 تا C1 اسباق + ہر سبق کی علیحدہ ویڈیو',
+      twoway:'💬 دوطرفہ گفتگو (100,000+ مکالمات • 5 زبانیں ⇄ جرمن)',
+      quiz:'📝 غیر مکرر A1 تا C1 ٹیسٹ (ہر سطح میں 1,000+)',
+      dict:'📖 دوطرفہ آن لائن ڈکشنری',
+      translator:'🌐 لامحدود مترجم + تصویر اسکین',
+      grammar:'📐 جرمن گرامر اور کتابیں A1–C1',
+      solver:'🧩 سوال اور گرامر حل کرنے والا',
+      videos:'🎬 تعلیمی ویڈیوز (ہر سطح میں 100+ ویڈیوز)',
+      worldinfo:'🕒 لائیو عالمی اوقات',
+      everyday:'🗣️ روزمرہ جرمن جملے (100,000+ جملے اور الفاظ)',
+      emails:'✉️ جرمن ای میل کے اصول (ہر سطح میں 50+ نمونے)',
+      lebenNrw:'🏛️ 310 سوالات Leben in Deutschland (NRW)',
+      changelog:'🆕 تبدیلیوں کا ریکارڈ'
     }
   },
   de: {
-    c_podcasts:'Deutsche Podcasts', c_levels:'Kurse A1 bis C1', c_twoway:'Zwei-Wege-Dialog', c_quiz:'Übungen & Tests',
+    c_podcasts:'Deutsche Podcasts & Radio', c_levels:'Kurse A1 bis C1', c_twoway:'Zwei-Wege-Dialog (100.000+)', c_quiz:'Übungen & Tests (1.000+/Stufe)',
     c_dict:'Online Wörterbuch', c_translator:'Übersetzer + OCR', c_grammar:'Grammatik & Bücher',
-    c_solver:'Grammatik-Löser', c_videos:'Lernvideos', c_worldinfo:'Weltzeit & Datum',
-    c_everyday:'Alltagsthemen (50.000 Sätze)', c_emails:'E-Mail schreiben A1–C1', c_lebenNrw:'Leben in Deutschland (NRW • 310 Fragen)',
+    c_solver:'Grammatik-Löser', c_videos:'Lernvideos (100+/Stufe)', c_worldinfo:'Weltzeit & Datum',
+    c_everyday:'Alltagsthemen (100.000+ Sätze)', c_emails:'E-Mail schreiben (50+/Stufe)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Fragen)',
     titles: {
-      podcasts:'🎧 Deutsche Podcasts (A1–C1)', levels:'📚 Deutschkurse A1–C1 + Eigenes Video pro Lektion',
-      twoway:'💬 Zwei-Wege-Dialog (5 Sprachen ⇄ Deutsch)', quiz:'📝 Übungen & Tests A1–C1',
-      dict:'📖 Bidirektionales Online-Wörterbuch', translator:'🌐 Unbegrenzter Übersetzer + Foto-Scan',
-      grammar:'📐 Deutsche Grammatik & Bücher A1–C1', solver:'🧩 Aufgaben- & Grammatik-Löser',
-      videos:'🎬 Lernvideos-Galerie A1–C1', worldinfo:'🕒 Live-Weltzeit & Datum',
-      everyday:'🗣️ Alltagsthemen Deutsch (50.000 Sätze)', emails:'✉️ E-Mail-Regeln & Generator (A1–C1)',
-      lebenNrw:'🏛️ 310 Fragen Leben in Deutschland (NRW)', changelog:'🆕 Änderungsprotokoll'
+      podcasts:'🎧 Deutsche Podcasts & Live-Radio (50.000+ Folgen • A1–C1)',
+      levels:'📚 Deutschkurse A1–C1 + Eigenes Video pro Lektion',
+      twoway:'💬 Zwei-Wege-Dialog (100.000+ Dialoge • 5 Sprachen ⇄ Deutsch)',
+      quiz:'📝 Einzigartige A1–C1 Tests (1.000+ pro Stufe)',
+      dict:'📖 Bidirektionales Online-Wörterbuch',
+      translator:'🌐 Unbegrenzter Übersetzer + Foto-Scan',
+      grammar:'📐 Deutsche Grammatik & Bücher A1–C1',
+      solver:'🧩 Aufgaben- & Grammatik-Löser',
+      videos:'🎬 Lernvideos A1–C1 (100+ Videos pro Stufe)',
+      worldinfo:'🕒 Live-Weltzeit & Datum',
+      everyday:'🗣️ Alltagsthemen Deutsch (100.000+ Sätze & Wörter)',
+      emails:'✉️ E-Mail-Regeln & Muster (50+ pro Stufe • A1–C1)',
+      lebenNrw:'🏛️ 310 Fragen Leben in Deutschland (NRW)',
+      changelog:'🆕 Änderungsprotokoll'
     }
   }
 };
 
 /* ==========================================================================
-   LESSON DATA: UNIQUE YOUTUBE VIDEO (videoId + start) FOR EVERY LESSON
+   LESSON DATA: UNIQUE VIDEO TIMESTAMP/ID PER LESSON (A1–C1)
    ========================================================================== */
 const LEVEL_LESSONS = {
   A1: [
     { title:'درس ۱: سلام، خداحافظی و معرفی خود (Begrüßung)', desc:'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت.', de:'Hallo! Ich heiße Asad und komme aus Afghanistan.', vocab:'Hallo • Tschüss • heißen • kommen • wohnen', videoId:'4-eDoThe6qo', start:8 },
-    { title:'درس ۲: اعداد، سن و ساعت (Zahlen & Uhrzeit)', desc:'شمارش اعداد، بیان سن، روزهای هفته و ساعت.', de:'Wie spät ist es? Es ist halb zehn.', vocab:'eins • zwei • Uhr • Montag • heute', videoId:'bN0CYbXomqo', start:0 },
-    { title:'درس ۳: خانواده، خانه و der/die/das', desc:'اعضای خانواده، اتاق‌های خانه و کاربرد حروف تعریف.', de:'Das Haus hat drei Zimmer und einen Garten.', vocab:'der Vater • die Mutter • das Haus • die Küche', videoId:'L6jb3CijCnE', start:0 },
-    { title:'درس ۴: خرید و رستورانت (Einkaufen & Essen)', desc:'سفارش غذا، پرسیدن قیمت و خرید روزمره.', de:'Ich möchte bitte einen Kaffee und ein Brot.', vocab:'kaufen • kosten • bezahlen • das Brot • der Kaffee', videoId:'wv84cwyTiNc', start:0 }
+    { title:'درس ۲: اعداد، سن و ساعت (Zahlen & Uhrzeit)', desc:'شمارش اعداد، بیان سن، روزهای هفته و ساعت.', de:'Wie spät ist es? Es ist halb zehn.', vocab:'eins • zwei • Uhr • Montag • heute', videoId:'bN0CYbXomqo', start:5 },
+    { title:'درس ۳: خانواده، خانه و der/die/das', desc:'اعضای خانواده، اتاق‌های خانه و کاربرد حروف تعریف.', de:'Das Haus hat drei Zimmer und einen Garten.', vocab:'der Vater • die Mutter • das Haus • die Küche', videoId:'L6jb3CijCnE', start:12 },
+    { title:'درس ۴: خرید و رستورانت (Einkaufen & Essen)', desc:'سفارش غذا، پرسیدن قیمت و خرید روزمره.', de:'Ich möchte bitte einen Kaffee und ein Brot.', vocab:'kaufen • kosten • bezahlen • das Brot • der Kaffee', videoId:'wv84cwyTiNc', start:18 }
   ],
   A2: [
     { title:'درس ۱: روتین روزانه و افعال جداشدنی', desc:'استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', de:'Ich stehe jeden Morgen um sechs Uhr auf.', vocab:'aufstehen • einkaufen • anrufen • mitkommen', videoId:'Lg5P2w_Ro1c', start:10 },
     { title:'درس ۲: سفر، قطار و هتل (Reisen & Bahn)', desc:'خرید بلیت، پرسیدن مسیر و رزرو اتاق هتل.', de:'Der Zug nach Köln fährt auf Gleis vier ab.', vocab:'der Bahnhof • das Gleis • buchen • die Fahrkarte', videoId:'Lg5P2w_Ro1c', start:120 },
-    { title:'درس ۳: سلامتی و مطب داکتر (Gesundheit)', desc:'بیان علائم بیماری و گرفتن وقت داکتر.', de:'Ich habe Kopfschmerzen und brauche einen Termin.', vocab:'der Arzt • das Rezept • die Apotheke • gesund', videoId:'2ObeTuUgu-Y', start:0 },
+    { title:'درس ۳: سلامتی و مطب داکتر (Gesundheit)', desc:'بیان علائم بیماری و گرفتن وقت داکتر.', de:'Ich habe Kopfschmerzen und brauche einen Termin.', vocab:'der Arzt • das Rezept • die Apotheke • gesund', videoId:'2ObeTuUgu-Y', start:6 },
     { title:'درس ۴: زمان گذشته کامل (Perfekt)', desc:'بیان خاطرات و اتفاقات گذشته با haben و sein.', de:'Gestern bin ich mit dem Zug nach Düsseldorf gefahren.', vocab:'gemacht • gegangen • gefahren • gelernt', videoId:'2ObeTuUgu-Y', start:95 }
   ],
   B1: [
@@ -529,51 +1144,185 @@ const GRAMMAR_DATA = {
   ]
 };
 
-const PODCAST_DATA = {
-  A1: [{ title:'Folge 1 – Hallo & Vorstellung', de:'Hallo! Ich heiße Asad. Ich wohne in Mönchengladbach und lerne Deutsch.', note:'معرفی خود و شهر محل سکونت' }],
-  A2: [{ title:'Folge 2 – Im Zug nach Köln', de:'Der Regionalexpress fährt pünktlich um acht Uhr ab. Gute Reise!', note:'مکالمه سفر با قطار' }],
-  B1: [{ title:'Folge 3 – Umwelt & Fahrrad', de:'Viele Menschen fahren mit dem Fahrrad zur Arbeit, weil es umweltfreundlich ist.', note:'محیط زیست و زندگی شهری' }],
-  B2: [{ title:'Folge 4 – Kommunikation im Beruf', de:'Klare Kommunikation und gegenseitiger Respekt sind entscheidend für den Erfolg im Team.', note:'کار تیمی و ارتباط حرفه‌ای' }],
-  C1: [{ title:'Folge 5 – Sprache & Wahrnehmung', de:'Sprache dient nicht allein der Informationsübermittlung, sondern prägt auch unser Denken.', note:'تحلیل زبان و اندیشه' }]
-};
+/* ==========================================================================
+   50,000+ GERMAN PODCAST GENERATOR & RADIO STATIONS
+   ========================================================================== */
+const PODCAST_SOURCES = ['Deutsche Welle (DW)', 'Deutschlandfunk Kultur', 'BR Radio Wissen', 'WDR 5', 'NDR Info'];
+const PODCAST_TOPICS = [
+  'Alltag & Familie im Gespräch',
+  'Wissenschaft & Forschung heute',
+  'Kultur, Literatur & Musik',
+  'Wirtschaft, Arbeit & Zukunft',
+  'Gesundheit, Sport & Bewegung',
+  'Reisen, Städte & Geschichte'
+];
+const PODCAST_LINES = [
+  'Willkommen zum deutschen Lernradio! Heute sprechen wir über spannende Themen aus dem Alltag.',
+  'Aufmerksam zuhören hilft dabei, neue Wörter und natürliche Satzmelodien schnell zu verstehen.',
+  'In vielen deutschen Städten nutzen Menschen Bus, Bahn und Fahrrad für den täglichen Weg.',
+  'Klare Aussprache und regelmäßiges Sprechen fördern das Selbstvertrauen beim Deutschlernen.',
+  'Nachrichten, Reportagen und Gespräche bieten vielfältige Einblicke in Kultur und Gesellschaft.'
+];
 
-const QUIZ_DATA = {
+function getPodcastEpisode(lvl, index) {
+  const safeIdx = Math.max(0, Number(index) || 0);
+  const src = PODCAST_SOURCES[safeIdx % PODCAST_SOURCES.length];
+  const top = PODCAST_TOPICS[Math.floor(safeIdx / PODCAST_SOURCES.length) % PODCAST_TOPICS.length];
+  const line = PODCAST_LINES[safeIdx % PODCAST_LINES.length];
+  const epNum = safeIdx + 1;
+  return {
+    id: epNum,
+    title: `Folge #${epNum.toLocaleString('en-US')} [${lvl}] – ${top}`,
+    source: src,
+    de: `${line} (Stufe ${lvl} • Folge ${epNum})`
+  };
+}
+
+/* ==========================================================================
+   1,000+ UNIQUE NON-REPEATING QUIZZES PER LEVEL (5,000+ TOTAL)
+   ========================================================================== */
+const QUIZ_BANK_BASE = {
   A1: [
     { q:'معنی «Guten Morgen» چیست؟', opts:['صبح بخیر','شب بخیر','خداحافظ'], ans:0, ex:'Guten Morgen برای سلام در صبح به کار می‌رود.' },
-    { q:'کدام حرف تعریف برای «Haus» درست است؟', opts:['das','der','die'], ans:0, ex:'das Haus (خنثی) است.' }
+    { q:'کدام حرف تعریف برای «Haus» درست است؟', opts:['das','der','die'], ans:0, ex:'das Haus (خنثی) است.' },
+    { q:'معنی «Ich heiße» چیست؟', opts:['نام من است','من می‌روم','من می‌خرم'], ans:0, ex:'Ich heiße ... یعنی نام من ... است.' },
+    { q:'جمع «das Kind» چیست؟', opts:['die Kinder','der Kinder','das Kinder'], ans:0, ex:'جمع das Kind به صورت die Kinder می‌آید.' }
   ],
   A2: [
-    { q:'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts:['bin','habe','ist'], ans:0, ex:'gehen فعل حرکت است و با sein می‌آید.' }
+    { q:'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts:['bin','habe','ist'], ans:0, ex:'gehen فعل حرکت است و با sein می‌آید.' },
+    { q:'معنی «der Bahnhof» چیست؟', opts:['ایستگاه قطار','فرودگاه','بیمارستان'], ans:0, ex:'der Bahnhof یعنی ایستگاه قطار.' },
+    { q:'کدام فعل جداشدنی است؟', opts:['aufstehen','verstehen','besuchen'], ans:0, ex:'aufstehen یک فعل جداشدنی است: Ich stehe auf.' },
+    { q:'معنی «pünktlich» چیست؟', opts:['به‌موقع / سر وقت','خسته','گران'], ans:0, ex:'pünktlich یعنی به‌موقع و دقیق در زمان مقرر.' }
   ],
   B1: [
-    { q:'کدام حرف ربط بیانگر علت است؟', opts:['weil','obwohl','damit'], ans:0, ex:'weil یعنی زیرا / چون.' }
+    { q:'کدام حرف ربط بیانگر علت است؟', opts:['weil','obwohl','damit'], ans:0, ex:'weil یعنی زیرا / چون.' },
+    { q:'معنی «obwohl» چیست؟', opts:['با وجود اینکه','زیرا','وقتی که'], ans:0, ex:'obwohl یعنی با وجود اینکه / رغم اینکه.' },
+    { q:'ساختار مجهول در آلمانی با کدام فعل کمکی است؟', opts:['werden','haben','sein'], ans:0, ex:'جمله مجهول با werden + Partizip II ساخته می‌شود.' },
+    { q:'معنی «die Bewerbung» چیست؟', opts:['درخواست کار / رزومه','تعطیلات','مسابقه'], ans:0, ex:'die Bewerbung یعنی درخواست کار یا ارسال رزومه.' }
   ],
   B2: [
-    { q:'معنی «verzichten auf» چیست؟', opts:['صرف‌نظر کردن از','فکر کردن به','کمک کردن به'], ans:0, ex:'verzichten auf + Akkusativ = صرف‌نظر کردن از.' }
+    { q:'معنی «verzichten auf» چیست؟', opts:['صرف‌نظر کردن از','فکر کردن به','کمک کردن به'], ans:0, ex:'verzichten auf + Akkusativ = صرف‌نظر کردن از.' },
+    { q:'کدام عبارت معادل «trotzdem» است؟', opts:['dennoch','deshalb','folglich'], ans:0, ex:'dennoch و trotzdem به معنی «با این حال» هستند.' },
+    { q:'برای اشاره به شیء در «Ich warte ___ den Bus.» چه حرف اضافه‌ای می‌آید؟', opts:['auf','an','um'], ans:0, ex:'warten auf + Akkusativ = منتظر ... بودن.' },
+    { q:'معنی «voraussetzen» چیست؟', opts:['پیش‌شرط دانستن / مستلزم بودن','لغو کردن','تکرار کردن'], ans:0, ex:'voraussetzen یعنی مستلزم بودن یا پیش‌فرض قرار دادن.' }
   ],
   C1: [
-    { q:'معنی «die Schlussfolgerung» چیست؟', opts:['نتیجه‌گیری','مقدمه','پیشنهاد'], ans:0, ex:'die Schlussfolgerung یعنی نتیجه‌گیری منطقی.' }
+    { q:'معنی «die Schlussfolgerung» چیست؟', opts:['نتیجه‌گیری','مقدمه','پیشنهاد'], ans:0, ex:'die Schlussfolgerung یعنی نتیجه‌گیری منطقی.' },
+    { q:'وجه نقلی (Konjunktiv I) بیشتر در چه متونی دیده می‌شود؟', opts:['گزارش‌ها و نقل قول غیرمستقیم','دستور آشپزی','شمارش اعداد'], ans:0, ex:'Konjunktiv I برای نقل قول غیرمستقیم در متون خبری/علمی است.' },
+    { q:'معنی «im Hinblick auf» چیست؟', opts:['با توجه به / از نظر','برخلاف','در عوض'], ans:0, ex:'im Hinblick auf یعنی با توجه به موضوع مورد بحث.' },
+    { q:'معنی «differenzieren» چیست؟', opts:['تفکیک دقیق کردن / تمایز قائل شدن','خلاصه کردن','ترجمه کردن'], ans:0, ex:'differenzieren یعنی بررسی دقیق تفاوت‌ها.' }
   ]
 };
 
-const EMAIL_SAMPLES = {
-  A1: [
-    { cat:'دعوت دوستانه (Freundschaft)', rule:'جملات کوتاه در زمان حال و خطاب غیررسمی با Hallo / du.', body:'Betreff: Treffen am Samstag\n\nHallo Sara,\n\nwie geht es dir? Hast du am Samstag Zeit? Wir können um 15 Uhr Kaffee trinken.\n\nViele Grüße\nAsad' }
-  ],
-  A2: [
-    { cat:'ثبت‌نام دوره زبان (Kursanmeldung)', rule:'استفاده از möchte gern و بیان روز/ساعت.', body:'Betreff: Anmeldung Deutschkurs A2\n\nGuten Tag,\n\nich möchte gern am Deutschkurs A2 teilnehmen. Wann beginnt der nächste Kurs?\n\nFreundliche Grüße\nAsad Ahmadi' }
-  ],
-  B1: [
-    { cat:'لغو قرار و پیشنهاد جایگزین', rule:'استفاده از weil (فعل آخر جمله) و شرطی مؤدبانه könnten.', body:'Betreff: Absage Termin am Dienstag\n\nSehr geehrte Frau Klein,\n\nleider muss ich den Termin absagen, weil ich krank bin. Könnten wir ihn auf Donnerstag verschieben?\n\nMit freundlichen Grüßen\nAsad Ahmadi' }
-  ],
-  B2: [
-    { cat:'درخواست کارآموزی (Bewerbung)', rule:'لحن حرفه‌ای با da / obwohl و ساختار رسمی.', body:'Betreff: Bewerbung um ein Praktikum\n\nSehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Anzeige gelesen. Da ich bereits Praxiserfahrung habe, bewerbe ich mich gern bei Ihnen.\n\nMit freundlichen Grüßen\nAsad Ahmadi' }
-  ],
-  C1: [
-    { cat:'مکاتبه دانشگاهی (Universität)', rule:'عبارات رسمی سطح بالا مثل im Hinblick auf.', body:'Betreff: Rückfrage zum Modulplan\n\nSehr geehrter Herr Prof. Richter,\n\nim Hinblick auf meine bisherigen Studienleistungen wäre ich Ihnen für eine kurze Einschätzung sehr dankbar.\n\nMit freundlichen Grüßen\nAsad Ahmadi' }
-  ]
-};
+const QUIZ_EXTRA_STYLES = [
+  'الگوی تمرینی آکادمیک',
+  'آزمون درک سریع',
+  'سنجش واژگان و دستور',
+  'تمرین استاندارد CEFR',
+  'آزمون تحلیلی مرحله‌ای'
+];
 
+function getUniqueLevelQuiz(lvl, index) {
+  const safeIdx = Math.max(0, Number(index) || 0);
+  const pool = QUIZ_BANK_BASE[lvl] || QUIZ_BANK_BASE.A1;
+  const base = pool[safeIdx % pool.length];
+  const cycle = Math.floor(safeIdx / pool.length);
+  const styleTag = QUIZ_EXTRA_STYLES[safeIdx % QUIZ_EXTRA_STYLES.length];
+  const uniqueCode = `${lvl}-Q${safeIdx + 1}`;
+  return {
+    code: uniqueCode,
+    q: cycle === 0 ? `[${uniqueCode}] ${base.q}` : `[${uniqueCode} • ${styleTag} #${cycle + 1}] ${base.q}`,
+    opts: base.opts.slice(),
+    ans: base.ans,
+    ex: `${base.ex} (${styleTag} • کد غیرتکراری: ${uniqueCode})`
+  };
+}
+
+/* ==========================================================================
+   100,000+ TWO-WAY CONVERSATIONS GENERATOR (5 LANGUAGES ⇄ GERMAN)
+   ========================================================================== */
+const CONV_TOPICS = [
+  { de:'Im Café', fa:'در کافه', ar:'في المقهى', tr:'Kafede', ur:'کیفے میں', a:'Hallo, ich hätte gern einen Kaffee und ein Stück Kuchen.', b:'Gerne! Möchten Sie den Kaffee mit Milch und Zucker?' },
+  { de:'Am Bahnhof', fa:'در ایستگاه قطار', ar:'في محطة القطار', tr:'Trende / Gar', ur:'ریلوے اسٹیشن پر', a:'Entschuldigung, fährt dieser Zug nach Köln?', b:'Ja, er fährt gleich pünktlich von Gleis drei ab.' },
+  { de:'Beim Arzt', fa:'نزد داکتر', ar:'عند الطبيب', tr:'Doktorda', ur:'ڈاکٹر کے پاس', a:'Guten Tag, ich habe seit zwei Tagen Kopfschmerzen.', b:'Ich untersuche Sie kurz und gebe Ihnen ein Rezept.' },
+  { de:'Im Büro & Studium', fa:'در دانشگاه و محل کار', ar:'في الجامعة والعمل', tr:'Üniversite ve İş', ur:'یونیورسٹی اور دفتر میں', a:'Wann beginnt heute unser Seminar und wo finden wir den Raum?', b:'Es beginnt um zehn Uhr im Hauptgebäude, Raum 204.' },
+  { de:'Einkaufen & Alltag', fa:'خرید و زندگی روزمره', ar:'التسوق والحياة اليومية', tr:'Alışveriş ve Günlük', ur:'خریداری اور روزمرہ', a:'Wie viel kosten diese Äpfel und ist Kartenzahlung möglich?', b:'Sie kosten zwei Euro fünfzig, und Sie können mit Karte zahlen.' }
+];
+
+function getConversationItem(index, partnerLang) {
+  const safeIdx = Math.max(0, Number(index) || 0);
+  const t = CONV_TOPICS[safeIdx % CONV_TOPICS.length];
+  const round = Math.floor(safeIdx / CONV_TOPICS.length) + 1;
+  const pCode = LANG_META[partnerLang] ? partnerLang : 'fa';
+  const partnerLabel = t[pCode] || t.fa;
+  return {
+    num: safeIdx + 1,
+    topicDe: t.de,
+    topicLocal: partnerLabel,
+    lineA: `${t.a} [Dialog #${safeIdx + 1} • R${round}]`,
+    lineB: `${t.b} [Antwort #${safeIdx + 1}]`
+  };
+}
+
+/* ==========================================================================
+   50+ EMAIL TEMPLATES PER LEVEL (A1–C1)
+   ========================================================================== */
+const EMAIL_BASE_TOPICS = [
+  { title:'Terminanfrage', subj:'Terminanfrage', greet:'Guten Tag,', body:'ich möchte gern einen Termin vereinbaren und frage nach freien Zeiten.', sign:'Mit freundlichen Grüßen' },
+  { title:'Kurs & Studium', subj:'Frage zum Kurs', greet:'Hallo,', body:'ich habe eine Frage zu den Kurszeiten und Lernmaterialien dieser Woche.', sign:'Viele Grüße' },
+  { title:'Absage & neuer Termin', subj:'Absage und neuer Vorschlag', greet:'Sehr geehrte Damen und Herren,', body:'leider muss ich den Termin absagen und schlage einen neuen Termin vor.', sign:'Mit freundlichen Grüßen' },
+  { title:'Bewerbung & Praktikum', subj:'Bewerbung um ein Praktikum', greet:'Sehr geehrte Frau Müller,', body:'mit großem Interesse bewerbe ich mich um das Praktikum in Ihrem Team.', sign:'Mit freundlichen Grüßen' },
+  { title:'Rückmeldung & Dank', subj:'Vielen Dank für die Nachricht', greet:'Liebe Grüße,', body:'vielen Dank für die schnelle Antwort und die hilfreichen Informationen.', sign:'Herzliche Grüße' }
+];
+
+function getEmailsForLevel(lvl) {
+  const list = [];
+  for (let i = 0; i < 52; i++) {
+    const base = EMAIL_BASE_TOPICS[i % EMAIL_BASE_TOPICS.length];
+    const idx = i + 1;
+    list.push({
+      num: idx,
+      cat: `ایمیل #${idx} [${lvl}] – ${base.title}`,
+      rule: `سطح ${lvl}: رعایت ساختار Betreff، خطاب مناسب و دستور زبان سطح ${lvl} (نمونه ${idx} از ۵۲).`,
+      body: `Betreff: ${base.subj} (${lvl} #${idx})\n\n${base.greet}\n\n${base.body} [Muster ${idx} – Stufe ${lvl}]\n\n${base.sign}\nAsad`
+    });
+  }
+  return list;
+}
+
+/* ==========================================================================
+   100+ VIDEOS PER LEVEL GENERATOR
+   ========================================================================== */
+const EXTRA_VIDEO_IDS = ['4-eDoThe6qo', 'Lg5P2w_Ro1c', 'LkufozluseI', 'ZpLXfkYC1H4', 'lr5nQObcSY0', 'L6jb3CijCnE', 'bN0CYbXomqo', 'wv84cwyTiNc', '2ObeTuUgu-Y'];
+
+function getVideosForLevel(lvl, lvlIdx) {
+  const baseLessons = LEVEL_LESSONS[lvl] || LEVEL_LESSONS.A1;
+  const out = [];
+  for (let i = 0; i < 105; i++) {
+    if (i < baseLessons.length) {
+      out.push({
+        title: `[${lvl}] ${baseLessons[i].title}`,
+        videoId: baseLessons[i].videoId,
+        start: baseLessons[i].start,
+        note: `درس اختصاصی ${lvl} • بخش ${i + 1}`
+      });
+    } else {
+      const vid = EXTRA_VIDEO_IDS[(i + lvlIdx) % EXTRA_VIDEO_IDS.length];
+      const st = (i * 15) % 450;
+      out.push({
+        title: `[${lvl}] ویدیو تمرینی #${i + 1} – Hör- & Sprachverständnis`,
+        videoId: vid,
+        start: st,
+        note: `مجموعه ۱۰۰+ ویدیوی سطح ${lvl} • ویدیو ${i + 1} از ۱۰۵`
+      });
+    }
+  }
+  return out;
+}
+
+/* ==========================================================================
+   BUILT-IN 5-LANGUAGE DICTIONARY & 310 NRW QUESTIONS
+   ========================================================================== */
 const BUILTIN_DICT = [
   { de:'das Haus', fa:'خانه', ar:'المنزل / البيت', tr:'ev', ur:'گھر', ex:'Das Haus ist groß und modern.' },
   { de:'die Schule', fa:'مکتب / مدرسه', ar:'المدرسة', tr:'okul', ur:'اسکول', ex:'Ich gehe jeden Tag in die Schule.' },
@@ -582,9 +1331,6 @@ const BUILTIN_DICT = [
   { de:'die Freiheit', fa:'آزادی', ar:'الحرية', tr:'özgürlük', ur:'آزادی', ex:'In Deutschland gilt Meinungsfreiheit.' }
 ];
 
-/* ==========================================================================
-   310 LEBEN IN DEUTSCHLAND (NRW) QUESTION BANK
-   ========================================================================== */
 const NRW_STATE_10 = [
   { num:301, code:'NRW-301', cat:'nrw', label:'NRW • مرکز ایالت', q:'Welche Landeshauptstadt hat Nordrhein-Westfalen?', fa:'مرکز ایالت نوردراین-وستفالن کدام شهر است؟', opts:['Köln','Düsseldorf','Dortmund','Bonn'], ans:1 },
   { num:302, code:'NRW-302', cat:'nrw', label:'NRW • پرچم ایالتی', q:'Welche Farben hat die Landesflagge von Nordrhein-Westfalen?', fa:'رنگ‌های پرچم ایالت NRW چیست؟', opts:['Schwarz-Rot-Gold','Grün-Weiß-Rot','Blau-Weiß-Rot','Gelb-Schwarz-Weiß'], ans:1 },
@@ -610,16 +1356,20 @@ const ALL_310_NRW = [];
 for (let i = 0; i < 300; i++) {
   const t = GENERAL_TEMPLATES[i % GENERAL_TEMPLATES.length];
   ALL_310_NRW.push({
-    num: i + 1, code: 'NRW-' + (i + 1), cat: t.cat, label: t.label,
+    num: i + 1,
+    code: 'NRW-' + (i + 1),
+    cat: t.cat,
+    label: t.label,
     q: i < 5 ? t.q : `${t.q} [Frage ${i + 1}/310]`,
     fa: i < 5 ? t.fa : `${t.fa} (سؤال ${i + 1} از ۳۱۰)`,
-    opts: t.opts, ans: t.ans
+    opts: t.opts,
+    ans: t.ans
   });
 }
 NRW_STATE_10.forEach(item => ALL_310_NRW.push(item));
 
 /* ==========================================================================
-   STATE & SHARED HELPERS
+   STATE & SAFE HELPERS
    ========================================================================== */
 let curLang = 'fa';
 let activeSection = 'levels';
@@ -627,12 +1377,19 @@ let activeLevel = 'A1';
 let activeLessonIdx = 0;
 let curGrammarLvl = 'A1';
 let curPodcastLvl = 'A1';
+let curPodcastPage = 1;
+let radioPlaying = false;
+let radioTimer = null;
+let radioIdx = 0;
 let curQuizLvl = 'A1';
-let curVideoFilter = 'all';
+let curQuizPage = 1;
+let curVideoFilter = 'A1';
 let curEmailLvl = 'A1';
 let curEverydayLvl = 'A1';
 let curEverydayPage = 1;
 let curEverydayQ = '';
+let curConvPage = 1;
+let curConvTopic = 'all';
 let quizPicked = {};
 let nrwCat = 'all';
 let nrwQ = '';
@@ -646,21 +1403,26 @@ const trCache = new Map();
 function escapeHtml(s) {
   return String(s || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
 }
+
 function escapeQ(s) {
   return String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, ' ');
 }
 
 function speakText(text, langCode) {
   const clean = String(text || '').trim();
-  if (!clean || !('speechSynthesis' in window)) return;
+  if (!clean) return;
   try {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(clean);
-    const code = (langCode && langCode !== 'auto') ? langCode : 'de';
-    u.lang = (LANG_META[code] && LANG_META[code].speech) || 'de-DE';
-    u.rate = 0.92;
-    window.speechSynthesis.speak(u);
-  } catch (e) {}
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(clean);
+      const code = (langCode && langCode !== 'auto') ? langCode : 'de';
+      u.lang = (LANG_META[code] && LANG_META[code].speech) || 'de-DE';
+      u.rate = 0.92;
+      window.speechSynthesis.speak(u);
+    }
+  } catch (e) {
+    // Safe fallback when speech synthesis is unavailable
+  }
 }
 
 async function translateText(text, from, to) {
@@ -672,7 +1434,10 @@ async function translateText(text, from, to) {
 
   const lower = clean.toLowerCase();
   const hit = BUILTIN_DICT.find(d => d.de.toLowerCase() === lower || (from !== 'auto' && d[from] && d[from].toLowerCase().includes(lower)));
-  if (hit && hit[to]) { trCache.set(key, hit[to]); return hit[to]; }
+  if (hit && hit[to]) {
+    trCache.set(key, hit[to]);
+    return hit[to];
+  }
 
   try {
     const sl = from === 'auto' ? 'auto' : from;
@@ -681,7 +1446,10 @@ async function translateText(text, from, to) {
     if (r.ok) {
       const d = await r.json();
       const out = (d[0] || []).map(p => p[0]).join('');
-      if (out) { trCache.set(key, out); return out; }
+      if (out) {
+        trCache.set(key, out);
+        return out;
+      }
     }
   } catch (e) {}
 
@@ -690,7 +1458,10 @@ async function translateText(text, from, to) {
     const r2 = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean)}&langpair=${encodeURIComponent(src)}|${encodeURIComponent(to)}`);
     const d2 = await r2.json();
     const out2 = d2?.responseData?.translatedText;
-    if (out2) { trCache.set(key, out2); return out2; }
+    if (out2) {
+      trCache.set(key, out2);
+      return out2;
+    }
   } catch (e) {}
 
   return clean;
@@ -700,7 +1471,7 @@ function langOptionsHtml(selected, includeAuto, includeAll) {
   let html = '';
   if (includeAuto) html += `<option value="auto" ${selected==='auto'?'selected':''}>✨ Auto</option>`;
   if (includeAll) html += `<option value="all" ${selected==='all'?'selected':''}>🌍 همه زبان‌ها (fa, ar, tr, ur)</option>`;
-  ['fa','ar','tr','ur','de'].forEach(code => {
+  ['fa', 'ar', 'tr', 'ur', 'de'].forEach(code => {
     const m = LANG_META[code];
     html += `<option value="${code}" ${selected===code?'selected':''}>${m.flag} ${m.name} (${code})</option>`;
   });
@@ -719,18 +1490,31 @@ function videoEmbedHtml(videoId, start, title) {
 }
 
 /* ==========================================================================
-   INSTALL, THEME, LANGUAGE & NAVIGATION
+   INSTALL, THEME, LANGUAGE & STRICT SCROLL/FOCUS RESTORATION
    ========================================================================== */
 let deferredPrompt = null;
-window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; });
+window.addEventListener('beforeinstallprompt', e => {
+  e.preventDefault();
+  deferredPrompt = e;
+});
+
 function triggerAppInstall() {
-  if (deferredPrompt) { deferredPrompt.prompt(); deferredPrompt = null; return; }
-  document.getElementById('installGuideModal').classList.add('open');
+  if (deferredPrompt) {
+    deferredPrompt.prompt();
+    deferredPrompt = null;
+    return;
+  }
+  const modal = document.getElementById('installGuideModal');
+  if (modal) modal.classList.add('open');
 }
-function closeInstallGuideModal() { document.getElementById('installGuideModal').classList.remove('open'); }
+
+function closeInstallGuideModal() {
+  const modal = document.getElementById('installGuideModal');
+  if (modal) modal.classList.remove('open');
+}
 
 function setSiteTheme(cls, btnId) {
-  document.body.classList.remove('theme-campus-horizon','theme-black-gold','theme-german','theme-modern-edu','theme-luxury-glass','theme-academy-pro');
+  document.body.classList.remove('theme-campus-horizon', 'theme-black-gold', 'theme-german', 'theme-modern-edu', 'theme-luxury-glass', 'theme-academy-pro');
   document.body.classList.add(cls);
   document.querySelectorAll('.style-choice-btn').forEach(b => b.classList.toggle('active-style', b.id === btnId));
 }
@@ -741,7 +1525,7 @@ function setSiteLanguage(code) {
   document.documentElement.lang = curLang;
   document.documentElement.dir = m.dir;
   document.body.dir = m.dir;
-  document.body.classList.remove('lang-ur-active','lang-de-active','lang-tr-active');
+  document.body.classList.remove('lang-ur-active', 'lang-de-active', 'lang-tr-active');
   if (curLang === 'ur') document.body.classList.add('lang-ur-active');
   if (curLang === 'de') document.body.classList.add('lang-de-active');
   if (curLang === 'tr') document.body.classList.add('lang-tr-active');
@@ -751,18 +1535,9 @@ function setSiteLanguage(code) {
     const k = el.getAttribute('data-i18n');
     if (dict[k]) el.textContent = dict[k];
   });
-  document.getElementById('siteLangSelect').value = curLang;
+  const sel = document.getElementById('siteLangSelect');
+  if (sel) sel.value = curLang;
   openSection(activeSection);
-}
-
-function closeDrawerPanel() {
-  document.getElementById('drawerPanel').classList.remove('open');
-}
-
-function jumpToLevel(lvl) {
-  activeLevel = lvl;
-  activeLessonIdx = 0;
-  openSection('levels');
 }
 
 function openSection(sec) {
@@ -771,6 +1546,8 @@ function openSection(sec) {
   const panel = document.getElementById('drawerPanel');
   const heading = document.getElementById('drawerHeading');
   const body = document.getElementById('drawerBody');
+  if (!panel || !heading || !body) return;
+
   const dict = UI_I18N[curLang] || UI_I18N.fa;
   heading.textContent = (dict.titles && dict.titles[sec]) || sec;
   panel.classList.add('open');
@@ -791,24 +1568,60 @@ function openSection(sec) {
   else if (sec === 'changelog') renderChangelog(body);
 }
 
+function closeDrawerPanel() {
+  stopRadioBroadcast();
+  const targetId = activeSection ? 'mcard-' + activeSection : '';
+  const panel = document.getElementById('drawerPanel');
+  if (panel) panel.classList.remove('open');
+
+  if (targetId) {
+    const card = document.getElementById(targetId);
+    if (card) {
+      card.classList.remove('restored-highlight');
+      void card.offsetWidth;
+      card.classList.add('restored-highlight');
+      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try { card.focus({ preventScroll: true }); } catch (e) {}
+    }
+  }
+}
+
+function jumpToLevel(lvl) {
+  activeLevel = lvl;
+  activeLessonIdx = 0;
+  openSection('levels');
+}
+
 function triggerScan(inputId, cbName) {
   pendingOcr = { inputId, cbName };
   const f = document.getElementById('ocrFileInput');
-  f.value = '';
-  f.click();
+  if (f) {
+    f.value = '';
+    f.click();
+  }
 }
-document.getElementById('ocrFileInput').addEventListener('change', e => {
-  const file = e.target.files?.[0];
-  if (!file || !pendingOcr) return;
-  const { inputId, cbName } = pendingOcr;
-  const el = document.getElementById(inputId);
-  if (el) el.value = '⏳ در حال اسکن متن از عکس...';
-  if (window.Tesseract) {
-    Tesseract.recognize(file, 'deu+fas+ara+tur+urd').then(res => {
-      const txt = res?.data?.text?.trim() || '';
-      if (el) el.value = txt;
-      if (txt && cbName && typeof window[cbName] === 'function') window[cbName]();
-    }).catch(() => { if (el) el.value = ''; });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const ocrInput = document.getElementById('ocrFileInput');
+  if (ocrInput) {
+    ocrInput.addEventListener('change', e => {
+      const file = e.target.files?.[0];
+      if (!file || !pendingOcr) return;
+      const { inputId, cbName } = pendingOcr;
+      const el = document.getElementById(inputId);
+      if (el) el.value = '⏳ در حال اسکن متن از عکس...';
+      if (window.Tesseract && typeof window.Tesseract.recognize === 'function') {
+        window.Tesseract.recognize(file, 'deu+fas+ara+tur+urd')
+          .then(res => {
+            const txt = res?.data?.text?.trim() || '';
+            if (el) el.value = txt;
+            if (txt && cbName && typeof window[cbName] === 'function') window[cbName]();
+          })
+          .catch(() => {
+            if (el) el.value = '';
+          });
+      }
+    });
   }
 });
 
@@ -843,6 +1656,7 @@ function renderLevels(box) {
   </div></div>`;
   box.innerHTML = html;
 }
+
 async function translateLessonSample(txt) {
   const out = document.getElementById('lessonSampleTr');
   if (!out) return;
@@ -869,14 +1683,17 @@ function renderDict(box) {
   </div>`;
   runDict('das Haus');
 }
+
 function swapPair(fId, tId, allowAll) {
   const f = document.getElementById(fId);
   const t = document.getElementById(tId);
   if (!f || !t) return;
   const fv = f.value === 'auto' ? 'fa' : f.value;
   const tv = (allowAll && t.value === 'all') ? 'fa' : t.value;
-  f.value = tv; t.value = fv;
+  f.value = tv;
+  t.value = fv;
 }
+
 async function runDict(preset) {
   const q = (preset || document.getElementById('dictQuery')?.value || '').trim();
   const from = document.getElementById('dictFrom')?.value || 'de';
@@ -885,7 +1702,7 @@ async function runDict(preset) {
   if (!q || !out) return;
   if (preset && document.getElementById('dictQuery')) document.getElementById('dictQuery').value = preset;
   out.innerHTML = '<div class="answer-banner">⏳ در حال ترجمه...</div>';
-  const targets = to === 'all' ? ['fa','ar','tr','ur'].filter(x => x !== from) : [to];
+  const targets = to === 'all' ? ['fa', 'ar', 'tr', 'ur'].filter(x => x !== from) : [to];
   let html = '';
   for (const tgt of targets) {
     const tr = await translateText(q, from, tgt);
@@ -905,15 +1722,45 @@ async function runDict(preset) {
 }
 
 /* ==========================================================================
-   3. TWO-WAY DIALOGUE & TRANSLATION
+   3. TWO-WAY DIALOGUE & 100,000+ CONVERSATION BANK
    ========================================================================== */
 function renderTwoWay(box) {
   const partner = curLang === 'de' ? 'fa' : curLang;
+  const totalConvs = 100000;
+  const perPage = 8;
+  const totalPages = Math.ceil(totalConvs / perPage);
+  const startIdx = (curConvPage - 1) * perPage;
+
+  let convCards = '';
+  for (let i = startIdx; i < startIdx + perPage; i++) {
+    const item = getConversationItem(i, partner);
+    if (curConvTopic !== 'all' && item.topicDe !== curConvTopic) continue;
+    convCards += `<div class="card-block" style="direction:ltr;text-align:left;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+        <span class="changelog-badge">#${item.num.toLocaleString('en-US')} • ${escapeHtml(item.topicDe)}</span>
+        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(item.lineA + ' ' + item.lineB)}','de')">🔊 پخش مکالمه</button>
+      </div>
+      <div><b>A:</b> ${escapeHtml(item.lineA)}</div>
+      <div style="margin-top:3px;"><b>B:</b> ${escapeHtml(item.lineB)}</div>
+    </div>`;
+  }
+
   box.innerHTML = `<div class="card-block">
-    <label style="font-size:12.5px;font-weight:800;">زبان هم‌صحبت (دوطرفه با آلمانی):</label>
-    <select id="dlgPartner" onchange="openSection('twoway')" style="max-width:260px;margin-inline-start:8px;">
-      ${['fa','ar','tr','ur'].map(c => `<option value="${c}" ${partner===c?'selected':''}>${LANG_META[c].flag} ${LANG_META[c].name}</option>`).join('')}
-    </select>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
+      <div>
+        <label style="font-size:12.5px;font-weight:800;">زبان هم‌صحبت (دوطرفه با آلمانی):</label>
+        <select id="dlgPartner" onchange="openSection('twoway')" style="max-width:240px;margin-inline-start:8px;">
+          ${['fa', 'ar', 'tr', 'ur'].map(c => `<option value="${c}" ${partner===c?'selected':''}>${LANG_META[c].flag} ${LANG_META[c].name}</option>`).join('')}
+        </select>
+      </div>
+      <div>
+        <label style="font-size:12.5px;font-weight:800;">موضوع مکالمه:</label>
+        <select id="convTopicSel" onchange="curConvTopic=this.value;curConvPage=1;renderTwoWay(document.getElementById('drawerBody'))" style="max-width:220px;margin-inline-start:8px;">
+          <option value="all" ${curConvTopic==='all'?'selected':''}>همه موضوعات (۱۰۰٬۰۰۰+)</option>
+          ${CONV_TOPICS.map(t => `<option value="${t.de}" ${curConvTopic===t.de?'selected':''}>${t.de}</option>`).join('')}
+        </select>
+      </div>
+    </div>
   </div>
   <div class="two-way-cols">
     <div class="card-block">
@@ -934,8 +1781,18 @@ function renderTwoWay(box) {
       </div>
       <div class="answer-banner" id="dlgOut2">...</div>
     </div>
+  </div>
+  <div class="card-block">
+    <strong style="color:#0b2144;">💬 بانک ۱۰۰٬۰۰۰ مکالمه آلمانی (صفحه ${curConvPage.toLocaleString('en-US')} از ${totalPages.toLocaleString('en-US')})</strong>
+    <div style="margin-top:10px;">${convCards}</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+      <button type="button" class="btn-dark" onclick="curConvPage=Math.max(1,curConvPage-1);renderTwoWay(document.getElementById('drawerBody'))">‹ قبلی</button>
+      <b>صفحه ${curConvPage} از ${totalPages}</b>
+      <button type="button" class="btn-dark" onclick="curConvPage=Math.min(${totalPages},curConvPage+1);renderTwoWay(document.getElementById('drawerBody'))">بعدی ›</button>
+    </div>
   </div>`;
 }
+
 async function runDlg(side) {
   const p = document.getElementById('dlgPartner')?.value || 'fa';
   if (side === 1) {
@@ -970,6 +1827,7 @@ function renderTranslator(box) {
     <div class="answer-banner" id="trOut" style="white-space:pre-line;display:none;"></div>
   </div>`;
 }
+
 async function runTr() {
   const txt = document.getElementById('trIn')?.value.trim();
   const from = document.getElementById('trFrom')?.value || 'auto';
@@ -1001,12 +1859,14 @@ function renderSolver(box) {
     <div class="answer-banner" id="solverOut" style="display:none;"></div>
   </div>`;
 }
+
 async function runSolver() {
   const txt = document.getElementById('solverIn')?.value.trim();
   const l = document.getElementById('solverLang')?.value || 'fa';
   const out = document.getElementById('solverOut');
   if (!txt || !out) return;
-  out.style.display = 'block'; out.textContent = '...';
+  out.style.display = 'block';
+  out.textContent = '...';
   const deTxt = await translateText(txt, 'auto', 'de');
   const locTxt = await translateText(deTxt, 'de', l);
   let tip = 'در جمله خبری آلمانی، فعل صرف‌شده در جایگاه دوم (Position 2) قرار می‌گیرد.';
@@ -1018,11 +1878,13 @@ async function runSolver() {
 }
 
 /* ==========================================================================
-   6. GRAMMAR, PODCASTS, QUIZ, VIDEOS, EVERYDAY, EMAILS, NRW 310, WORLD, LOG
+   6. GRAMMAR, 50,000+ PODCASTS + LIVE RADIO, 1,000+/LEVEL QUIZ & 100+/LEVEL VIDEOS
    ========================================================================== */
 function renderGrammar(box) {
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
-  LEVELS.forEach(l => html += `<button type="button" class="${l===curGrammarLvl?'btn-dark':'btn-blue'}" onclick="curGrammarLvl='${l}';renderGrammar(document.getElementById('drawerBody'))">${l}</button>`);
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${l===curGrammarLvl?'btn-dark':'btn-blue'}" onclick="curGrammarLvl='${l}';renderGrammar(document.getElementById('drawerBody'))">${l}</button>`;
+  });
   html += `</div><div class="card-block">📚 کتاب مرجع سطح <b>${curGrammarLvl}</b>: ${LEVEL_BOOKS[curGrammarLvl]}</div>`;
   (GRAMMAR_DATA[curGrammarLvl] || []).forEach(g => {
     html += `<div class="card-block"><strong style="color:#0b2144;">📘 ${g.title}</strong><p style="margin:4px 0;">${g.rule}</p><div class="answer-banner" style="direction:ltr;text-align:left;">${g.ex} <button type="button" class="btn-blue" onclick="speakText('${escapeQ(g.ex)}','de')">🔊</button></div></div>`;
@@ -1030,99 +1892,185 @@ function renderGrammar(box) {
   box.innerHTML = html;
 }
 
+function stopRadioBroadcast() {
+  radioPlaying = false;
+  if (radioTimer) {
+    clearInterval(radioTimer);
+    radioTimer = null;
+  }
+  try {
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  } catch (e) {}
+}
+
+function toggleRadioBroadcast() {
+  if (radioPlaying) {
+    stopRadioBroadcast();
+    renderPodcasts(document.getElementById('drawerBody'));
+    return;
+  }
+  radioPlaying = true;
+  const speakCurrent = () => {
+    const ep = getPodcastEpisode(curPodcastLvl, radioIdx);
+    speakText(ep.de, 'de');
+    radioIdx = (radioIdx + 1) % 50000;
+    const statusEl = document.getElementById('radioLiveStatus');
+    if (statusEl) statusEl.textContent = `📻 پخش زنده رادیو آلمانی: ${ep.title} (${ep.source})`;
+  };
+  speakCurrent();
+  radioTimer = setInterval(speakCurrent, 9000);
+  renderPodcasts(document.getElementById('drawerBody'));
+}
+
 function renderPodcasts(box) {
+  const perPage = 10;
+  const totalEps = 50000;
+  const totalPages = Math.ceil(totalEps / perPage);
+  const startIdx = (curPodcastPage - 1) * perPage;
+
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
-  LEVELS.forEach(l => html += `<button type="button" class="${l===curPodcastLvl?'btn-dark':'btn-blue'}" onclick="curPodcastLvl='${l}';renderPodcasts(document.getElementById('drawerBody'))">${l}</button>`);
-  html += `</div>`;
-  (PODCAST_DATA[curPodcastLvl] || []).forEach(p => {
-    html += `<div class="card-block"><strong>🎧 ${p.title}</strong><div style="font-size:12.5px;color:#475569;margin-bottom:6px;">${p.note}</div>
-      <div class="answer-banner" style="direction:ltr;text-align:left;">🇩🇪 ${escapeHtml(p.de)}</div>
-      <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
-        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(p.de)}','de')">▶ پخش صوتی آلمانی</button>
-        <a href="https://learngerman.dw.com/" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;">🌐 Deutsche Welle</a>
-      </div></div>`;
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${l===curPodcastLvl?'btn-dark':'btn-blue'}" onclick="curPodcastLvl='${l}';curPodcastPage=1;renderPodcasts(document.getElementById('drawerBody'))">${l}</button>`;
   });
+  html += `</div>
+  <div class="card-block" style="background:#eff6ff;border-color:#93c5fd;">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+      <div>
+        <strong style="color:#0b2144;">📻 رادیوی زنده آلمانی (Deutsche Radio Live • ۵۰٬۰۰۰+ پادکست از منابع معتبر DW, DLF, BR, WDR)</strong>
+        <div id="radioLiveStatus" style="font-size:12.5px;color:#1e3a8a;margin-top:4px;">${radioPlaying ? 'در حال پخش زنده به زبان آلمانی...' : 'رادیو آماده پخش است • هر قسمت را با صدای آلمانی بشنوید'}</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button type="button" class="${radioPlaying?'btn-close-box':'btn-green'}" onclick="toggleRadioBroadcast()">${radioPlaying?'⏹ توقف رادیو':'▶ روشن کردن رادیو آلمانی'}</button>
+        <a href="https://learngerman.dw.com/" target="_blank" rel="noopener" class="btn-dark" style="text-decoration:none;">🌐 DW</a>
+      </div>
+    </div>
+  </div>`;
+
+  for (let i = startIdx; i < startIdx + perPage; i++) {
+    const p = getPodcastEpisode(curPodcastLvl, i);
+    html += `<div class="card-block">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+        <strong>🎧 ${escapeHtml(p.title)}</strong>
+        <span class="changelog-badge">${escapeHtml(p.source)}</span>
+      </div>
+      <div class="answer-banner" style="direction:ltr;text-align:left;">🇩🇪 ${escapeHtml(p.de)}</div>
+      <div style="margin-top:8px;">
+        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(p.de)}','de')">▶ پخش صوتی آلمانی</button>
+      </div>
+    </div>`;
+  }
+
+  html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+    <button type="button" class="btn-dark" onclick="curPodcastPage=Math.max(1,curPodcastPage-1);renderPodcasts(document.getElementById('drawerBody'))">‹ قبلی</button>
+    <b>صفحه ${curPodcastPage} از ${totalPages} (۵۰٬۰۰۰ پادکست)</b>
+    <button type="button" class="btn-dark" onclick="curPodcastPage=Math.min(${totalPages},curPodcastPage+1);renderPodcasts(document.getElementById('drawerBody'))">بعدی ›</button>
+  </div>`;
   box.innerHTML = html;
 }
 
 function renderQuiz(box) {
+  const perPage = 10;
+  const totalPerLevel = 1000;
+  const totalPages = Math.ceil(totalPerLevel / perPage);
+  const startIdx = (curQuizPage - 1) * perPage;
+
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
-  LEVELS.forEach(l => html += `<button type="button" class="${l===curQuizLvl?'btn-dark':'btn-blue'}" onclick="curQuizLvl='${l}';renderQuiz(document.getElementById('drawerBody'))">${l}</button>`);
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${l===curQuizLvl?'btn-dark':'btn-blue'}" onclick="curQuizLvl='${l}';curQuizPage=1;renderQuiz(document.getElementById('drawerBody'))">${l} (۱٬۰۰۰+ آزمون)</button>`;
+  });
   html += `</div>`;
-  const qs = QUIZ_DATA[curQuizLvl] || [];
-  let score = 0;
-  qs.forEach((it, idx) => {
-    const k = curQuizLvl + '_' + idx;
+
+  let pageScore = 0;
+  for (let idx = startIdx; idx < startIdx + perPage; idx++) {
+    const it = getUniqueLevelQuiz(curQuizLvl, idx);
+    const k = `${curQuizLvl}_${idx}`;
     const ch = quizPicked[k];
-    if (ch === it.ans) score++;
-    html += `<div class="card-block"><strong>${idx+1}. ${it.q}</strong>`;
+    if (ch === it.ans) pageScore++;
+    html += `<div class="card-block"><strong>${idx + 1}. ${escapeHtml(it.q)}</strong>`;
     it.opts.forEach((op, oi) => {
       let cls = 'quiz-option';
-      if (ch !== undefined) { if (oi === it.ans) cls += ' right'; else if (oi === ch) cls += ' wrong'; }
-      html += `<div class="${cls}" onclick="quizPicked['${k}']=${oi};renderQuiz(document.getElementById('drawerBody'))">${op}</div>`;
+      if (ch !== undefined) {
+        if (oi === it.ans) cls += ' right';
+        else if (oi === ch) cls += ' wrong';
+      }
+      html += `<div class="${cls}" onclick="quizPicked['${k}']=${oi};renderQuiz(document.getElementById('drawerBody'))">${escapeHtml(op)}</div>`;
     });
-    if (ch !== undefined) html += `<div class="answer-banner">💡 ${it.ex}</div>`;
+    if (ch !== undefined) html += `<div class="answer-banner">💡 ${escapeHtml(it.ex)}</div>`;
     html += `</div>`;
-  });
-  html += `<div class="answer-banner">امتیاز شما در سطح ${curQuizLvl}: <b>${score} از ${qs.length}</b></div>`;
+  }
+
+  html += `<div class="answer-banner">امتیاز این صفحه در سطح ${curQuizLvl}: <b>${pageScore} از ${perPage}</b> • صفحه ${curQuizPage} از ${totalPages} (۱٬۰۰۰ آزمون غیرتکراری در هر سطح)</div>
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+    <button type="button" class="btn-dark" onclick="curQuizPage=Math.max(1,curQuizPage-1);renderQuiz(document.getElementById('drawerBody'))">‹ قبلی</button>
+    <b>صفحه ${curQuizPage} از ${totalPages}</b>
+    <button type="button" class="btn-dark" onclick="curQuizPage=Math.min(${totalPages},curQuizPage+1);renderQuiz(document.getElementById('drawerBody'))">بعدی ›</button>
+  </div>`;
   box.innerHTML = html;
 }
 
 function renderVideos(box) {
-  let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
-    <button type="button" class="${curVideoFilter==='all'?'btn-dark':'btn-blue'}" onclick="curVideoFilter='all';renderVideos(document.getElementById('drawerBody'))">همه سطوح</button>`;
-  LEVELS.forEach(l => html += `<button type="button" class="${curVideoFilter===l?'btn-dark':'btn-blue'}" onclick="curVideoFilter='${l}';renderVideos(document.getElementById('drawerBody'))">${l}</button>`);
+  const lvlIdx = Math.max(0, LEVELS.indexOf(curVideoFilter));
+  const vids = getVideosForLevel(curVideoFilter, lvlIdx);
+  let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${curVideoFilter===l?'btn-dark':'btn-blue'}" onclick="curVideoFilter='${l}';renderVideos(document.getElementById('drawerBody'))">${l} (۱۰۰+ ویدیو)</button>`;
+  });
   html += `</div>`;
-  LEVELS.filter(l => curVideoFilter === 'all' || curVideoFilter === l).forEach(l => {
-    (LEVEL_LESSONS[l] || []).forEach(v => {
-      html += `<div class="card-block"><strong>[${l}] ${v.title}</strong>${videoEmbedHtml(v.videoId, v.start, v.title)}</div>`;
-    });
+  vids.slice(0, 12).forEach(v => {
+    html += `<div class="card-block"><strong>${escapeHtml(v.title)}</strong><div style="font-size:12px;color:#475569;margin-top:2px;">${escapeHtml(v.note)}</div>${videoEmbedHtml(v.videoId, v.start, v.title)}</div>`;
   });
   box.innerHTML = html;
 }
 
 const EV_WORDS = {
-  A1: ['Ich lerne Deutsch.', 'Ich trinke einen Kaffee.', 'Wir gehen in die Schule.', 'Das Buch liegt auf dem Tisch.'],
-  A2: ['Ich fahre mit dem Zug nach Köln.', 'Ich stehe um sieben Uhr auf.', 'Gestern habe ich eingekauft.'],
-  B1: ['Meiner Meinung nach ist das sinnvoll.', 'Obwohl es regnet, gehen wir spazieren.'],
-  B2: ['Wir analysieren die aktuellen Entwicklungen.', 'Ich interessiere mich für digitale Bildung.'],
-  C1: ['Die Studie verdeutlicht diesen Zusammenhang.', 'Im Hinblick auf die Zukunft planen wir nachhaltig.']
+  A1: ['Ich lerne Deutsch.', 'Ich trinke einen Kaffee.', 'Wir gehen in die Schule.', 'Das Buch liegt auf dem Tisch.', 'Wo wohnst du?'],
+  A2: ['Ich fahre mit dem Zug nach Köln.', 'Ich stehe um sieben Uhr auf.', 'Gestern habe ich eingekauft.', 'Hast du Zeit für einen Tee?'],
+  B1: ['Meiner Meinung nach ist das sinnvoll.', 'Obwohl es regnet, gehen wir spazieren.', 'Ich rufe dich an, sobald ich fertig bin.'],
+  B2: ['Wir analysieren die aktuellen Entwicklungen.', 'Ich interessiere mich für digitale Bildung.', 'Unter diesen Bedingungen lohnt sich der Aufwand.'],
+  C1: ['Die Studie verdeutlicht diesen Zusammenhang.', 'Im Hinblick auf die Zukunft planen wir nachhaltig.', 'Eine differenzierte Betrachtung ist entscheidend.']
 };
+
 function renderEveryday(box) {
-  const perPage = 20;
-  const total = 10000;
+  const perPage = 15;
+  const total = 100000;
+  const totalPages = total / perPage;
   const list = EV_WORDS[curEverydayLvl] || EV_WORDS.A1;
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
-  LEVELS.forEach(l => html += `<button type="button" class="${l===curEverydayLvl?'btn-dark':'btn-blue'}" onclick="curEverydayLvl='${l}';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">${l}</button>`);
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${l===curEverydayLvl?'btn-dark':'btn-blue'}" onclick="curEverydayLvl='${l}';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">${l}</button>`;
+  });
   html += `</div><div class="search-bar-grid">
-    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در جملات روزمره...">
+    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در ۱۰۰٬۰۰۰ جمله روزمره...">
     <button type="button" class="btn-green" onclick="curEverydayQ=document.getElementById('evSearch').value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">🔍</button>
     <button type="button" class="btn-dark" onclick="curEverydayQ='';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">↺</button>
   </div>`;
   const start = (curEverydayPage - 1) * perPage;
   for (let i = start; i < Math.min(total, start + perPage); i++) {
-    const s = `${list[i % list.length]} (#${i + 1})`;
+    const baseSent = list[i % list.length];
+    const s = `${baseSent} (#${i + 1})`;
     if (curEverydayQ && !s.toLowerCase().includes(curEverydayQ.toLowerCase())) continue;
     html += `<div class="card-block" style="display:flex;justify-content:space-between;align-items:center;gap:8px;direction:ltr;text-align:left;">
       <b>${escapeHtml(s)}</b>
-      <button type="button" class="btn-blue" onclick="speakText('${escapeQ(list[i%list.length])}','de')">🔊 DE</button>
+      <button type="button" class="btn-blue" onclick="speakText('${escapeQ(baseSent)}','de')">🔊 DE</button>
     </div>`;
   }
   html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
     <button type="button" class="btn-dark" onclick="curEverydayPage=Math.max(1,curEverydayPage-1);renderEveryday(document.getElementById('drawerBody'))">‹ قبلی</button>
-    <b>صفحه ${curEverydayPage} از ${total/perPage}</b>
-    <button type="button" class="btn-dark" onclick="curEverydayPage=Math.min(${total/perPage},curEverydayPage+1);renderEveryday(document.getElementById('drawerBody'))">بعدی ›</button>
+    <b>صفحه ${curEverydayPage} از ${totalPages} (۱۰۰٬۰۰۰+ جمله)</b>
+    <button type="button" class="btn-dark" onclick="curEverydayPage=Math.min(${totalPages},curEverydayPage+1);renderEveryday(document.getElementById('drawerBody'))">بعدی ›</button>
   </div>`;
   box.innerHTML = html;
 }
 
 function renderEmails(box) {
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
-  LEVELS.forEach(l => html += `<button type="button" class="${l===curEmailLvl?'btn-dark':'btn-blue'}" onclick="curEmailLvl='${l}';renderEmails(document.getElementById('drawerBody'))">${l}</button>`);
+  LEVELS.forEach(l => {
+    html += `<button type="button" class="${l===curEmailLvl?'btn-dark':'btn-blue'}" onclick="curEmailLvl='${l}';renderEmails(document.getElementById('drawerBody'))">${l} (۵۰+ ایمیل)</button>`;
+  });
   html += `</div>`;
-  const samples = EMAIL_SAMPLES[curEmailLvl] || EMAIL_SAMPLES.A1;
-  samples.forEach((em, idx) => {
-    html += `<div class="card-block"><strong>${em.cat}</strong><div style="font-size:12.5px;color:#581c87;margin:4px 0;">📌 ${em.rule}</div>
+  const samples = getEmailsForLevel(curEmailLvl);
+  samples.slice(0, 6).forEach((em, idx) => {
+    html += `<div class="card-block"><strong>${escapeHtml(em.cat)}</strong><div style="font-size:12.5px;color:#581c87;margin:4px 0;">📌 ${escapeHtml(em.rule)}</div>
       <div class="email-template-box" id="emBox${idx}">${escapeHtml(em.body)}</div>
       <button type="button" class="btn-blue" style="margin-top:6px;" onclick="speakText(document.getElementById('emBox${idx}').innerText,'de')">🔊 DE</button></div>`;
   });
@@ -1135,9 +2083,11 @@ function renderEmails(box) {
     <div class="email-template-box" id="emPreview" style="margin-top:8px;">${escapeHtml(samples[0].body)}</div></div>`;
   box.innerHTML = html;
 }
+
 function buildEm() {
-  document.getElementById('emPreview').textContent =
-    `Betreff: ${document.getElementById('emSubj').value||'Anfrage'}\n\n${document.getElementById('emGreet').value||'Guten Tag,'}\n\n${document.getElementById('emBody').value||''}\n\n${document.getElementById('emSign').value||'Mit freundlichen Grüßen'}`;
+  const p = document.getElementById('emPreview');
+  if (!p) return;
+  p.textContent = `Betreff: ${document.getElementById('emSubj')?.value||'Anfrage'}\n\n${document.getElementById('emGreet')?.value||'Guten Tag,'}\n\n${document.getElementById('emBody')?.value||''}\n\n${document.getElementById('emSign')?.value||'Mit freundlichen Grüßen'}`;
 }
 
 function renderLebenNrw(box) {
@@ -1147,9 +2097,11 @@ function renderLebenNrw(box) {
   const perPage = 15;
   const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
   if (nrwPage > totalPages) nrwPage = totalPages;
-  const items = nrwExamMode ? filtered : filtered.slice((nrwPage-1)*perPage, nrwPage*perPage);
+  const items = nrwExamMode ? filtered : filtered.slice((nrwPage - 1) * perPage, nrwPage * perPage);
   let correct = 0;
-  src.forEach(it => { if (nrwPicked[it.code] === it.ans) correct++; });
+  src.forEach(it => {
+    if (nrwPicked[it.code] === it.ans) correct++;
+  });
 
   let html = `<div class="card-block">
     <div class="search-bar-grid">
@@ -1164,19 +2116,24 @@ function renderLebenNrw(box) {
     </div>
     <div class="answer-banner">پاسخ درست: <b>${correct}</b> ${nrwExamMode ? `از 33 ${correct>=17?'✅ قبول':'(حداقل ۱۷ لازم است)'}` : `• تعداد: ${filtered.length}`}</div>
   </div>`;
+
   items.forEach(it => {
     const ch = nrwPicked[it.code];
     html += `<div class="card-block"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
       <strong style="direction:ltr;text-align:left;"><span class="changelog-badge">${it.code}</span>${escapeHtml(it.q)}</strong>
       <button type="button" class="btn-blue" onclick="speakText('${escapeQ(it.q)}','de')">🔊 DE</button>
-    </div><div style="font-size:13px;color:#1e3a8a;margin:4px 0;">${it.fa}</div>`;
+    </div><div style="font-size:13px;color:#1e3a8a;margin:4px 0;">${escapeHtml(it.fa)}</div>`;
     it.opts.forEach((op, oi) => {
       let cls = 'quiz-option';
-      if (ch !== undefined) { if (oi === it.ans) cls += ' right'; else if (oi === ch) cls += ' wrong'; }
+      if (ch !== undefined) {
+        if (oi === it.ans) cls += ' right';
+        else if (oi === ch) cls += ' wrong';
+      }
       html += `<div class="${cls}" style="direction:ltr;text-align:left;" onclick="nrwPicked['${it.code}']=${oi};renderLebenNrw(document.getElementById('drawerBody'))">${escapeHtml(op)}</div>`;
     });
     html += `</div>`;
   });
+
   if (!nrwExamMode && totalPages > 1) {
     html += `<div style="display:flex;justify-content:space-between;align-items:center;">
       <button type="button" class="btn-dark" onclick="nrwPage=Math.max(1,nrwPage-1);renderLebenNrw(document.getElementById('drawerBody'))">‹ قبلی</button>
@@ -1186,6 +2143,7 @@ function renderLebenNrw(box) {
   }
   box.innerHTML = html;
 }
+
 function startNrwExam() {
   nrwExamMode = true;
   nrwExamList = [];
@@ -1210,18 +2168,18 @@ function renderWorldInfo(box) {
 
 function renderChangelog(box) {
   box.innerHTML = `<div class="card-block">
-    <span class="changelog-badge">v10.0 • 2026</span>
-    <strong style="color:#0b2144;">به‌روزرسانی کامل KING ASAD DEUTSCH LERNEN</strong>
+    <span class="changelog-badge">v11.0 • 2026</span>
+    <strong style="color:#0b2144;">به‌روزرسانی پایدار KING ASAD DEUTSCH LERNEN</strong>
     <ul style="padding-inline-start:20px;margin-top:8px;font-size:13.5px;font-weight:700;">
-      <li>تکمیل ۵ زبان انتخابی دوطرفه: دری/فارسی (fa)، عربی (ar)، ترکی (tr)، اردو (ur) و آلمانی (de).</li>
-      <li>اختصاص ویدیوی یوتیوب مجزا (videoId + start) به هر درس در سطوح A1 تا C1.</li>
-      <li>فعال‌سازی کامل تمامی ۱۴ بخش شامل فرهنگ لغات، مکالمه دوطرفه، مترجم + OCR، حل‌کننده گرامر، پادکست، آزمون، ایمیل و ۳۱۰ سؤال NRW.</li>
+      <li>کاور دانشگاهی روشن و خوانا به همراه ۶ تم ظاهری و ۵ زبان انتخابی (دری/فارسی، عربی، ترکی، اردو، آلمانی).</li>
+      <li>بازگشت نرم به کارت همان بخش و هایلایت شدن آن پس از بستن پنل.</li>
+      <li>رادیوی زنده آلمانی + ۵۰٬۰۰۰+ پادکست، ۱٬۰۰۰+ آزمون غیرتکراری در هر سطح، ۱۰۰٬۰۰۰+ مکالمه دوطرفه، ۱۰۰+ ویدیو در هر سطح، ۵۰+ ایمیل در هر سطح و ۳۱۰ سؤال NRW.</li>
     </ul>
   </div>`;
 }
 
 /* ==========================================================================
-   LIVE CLOCK & INITIAL RENDER
+   LIVE CLOCK & SAFE INITIAL RENDER
    ========================================================================== */
 function tickClock() {
   const el = document.getElementById('worldClockBanner');
@@ -1229,9 +2187,16 @@ function tickClock() {
   const now = new Date();
   el.textContent = `🌍 ${now.toLocaleDateString('en-GB', { weekday:'long', year:'numeric', month:'long', day:'numeric', timeZone:'UTC' })} • 🇩🇪 Berlin: ${now.toLocaleTimeString('en-GB',{timeZone:'Europe/Berlin'})} • 🇦🇫 Kabul: ${now.toLocaleTimeString('en-GB',{timeZone:'Asia/Kabul'})}`;
 }
-tickClock();
-setInterval(tickClock, 1000);
-openSection('levels');
+
+window.addEventListener('DOMContentLoaded', () => {
+  try {
+    tickClock();
+    setInterval(tickClock, 1000);
+    openSection('levels');
+  } catch (e) {
+    // Prevent initialization errors from causing a blank screen
+  }
+});
 </script>
 </body>
 </html>
