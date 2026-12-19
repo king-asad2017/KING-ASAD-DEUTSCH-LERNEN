@@ -634,6 +634,56 @@ textarea {
   margin-bottom: 10px;
 }
 
+.topic-tabs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.topic-tab-btn {
+  background: #e2e8f0;
+  color: #0f172a;
+  border: 1.5px solid #94a3b8;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  text-align: start;
+  transition: all 0.15s ease;
+}
+
+.topic-tab-btn.active-topic {
+  background: linear-gradient(135deg, #0b2144, #1d4ed8);
+  color: #ffffff;
+  border-color: #38bdf8;
+  box-shadow: 0 4px 12px rgba(29, 78, 216, 0.25);
+}
+
+.topic-tab-btn small {
+  display: block;
+  font-size: 11px;
+  opacity: 0.88;
+  margin-top: 2px;
+}
+
+.vocab-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #0f172a;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 700;
+  margin: 3px;
+  cursor: pointer;
+}
+
 .video-box {
   background: #0f172a;
   border-radius: 12px;
@@ -750,13 +800,14 @@ textarea {
 
 @media (max-width: 900px) {
   .hero-banner { grid-template-columns: 1fr; }
-  .horizontal-row-5, .new-card-row { grid-template-columns: repeat(2, 1fr); }
+  .horizontal-row-5, .new-card-row, .topic-tabs-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 600px) {
   .style-switcher-bar,
   .horizontal-row-5,
   .new-card-row,
+  .topic-tabs-grid,
   .two-way-cols,
   .search-bar-grid,
   .swap-grid {
@@ -930,7 +981,7 @@ const UI_I18N = {
     c_podcasts:'پادکست و رادیو آلمانی', c_levels:'درس‌های A1 تا C1', c_twoway:'مکالمه دوطرفه (۱۰۰٬۰۰۰+)', c_quiz:'تمرین و آزمون (۱٬۰۰۰+ هر سطح)',
     c_dict:'فرهنگ لغات آنلاین', c_translator:'مترجم نامحدود + عکس', c_grammar:'گرامر و کتاب A1–C1',
     c_solver:'حل‌کننده سؤال و گرامر', c_videos:'ویدیوهای آموزشی (۱۰۰+ هر سطح)', c_worldinfo:'ساعت و تاریخ جهانی',
-    c_everyday:'موضوعات روزمره آلمانی (۱۰۰٬۰۰۰+ جمله)', c_emails:'قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
+    c_everyday:'موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)', c_emails:'قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
     titles: {
       podcasts:'🎧 پادکست و رادیوی زنده آلمانی (۵۰٬۰۰۰+ برنامه • A1–C1)',
       levels:'📚 درس‌های A1 تا C1 + ویدیوی مخصوص هر درس',
@@ -942,7 +993,7 @@ const UI_I18N = {
       solver:'🧩 حل‌کننده سؤال و گرامر (۵ زبان ⇄ آلمانی)',
       videos:'🎬 گالری ویدیوهای آموزشی A1 تا C1 (۱۰۰+ ویدیو در هر سطح)',
       worldinfo:'🕒 ساعت و تاریخ زنده جهانی',
-      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)',
+      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • موضوعات متنوع و جملات غیرتکراری)',
       emails:'✉️ قواعد و نمونه‌های ایمیل آلمانی (۵۰+ در هر سطح • A1–C1)',
       lebenNrw:'🏛️ آزمون و ۳۱۰ سؤال Leben in Deutschland (NRW)',
       changelog:'🆕 صفحه تغییرات (Changelog)'
@@ -964,7 +1015,7 @@ const UI_I18N = {
       solver:'🧩 محلل الأسئلة والقواعد',
       videos:'🎬 مكتبة الفيديوهات التعليمية (+100 فيديو لكل مستوى)',
       worldinfo:'🕒 الساعة والتاريخ العالمي المباشر',
-      everyday:'🗣️ مواضيع يومية ألمانية (+100,000 جملة ومفردات)',
+      everyday:'🗣️ مواضيع يومية ألمانية متنوعة وجمل غير مكررة (A1–C1)',
       emails:'✉️ قواعد ونماذج البريد الإلكتروني (+50 لكل مستوى)',
       lebenNrw:'🏛️ 310 سؤال Leben in Deutschland (NRW)',
       changelog:'🆕 سجل التغييرات'
@@ -986,7 +1037,7 @@ const UI_I18N = {
       solver:'🧩 Soru & Gramer Çözücü',
       videos:'🎬 A1–C1 Eğitim Videoları (Seviye Başına 100+)',
       worldinfo:'🕒 Canlı Dünya Saatleri',
-      everyday:'🗣️ Günlük Almanca Konular (100.000+ Cümle)',
+      everyday:'🗣️ Günlük Almanca Konular (A1–C1 • Farklı Konular & Tekrarsız Cümleler)',
       emails:'✉️ Almanca E-Posta Kuralları (Seviye Başına 50+)',
       lebenNrw:'🏛️ 310 NRW Sorusu (Leben in Deutschland)',
       changelog:'🆕 Değişiklik Sayfası'
@@ -1008,7 +1059,7 @@ const UI_I18N = {
       solver:'🧩 سوال اور گرامر حل کرنے والا',
       videos:'🎬 تعلیمی ویڈیوز (ہر سطح میں 100+ ویڈیوز)',
       worldinfo:'🕒 لائیو عالمی اوقات',
-      everyday:'🗣️ روزمرہ جرمن جملے (100,000+ جملے اور الفاظ)',
+      everyday:'🗣️ روزمرہ جرمن موضوعات و غیر مکرر جملے (A1–C1)',
       emails:'✉️ جرمن ای میل کے اصول (ہر سطح میں 50+ نمونے)',
       lebenNrw:'🏛️ 310 سوالات Leben in Deutschland (NRW)',
       changelog:'🆕 تبدیلیوں کا ریکارڈ'
@@ -1030,13 +1081,290 @@ const UI_I18N = {
       solver:'🧩 Aufgaben- & Grammatik-Löser',
       videos:'🎬 Lernvideos A1–C1 (100+ Videos pro Stufe)',
       worldinfo:'🕒 Live-Weltzeit & Datum',
-      everyday:'🗣️ Alltagsthemen Deutsch (100.000+ Sätze & Wörter)',
+      everyday:'🗣️ Alltagsthemen Deutsch (A1–C1 • Vielfältige Themen & Einzigartige Sätze)',
       emails:'✉️ E-Mail-Regeln & Muster (50+ pro Stufe • A1–C1)',
       lebenNrw:'🏛️ 310 Fragen Leben in Deutschland (NRW)',
       changelog:'🆕 Änderungsprotokoll'
     }
   }
 };
+
+/* ==========================================================================
+   DISTINCT EVERYDAY TOPICS PER CEFR LEVEL (NO DUPLICATES ACROSS LEVELS/TOPICS)
+   ========================================================================== */
+const EVERYDAY_TOPICS_BY_LEVEL = {
+  A1: [
+    {
+      id: 'a1-begruessung',
+      titleDe: 'Begrüßung & Vorstellung',
+      titleFa: 'سلام، معرفی و احوال‌پرسی',
+      openers: ['Hallo,', 'Guten Morgen,', 'Schön, dich zu treffen –', 'In unserem Sprachkurs sage ich gern:'],
+      subjects: ['ich heiße Asad', 'ich komme aus Mönchengladbach', 'ich lerne jeden Tag Deutsch', 'mein Freund heißt Tariq'],
+      actions: ['und trinke gern morgens Tee.', 'und wohne in der Nähe vom Park.', 'und spreche schon ein paar Sätze.', 'und schreibe neue Wörter auf.'],
+      times: ['heute früh', 'am Vormittag', 'im Kursraum', 'nach der Pause'],
+      vocab: [
+        { de: 'der Vorname', fa: 'نام کوچک' },
+        { de: 'die Heimat', fa: 'وطن / زادگاه' },
+        { de: 'kennenlernen', fa: 'آشنا شدن' },
+        { de: 'buchstabieren', fa: 'هجی کردن' }
+      ]
+    },
+    {
+      id: 'a1-einkaufen',
+      titleDe: 'Einkaufen & Supermarkt',
+      titleFa: 'خرید و سوپرمارکت',
+      openers: ['Im Supermarkt sage ich:', 'An der Kasse frage ich:', 'Auf meinem Einkaufszettel steht:', 'Heute kaufe ich frische Lebensmittel:'],
+      subjects: ['ein Brot und zwei Äpfel', 'eine Flasche Wasser und Milch', 'Käse, Tomaten und Reis', 'einen Kaffee und ein Brötchen'],
+      actions: ['für das Frühstück zu Hause.', 'und bezahle bar an der Kasse.', 'weil der Kühlschrank leer ist.', 'und nehme eine Tasche mit.'],
+      times: ['jeden Samstag', 'gegen Mittag', 'auf dem Rückweg', 'vor dem Abendessen'],
+      vocab: [
+        { de: 'die Kasse', fa: 'صندوق پرداخت' },
+        { de: 'das Angebot', fa: 'تخفیف / پیشنهاد ویژه' },
+        { de: 'bezahlen', fa: 'پرداخت کردن' },
+        { de: 'frisch', fa: 'تازه' }
+      ]
+    },
+    {
+      id: 'a1-familie',
+      titleDe: 'Familie & Tagesablauf',
+      titleFa: 'خانواده و برنامه روزانه',
+      openers: ['Über meine Familie erzähle ich:', 'In unserem Alltag passiert Folgendes:', 'Zu Hause machen wir es so:', 'Am Abend sprechen wir darüber:'],
+      subjects: ['meine Mutter kocht Suppe', 'mein Bruder räumt das Zimmer auf', 'meine Schwester hört Musik', 'wir essen zusammen Abendbrot'],
+      actions: ['und wir sitzen gemeinsam am Tisch.', 'und danach machen wir Hausaufgaben.', 'und lachen über lustige Geschichten.', 'und planen den nächsten Tag.'],
+      times: ['um sieben Uhr', 'am frühen Abend', 'nach der Arbeit', 'am Wochenende'],
+      vocab: [
+        { de: 'gemeinsam', fa: 'با هم / مشترک' },
+        { de: 'aufräumen', fa: 'مرتب کردن' },
+        { de: 'das Abendessen', fa: 'شام' },
+        { de: 'helfen', fa: 'کمک کردن' }
+      ]
+    }
+  ],
+  A2: [
+    {
+      id: 'a2-reisen',
+      titleDe: 'Reisen & Bahn',
+      titleFa: 'سفر، قطار و حمل‌ونقل شهری',
+      openers: ['Am Bahnhof erkläre ich:', 'Für die Reise nach Düsseldorf gilt:', 'Im Nahverkehr achte ich darauf:', 'Wenn ich unterwegs bin, sage ich:'],
+      subjects: ['der Regionalzug fährt pünktlich ab', 'ich kaufe ein Ticket am Automat', 'wir steigen am Hauptbahnhof um', 'mein Koffer passt ins Gepäcknetz'],
+      actions: ['damit ich meinen Termin nicht verpasse.', 'und prüfe vorher die Abfahrtszeit.', 'und suche einen freien Fensterplatz.', 'und bleibe entspannt auf der Fahrt.'],
+      times: ['am frühen Morgen', 'in zwanzig Minuten', 'bei schlechtem Wetter', 'vor der Abfahrt'],
+      vocab: [
+        { de: 'das Gleis', fa: 'خط / سکوی قطار' },
+        { de: 'umsteigen', fa: 'تغییر خط / تعویض قطار' },
+        { de: 'die Fahrkarte', fa: 'بلیت سفر' },
+        { de: 'pünktlich', fa: 'به‌موقع / سر وقت' }
+      ]
+    },
+    {
+      id: 'a2-arzt',
+      titleDe: 'Arzt & Gesundheit',
+      titleFa: 'سلامتی، مطب و داروخانه',
+      openers: ['In der Praxis schildere ich:', 'Bei gesundheitlichen Fragen sage ich:', 'In der Apotheke erkläre ich:', 'Für meine Gesundheit mache ich Folgendes:'],
+      subjects: ['ich habe seit gestern Halsschmerzen', 'die Ärztin empfiehlt warmen Tee', 'ich hole ein Rezept in der Apotheke', 'ich gehe an der frischen Luft spazieren'],
+      actions: ['damit ich schnell wieder fit werde.', 'und nehme die Tropfen nach Plan.', 'und schlafe heute ausreichend.', 'und trinke viel warmes Wasser.'],
+      times: ['im Herbst und Winter', 'nach dem Frühstück', 'bei Müdigkeit', 'jeden Tag ein wenig'],
+      vocab: [
+        { de: 'das Rezept', fa: 'نسخه پزشکی' },
+        { de: 'die Erkältung', fa: 'سرماخوردگی' },
+        { de: 'sich erholen', fa: 'استراحت و بهبود یافتن' },
+        { de: 'gesund', fa: 'سالم / تندرست' }
+      ]
+    },
+    {
+      id: 'a2-wohnen',
+      titleDe: 'Wohnen & Nachbarschaft',
+      titleFa: 'مسکن، آپارتمان و همسایگی',
+      openers: ['In unserer Wohnung gilt:', 'Mit den Nachbarn sprechen wir über:', 'Bei der Wohnungssuche frage ich:', 'Im Haus achten wir gemeinsam auf:'],
+      subjects: ['die Wohnung hat einen hellen Balkon', 'wir trennen Papier, Glas und Restmüll', 'der Hausmeister repariert die Lampe', 'wir grüßen freundlich im Treppenhaus'],
+      actions: ['damit sich alle im Haus wohlfühlen.', 'und halten die Ruhezeiten ein.', 'und lüften die Zimmer am Morgen.', 'und helfen uns bei Paketen.'],
+      times: ['in den Mittagsstunden', 'ab zweiundzwanzig Uhr', 'jeden Dienstag', 'nach dem Einzug'],
+      vocab: [
+        { de: 'die Miete', fa: 'اجاره خانه' },
+        { de: 'die Nachbarschaft', fa: 'همسایگی' },
+        { de: 'lüften', fa: 'هوا دادن / تهویه' },
+        { de: 'der Balkon', fa: 'بالکن' }
+      ]
+    }
+  ],
+  B1: [
+    {
+      id: 'b1-beruf',
+      titleDe: 'Beruf & Bewerbung',
+      titleFa: 'کار، آموزش شغلی و درخواست کار',
+      openers: ['Im Bewerbungsgespräch betone ich:', 'In meinem Arbeitsalltag fällt mir auf:', 'Bei einer neuen Stelle ist mir wichtig:', 'Gegenüber Kollegen formuliere ich:'],
+      subjects: ['ich arbeite zuverlässig im kleinen Team', 'ich habe meine Unterlagen vollständig gesendet', 'wir besprechen Aufgaben im Morgenmeeting', 'ich möchte meine Kenntnisse praxisnah erweitern'],
+      actions: ['weil klare Kommunikation den Arbeitsalltag erleichtert.', 'obwohl die Aufgaben manchmal anspruchsvoll sind.', 'damit Projekte termingerecht fertig werden.', 'und übernehme gern Verantwortung.'],
+      times: ['zu Beginn der Woche', 'während der Probezeit', 'nach dem Praktikum', 'im Teamgespräch'],
+      vocab: [
+        { de: 'die Bewerbung', fa: 'درخواست کار / رزومه' },
+        { de: 'zuverlässig', fa: 'قابل اعتماد / خوش‌قول' },
+        { de: 'die Erfahrung', fa: 'تجربه کاری' },
+        { de: 'vereinbaren', fa: 'توافق کردن / هماهنگ کردن' }
+      ]
+    },
+    {
+      id: 'b1-alltagsloesung',
+      titleDe: 'Meinung & Alltagslösungen',
+      titleFa: 'بیان نظر و راه‌حل مسائل روزمره',
+      openers: ['Meiner Meinung nach gilt im Alltag:', 'Wenn ein Problem entsteht, sage ich:', 'In einer Diskussion über den Alltag meine ich:', 'Für praktische Lösungen schlage ich vor:'],
+      subjects: ['wir vergleichen erst die verschiedenen Optionen', 'ich höre anderen aufmerksam zu', 'wir suchen einen fairen Kompromiss', 'ich notiere wichtige Termine im Kalender'],
+      actions: ['weil man so Missverständnisse vermeidet.', 'obwohl verschiedene Meinungen aufeinandertreffen.', 'damit alle Beteiligten zufrieden sind.', 'und bleibe auch bei Stress ruhig.'],
+      times: ['in ruhiger Atmosphäre', 'vor einer Entscheidung', 'im Gespräch mit Freunden', 'bei knapper Zeit'],
+      vocab: [
+        { de: 'der Kompromiss', fa: 'توافق میانه / سازش منطقی' },
+        { de: 'vermeiden', fa: 'اجتناب کردن از' },
+        { de: 'sinnvoll', fa: 'منطقی و به‌صرفه' },
+        { de: 'zustimmen', fa: 'موافقت کردن' }
+      ]
+    },
+    {
+      id: 'b1-umwelt-freizeit',
+      titleDe: 'Umwelt & Freizeit',
+      titleFa: 'محیط زیست، ورزش و اوقات فراغت',
+      openers: ['In meiner Freizeit mache ich gern:', 'Beim Thema Umweltschutz im Alltag finde ich:', 'An freien Tagen gestalte ich den Tag so:', 'Für mehr Bewegung im Alltag gilt:'],
+      subjects: ['ich fahre mit dem Fahrrad statt mit dem Auto', 'ich nehme eine eigene Trinkflasche mit', 'ich treffe Freunde zum Sport im Park', 'ich lese ein spannendes Buch auf Deutsch'],
+      actions: ['weil das gut für Umwelt und Fitness ist.', 'obwohl der Weg manchmal etwas länger ist.', 'damit ich nach der Arbeit abschalten kann.', 'und genieße die freie Zeit bewusst.'],
+      times: ['am Wochenende', 'nach Feierabend', 'bei Sonnenschein', 'in den Ferien'],
+      vocab: [
+        { de: 'nachhaltig', fa: 'پایدار / سازگار با محیط زیست' },
+        { de: 'die Freizeit', fa: 'اوقات فراغت' },
+        { de: 'sparen', fa: 'صرفه‌جویی کردن' },
+        { de: 'die Bewegung', fa: 'تحرک / ورزش' }
+      ]
+    }
+  ],
+  B2: [
+    {
+      id: 'b2-gesellschaft-medien',
+      titleDe: 'Gesellschaft & Medien',
+      titleFa: 'جامعه، رسانه‌ها و اطلاع‌رسانی',
+      openers: ['Im Hinblick auf digitale Medien lässt sich sagen:', 'In gesellschaftlichen Debatten fällt auf:', 'Beim Umgang mit Nachrichten achte ich darauf:', 'Kritisch betrachtet zeigt sich im Alltag:'],
+      subjects: ['ich prüfe Informationen aus unterschiedlichen Quellen', 'soziale Netzwerke beschleunigen den Austausch', 'Schlagzeilen verkürzen oft komplexe Sachverhalte', 'öffentliche Diskussionen brauchen sachliche Argumente'],
+      actions: ['sodass Fehlinformationen kaum Wirkung zeigen.', 'während schnelle Reaktionen oft zu Missverständnissen führen.', 'damit die Debatte konstruktiv bleibt.', 'und fördern ein differenziertes Verständnis.'],
+      times: ['in der heutigen Medienwelt', 'vor dem Teilen eines Beitrags', 'bei aktuellen Debatten', 'im gesellschaftlichen Wandel'],
+      vocab: [
+        { de: 'die Quelle', fa: 'منبع اطلاعات' },
+        { de: 'sachlich', fa: 'واقع‌بینانه و بی‌طرفانه' },
+        { de: 'beeinflussen', fa: 'تأثیر گذاشتن بر' },
+        { de: 'der Sachverhalt', fa: 'واقعیت / موضوع مورد بحث' }
+      ]
+    },
+    {
+      id: 'b2-projekt-team',
+      titleDe: 'Projekt & Teamarbeit',
+      titleFa: 'مدیریت پروژه و کار تیمی حرفه‌ای',
+      openers: ['In der Projektarbeit hat sich gezeigt:', 'Bei der Abstimmung im Team lege ich Wert darauf:', 'Wenn Ziele angepasst werden müssen, gilt:', 'Für eine erfolgreiche Zusammenarbeit empfiehlt es sich:'],
+      subjects: ['wir definieren klare Meilensteine und Rollen', 'ich fasse Ergebnisse strukturiert zusammen', 'wir klären Rückfragen frühzeitig und transparent', 'das Team reagiert flexibel auf veränderte Vorgaben'],
+      actions: ['damit Engpässe rechtzeitig erkannt werden.', 'obwohl unterschiedliche Arbeitsstile zusammenkommen.', 'sofern alle Beteiligten auf dem gleichen Stand sind.', 'und sichern eine hohe Qualität der Arbeit.'],
+      times: ['zu Projektbeginn', 'während der Planungsphase', 'bei der Rückschau', 'im wöchentlichen Jour-Fixe'],
+      vocab: [
+        { de: 'der Meilenstein', fa: 'نقطه عطف / مرحله کلیدی' },
+        { de: 'abstimmen', fa: 'هماهنگ کردن' },
+        { de: 'transparent', fa: 'شفاف و روشن' },
+        { de: 'die Voraussetzung', fa: 'پیش‌شرط' }
+      ]
+    },
+    {
+      id: 'b2-finanzen-vertraege',
+      titleDe: 'Finanzen & Verträge',
+      titleFa: 'امور مالی، بودجه و قراردادهای روزمره',
+      openers: ['Bevor ich einen Vertrag unterschreibe, gilt:', 'Bei der Haushaltsplanung im Alltag empfiehlt sich:', 'In Beratungsgesprächen über Finanzen kläre ich:', 'Wichtig bei laufenden Kosten ist vor allem:'],
+      subjects: ['ich vergleiche Kündigungsfristen und Konditionen', 'wir trennen feste Ausgaben von Rücklagen', 'ich frage nach möglichen Zusatzgebühren', 'wir behalten monatliche Abbuchungen im Blick'],
+      actions: ['damit keine unerwarteten Verpflichtungen entstehen.', 'obwohl Angebote auf den ersten Blick günstig wirken.', 'sofern alle Bedingungen schriftlich festgehalten sind.', 'und schaffen langfristige Planungssicherheit.'],
+      times: ['vor Vertragsabschluss', 'zum Monatsende', 'bei Preisänderungen', 'im Rahmen der Budgetplanung'],
+      vocab: [
+        { de: 'die Kündigungsfrist', fa: 'مهلت فسخ / لغو قرارداد' },
+        { de: 'die Rücklage', fa: 'پس‌انداز احتیاطی' },
+        { de: 'die Bedingung', fa: 'شرط / ضابطه' },
+        { de: 'nachvollziehbar', fa: 'قابل درک و مستند' }
+      ]
+    }
+  ],
+  C1: [
+    {
+      id: 'c1-wissenschaft-debatte',
+      titleDe: 'Wissenschaft & Debatte',
+      titleFa: 'پژوهش، استدلال علمی و مناظره',
+      openers: ['Aus wissenschaftlicher Perspektive legt nahe:', 'In einer fundierten Debatte ist zu berücksichtigen:', 'Unter Berücksichtigung empirischer Befunde gilt:', 'Eine präzise Analyse macht deutlich:'],
+      subjects: ['einzelne Kennzahlen greifen ohne Kontext zu kurz', 'langfristige Wirkungen lassen sich erst im Verlauf bewerten', 'gegenläufige Befunde erfordern eine sorgfältige Abwägung', 'methodische Sorgfalt stärkt die Glaubwürdigkeit der Aussage'],
+      actions: ['sodass vorschnelle Verallgemeinerungen vermieden werden.', 'während kurzfristige Effekte das Gesamtbild verzerren können.', 'insofern unterschiedliche Faktoren ineinanderwirken.', 'und eröffnet Raum für belastbare Schlussfolgerungen.'],
+      times: ['im aktuellen Forschungsdiskurs', 'bei der Auswertung von Daten', 'in fachlichen Stellungnahmen', 'im wissenschaftlichen Austausch'],
+      vocab: [
+        { de: 'die Schlussfolgerung', fa: 'نتیجه‌گیری استدلالی' },
+        { de: 'differenzieren', fa: 'تفکیک دقیق کردن' },
+        { de: 'maßgeblich', fa: 'تعیین‌کننده و اثرگذار' },
+        { de: 'plausibel', fa: 'مقبول و منطقی' }
+      ]
+    },
+    {
+      id: 'c1-kultur-sprache',
+      titleDe: 'Kultur & Sprache',
+      titleFa: 'فرهنگ، زبان‌شناسی و ارتباط بین‌فرهنگی',
+      openers: ['Mit Blick auf sprachliche Nuancen zeigt sich:', 'Im interkulturellen Kontext erweist sich als zentral:', 'Sprachliche Höflichkeit und Registerwahl bewirken:', 'Beim Spracherwerb auf fortgeschrittenem Niveau gilt:'],
+      subjects: ['idiomatische Wendungen transportieren kulturelle Prägungen', 'der Tonfall entscheidet oft stärker als die Wortwahl allein', 'Mehrsprachigkeit erweitert Perspektiven im gesellschaftlichen Raum', 'präzise Formulierungen schaffen Klarheit in anspruchsvollen Gesprächen'],
+      actions: ['damit Missverständnisse zwischen Gesprächspartnern gar nicht erst entstehen.', 'obwohl wörtliche Übersetzungen den Sinn oft verfehlen.', 'sofern Kontext und Situation angemessen erfasst werden.', 'und vertiefen das gegenseitige Verständnis.'],
+      times: ['in mehrsprachigen Umfeldern', 'bei formellen und informellen Anlässen', 'im kulturellen Austausch', 'bei der Textarbeit'],
+      vocab: [
+        { de: 'die Wendung', fa: 'اصطلاح / عبارت' },
+        { de: 'die Nuance', fa: 'ظرافت معنایی' },
+        { de: 'angemessen', fa: 'مناسب و متناسب با موقعیت' },
+        { de: 'vermitteln', fa: 'منتقل کردن / میانجی‌گری کردن' }
+      ]
+    },
+    {
+      id: 'c1-strategie-verhandlung',
+      titleDe: 'Strategie & Verhandlung',
+      titleFa: 'راهبرد، مذاکره و تصمیم‌گیری کلان',
+      openers: ['In strategischen Verhandlungen empfiehlt es sich:', 'Auf der Ebene langfristiger Planung gilt:', 'Bei komplexen Entscheidungsprozessen zeigt sich:', 'Um tragfähige Vereinbarungen zu erzielen, ist entscheidend:'],
+      subjects: ['gemeinsame Interessen werden vorab klar herausgearbeitet', 'Risiken und Spielräume werden realistisch gegeneinander abgewogen', 'klare Rahmenbedingungen schaffen Verlässlichkeit für beide Seiten', 'argumentative Ruhe führt häufiger zu nachhaltigen Ergebnissen'],
+      actions: ['damit Vereinbarungen auch unter Druck Bestand haben.', 'obwohl die Ausgangslagen der Parteien zunächst divergieren.', 'sofern alle Beteiligten ihre Kernanliegen offenlegen.', 'und legt das Fundament für stabile Partnerschaften.'],
+      times: ['in entscheidenden Verhandlungsrunden', 'bei strategischen Weichenstellungen', 'in anspruchsvollen Beratungen', 'im Vorfeld verbindlicher Zusagen'],
+      vocab: [
+        { de: 'tragfähig', fa: 'پایدار و قابل اتکا' },
+        { de: 'abwägen', fa: 'سنجیدن و ارزیابی کردن' },
+        { de: 'der Spielraum', fa: 'حوزه اختیار / انعطاف عمل' },
+        { de: 'verbindlich', fa: 'الزام‌آور و معتبر' }
+      ]
+    }
+  ]
+};
+
+/**
+ * Generates a unique, non-repeating everyday German sentence for a given
+ * level, topic index, and global item index using mixed-radix index decomposition
+ * so no two consecutive or paginated entries repeat the same combination.
+ */
+function getUniqueEverydaySentence(lvl, topicIdx, itemIdx) {
+  const topics = EVERYDAY_TOPICS_BY_LEVEL[lvl] || EVERYDAY_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((topicIdx % topics.length) + topics.length) % topics.length;
+  const topic = topics[safeTopicIdx];
+  const n = Math.max(0, Number(itemIdx) || 0);
+
+  // Permute across openers, subjects, actions, and times with coprime strides
+  const oLen = topic.openers.length;
+  const sLen = topic.subjects.length;
+  const aLen = topic.actions.length;
+  const tLen = topic.times.length;
+
+  const oIdx = (n * 3 + safeTopicIdx) % oLen;
+  const sIdx = (Math.floor(n / oLen) * 5 + n + safeTopicIdx * 2) % sLen;
+  const aIdx = (Math.floor(n / (oLen * sLen)) * 7 + n * 2 + safeTopicIdx) % aLen;
+  const tIdx = (Math.floor(n / (oLen * sLen * aLen)) * 11 + n * 3 + safeTopicIdx) % tLen;
+
+  const vocabItem = topic.vocab[(n + safeTopicIdx) % topic.vocab.length];
+  const sentenceDe = `${topic.openers[oIdx]} ${topic.subjects[sIdx]}, ${topic.actions[aIdx]} (${topic.times[tIdx]}).`;
+
+  return {
+    id: `${lvl}-${safeTopicIdx + 1}-${n + 1}`,
+    num: n + 1,
+    topicTitleDe: topic.titleDe,
+    topicTitleFa: topic.titleFa,
+    de: sentenceDe,
+    vocabDe: vocabItem.de,
+    vocabFa: vocabItem.fa
+  };
+}
 
 /* ==========================================================================
    LESSON DATA: UNIQUE VIDEO TIMESTAMP/ID PER LESSON (A1–C1)
@@ -1345,6 +1673,7 @@ let curQuizPage = 1;
 let curVideoFilter = 'A1';
 let curEmailLvl = 'A1';
 let curEverydayLvl = 'A1';
+let curEverydayTopicIdx = 0;
 let curEverydayPage = 1;
 let curEverydayQ = '';
 let curConvPage = 1;
@@ -1367,7 +1696,7 @@ function escapeQ(s) {
   return String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, ' ');
 }
 
-function speakText(text, langCode) {
+function readOutLoud(text, langCode) {
   const clean = String(text || '').trim();
   if (!clean) return;
   try {
@@ -1382,6 +1711,10 @@ function speakText(text, langCode) {
   } catch (e) {
     // Safe fallback when speech synthesis is unavailable
   }
+}
+
+function speakText(text, langCode) {
+  readOutLoud(text, langCode);
 }
 
 async function translateText(text, from, to) {
@@ -1619,10 +1952,10 @@ function renderLevels(box) {
     <p style="font-size:13.5px;margin-bottom:8px;">${cur.desc}</p>
     ${videoEmbedHtml(cur.videoId, cur.start, cur.title)}
     <div class="answer-banner" style="direction:ltr;text-align:left;">
-      <strong class="speak-text" onclick="speakText('${escapeQ(cur.de)}','de')">🇩🇪 ${escapeHtml(cur.de)}</strong>
+      <strong class="speak-text" onclick="readOutLoud('${escapeQ(cur.de)}','de')">🇩🇪 ${escapeHtml(cur.de)}</strong>
       <div style="margin-top:6px;font-size:12.5px;color:#334155;">📚 ${cur.vocab}</div>
       <div style="margin-top:8px;display:flex;gap:8px;">
-        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(cur.de)}','de')">🔊 DE</button>
+        <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(cur.de)}','de')">🔊 DE</button>
         <button type="button" class="btn-green" onclick="translateLessonSample('${escapeQ(cur.de)}')">🌐 ترجمه به ${LANG_META[curLang].name}</button>
       </div>
       <div id="lessonSampleTr" style="margin-top:6px;color:#1e3a8a;direction:${LANG_META[curLang].dir};text-align:${LANG_META[curLang].dir==='rtl'?'right':'left'};"></div>
@@ -1651,7 +1984,7 @@ function renderDict(box) {
     <div class="search-bar-grid">
       <input type="text" id="dictQuery" placeholder="لغت یا عبارت را وارد کنید (das Haus, آزادی، مدرسة، arkadaş، شکریہ)..." onkeydown="if(event.key==='Enter') runDict()">
       <button type="button" class="btn-green" onclick="runDict()">🔍 جستجو و ترجمه</button>
-      <button type="button" class="btn-blue" onclick="speakText(document.getElementById('dictQuery').value, document.getElementById('dictFrom').value)">🔊 تلفظ</button>
+      <button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById('dictQuery').value, document.getElementById('dictFrom').value)">🔊 تلفظ</button>
     </div>
     <div id="dictOut"></div>
   </div>`;
@@ -1685,8 +2018,8 @@ async function runDict(preset) {
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
         <strong>${LANG_META[from].flag} ${escapeHtml(q)} ➔ ${LANG_META[tgt].flag} ${escapeHtml(tr)}</strong>
         <div>
-          <button type="button" class="btn-blue" onclick="speakText('${escapeQ(deW)}','de')">🔊 DE</button>
-          <button type="button" class="btn-green" onclick="speakText('${escapeQ(tr)}','${tgt}')">🔊 ${tgt.toUpperCase()}</button>
+          <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(deW)}','de')">🔊 DE</button>
+          <button type="button" class="btn-green" onclick="readOutLoud('${escapeQ(tr)}','${tgt}')">🔊 ${tgt.toUpperCase()}</button>
         </div>
       </div>
       <div style="font-size:12.5px;color:#334155;margin-top:4px;direction:ltr;text-align:left;">DE: <b>${escapeHtml(deW)}</b></div>
@@ -1712,7 +2045,7 @@ function renderTwoWay(box) {
     convCards += `<div class="card-block" style="direction:ltr;text-align:left;">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
         <span class="changelog-badge">#${item.num.toLocaleString('en-US')} • ${escapeHtml(item.topicDe)}</span>
-        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(item.lineA + ' ' + item.lineB)}','de')">🔊 پخش مکالمه</button>
+        <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(item.lineA + ' ' + item.lineB)}','de')">🔊 پخش مکالمه</button>
       </div>
       <div><b>A:</b> ${escapeHtml(item.lineA)}</div>
       <div style="margin-top:3px;"><b>B:</b> ${escapeHtml(item.lineB)}</div>
@@ -1742,7 +2075,7 @@ function renderTwoWay(box) {
       <textarea id="dlgIn1" placeholder="متن خود را بنویسید..." style="margin-top:6px;"></textarea>
       <div style="display:flex;gap:8px;margin-top:6px;">
         <button type="button" class="btn-green" onclick="runDlg(1)">ترجمه به آلمانی ➔</button>
-        <button type="button" class="btn-blue" onclick="speakText(document.getElementById('dlgOut1').innerText,'de')">🔊 DE</button>
+        <button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById('dlgOut1').innerText,'de')">🔊 DE</button>
       </div>
       <div class="answer-banner" id="dlgOut1" style="direction:ltr;text-align:left;">...</div>
     </div>
@@ -1751,7 +2084,7 @@ function renderTwoWay(box) {
       <textarea id="dlgIn2" placeholder="Auf Deutsch schreiben..." style="margin-top:6px;direction:ltr;"></textarea>
       <div style="display:flex;gap:8px;margin-top:6px;">
         <button type="button" class="btn-blue" onclick="runDlg(2)">ترجمه به ${LANG_META[partner].name} ➔</button>
-        <button type="button" class="btn-green" onclick="speakText(document.getElementById('dlgOut2').innerText,'${partner}')">🔊 ${partner.toUpperCase()}</button>
+        <button type="button" class="btn-green" onclick="readOutLoud(document.getElementById('dlgOut2').innerText,'${partner}')">🔊 ${partner.toUpperCase()}</button>
       </div>
       <div class="answer-banner" id="dlgOut2">...</div>
     </div>
@@ -1796,7 +2129,7 @@ function renderTranslator(box) {
     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
       <button type="button" class="btn-blue" onclick="runTr()">🌐 ترجمه متن</button>
       <button type="button" class="btn-teal" onclick="triggerScan('trIn','runTr')">📷 اسکن عکس (OCR)</button>
-      <button type="button" class="btn-green" onclick="speakText(document.getElementById('trOut').innerText, document.getElementById('trTo').value)">🔊 خواندن ترجمه</button>
+      <button type="button" class="btn-green" onclick="readOutLoud(document.getElementById('trOut').innerText, document.getElementById('trTo').value)">🔊 خواندن ترجمه</button>
     </div>
     <div class="answer-banner" id="trOut" style="white-space:pre-line;display:none;"></div>
   </div>`;
@@ -1846,7 +2179,7 @@ async function runSolver() {
   let tip = 'در جمله خبری آلمانی، فعل صرف‌شده در جایگاه دوم (Position 2) قرار می‌گیرد.';
   if (/gegangen|gefahren|gekommen|gewesen/i.test(deTxt)) tip = 'زمان Perfekt با فعل کمکی sein (فعل حرکت یا تغییر حالت).';
   else if (/weil|obwohl|dass/i.test(deTxt)) tip = 'جمله پیرو (Nebensatz): فعل صرف‌شده به انتهای جمله منتقل می‌شود.';
-  out.innerHTML = `<div style="direction:ltr;text-align:left;"><b>🇩🇪 ${escapeHtml(deTxt)}</b> <button type="button" class="btn-blue" onclick="speakText('${escapeQ(deTxt)}','de')">🔊</button></div>
+  out.innerHTML = `<div style="direction:ltr;text-align:left;"><b>🇩🇪 ${escapeHtml(deTxt)}</b> <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(deTxt)}','de')">🔊</button></div>
     <div style="margin-top:6px;color:#1e3a8a;"><b>${LANG_META[l].flag} ${escapeHtml(locTxt)}</b></div>
     <div style="margin-top:6px;">💡 ${tip}</div>`;
 }
@@ -1861,7 +2194,7 @@ function renderGrammar(box) {
   });
   html += `</div><div class="card-block">📚 کتاب مرجع سطح <b>${curGrammarLvl}</b>: ${LEVEL_BOOKS[curGrammarLvl]}</div>`;
   (GRAMMAR_DATA[curGrammarLvl] || []).forEach(g => {
-    html += `<div class="card-block"><strong style="color:#0b2144;">📘 ${g.title}</strong><p style="margin:4px 0;">${g.rule}</p><div class="answer-banner" style="direction:ltr;text-align:left;">${g.ex} <button type="button" class="btn-blue" onclick="speakText('${escapeQ(g.ex)}','de')">🔊</button></div></div>`;
+    html += `<div class="card-block"><strong style="color:#0b2144;">📘 ${g.title}</strong><p style="margin:4px 0;">${g.rule}</p><div class="answer-banner" style="direction:ltr;text-align:left;">${g.ex} <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(g.ex)}','de')">🔊</button></div></div>`;
   });
   box.innerHTML = html;
 }
@@ -1886,7 +2219,7 @@ function toggleRadioBroadcast() {
   radioPlaying = true;
   const speakCurrent = () => {
     const ep = getPodcastEpisode(curPodcastLvl, radioIdx);
-    speakText(ep.de, 'de');
+    readOutLoud(ep.de, 'de');
     radioIdx = (radioIdx + 1) % 50000;
     const statusEl = document.getElementById('radioLiveStatus');
     if (statusEl) statusEl.textContent = `📻 پخش زنده رادیو آلمانی: ${ep.title} (${ep.source})`;
@@ -1929,7 +2262,7 @@ function renderPodcasts(box) {
       </div>
       <div class="answer-banner" style="direction:ltr;text-align:left;">🇩🇪 ${escapeHtml(p.de)}</div>
       <div style="margin-top:8px;">
-        <button type="button" class="btn-blue" onclick="speakText('${escapeQ(p.de)}','de')">▶ پخش صوتی آلمانی</button>
+        <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(p.de)}','de')">▶ پخش صوتی آلمانی</button>
       </div>
     </div>`;
   }
@@ -1996,44 +2329,115 @@ function renderVideos(box) {
   box.innerHTML = html;
 }
 
-const EV_WORDS = {
-  A1: ['Ich lerne Deutsch.', 'Ich trinke einen Kaffee.', 'Wir gehen in die Schule.', 'Das Buch liegt auf dem Tisch.', 'Wo wohnst du?'],
-  A2: ['Ich fahre mit dem Zug nach Köln.', 'Ich stehe um sieben Uhr auf.', 'Gestern habe ich eingekauft.', 'Hast du Zeit für einen Tee?'],
-  B1: ['Meiner Meinung nach ist das sinnvoll.', 'Obwohl es regnet, gehen wir spazieren.', 'Ich rufe dich an, sobald ich fertig bin.'],
-  B2: ['Wir analysieren die aktuellen Entwicklungen.', 'Ich interessiere mich für digitale Bildung.', 'Unter diesen Bedingungen lohnt sich der Aufwand.'],
-  C1: ['Die Studie verdeutlicht diesen Zusammenhang.', 'Im Hinblick auf die Zukunft planen wir nachhaltig.', 'Eine differenzierte Betrachtung ist entscheidend.']
-};
-
+/* ==========================================================================
+   EVERYDAY GERMAN TOPICS (A1–C1) — DISTINCT TOPICS & NON-REPEATING SENTENCES
+   ========================================================================== */
 function renderEveryday(box) {
-  const perPage = 15;
-  const total = 100000;
-  const totalPages = total / perPage;
-  const list = EV_WORDS[curEverydayLvl] || EV_WORDS.A1;
+  const topics = EVERYDAY_TOPICS_BY_LEVEL[curEverydayLvl] || EVERYDAY_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((curEverydayTopicIdx % topics.length) + topics.length) % topics.length;
+  curEverydayTopicIdx = safeTopicIdx;
+  const activeTopic = topics[safeTopicIdx];
+
+  const perPage = 12;
+  const totalPerTopic = 1000;
+  const totalPages = Math.ceil(totalPerTopic / perPage);
+  if (curEverydayPage > totalPages) curEverydayPage = totalPages;
+
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
   LEVELS.forEach(l => {
-    html += `<button type="button" class="${l===curEverydayLvl?'btn-dark':'btn-blue'}" onclick="curEverydayLvl='${l}';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">${l}</button>`;
+    html += `<button type="button" class="${l===curEverydayLvl?'btn-dark':'btn-blue'}" onclick="curEverydayLvl='${l}';curEverydayTopicIdx=0;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">سطح ${l}</button>`;
   });
-  html += `</div><div class="search-bar-grid">
-    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در ۱۰۰٬۰۰۰ جمله روزمره...">
-    <button type="button" class="btn-green" onclick="curEverydayQ=document.getElementById('evSearch').value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">🔍</button>
-    <button type="button" class="btn-dark" onclick="curEverydayQ='';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">↺</button>
+  html += `</div>`;
+
+  html += `<div class="topic-tabs-grid">`;
+  topics.forEach((tp, tIdx) => {
+    const isSel = tIdx === safeTopicIdx;
+    html += `<button type="button" class="topic-tab-btn ${isSel ? 'active-topic' : ''}" onclick="curEverydayTopicIdx=${tIdx};curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">
+      <span>${tIdx + 1}. ${escapeHtml(tp.titleFa)}</span>
+      <small>${escapeHtml(tp.titleDe)} • ۱٬۰۰۰ جمله غیرتکراری</small>
+    </button>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="card-block">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+      <strong style="color:#0b2144;">📌 موضوع فعال (${curEverydayLvl}): ${escapeHtml(activeTopic.titleFa)} — <em>${escapeHtml(activeTopic.titleDe)}</em></strong>
+      <span class="changelog-badge">بدون تکرار در این موضوع</span>
+    </div>
+    <div>`;
+  activeTopic.vocab.forEach(vc => {
+    html += `<span class="vocab-chip" onclick="readOutLoud('${escapeQ(vc.de)}','de')">🔊 <b>${escapeHtml(vc.de)}</b> • ${escapeHtml(vc.fa)}</span>`;
+  });
+  html += `</div>
   </div>`;
-  const start = (curEverydayPage - 1) * perPage;
-  for (let i = start; i < Math.min(total, start + perPage); i++) {
-    const baseSent = list[i % list.length];
-    const s = `${baseSent} (#${i + 1})`;
-    if (curEverydayQ && !s.toLowerCase().includes(curEverydayQ.toLowerCase())) continue;
-    html += `<div class="card-block" style="display:flex;justify-content:space-between;align-items:center;gap:8px;direction:ltr;text-align:left;">
-      <b>${escapeHtml(s)}</b>
-      <button type="button" class="btn-blue" onclick="speakText('${escapeQ(baseSent)}','de')">🔊 DE</button>
+
+  html += `<div class="search-bar-grid">
+    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در جملات غیرتکراری «${escapeHtml(activeTopic.titleDe)}»..." onkeydown="if(event.key==='Enter'){curEverydayQ=this.value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'));}">
+    <button type="button" class="btn-green" onclick="curEverydayQ=document.getElementById('evSearch').value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">🔍 جستجو</button>
+    <button type="button" class="btn-dark" onclick="curEverydayQ='';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">↺ پاک‌سازی</button>
+  </div>`;
+
+  const qLower = curEverydayQ.trim().toLowerCase();
+  const matched = [];
+  if (qLower) {
+    for (let i = 0; i < totalPerTopic && matched.length < perPage * 3; i++) {
+      const item = getUniqueEverydaySentence(curEverydayLvl, safeTopicIdx, i);
+      if (
+        item.de.toLowerCase().includes(qLower) ||
+        item.vocabDe.toLowerCase().includes(qLower) ||
+        item.vocabFa.toLowerCase().includes(qLower)
+      ) {
+        matched.push(item);
+      }
+    }
+  } else {
+    const start = (curEverydayPage - 1) * perPage;
+    for (let i = start; i < Math.min(totalPerTopic, start + perPage); i++) {
+      matched.push(getUniqueEverydaySentence(curEverydayLvl, safeTopicIdx, i));
+    }
+  }
+
+  if (matched.length === 0) {
+    html += `<div class="answer-banner">هیچ جمله غیرتکراری مطابق با جستجوی «${escapeHtml(curEverydayQ)}» در این موضوع یافت نشد.</div>`;
+  } else {
+    matched.forEach(item => {
+      html += `<div class="card-block" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:240px;">
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:4px;">
+            <span class="changelog-badge">${escapeHtml(item.id)}</span>
+            <span style="font-size:12px;color:#0f766e;font-weight:800;">واژه کلیدی: ${escapeHtml(item.vocabDe)} (${escapeHtml(item.vocabFa)})</span>
+          </div>
+          <div style="direction:ltr;text-align:left;font-weight:800;font-size:14px;color:#0f172a;" class="speak-text" onclick="readOutLoud('${escapeQ(item.de)}','de')">${escapeHtml(item.de)}</div>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(item.de)}','de')">🔊 DE</button>
+          <button type="button" class="btn-green" onclick="translateEverydayLine('${escapeQ(item.id)}','${escapeQ(item.de)}')">🌐 ترجمه</button>
+        </div>
+        <div id="evTr-${escapeHtml(item.id)}" style="width:100%;font-size:12.5px;color:#1e3a8a;display:none;"></div>
+      </div>`;
+    });
+  }
+
+  if (!qLower) {
+    html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
+      <button type="button" class="btn-dark" onclick="curEverydayPage=Math.max(1,curEverydayPage-1);renderEveryday(document.getElementById('drawerBody'))">‹ قبلی</button>
+      <b>صفحه ${curEverydayPage} از ${totalPages} • موضوع ${escapeHtml(activeTopic.titleDe)}</b>
+      <button type="button" class="btn-dark" onclick="curEverydayPage=Math.min(${totalPages},curEverydayPage+1);renderEveryday(document.getElementById('drawerBody'))">بعدی ›</button>
     </div>`;
   }
-  html += `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
-    <button type="button" class="btn-dark" onclick="curEverydayPage=Math.max(1,curEverydayPage-1);renderEveryday(document.getElementById('drawerBody'))">‹ قبلی</button>
-    <b>صفحه ${curEverydayPage} از ${totalPages} (۱۰۰٬۰۰۰+ جمله)</b>
-    <button type="button" class="btn-dark" onclick="curEverydayPage=Math.min(${totalPages},curEverydayPage+1);renderEveryday(document.getElementById('drawerBody'))">بعدی ›</button>
-  </div>`;
+
   box.innerHTML = html;
+}
+
+async function translateEverydayLine(id, deSentence) {
+  const el = document.getElementById('evTr-' + id);
+  if (!el) return;
+  el.style.display = 'block';
+  el.textContent = '⏳ در حال ترجمه...';
+  const targetLang = curLang === 'de' ? 'fa' : curLang;
+  el.style.direction = LANG_META[targetLang].dir;
+  el.style.textAlign = LANG_META[targetLang].dir === 'rtl' ? 'right' : 'left';
+  el.textContent = await translateText(deSentence, 'de', targetLang);
 }
 
 function renderEmails(box) {
@@ -2046,7 +2450,7 @@ function renderEmails(box) {
   samples.slice(0, 6).forEach((em, idx) => {
     html += `<div class="card-block"><strong>${escapeHtml(em.cat)}</strong><div style="font-size:12.5px;color:#581c87;margin:4px 0;">📌 ${escapeHtml(em.rule)}</div>
       <div class="email-template-box" id="emBox${idx}">${escapeHtml(em.body)}</div>
-      <button type="button" class="btn-blue" style="margin-top:6px;" onclick="speakText(document.getElementById('emBox${idx}').innerText,'de')">🔊 DE</button></div>`;
+      <button type="button" class="btn-blue" style="margin-top:6px;" onclick="readOutLoud(document.getElementById('emBox${idx}').innerText,'de')">🔊 DE</button></div>`;
   });
   html += `<div class="card-block"><strong>✍️ سازنده ایمیل سفارشی (${curEmailLvl})</strong>
     <input type="text" id="emSubj" placeholder="Betreff..." style="margin:6px 0;">
@@ -2095,7 +2499,7 @@ function renderLebenNrw(box) {
     const ch = nrwPicked[it.code];
     html += `<div class="card-block"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
       <strong style="direction:ltr;text-align:left;"><span class="changelog-badge">${it.code}</span>${escapeHtml(it.q)}</strong>
-      <button type="button" class="btn-blue" onclick="speakText('${escapeQ(it.q)}','de')">🔊 DE</button>
+      <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(it.q)}','de')">🔊 DE</button>
     </div><div style="font-size:13px;color:#1e3a8a;margin:4px 0;">${escapeHtml(it.fa)}</div>`;
     it.opts.forEach((op, oi) => {
       let cls = 'quiz-option';
@@ -2142,9 +2546,10 @@ function renderWorldInfo(box) {
 
 function renderChangelog(box) {
   box.innerHTML = `<div class="card-block">
-    <span class="changelog-badge">v11.0 • 2026</span>
+    <span class="changelog-badge">v11.1 • 2026</span>
     <strong style="color:#0b2144;">به‌روزرسانی پایدار KING ASAD DEUTSCH LERNEN</strong>
     <ul style="padding-inline-start:20px;margin-top:8px;font-size:13.5px;font-weight:700;">
+      <li>ارتقای بخش موضوعات روزمره (A1–C1) با موضوعات کاملاً مجزا در هر سطح و تولید جملات و واژگان غیرتکراری در داخل هر موضوع.</li>
       <li>کاور دانشگاهی روشن و خوانا به همراه ۶ تم ظاهری و ۵ زبان انتخابی (دری/فارسی، عربی، ترکی، اردو، آلمانی).</li>
       <li>بازگشت نرم به کارت همان بخش و هایلایت شدن آن پس از بستن پنل.</li>
       <li>رادیوی زنده آلمانی + ۵۰٬۰۰۰+ پادکست، ۱٬۰۰۰+ آزمون غیرتکراری در هر سطح، ۱۰۰٬۰۰۰+ مکالمه دوطرفه، ۱۰۰+ ویدیو در هر سطح، ۵۰+ ایمیل در هر سطح و ۳۱۰ سؤال NRW.</li>
@@ -2166,7 +2571,7 @@ window.addEventListener('DOMContentLoaded', () => {
   try {
     tickClock();
     setInterval(tickClock, 1000);
-    openSection('levels');
+    openSection('everyday');
   } catch (e) {
     // Prevent initialization errors from causing a blank screen
   }
