@@ -942,7 +942,7 @@ textarea {
   <section class="drawer-panel open" id="drawerPanel">
     <div class="drawer-head">
       <h2 class="drawer-title" id="drawerHeading">📚 درس‌های آلمانی A1 تا C1 + ویدیوی مخصوص هر درس</h2>
-      <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و بازگشت به بخش</button>
+      <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و ماندن روی این بخش</button>
     </div>
     <div id="drawerBody"></div>
   </section>
@@ -1541,8 +1541,14 @@ function setSiteLanguage(code) {
 }
 
 function openSection(sec) {
+  if (!sec) return;
   activeSection = sec;
-  document.querySelectorAll('.section-horiz-card').forEach(c => c.classList.toggle('active-section-card', c.id === 'mcard-' + sec));
+  document.querySelectorAll('.section-horiz-card').forEach(c => {
+    const isMatch = c.id === 'mcard-' + sec;
+    c.classList.toggle('active-section-card', isMatch);
+    c.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+  });
+
   const panel = document.getElementById('drawerPanel');
   const heading = document.getElementById('drawerHeading');
   const body = document.getElementById('drawerBody');
@@ -1566,13 +1572,22 @@ function openSection(sec) {
   else if (sec === 'lebenNrw') renderLebenNrw(body);
   else if (sec === 'worldinfo') renderWorldInfo(body);
   else if (sec === 'changelog') renderChangelog(body);
+
+  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
 function closeDrawerPanel() {
   stopRadioBroadcast();
-  const targetId = activeSection ? 'mcard-' + activeSection : '';
+  const currentSec = activeSection;
+  const targetId = currentSec ? 'mcard-' + currentSec : '';
   const panel = document.getElementById('drawerPanel');
   if (panel) panel.classList.remove('open');
+
+  document.querySelectorAll('.section-horiz-card').forEach(c => {
+    const isMatch = targetId && c.id === targetId;
+    c.classList.toggle('active-section-card', Boolean(isMatch));
+    c.setAttribute('aria-pressed', isMatch ? 'true' : 'false');
+  });
 
   if (targetId) {
     const card = document.getElementById(targetId);
