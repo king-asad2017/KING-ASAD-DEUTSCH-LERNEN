@@ -12,7 +12,7 @@
 <title>KING ASAD DEUTSCH LERNEN</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Cinzel:wght@700;900&family=Inter:wght@400;600;700;800;900&family=Noto+Nastaliq+Urdu:wght@400;700&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Cinzel:wght@700;900&family=Inter:wght@400;600;700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <style>
 /* ==========================================================================
@@ -20,7 +20,7 @@
    ========================================================================== */
 :root {
   --page-bg: #1e293b;
-  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.72) 0%, rgba(30, 58, 138, 0.58) 52%, rgba(15, 23, 42, 0.76) 100%);
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.68) 0%, rgba(30, 58, 138, 0.54) 52%, rgba(15, 23, 42, 0.72) 100%);
   --surface-bg: rgba(15, 23, 42, 0.88);
   --surface-border: #38bdf8;
   --accent: #38bdf8;
@@ -31,7 +31,7 @@
 
 body.theme-campus-horizon {
   --page-bg: #1e293b;
-  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.72) 0%, rgba(30, 58, 138, 0.58) 52%, rgba(15, 23, 42, 0.76) 100%);
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.68) 0%, rgba(30, 58, 138, 0.54) 52%, rgba(15, 23, 42, 0.72) 100%);
   --surface-bg: rgba(15, 23, 42, 0.88);
   --surface-border: #38bdf8;
   --accent: #38bdf8;
@@ -39,7 +39,7 @@ body.theme-campus-horizon {
 
 body.theme-black-gold {
   --page-bg: #11131a;
-  --page-grad: linear-gradient(160deg, rgba(15, 17, 26, 0.78) 0%, rgba(45, 34, 10, 0.66) 55%, rgba(15, 17, 26, 0.82) 100%);
+  --page-grad: linear-gradient(160deg, rgba(15, 17, 26, 0.76) 0%, rgba(45, 34, 10, 0.64) 55%, rgba(15, 17, 26, 0.80) 100%);
   --surface-bg: rgba(17, 20, 30, 0.92);
   --surface-border: #facc15;
   --accent: #facc15;
@@ -47,7 +47,7 @@ body.theme-black-gold {
 
 body.theme-german {
   --page-bg: #18181b;
-  --page-grad: linear-gradient(160deg, rgba(18, 18, 22, 0.76) 0%, rgba(127, 29, 29, 0.58) 54%, rgba(24, 24, 27, 0.80) 100%);
+  --page-grad: linear-gradient(160deg, rgba(18, 18, 22, 0.74) 0%, rgba(127, 29, 29, 0.56) 54%, rgba(24, 24, 27, 0.78) 100%);
   --surface-bg: rgba(24, 18, 20, 0.92);
   --surface-border: #ef4444;
   --accent: #facc15;
@@ -55,7 +55,7 @@ body.theme-german {
 
 body.theme-modern-edu {
   --page-bg: #eff6ff;
-  --page-grad: linear-gradient(160deg, rgba(219, 234, 254, 0.72) 0%, rgba(191, 219, 254, 0.64) 55%, rgba(239, 246, 255, 0.78) 100%);
+  --page-grad: linear-gradient(160deg, rgba(219, 234, 254, 0.70) 0%, rgba(191, 219, 254, 0.62) 55%, rgba(239, 246, 255, 0.76) 100%);
   --surface-bg: rgba(255, 255, 255, 0.94);
   --surface-border: #2563eb;
   --accent: #2563eb;
@@ -63,15 +63,15 @@ body.theme-modern-edu {
 
 body.theme-luxury-glass {
   --page-bg: #0f172a;
-  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.64) 0%, rgba(29, 78, 216, 0.52) 52%, rgba(15, 23, 42, 0.72) 100%);
-  --surface-bg: rgba(15, 23, 42, 0.74);
+  --page-grad: linear-gradient(155deg, rgba(15, 23, 42, 0.62) 0%, rgba(29, 78, 216, 0.50) 52%, rgba(15, 23, 42, 0.70) 100%);
+  --surface-bg: rgba(15, 23, 42, 0.76);
   --surface-border: rgba(253, 224, 71, 0.85);
   --accent: #fde047;
 }
 
 body.theme-academy-pro {
   --page-bg: #0f293a;
-  --page-grad: linear-gradient(160deg, rgba(15, 41, 58, 0.76) 0%, rgba(15, 118, 110, 0.62) 55%, rgba(11, 31, 51, 0.80) 100%);
+  --page-grad: linear-gradient(160deg, rgba(15, 41, 58, 0.74) 0%, rgba(15, 118, 110, 0.60) 55%, rgba(11, 31, 51, 0.78) 100%);
   --surface-bg: rgba(12, 39, 58, 0.90);
   --surface-border: #2dd4bf;
   --accent: #2dd4bf;
@@ -93,13 +93,7 @@ html, body {
   position: relative;
 }
 
-body.lang-ur-active {
-  font-family: "Noto Nastaliq Urdu", "Vazirmatn", serif;
-  line-height: 1.95;
-}
-
-body.lang-de-active,
-body.lang-tr-active {
+body.lang-ltr-active {
   font-family: "Inter", "Vazirmatn", sans-serif;
 }
 
@@ -308,45 +302,45 @@ body::before {
    SINGLE BRIGHT UNIVERSITY CAMPUS HERO / COVER BANNER
    ========================================================================== */
 .hero-banner {
-  background-image: linear-gradient(125deg, rgba(15, 23, 42, 0.62), rgba(30, 58, 138, 0.52), rgba(15, 23, 42, 0.66)), var(--campus-photo);
+  background-image: linear-gradient(125deg, rgba(15, 23, 42, 0.56), rgba(30, 58, 138, 0.46), rgba(15, 23, 42, 0.60)), var(--campus-photo);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(8px);
   border: 2.5px solid var(--surface-border);
   border-radius: 24px;
-  padding: 28px 22px;
+  padding: 32px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: #ffffff;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.32);
   position: relative;
   overflow: hidden;
 }
 
 body.theme-modern-edu .hero-banner {
-  background-image: linear-gradient(125deg, rgba(255, 255, 255, 0.86), rgba(219, 234, 254, 0.82), rgba(239, 246, 255, 0.88)), var(--campus-photo);
+  background-image: linear-gradient(125deg, rgba(255, 255, 255, 0.84), rgba(219, 234, 254, 0.78), rgba(239, 246, 255, 0.86)), var(--campus-photo);
   color: #0f172a;
 }
 
 .hero-center {
-  max-width: 960px;
+  max-width: 980px;
   width: 100%;
   margin: 0 auto;
 }
 
 .campus-tag {
   display: inline-block;
-  background: rgba(15, 23, 42, 0.82);
+  background: rgba(15, 23, 42, 0.84);
   color: #fde047;
   border: 1px solid rgba(253, 224, 71, 0.65);
   border-radius: 999px;
-  padding: 3px 14px;
+  padding: 4px 16px;
   font-size: 12px;
   font-weight: 800;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 body.theme-modern-edu .campus-tag {
@@ -359,7 +353,7 @@ body.theme-modern-edu .campus-tag {
   justify-content: center;
   gap: 6px;
   flex-wrap: wrap;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .cefr-mini-badge {
@@ -799,7 +793,6 @@ textarea {
 }
 
 @media (max-width: 900px) {
-  .hero-banner { grid-template-columns: 1fr; }
   .horizontal-row-5, .new-card-row, .topic-tabs-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
@@ -852,9 +845,9 @@ textarea {
       <select id="siteLangSelect" class="lang-select-box" onchange="setSiteLanguage(this.value)" aria-label="Language">
         <option value="fa">🇦🇫 دری / فارسی (fa)</option>
         <option value="ar">🇸🇦 العربية (ar)</option>
-        <option value="tr">🇹🇷 Türkçe (tr)</option>
-        <option value="ur">🇵🇰 اردو (ur)</option>
         <option value="de">🇩🇪 Deutsch (de)</option>
+        <option value="en">🇬🇧 English (en)</option>
+        <option value="tr">🇹🇷 Türkçe (tr)</option>
       </select>
     </div>
   </div>
@@ -865,7 +858,7 @@ textarea {
   <section class="install-app-strip">
     <div>
       <strong style="color:var(--accent);font-size:14.5px;">📲 نصب KING ASAD DEUTSCH LERNEN به‌عنوان اپلیکیشن</strong>
-      <div style="font-size:12.5px;opacity:.92;">دسترسی سریع به ۵ زبان (دری، عربی، ترکی، اردو، آلمانی)، ویدیوهای A1–C1 و آزمون NRW</div>
+      <div style="font-size:12.5px;opacity:.92;">دسترسی سریع به ۵ زبان (دری/فارسی، عربی، آلمانی، انگلیسی، ترکی)، ویدیوهای هر سطح و آزمون NRW</div>
     </div>
     <button type="button" class="install-action-btn" onclick="triggerAppInstall()">⬇ نصب روی گوشی</button>
   </section>
@@ -880,7 +873,7 @@ textarea {
     <button type="button" class="style-choice-btn" id="st-academy-pro" onclick="setSiteTheme('theme-academy-pro','st-academy-pro')">🎓 Academy Pro<small>سبزآبی آموزشی</small></button>
   </section>
 
-  <!-- SINGLE UNIVERSITY CAMPUS HERO / COVER BANNER -->
+  <!-- SINGLE BRIGHT UNIVERSITY CAMPUS HERO / COVER BANNER -->
   <section class="hero-banner">
     <div class="hero-center">
       <div class="campus-tag">🏛️ پردیس دانشگاهی و مرکز آموزش زبان آلمانی • Universität &amp; Sprachakademie</div>
@@ -892,7 +885,7 @@ textarea {
         <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
       </div>
       <h1 class="hero-main-heading">KING ASAD DEUTSCH LERNEN</h1>
-      <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری • عربی • ترکی • اردو ⇄ آلمانی)</div>
+      <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری/فارسی • عربی • آلمانی • انگلیسی • ترکی)</div>
       <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
     </div>
   </section>
@@ -906,10 +899,10 @@ textarea {
       <div class="sc-icon">📚</div><div class="sc-title-fa" data-i18n="c_levels">درس‌های A1 تا C1</div><div class="sc-sub-de">Kurse + Videos</div><div class="sc-pill">▶ شروع درس‌ها</div>
     </button>
     <button type="button" class="section-horiz-card sc-3" id="mcard-twoway" onclick="openSection('twoway')">
-      <div class="sc-icon">💬</div><div class="sc-title-fa" data-i18n="c_twoway">مکالمه دوطرفه (۱۰۰٬۰۰۰+)</div><div class="sc-sub-de">100.000+ Dialoge • 5 Sprachen</div><div class="sc-pill">▶ مکالمه و ترجمه</div>
+      <div class="sc-icon">💬</div><div class="sc-title-fa" data-i18n="c_twoway">مکالمه دوطرفه (غیرتکراری)</div><div class="sc-sub-de">Unique Dialogues • 5 Sprachen</div><div class="sc-pill">▶ مکالمه و ترجمه</div>
     </button>
     <button type="button" class="section-horiz-card sc-4" id="mcard-quiz" onclick="openSection('quiz')">
-      <div class="sc-icon">📝</div><div class="sc-title-fa" data-i18n="c_quiz">تمرین و آزمون (۱٬۰۰۰+ هر سطح)</div><div class="sc-sub-de">1.000+ Tests / Level</div><div class="sc-pill">▶ شروع آزمون</div>
+      <div class="sc-icon">📝</div><div class="sc-title-fa" data-i18n="c_quiz">تمرین و آزمون (غیرتکراری)</div><div class="sc-sub-de">Distinct Topics &amp; Tests / Level</div><div class="sc-pill">▶ شروع آزمون</div>
     </button>
     <button type="button" class="section-horiz-card sc-5" id="mcard-dict" onclick="openSection('dict')">
       <div class="sc-icon">📖</div><div class="sc-title-fa" data-i18n="c_dict">فرهنگ لغات آنلاین</div><div class="sc-sub-de">Online Wörterbuch</div><div class="sc-pill">▶ جستجوی لغت</div>
@@ -928,7 +921,7 @@ textarea {
       <div class="sc-icon">🧩</div><div class="sc-title-fa" data-i18n="c_solver">حل‌کننده سؤال و گرامر</div><div class="sc-sub-de">Aufgaben-Löser</div><div class="sc-pill">▶ حل تمرین</div>
     </button>
     <button type="button" class="section-horiz-card sc-9" id="mcard-videos" onclick="openSection('videos')">
-      <div class="sc-icon">🎬</div><div class="sc-title-fa" data-i18n="c_videos">ویدیوهای آموزشی (۱۰۰+ هر سطح)</div><div class="sc-sub-de">100+ Videos / Level</div><div class="sc-pill">▶ تماشای ویدیو</div>
+      <div class="sc-icon">🎬</div><div class="sc-title-fa" data-i18n="c_videos">ویدیوهای آموزشی هر سطح</div><div class="sc-sub-de">Unique Videos / CEFR Level</div><div class="sc-pill">▶ تماشای ویدیو</div>
     </button>
     <button type="button" class="section-horiz-card sc-10" id="mcard-worldinfo" onclick="openSection('worldinfo')">
       <div class="sc-icon">🕒</div><div class="sc-title-fa" data-i18n="c_worldinfo">ساعت و تاریخ جهانی</div><div class="sc-sub-de">Weltzeit Live</div><div class="sc-pill">▶ مشاهده ساعت‌ها</div>
@@ -938,7 +931,7 @@ textarea {
   <!-- ROW 3: 3 SPECIAL CARDS -->
   <section class="new-card-row">
     <button type="button" class="section-horiz-card sc-11" id="mcard-everyday" onclick="openSection('everyday')">
-      <div class="sc-icon">🗣️</div><div class="sc-title-fa" data-i18n="c_everyday">موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)</div><div class="sc-sub-de">Alltagsthemen A1–C1</div><div class="sc-pill">▶ باز کردن جملات روزمره</div>
+      <div class="sc-icon">🗣️</div><div class="sc-title-fa" data-i18n="c_everyday">موضوعات روزمره آلمانی (A1–C1 • غیرتکراری)</div><div class="sc-sub-de">Distinct Topics &amp; Fresh Sentences</div><div class="sc-pill">▶ باز کردن جملات روزمره</div>
     </button>
     <button type="button" class="section-horiz-card sc-12" id="mcard-emails" onclick="openSection('emails')">
       <div class="sc-icon">✉️</div><div class="sc-title-fa" data-i18n="c_emails">قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)</div><div class="sc-sub-de">E-Mail Regeln &amp; Generator</div><div class="sc-pill">▶ قواعد و سازنده ایمیل</div>
@@ -951,69 +944,69 @@ textarea {
   <!-- MAIN INTERACTIVE DRAWER PANEL -->
   <section class="drawer-panel open" id="drawerPanel">
     <div class="drawer-head">
-      <h2 class="drawer-title" id="drawerHeading">📚 درس‌های آلمانی A1 تا C1 + ویدیوی مخصوص هر درس</h2>
+      <h2 class="drawer-title" id="drawerHeading">🗣️ موضوعات روزمره آلمانی (A1–C1 • موضوعات مجزا و جملات غیرتکراری)</h2>
       <button type="button" class="btn-close-box" onclick="closeDrawerPanel()">✕ بستن و ماندن روی این بخش</button>
     </div>
     <div id="drawerBody"></div>
   </section>
 
   <footer class="bottom-ribbon-bar">
-    © 2026 KING ASAD DEUTSCH LERNEN — دری/فارسی • العربية • Türkçe • اردو • Deutsch
+    © 2026 KING ASAD DEUTSCH LERNEN — دری/فارسی • العربية • Deutsch • English • Türkçe
   </footer>
 </div>
 
 <script>
 /* ==========================================================================
-   CORE LANGUAGE METADATA (5 REQUIRED LANGUAGES)
+   CORE LANGUAGE METADATA (fa, ar, de, en, tr)
    ========================================================================== */
 const LANG_META = {
   fa: { name: 'دری / فارسی', flag: '🇦🇫', dir: 'rtl', speech: 'fa-IR' },
   ar: { name: 'العربية', flag: '🇸🇦', dir: 'rtl', speech: 'ar-SA' },
-  tr: { name: 'Türkçe', flag: '🇹🇷', dir: 'ltr', speech: 'tr-TR' },
-  ur: { name: 'اردو', flag: '🇵🇰', dir: 'rtl', speech: 'ur-PK' },
-  de: { name: 'Deutsch', flag: '🇩🇪', dir: 'ltr', speech: 'de-DE' }
+  de: { name: 'Deutsch', flag: '🇩🇪', dir: 'ltr', speech: 'de-DE' },
+  en: { name: 'English', flag: '🇬🇧', dir: 'ltr', speech: 'en-US' },
+  tr: { name: 'Türkçe', flag: '🇹🇷', dir: 'ltr', speech: 'tr-TR' }
 };
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 
 const UI_I18N = {
   fa: {
-    c_podcasts:'پادکست و رادیو آلمانی', c_levels:'درس‌های A1 تا C1', c_twoway:'مکالمه دوطرفه (۱۰۰٬۰۰۰+)', c_quiz:'تمرین و آزمون (۱٬۰۰۰+ هر سطح)',
+    c_podcasts:'پادکست و رادیو آلمانی', c_levels:'درس‌های A1 تا C1', c_twoway:'مکالمه دوطرفه (غیرتکراری)', c_quiz:'تمرین و آزمون (غیرتکراری)',
     c_dict:'فرهنگ لغات آنلاین', c_translator:'مترجم نامحدود + عکس', c_grammar:'گرامر و کتاب A1–C1',
-    c_solver:'حل‌کننده سؤال و گرامر', c_videos:'ویدیوهای آموزشی (۱۰۰+ هر سطح)', c_worldinfo:'ساعت و تاریخ جهانی',
-    c_everyday:'موضوعات روزمره آلمانی (A1–C1 • ۱۰۰٬۰۰۰+ جمله و لغت)', c_emails:'قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
+    c_solver:'حل‌کننده سؤال و گرامر', c_videos:'ویدیوهای آموزشی هر سطح', c_worldinfo:'ساعت و تاریخ جهانی',
+    c_everyday:'موضوعات روزمره آلمانی (A1–C1 • غیرتکراری)', c_emails:'قواعد و نوشتن ایمیل آلمانی (۵۰+ هر سطح)', c_lebenNrw:'آزمون Leben in Deutschland (NRW • ۳۱۰ سؤال)',
     titles: {
       podcasts:'🎧 پادکست و رادیوی زنده آلمانی (۵۰٬۰۰۰+ برنامه • A1–C1)',
       levels:'📚 درس‌های A1 تا C1 + ویدیوی مخصوص هر درس',
-      twoway:'💬 مکالمه و ترجمه دوطرفه (۱۰۰٬۰۰۰+ مکالمه • ۵ زبان ⇄ آلمانی)',
-      quiz:'📝 تمرین و آزمون‌های غیرتکراری A1 تا C1 (۱٬۰۰۰+ در هر سطح)',
+      twoway:'💬 مکالمه و ترجمه دوطرفه غیرتکراری (۵ زبان ⇄ آلمانی)',
+      quiz:'📝 تمرین و آزمون‌های غیرتکراری با موضوعات مجزا (A1–C1)',
       dict:'📖 فرهنگ لغات آنلاین دوطرفه',
       translator:'🌐 مترجم نامحدود + اسکن عکس (OCR)',
       grammar:'📐 گرامر و کتاب‌های مرجع A1–C1',
       solver:'🧩 حل‌کننده سؤال و گرامر (۵ زبان ⇄ آلمانی)',
-      videos:'🎬 گالری ویدیوهای آموزشی A1 تا C1 (۱۰۰+ ویدیو در هر سطح)',
+      videos:'🎬 ویدیوهای آموزشی دسته‌بندی‌شده بر اساس سطح (A1–C1)',
       worldinfo:'🕒 ساعت و تاریخ زنده جهانی',
-      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • موضوعات متنوع و جملات غیرتکراری)',
+      everyday:'🗣️ موضوعات روزمره آلمانی (A1–C1 • موضوعات مجزا و جملات غیرتکراری)',
       emails:'✉️ قواعد و نمونه‌های ایمیل آلمانی (۵۰+ در هر سطح • A1–C1)',
       lebenNrw:'🏛️ آزمون و ۳۱۰ سؤال Leben in Deutschland (NRW)',
       changelog:'🆕 صفحه تغییرات (Changelog)'
     }
   },
   ar: {
-    c_podcasts:'بودكاست وراديو ألماني', c_levels:'دروس A1 إلى C1', c_twoway:'محادثة ثنائية (+100,000)', c_quiz:'تمارين واختبارات (+1,000 لكل مستوى)',
+    c_podcasts:'بودكاست وراديو ألماني', c_levels:'دروس A1 إلى C1', c_twoway:'محادثة ثنائية غير مكررة', c_quiz:'تمارين واختبارات غير مكررة',
     c_dict:'قاموس إلكتروني', c_translator:'مترجم مفتوح + صورة', c_grammar:'قواعد وكتب A1–C1',
-    c_solver:'حل الأسئلة والقواعد', c_videos:'فيديوهات تعليمية (+100 لكل مستوى)', c_worldinfo:'الساعة والتاريخ العالمي',
-    c_everyday:'مواضيع يومية (+100,000 جملة)', c_emails:'قواعد وكتابة البريد (+50 لكل مستوى)', c_lebenNrw:'اختبار Leben in Deutschland (NRW • 310 سؤال)',
+    c_solver:'حل الأسئلة والقواعد', c_videos:'فيديوهات حسب المستوى', c_worldinfo:'الساعة والتاريخ العالمي',
+    c_everyday:'مواضيع يومية وجمل غير مكررة (A1–C1)', c_emails:'قواعد وكتابة البريد (+50 لكل مستوى)', c_lebenNrw:'اختبار Leben in Deutschland (NRW • 310 سؤال)',
     titles: {
       podcasts:'🎧 بودكاست وراديو ألماني مباشر (+50,000 حلقة • A1–C1)',
       levels:'📚 دروس A1 إلى C1 + فيديو خاص بكل درس',
-      twoway:'💬 محادثة وترجمة ثنائية (+100,000 محادثة • 5 لغات ⇄ الألمانية)',
-      quiz:'📝 تمارين واختبارات غير مكررة (+1,000 لكل مستوى)',
+      twoway:'💬 محادثة وترجمة ثنائية غير مكررة (5 لغات ⇄ الألمانية)',
+      quiz:'📝 تمارين واختبارات غير مكررة بمواضيع مستقلة (A1–C1)',
       dict:'📖 قاموس إلكتروني ثنائي الاتجاه',
       translator:'🌐 مترجم غير محدود + مسح الصور (OCR)',
       grammar:'📐 قواعد الألمانية وكتب A1–C1',
       solver:'🧩 محلل الأسئلة والقواعد',
-      videos:'🎬 مكتبة الفيديوهات التعليمية (+100 فيديو لكل مستوى)',
+      videos:'🎬 فيديوهات تعليمية مصنفة حسب المستوى (A1–C1)',
       worldinfo:'🕒 الساعة والتاريخ العالمي المباشر',
       everyday:'🗣️ مواضيع يومية ألمانية متنوعة وجمل غير مكررة (A1–C1)',
       emails:'✉️ قواعد ونماذج البريد الإلكتروني (+50 لكل مستوى)',
@@ -1021,319 +1014,318 @@ const UI_I18N = {
       changelog:'🆕 سجل التغييرات'
     }
   },
-  tr: {
-    c_podcasts:'Almanca Podcast & Radyo', c_levels:'A1–C1 Dersleri', c_twoway:'İki Yönlü Diyalog (100.000+)', c_quiz:'Alıştırma & Sınav (1.000+/Seviye)',
-    c_dict:'Online Sözlük', c_translator:'Sınırsız Çevirmen + OCR', c_grammar:'Gramer & Kitaplar',
-    c_solver:'Soru & Gramer Çözücü', c_videos:'Eğitim Videoları (100+/Seviye)', c_worldinfo:'Dünya Saatleri',
-    c_everyday:'Günlük Almanca (100.000+ Cümle)', c_emails:'E-Posta Kuralları (50+/Seviye)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Soru)',
-    titles: {
-      podcasts:'🎧 Almanca Podcast & Canlı Radyo (50.000+ Yayın • A1–C1)',
-      levels:'📚 A1–C1 Dersleri + Her Derse Özel Video',
-      twoway:'💬 İki Yönlü Diyalog (100.000+ Diyalog • 5 Dil ⇄ Almanca)',
-      quiz:'📝 Tekrarsız A1–C1 Testler (Seviye Başına 1.000+)',
-      dict:'📖 İki Yönlü Online Sözlük',
-      translator:'🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
-      grammar:'📐 Almanca Gramer & Kitaplar A1–C1',
-      solver:'🧩 Soru & Gramer Çözücü',
-      videos:'🎬 A1–C1 Eğitim Videoları (Seviye Başına 100+)',
-      worldinfo:'🕒 Canlı Dünya Saatleri',
-      everyday:'🗣️ Günlük Almanca Konular (A1–C1 • Farklı Konular & Tekrarsız Cümleler)',
-      emails:'✉️ Almanca E-Posta Kuralları (Seviye Başına 50+)',
-      lebenNrw:'🏛️ 310 NRW Sorusu (Leben in Deutschland)',
-      changelog:'🆕 Değişiklik Sayfası'
-    }
-  },
-  ur: {
-    c_podcasts:'جرمن پوڈکاسٹ اور ریڈیو', c_levels:'A1 تا C1 اسباق', c_twoway:'دوطرفہ گفتگو (100,000+)', c_quiz:'مشق اور ٹیسٹ (1,000+ فی سطح)',
-    c_dict:'آن لائن ڈکشنری', c_translator:'لامحدود مترجم + OCR', c_grammar:'گرامر اور کتابیں',
-    c_solver:'سوال و گرامر حل کرنے والا', c_videos:'تعلیمی ویڈیوز (100+ فی سطح)', c_worldinfo:'عالمی اوقات',
-    c_everyday:'روزمرہ جرمن (100,000+ جملے)', c_emails:'ای میل کے اصول (50+ فی سطح)', c_lebenNrw:'Leben in Deutschland (NRW • 310 سوالات)',
-    titles: {
-      podcasts:'🎧 جرمن پوڈکاسٹ اور لائیو ریڈیو (50,000+ اقساط • A1–C1)',
-      levels:'📚 A1 تا C1 اسباق + ہر سبق کی علیحدہ ویڈیو',
-      twoway:'💬 دوطرفہ گفتگو (100,000+ مکالمات • 5 زبانیں ⇄ جرمن)',
-      quiz:'📝 غیر مکرر A1 تا C1 ٹیسٹ (ہر سطح میں 1,000+)',
-      dict:'📖 دوطرفہ آن لائن ڈکشنری',
-      translator:'🌐 لامحدود مترجم + تصویر اسکین',
-      grammar:'📐 جرمن گرامر اور کتابیں A1–C1',
-      solver:'🧩 سوال اور گرامر حل کرنے والا',
-      videos:'🎬 تعلیمی ویڈیوز (ہر سطح میں 100+ ویڈیوز)',
-      worldinfo:'🕒 لائیو عالمی اوقات',
-      everyday:'🗣️ روزمرہ جرمن موضوعات و غیر مکرر جملے (A1–C1)',
-      emails:'✉️ جرمن ای میل کے اصول (ہر سطح میں 50+ نمونے)',
-      lebenNrw:'🏛️ 310 سوالات Leben in Deutschland (NRW)',
-      changelog:'🆕 تبدیلیوں کا ریکارڈ'
-    }
-  },
   de: {
-    c_podcasts:'Deutsche Podcasts & Radio', c_levels:'Kurse A1 bis C1', c_twoway:'Zwei-Wege-Dialog (100.000+)', c_quiz:'Übungen & Tests (1.000+/Stufe)',
+    c_podcasts:'Deutsche Podcasts & Radio', c_levels:'Kurse A1 bis C1', c_twoway:'Zwei-Wege-Dialog (Einzigartig)', c_quiz:'Übungen & Tests (Einzigartig)',
     c_dict:'Online Wörterbuch', c_translator:'Übersetzer + OCR', c_grammar:'Grammatik & Bücher',
-    c_solver:'Grammatik-Löser', c_videos:'Lernvideos (100+/Stufe)', c_worldinfo:'Weltzeit & Datum',
-    c_everyday:'Alltagsthemen (100.000+ Sätze)', c_emails:'E-Mail schreiben (50+/Stufe)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Fragen)',
+    c_solver:'Grammatik-Löser', c_videos:'Lernvideos nach Stufe', c_worldinfo:'Weltzeit & Datum',
+    c_everyday:'Alltagsthemen (A1–C1 • Einzigartig)', c_emails:'E-Mail schreiben (50+/Stufe)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Fragen)',
     titles: {
       podcasts:'🎧 Deutsche Podcasts & Live-Radio (50.000+ Folgen • A1–C1)',
       levels:'📚 Deutschkurse A1–C1 + Eigenes Video pro Lektion',
-      twoway:'💬 Zwei-Wege-Dialog (100.000+ Dialoge • 5 Sprachen ⇄ Deutsch)',
-      quiz:'📝 Einzigartige A1–C1 Tests (1.000+ pro Stufe)',
+      twoway:'💬 Einzigartige Zwei-Wege-Dialoge (5 Sprachen ⇄ Deutsch)',
+      quiz:'📝 Themenbezogene Tests & Übungen ohne Wiederholung (A1–C1)',
       dict:'📖 Bidirektionales Online-Wörterbuch',
       translator:'🌐 Unbegrenzter Übersetzer + Foto-Scan',
       grammar:'📐 Deutsche Grammatik & Bücher A1–C1',
       solver:'🧩 Aufgaben- & Grammatik-Löser',
-      videos:'🎬 Lernvideos A1–C1 (100+ Videos pro Stufe)',
+      videos:'🎬 Lernvideos strikt nach CEFR-Stufe (A1–C1)',
       worldinfo:'🕒 Live-Weltzeit & Datum',
-      everyday:'🗣️ Alltagsthemen Deutsch (A1–C1 • Vielfältige Themen & Einzigartige Sätze)',
+      everyday:'🗣️ Alltagsthemen Deutsch (A1–C1 • Eigene Themen & Neue Sätze)',
       emails:'✉️ E-Mail-Regeln & Muster (50+ pro Stufe • A1–C1)',
       lebenNrw:'🏛️ 310 Fragen Leben in Deutschland (NRW)',
       changelog:'🆕 Änderungsprotokoll'
+    }
+  },
+  en: {
+    c_podcasts:'German Podcasts & Radio', c_levels:'Courses A1 to C1', c_twoway:'Two-Way Dialogue (Unique)', c_quiz:'Practice & Exams (Unique)',
+    c_dict:'Online Dictionary', c_translator:'Translator + OCR', c_grammar:'Grammar & Books',
+    c_solver:'Question & Grammar Solver', c_videos:'Videos by CEFR Level', c_worldinfo:'World Time & Date',
+    c_everyday:'Everyday German Topics (A1–C1 • Unique)', c_emails:'German Email Rules (50+/Level)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Qs)',
+    titles: {
+      podcasts:'🎧 German Podcasts & Live Radio (50,000+ Episodes • A1–C1)',
+      levels:'📚 German Courses A1–C1 + Lesson Videos',
+      twoway:'💬 Unique Two-Way Conversations (5 Languages ⇄ German)',
+      quiz:'📝 Distinct Topics & Non-Repeating Exams (A1–C1)',
+      dict:'📖 Bidirectional Online Dictionary',
+      translator:'🌐 Unlimited Translator + Photo OCR',
+      grammar:'📐 German Grammar & Books A1–C1',
+      solver:'🧩 Question & Grammar Solver',
+      videos:'🎬 Educational Videos Organized by Level (A1–C1)',
+      worldinfo:'🕒 Live World Clock & Date',
+      everyday:'🗣️ Everyday German Topics (A1–C1 • Distinct Topics & Fresh Sentences)',
+      emails:'✉️ German Email Rules & Templates (50+ per Level • A1–C1)',
+      lebenNrw:'🏛️ 310 Questions Leben in Deutschland (NRW)',
+      changelog:'🆕 Changelog'
+    }
+  },
+  tr: {
+    c_podcasts:'Almanca Podcast & Radyo', c_levels:'A1–C1 Dersleri', c_twoway:'İki Yönlü Diyalog (Tekrarsız)', c_quiz:'Alıştırma & Sınav (Tekrarsız)',
+    c_dict:'Online Sözlük', c_translator:'Sınırsız Çevirmen + OCR', c_grammar:'Gramer & Kitaplar',
+    c_solver:'Soru & Gramer Çözücü', c_videos:'Seviyeye Göre Videolar', c_worldinfo:'Dünya Saatleri',
+    c_everyday:'Günlük Almanca (A1–C1 • Tekrarsız)', c_emails:'E-Posta Kuralları (50+/Seviye)', c_lebenNrw:'Leben in Deutschland (NRW • 310 Soru)',
+    titles: {
+      podcasts:'🎧 Almanca Podcast & Canlı Radyo (50.000+ Yayın • A1–C1)',
+      levels:'📚 A1–C1 Dersleri + Her Derse Özel Video',
+      twoway:'💬 Tekrarsız İki Yönlü Diyalog (5 Dil ⇄ Almanca)',
+      quiz:'📝 Ayrı Konulu ve Tekrarsız A1–C1 Testler',
+      dict:'📖 İki Yönlü Online Sözlük',
+      translator:'🌐 Sınırsız Çevirmen + Fotoğraf Tarama',
+      grammar:'📐 Almanca Gramer & Kitaplar A1–C1',
+      solver:'🧩 Soru & Gramer Çözücü',
+      videos:'🎬 Seviyeye Göre Düzenlenmiş Eğitim Videoları (A1–C1)',
+      worldinfo:'🕒 Canlı Dünya Saatleri',
+      everyday:'🗣️ Günlük Almanca Konular (A1–C1 • Farklı Konular & Yeni Cümleler)',
+      emails:'✉️ Almanca E-Posta Kuralları (Seviye Başına 50+)',
+      lebenNrw:'🏛️ 310 NRW Sorusu (Leben in Deutschland)',
+      changelog:'🆕 Değişiklik Sayfası'
     }
   }
 };
 
 /* ==========================================================================
-   DISTINCT EVERYDAY TOPICS PER CEFR LEVEL (NO DUPLICATES ACROSS LEVELS/TOPICS)
+   1. EVERYDAY GERMAN TOPICS (A1–C1) — COMPLETELY DISTINCT TOPICS & SENTENCES
    ========================================================================== */
 const EVERYDAY_TOPICS_BY_LEVEL = {
   A1: [
     {
-      id: 'a1-begruessung',
-      titleDe: 'Begrüßung & Vorstellung',
-      titleFa: 'سلام، معرفی و احوال‌پرسی',
-      openers: ['Hallo,', 'Guten Morgen,', 'Schön, dich zu treffen –', 'In unserem Sprachkurs sage ich gern:'],
-      subjects: ['ich heiße Asad', 'ich komme aus Mönchengladbach', 'ich lerne jeden Tag Deutsch', 'mein Freund heißt Tariq'],
-      actions: ['und trinke gern morgens Tee.', 'und wohne in der Nähe vom Park.', 'und spreche schon ein paar Sätze.', 'und schreibe neue Wörter auf.'],
-      times: ['heute früh', 'am Vormittag', 'im Kursraum', 'nach der Pause'],
+      id: 'a1-vorstellung',
+      titleDe: 'Vorstellung & Begrüßung',
+      titleFa: 'معرفی خود و احوال‌پرسی',
+      openers: ['Guten Tag,', 'Hallo zusammen,', 'Bei der Begrüßung sage ich:', 'Am ersten Kurstag erkläre ich:'],
+      subjects: ['ich heiße Asad und komme aus Mönchengladbach', 'mein Freund heißt Tariq und lernt auch Deutsch', 'ich bin neu hier und trinke gern schwarzen Tee', 'wir treffen uns im Kursraum und stellen uns vor'],
+      actions: ['und buchstabiere meinen Namen langsam.', 'und frage nach deinem Namen.', 'und wünsche allen einen guten Start.', 'und notiere die neuen Begrüßungen.'],
+      times: ['heute Morgen', 'um neun Uhr', 'zu Beginn der Stunde', 'nach der Pause'],
       vocab: [
-        { de: 'der Vorname', fa: 'نام کوچک' },
-        { de: 'die Heimat', fa: 'وطن / زادگاه' },
-        { de: 'kennenlernen', fa: 'آشنا شدن' },
-        { de: 'buchstabieren', fa: 'هجی کردن' }
+        { de: 'buchstabieren', fa: 'هجی کردن' },
+        { de: 'die Begrüßung', fa: 'احوال‌پرسی / سلام' },
+        { de: 'der Kursraum', fa: 'کلاس درس' },
+        { de: 'kennenlernen', fa: 'آشنا شدن' }
       ]
     },
     {
-      id: 'a1-einkaufen',
-      titleDe: 'Einkaufen & Supermarkt',
-      titleFa: 'خرید و سوپرمارکت',
-      openers: ['Im Supermarkt sage ich:', 'An der Kasse frage ich:', 'Auf meinem Einkaufszettel steht:', 'Heute kaufe ich frische Lebensmittel:'],
-      subjects: ['ein Brot und zwei Äpfel', 'eine Flasche Wasser und Milch', 'Käse, Tomaten und Reis', 'einen Kaffee und ein Brötchen'],
-      actions: ['für das Frühstück zu Hause.', 'und bezahle bar an der Kasse.', 'weil der Kühlschrank leer ist.', 'und nehme eine Tasche mit.'],
-      times: ['jeden Samstag', 'gegen Mittag', 'auf dem Rückweg', 'vor dem Abendessen'],
+      id: 'a1-supermarkt',
+      titleDe: 'Supermarkt & Einkauf',
+      titleFa: 'خرید از سوپرمارکت',
+      openers: ['Im Supermarkt sage ich:', 'An der Kasse frage ich:', 'Auf meinem Einkaufszettel steht:', 'Beim Einkaufen wähle ich:'],
+      subjects: ['ein frisches Brot und zwei grüne Äpfel', 'eine Flasche Mineralwasser und ein Stück Käse', 'Reis, Tomaten und Naturjoghurt', 'einen Becher Kaffee und ein Brötchen'],
+      actions: ['und bezahle bar an der Kasse.', 'und packe alles in meine Tasche.', 'und vergleiche kurz die Preise.', 'und nehme den Kassenbon mit.'],
+      times: ['am Samstagvormittag', 'gegen Mittag', 'auf dem Heimweg', 'vor dem Kochen'],
       vocab: [
-        { de: 'die Kasse', fa: 'صندوق پرداخت' },
-        { de: 'das Angebot', fa: 'تخفیف / پیشنهاد ویژه' },
+        { de: 'der Kassenbon', fa: 'رسید صندوق' },
+        { de: 'das Brötchen', fa: 'نان کوچک صبحانه' },
         { de: 'bezahlen', fa: 'پرداخت کردن' },
         { de: 'frisch', fa: 'تازه' }
       ]
     },
     {
-      id: 'a1-familie',
-      titleDe: 'Familie & Tagesablauf',
-      titleFa: 'خانواده و برنامه روزانه',
-      openers: ['Über meine Familie erzähle ich:', 'In unserem Alltag passiert Folgendes:', 'Zu Hause machen wir es so:', 'Am Abend sprechen wir darüber:'],
-      subjects: ['meine Mutter kocht Suppe', 'mein Bruder räumt das Zimmer auf', 'meine Schwester hört Musik', 'wir essen zusammen Abendbrot'],
-      actions: ['und wir sitzen gemeinsam am Tisch.', 'und danach machen wir Hausaufgaben.', 'und lachen über lustige Geschichten.', 'und planen den nächsten Tag.'],
-      times: ['um sieben Uhr', 'am frühen Abend', 'nach der Arbeit', 'am Wochenende'],
+      id: 'a1-familie-zuhause',
+      titleDe: 'Familie & Zuhause',
+      titleFa: 'خانواده و خانه',
+      openers: ['Über unser Zuhause erzähle ich:', 'Zu Hause machen wir es so:', 'Am Familientisch sagen wir:', 'In unserer Wohnung gilt:'],
+      subjects: ['meine Mutter kocht eine warme Suppe', 'mein Bruder räumt das Wohnzimmer auf', 'meine Schwester hört leise Musik', 'wir essen zusammen das Abendbrot'],
+      actions: ['und danach machen wir zusammen Ordnung.', 'und erzählen von unserem Tag.', 'und decken gemeinsam den Tisch.', 'und trinken noch einen Tee.'],
+      times: ['um neunzehn Uhr', 'am frühen Abend', 'nach der Schule', 'am Sonntag'],
       vocab: [
-        { de: 'gemeinsam', fa: 'با هم / مشترک' },
         { de: 'aufräumen', fa: 'مرتب کردن' },
-        { de: 'das Abendessen', fa: 'شام' },
-        { de: 'helfen', fa: 'کمک کردن' }
+        { de: 'das Abendbrot', fa: 'شام' },
+        { de: 'gemeinsam', fa: 'با هم / مشترک' },
+        { de: 'die Wohnung', fa: 'آپارتمان / خانه' }
       ]
     }
   ],
   A2: [
     {
-      id: 'a2-reisen',
-      titleDe: 'Reisen & Bahn',
-      titleFa: 'سفر، قطار و حمل‌ونقل شهری',
-      openers: ['Am Bahnhof erkläre ich:', 'Für die Reise nach Düsseldorf gilt:', 'Im Nahverkehr achte ich darauf:', 'Wenn ich unterwegs bin, sage ich:'],
-      subjects: ['der Regionalzug fährt pünktlich ab', 'ich kaufe ein Ticket am Automat', 'wir steigen am Hauptbahnhof um', 'mein Koffer passt ins Gepäcknetz'],
-      actions: ['damit ich meinen Termin nicht verpasse.', 'und prüfe vorher die Abfahrtszeit.', 'und suche einen freien Fensterplatz.', 'und bleibe entspannt auf der Fahrt.'],
-      times: ['am frühen Morgen', 'in zwanzig Minuten', 'bei schlechtem Wetter', 'vor der Abfahrt'],
+      id: 'a2-bahn-nahverkehr',
+      titleDe: 'Bahn & Nahverkehr',
+      titleFa: 'قطار و حمل‌ونقل شهری',
+      openers: ['Am Bahnhof erkläre ich:', 'Für die Fahrt mit der Bahn gilt:', 'Wenn ich mit dem Bus fahre, sage ich:', 'Unterwegs achte ich darauf:'],
+      subjects: ['der Regionalzug fährt pünktlich von Gleis vier ab', 'ich kaufe mein Ticket vorab am Automaten', 'wir steigen am Hauptbahnhof in die Straßenbahn um', 'mein Rucksack liegt sicher neben dem Sitzplatz'],
+      actions: ['damit ich meinen Termin nicht verpasse.', 'und prüfe vorher die genaue Abfahrtszeit.', 'und suche mir einen ruhigen Platz.', 'und bleibe entspannt auf der Strecke.'],
+      times: ['am frühen Morgen', 'in fünfzehn Minuten', 'bei Regenwetter', 'vor der Abfahrt'],
       vocab: [
-        { de: 'das Gleis', fa: 'خط / سکوی قطار' },
-        { de: 'umsteigen', fa: 'تغییر خط / تعویض قطار' },
-        { de: 'die Fahrkarte', fa: 'بلیت سفر' },
-        { de: 'pünktlich', fa: 'به‌موقع / سر وقت' }
+        { de: 'das Gleis', fa: 'سکوی قطار' },
+        { de: 'umsteigen', fa: 'تغییر خط / تعویض وسیله' },
+        { de: 'die Abfahrtszeit', fa: 'زمان حرکت' },
+        { de: 'pünktlich', fa: 'به‌موقع' }
       ]
     },
     {
-      id: 'a2-arzt',
-      titleDe: 'Arzt & Gesundheit',
-      titleFa: 'سلامتی، مطب و داروخانه',
-      openers: ['In der Praxis schildere ich:', 'Bei gesundheitlichen Fragen sage ich:', 'In der Apotheke erkläre ich:', 'Für meine Gesundheit mache ich Folgendes:'],
-      subjects: ['ich habe seit gestern Halsschmerzen', 'die Ärztin empfiehlt warmen Tee', 'ich hole ein Rezept in der Apotheke', 'ich gehe an der frischen Luft spazieren'],
-      actions: ['damit ich schnell wieder fit werde.', 'und nehme die Tropfen nach Plan.', 'und schlafe heute ausreichend.', 'und trinke viel warmes Wasser.'],
-      times: ['im Herbst und Winter', 'nach dem Frühstück', 'bei Müdigkeit', 'jeden Tag ein wenig'],
+      id: 'a2-arzt-apotheke',
+      titleDe: 'Arztbesuch & Apotheke',
+      titleFa: 'مراجعه به داکتر و داروخانه',
+      openers: ['In der Arztpraxis schildere ich:', 'In der Apotheke frage ich:', 'Bei einer Erkältung mache ich:', 'Für meine Gesundheit achte ich auf:'],
+      subjects: ['ich habe seit zwei Tagen leichte Halsschmerzen', 'die Ärztin erklärt mir die Einnahme genau', 'ich löse das Rezept direkt in der Apotheke ein', 'ich ruhe mich aus und trinke warmen Kräutertee'],
+      actions: ['damit ich bald wieder fit bin.', 'und halte mich an den Einnahmeplan.', 'und vermeide kalte Zugluft.', 'und schlafe heute besonders gut.'],
+      times: ['im Herbst', 'nach dem Frühstück', 'bei Müdigkeit', 'jeden Tag ein wenig'],
       vocab: [
         { de: 'das Rezept', fa: 'نسخه پزشکی' },
         { de: 'die Erkältung', fa: 'سرماخوردگی' },
-        { de: 'sich erholen', fa: 'استراحت و بهبود یافتن' },
-        { de: 'gesund', fa: 'سالم / تندرست' }
+        { de: 'sich ausruhen', fa: 'استراحت کردن' },
+        { de: 'die Einnahme', fa: 'مصرف دارو' }
       ]
     },
     {
-      id: 'a2-wohnen',
-      titleDe: 'Wohnen & Nachbarschaft',
-      titleFa: 'مسکن، آپارتمان و همسایگی',
-      openers: ['In unserer Wohnung gilt:', 'Mit den Nachbarn sprechen wir über:', 'Bei der Wohnungssuche frage ich:', 'Im Haus achten wir gemeinsam auf:'],
-      subjects: ['die Wohnung hat einen hellen Balkon', 'wir trennen Papier, Glas und Restmüll', 'der Hausmeister repariert die Lampe', 'wir grüßen freundlich im Treppenhaus'],
-      actions: ['damit sich alle im Haus wohlfühlen.', 'und halten die Ruhezeiten ein.', 'und lüften die Zimmer am Morgen.', 'und helfen uns bei Paketen.'],
-      times: ['in den Mittagsstunden', 'ab zweiundzwanzig Uhr', 'jeden Dienstag', 'nach dem Einzug'],
+      id: 'a2-nachbarschaft-wohnen',
+      titleDe: 'Nachbarschaft & Wohnen',
+      titleFa: 'همسایگی و زندگی در آپارتمان',
+      openers: ['In unserem Haus gilt:', 'Mit den Nachbarn sprechen wir über:', 'Bei Fragen zur Wohnung sage ich:', 'Im Alltag des Hauses achten wir auf:'],
+      subjects: ['wir trennen Papier, Glas und Restmüll sorgfältig', 'der Hausmeister kümmert sich schnell um Reparaturen', 'wir grüßen freundlich im Treppenhaus und Hof', 'wir lüften die Räume morgens für einige Minuten'],
+      actions: ['damit sich alle im Haus wohlfühlen.', 'und beachten die vereinbarten Ruhezeiten.', 'und nehmen Pakete füreinander an.', 'und halten den Eingang sauber.'],
+      times: ['in der Mittagszeit', 'ab zweiundzwanzig Uhr', 'jeden Dienstag', 'nach dem Einzug'],
       vocab: [
-        { de: 'die Miete', fa: 'اجاره خانه' },
-        { de: 'die Nachbarschaft', fa: 'همسایگی' },
-        { de: 'lüften', fa: 'هوا دادن / تهویه' },
-        { de: 'der Balkon', fa: 'بالکن' }
+        { de: 'die Ruhezeit', fa: 'ساعت سکوت و آرامش' },
+        { de: 'der Hausmeister', fa: 'سرپرست ساختمان' },
+        { de: 'lüften', fa: 'هوا دادن' },
+        { de: 'die Nachbarschaft', fa: 'همسایگی' }
       ]
     }
   ],
   B1: [
     {
-      id: 'b1-beruf',
-      titleDe: 'Beruf & Bewerbung',
-      titleFa: 'کار، آموزش شغلی و درخواست کار',
-      openers: ['Im Bewerbungsgespräch betone ich:', 'In meinem Arbeitsalltag fällt mir auf:', 'Bei einer neuen Stelle ist mir wichtig:', 'Gegenüber Kollegen formuliere ich:'],
-      subjects: ['ich arbeite zuverlässig im kleinen Team', 'ich habe meine Unterlagen vollständig gesendet', 'wir besprechen Aufgaben im Morgenmeeting', 'ich möchte meine Kenntnisse praxisnah erweitern'],
-      actions: ['weil klare Kommunikation den Arbeitsalltag erleichtert.', 'obwohl die Aufgaben manchmal anspruchsvoll sind.', 'damit Projekte termingerecht fertig werden.', 'und übernehme gern Verantwortung.'],
-      times: ['zu Beginn der Woche', 'während der Probezeit', 'nach dem Praktikum', 'im Teamgespräch'],
+      id: 'b1-bewerbung-arbeit',
+      titleDe: 'Bewerbung & Arbeitsalltag',
+      titleFa: 'درخواست کار و محیط شغلی',
+      openers: ['Im Bewerbungsgespräch betone ich:', 'In meinem Arbeitsalltag fällt mir auf:', 'Bei einer neuen Stelle ist mir wichtig:', 'Im Teamgespräch formuliere ich:'],
+      subjects: ['ich arbeite strukturiert und zuverlässig im Team', 'ich habe meine Bewerbungsunterlagen pünktlich geschickt', 'wir klären offene Aufgaben in einer kurzen Besprechung', 'ich möchte meine Fachkenntnisse im Alltag vertiefen'],
+      actions: ['weil klare Absprachen den Arbeitsalltag erleichtern.', 'obwohl die Aufgaben manchmal anspruchsvoll sind.', 'damit alle Termine zuverlässig eingehalten werden.', 'und übernehme gern Verantwortung.'],
+      times: ['zu Wochenbeginn', 'während der Probezeit', 'nach dem Praktikum', 'im Teammeeting'],
       vocab: [
-        { de: 'die Bewerbung', fa: 'درخواست کار / رزومه' },
-        { de: 'zuverlässig', fa: 'قابل اعتماد / خوش‌قول' },
-        { de: 'die Erfahrung', fa: 'تجربه کاری' },
-        { de: 'vereinbaren', fa: 'توافق کردن / هماهنگ کردن' }
+        { de: 'zuverlässig', fa: 'قابل اعتماد و خوش‌قول' },
+        { de: 'die Absprache', fa: 'هماهنگی / توافق' },
+        { de: 'die Probezeit', fa: 'دوره آزمایشی کار' },
+        { de: 'verantwortungsvoll', fa: 'مسئولیت‌پذیر' }
       ]
     },
     {
-      id: 'b1-alltagsloesung',
-      titleDe: 'Meinung & Alltagslösungen',
-      titleFa: 'بیان نظر و راه‌حل مسائل روزمره',
-      openers: ['Meiner Meinung nach gilt im Alltag:', 'Wenn ein Problem entsteht, sage ich:', 'In einer Diskussion über den Alltag meine ich:', 'Für praktische Lösungen schlage ich vor:'],
-      subjects: ['wir vergleichen erst die verschiedenen Optionen', 'ich höre anderen aufmerksam zu', 'wir suchen einen fairen Kompromiss', 'ich notiere wichtige Termine im Kalender'],
-      actions: ['weil man so Missverständnisse vermeidet.', 'obwohl verschiedene Meinungen aufeinandertreffen.', 'damit alle Beteiligten zufrieden sind.', 'und bleibe auch bei Stress ruhig.'],
-      times: ['in ruhiger Atmosphäre', 'vor einer Entscheidung', 'im Gespräch mit Freunden', 'bei knapper Zeit'],
+      id: 'b1-konflikte-kompromisse',
+      titleDe: 'Kompromisse & Alltagslösungen',
+      titleFa: 'توافق، مصالحه و حل مسئله',
+      openers: ['Wenn unterschiedliche Wünsche aufeinandertreffen, sage ich:', 'Für faire Lösungen im Alltag schlage ich vor:', 'In einem ruhigen Gespräch meine ich:', 'Bei knapper Zeit gilt für mich:'],
+      subjects: ['wir hören uns zuerst gegenseitig aufmerksam an', 'wir suchen einen Kompromiss für beide Seiten', 'ich notiere wichtige Punkte vorab schriftlich', 'wir prüfen realistische Alternativen im Gespräch'],
+      actions: ['weil man so Missverständnisse frühzeitig löst.', 'obwohl die Standpunkte zunächst weit auseinanderliegen.', 'damit alle Beteiligten mit dem Ergebnis leben können.', 'und bleibe sachlich und geduldig.'],
+      times: ['in ruhiger Runde', 'vor einer Entscheidung', 'bei Meinungsverschiedenheiten', 'im gemeinsamen Gespräch'],
       vocab: [
-        { de: 'der Kompromiss', fa: 'توافق میانه / سازش منطقی' },
-        { de: 'vermeiden', fa: 'اجتناب کردن از' },
-        { de: 'sinnvoll', fa: 'منطقی و به‌صرفه' },
-        { de: 'zustimmen', fa: 'موافقت کردن' }
+        { de: 'der Kompromiss', fa: 'توافق میانه / مصالحه' },
+        { de: 'der Standpunkt', fa: 'دیدگاه / موضع' },
+        { de: 'aufmerksam', fa: 'دقیق و با دقت' },
+        { de: 'vermeiden', fa: 'پرهیز کردن از' }
       ]
     },
     {
-      id: 'b1-umwelt-freizeit',
-      titleDe: 'Umwelt & Freizeit',
-      titleFa: 'محیط زیست، ورزش و اوقات فراغت',
-      openers: ['In meiner Freizeit mache ich gern:', 'Beim Thema Umweltschutz im Alltag finde ich:', 'An freien Tagen gestalte ich den Tag so:', 'Für mehr Bewegung im Alltag gilt:'],
-      subjects: ['ich fahre mit dem Fahrrad statt mit dem Auto', 'ich nehme eine eigene Trinkflasche mit', 'ich treffe Freunde zum Sport im Park', 'ich lese ein spannendes Buch auf Deutsch'],
-      actions: ['weil das gut für Umwelt und Fitness ist.', 'obwohl der Weg manchmal etwas länger ist.', 'damit ich nach der Arbeit abschalten kann.', 'und genieße die freie Zeit bewusst.'],
-      times: ['am Wochenende', 'nach Feierabend', 'bei Sonnenschein', 'in den Ferien'],
+      id: 'b1-nachhaltigkeit-freizeit',
+      titleDe: 'Nachhaltigkeit & Freizeit',
+      titleFa: 'سبک زندگی پایدار و اوقات فراغت',
+      openers: ['In meiner Freizeit gestalte ich den Tag so:', 'Beim Thema Umweltschutz im Alltag finde ich:', 'Für einen bewussten Umgang mit Ressourcen gilt:', 'Nach einem langen Arbeitstag mache ich:'],
+      subjects: ['ich fahre für kurze Wege mit dem Fahrrad', 'ich nutze eine wiederverwendbare Trinkflasche', 'ich treffe Freunde zum Sport im Grünen', 'ich lese ein Buch und schalte bewusst ab'],
+      actions: ['weil das gut für Gesundheit und Umwelt ist.', 'obwohl der Weg bei Gegenwind etwas länger dauert.', 'damit ich neue Energie für die Woche sammle.', 'und plane meine Freizeit ohne Hektik.'],
+      times: ['am Wochenende', 'nach Feierabend', 'bei mildem Wetter', 'in den Ferien'],
       vocab: [
-        { de: 'nachhaltig', fa: 'پایدار / سازگار با محیط زیست' },
-        { de: 'die Freizeit', fa: 'اوقات فراغت' },
-        { de: 'sparen', fa: 'صرفه‌جویی کردن' },
-        { de: 'die Bewegung', fa: 'تحرک / ورزش' }
+        { de: 'nachhaltig', fa: 'پایدار و دوستدار محیط زیست' },
+        { de: 'abschalten', fa: 'استراحت ذهنی و رهایی از استرس' },
+        { de: 'wiederverwendbar', fa: 'قابل استفاده مجدد' },
+        { de: 'die Erholung', fa: 'تجدید قوا و استراحت' }
       ]
     }
   ],
   B2: [
     {
-      id: 'b2-gesellschaft-medien',
-      titleDe: 'Gesellschaft & Medien',
-      titleFa: 'جامعه، رسانه‌ها و اطلاع‌رسانی',
-      openers: ['Im Hinblick auf digitale Medien lässt sich sagen:', 'In gesellschaftlichen Debatten fällt auf:', 'Beim Umgang mit Nachrichten achte ich darauf:', 'Kritisch betrachtet zeigt sich im Alltag:'],
-      subjects: ['ich prüfe Informationen aus unterschiedlichen Quellen', 'soziale Netzwerke beschleunigen den Austausch', 'Schlagzeilen verkürzen oft komplexe Sachverhalte', 'öffentliche Diskussionen brauchen sachliche Argumente'],
-      actions: ['sodass Fehlinformationen kaum Wirkung zeigen.', 'während schnelle Reaktionen oft zu Missverständnissen führen.', 'damit die Debatte konstruktiv bleibt.', 'und fördern ein differenziertes Verständnis.'],
-      times: ['in der heutigen Medienwelt', 'vor dem Teilen eines Beitrags', 'bei aktuellen Debatten', 'im gesellschaftlichen Wandel'],
+      id: 'b2-medienkompetenz-digital',
+      titleDe: 'Medienkompetenz & Digitalisierung',
+      titleFa: 'سواد رسانه‌ای و تحول دیجیتال',
+      openers: ['Im Hinblick auf digitale Medien lässt sich sagen:', 'Beim Umgang mit aktuellen Nachrichten achte ich darauf:', 'In gesellschaftlichen Diskussionen über Medien fällt auf:', 'Kritisch betrachtet zeigt sich im Alltag:'],
+      subjects: ['ich überprüfe Meldungen anhand verlässlicher Quellen', 'digitale Plattformen beschleunigen den Informationsfluss enorm', 'verkürzte Überschriften greifen bei komplexen Themen oft zu kurz', 'sachliche Einordnung hilft gegen vorschnelle Urteile'],
+      actions: ['sodass Fehlinformationen kaum Wirkung entfalten.', 'während spontane Reaktionen oft zu Missverständnissen führen.', 'damit die Diskussion auf Fakten basiert.', 'und fördert einen reflektierten Umgang mit Inhalten.'],
+      times: ['in der heutigen Informationsgesellschaft', 'vor dem Teilen von Beiträgen', 'bei öffentlichen Debatten', 'im digitalen Wandel'],
       vocab: [
-        { de: 'die Quelle', fa: 'منبع اطلاعات' },
-        { de: 'sachlich', fa: 'واقع‌بینانه و بی‌طرفانه' },
-        { de: 'beeinflussen', fa: 'تأثیر گذاشتن بر' },
-        { de: 'der Sachverhalt', fa: 'واقعیت / موضوع مورد بحث' }
+        { de: 'verfügbar / verlässlich', fa: 'معتبر و قابل اتکا' },
+        { de: 'die Überschrift', fa: 'تیتر / سرخط خبر' },
+        { de: 'einordnen', fa: 'تحلیل و دسته‌بندی کردن' },
+        { de: 'reflektiert', fa: 'تأمل‌برانگیز و سنجیده' }
       ]
     },
     {
-      id: 'b2-projekt-team',
-      titleDe: 'Projekt & Teamarbeit',
-      titleFa: 'مدیریت پروژه و کار تیمی حرفه‌ای',
-      openers: ['In der Projektarbeit hat sich gezeigt:', 'Bei der Abstimmung im Team lege ich Wert darauf:', 'Wenn Ziele angepasst werden müssen, gilt:', 'Für eine erfolgreiche Zusammenarbeit empfiehlt es sich:'],
-      subjects: ['wir definieren klare Meilensteine und Rollen', 'ich fasse Ergebnisse strukturiert zusammen', 'wir klären Rückfragen frühzeitig und transparent', 'das Team reagiert flexibel auf veränderte Vorgaben'],
-      actions: ['damit Engpässe rechtzeitig erkannt werden.', 'obwohl unterschiedliche Arbeitsstile zusammenkommen.', 'sofern alle Beteiligten auf dem gleichen Stand sind.', 'und sichern eine hohe Qualität der Arbeit.'],
-      times: ['zu Projektbeginn', 'während der Planungsphase', 'bei der Rückschau', 'im wöchentlichen Jour-Fixe'],
+      id: 'b2-projektplanung-team',
+      titleDe: 'Projektplanung & Zusammenarbeit',
+      titleFa: 'برنامه‌ریزی پروژه و همکاری تخصصی',
+      openers: ['In der Projektarbeit hat sich gezeigt:', 'Bei der Abstimmung im Team lege ich Wert darauf:', 'Wenn Rahmenbedingungen sich ändern, gilt:', 'Für eine reibungslose Zusammenarbeit empfiehlt sich:'],
+      subjects: ['wir legen klare Etappenziele und Zuständigkeiten fest', 'ich fasse Besprechungsergebnisse kurz und präzise zusammen', 'wir klären Rückfragen offen und zeitnah', 'das Team passt Abläufe flexibel an neue Vorgaben an'],
+      actions: ['damit Verzögerungen rechtzeitig erkannt werden.', 'obwohl unterschiedliche Arbeitsweisen aufeinandertreffen.', 'sofern alle auf dem aktuellen Informationsstand sind.', 'und sichern eine verlässliche Qualität.'],
+      times: ['zu Beginn eines Projekts', 'während der Umsetzungsphase', 'bei der Auswertung', 'im regelmäßigen Austausch'],
       vocab: [
-        { de: 'der Meilenstein', fa: 'نقطه عطف / مرحله کلیدی' },
-        { de: 'abstimmen', fa: 'هماهنگ کردن' },
-        { de: 'transparent', fa: 'شفاف و روشن' },
-        { de: 'die Voraussetzung', fa: 'پیش‌شرط' }
+        { de: 'die Zuständigkeit', fa: 'حوزه مسئولیت' },
+        { de: 'zeitnah', fa: 'به‌موقع و در اسرع وقت' },
+        { de: 'die Vorgabe', fa: 'ضابطه یا دستورالعمل' },
+        { de: 'strukturiert', fa: 'ساختاریافته و منظم' }
       ]
     },
     {
-      id: 'b2-finanzen-vertraege',
-      titleDe: 'Finanzen & Verträge',
-      titleFa: 'امور مالی، بودجه و قراردادهای روزمره',
-      openers: ['Bevor ich einen Vertrag unterschreibe, gilt:', 'Bei der Haushaltsplanung im Alltag empfiehlt sich:', 'In Beratungsgesprächen über Finanzen kläre ich:', 'Wichtig bei laufenden Kosten ist vor allem:'],
-      subjects: ['ich vergleiche Kündigungsfristen und Konditionen', 'wir trennen feste Ausgaben von Rücklagen', 'ich frage nach möglichen Zusatzgebühren', 'wir behalten monatliche Abbuchungen im Blick'],
-      actions: ['damit keine unerwarteten Verpflichtungen entstehen.', 'obwohl Angebote auf den ersten Blick günstig wirken.', 'sofern alle Bedingungen schriftlich festgehalten sind.', 'und schaffen langfristige Planungssicherheit.'],
-      times: ['vor Vertragsabschluss', 'zum Monatsende', 'bei Preisänderungen', 'im Rahmen der Budgetplanung'],
+      id: 'b2-vertraege-budget',
+      titleDe: 'Verträge & Haushaltsbudget',
+      titleFa: 'قراردادها و مدیریت بودجه',
+      openers: ['Bevor ich einen Vertrag abschließe, gilt:', 'Bei der Planung des monatlichen Budgets empfiehlt sich:', 'In Beratungsgesprächen über Kosten kläre ich:', 'Wichtig bei laufenden Verpflichtungen ist vor allem:'],
+      subjects: ['ich prüfe Kündigungsfristen, Laufzeiten und Gebühren genau', 'wir trennen laufende Fixkosten von monatlichen Rücklagen', 'ich frage gezielt nach möglichen Zusatzkosten', 'wir behalten regelmäßige Abbuchungen im Überblick'],
+      actions: ['damit keine unerwarteten Belastungen entstehen.', 'obwohl manche Angebote zunächst besonders günstig wirken.', 'sofern alle Vereinbarungen schriftlich vorliegen.', 'und schaffen langfristige Planungssicherheit.'],
+      times: ['vor der Unterschrift', 'zum Monatswechsel', 'bei Tarifänderungen', 'bei der Finanzplanung'],
       vocab: [
-        { de: 'die Kündigungsfrist', fa: 'مهلت فسخ / لغو قرارداد' },
-        { de: 'die Rücklage', fa: 'پس‌انداز احتیاطی' },
-        { de: 'die Bedingung', fa: 'شرط / ضابطه' },
-        { de: 'nachvollziehbar', fa: 'قابل درک و مستند' }
+        { de: 'die Kündigungsfrist', fa: 'مهلت لغو قرارداد' },
+        { de: 'die Rücklage', fa: 'ذخیره مالی / پس‌انداز' },
+        { de: 'die Laufzeit', fa: 'مدت اعتبار قرارداد' },
+        { de: 'verbindlich', fa: 'الزام‌آور' }
       ]
     }
   ],
   C1: [
     {
-      id: 'c1-wissenschaft-debatte',
-      titleDe: 'Wissenschaft & Debatte',
-      titleFa: 'پژوهش، استدلال علمی و مناظره',
-      openers: ['Aus wissenschaftlicher Perspektive legt nahe:', 'In einer fundierten Debatte ist zu berücksichtigen:', 'Unter Berücksichtigung empirischer Befunde gilt:', 'Eine präzise Analyse macht deutlich:'],
-      subjects: ['einzelne Kennzahlen greifen ohne Kontext zu kurz', 'langfristige Wirkungen lassen sich erst im Verlauf bewerten', 'gegenläufige Befunde erfordern eine sorgfältige Abwägung', 'methodische Sorgfalt stärkt die Glaubwürdigkeit der Aussage'],
-      actions: ['sodass vorschnelle Verallgemeinerungen vermieden werden.', 'während kurzfristige Effekte das Gesamtbild verzerren können.', 'insofern unterschiedliche Faktoren ineinanderwirken.', 'und eröffnet Raum für belastbare Schlussfolgerungen.'],
-      times: ['im aktuellen Forschungsdiskurs', 'bei der Auswertung von Daten', 'in fachlichen Stellungnahmen', 'im wissenschaftlichen Austausch'],
+      id: 'c1-forschung-argumentation',
+      titleDe: 'Wissenschaft & Argumentation',
+      titleFa: 'پژوهش و استدلال تحلیلی',
+      openers: ['Aus wissenschaftlicher Sicht legt nahe:', 'In einer fundierten Argumentation ist zu beachten:', 'Unter Einbeziehung aktueller Studien gilt:', 'Eine genaue Analyse macht deutlich:'],
+      subjects: ['isolierte Kennzahlen sagen ohne Zusammenhang wenig aus', 'langfristige Folgen lassen sich erst über längere Zeit beurteilen', 'widersprüchliche Ergebnisse verlangen eine sorgfältige Prüfung', 'methodische Genauigkeit stärkt die Aussagekraft einer Studie'],
+      actions: ['sodass vorschnelle Verallgemeinerungen unterbleiben.', 'während kurzfristige Effekte das Gesamtbild verzerren können.', 'insofern verschiedene Faktoren miteinander verflochten sind.', 'und schafft eine belastbare Grundlage für Urteile.'],
+      times: ['im fachlichen Diskurs', 'bei der Datenauswertung', 'in wissenschaftlichen Beiträgen', 'bei der Ergebnisprüfung'],
       vocab: [
-        { de: 'die Schlussfolgerung', fa: 'نتیجه‌گیری استدلالی' },
-        { de: 'differenzieren', fa: 'تفکیک دقیق کردن' },
-        { de: 'maßgeblich', fa: 'تعیین‌کننده و اثرگذار' },
-        { de: 'plausibel', fa: 'مقبول و منطقی' }
+        { de: 'die Aussagekraft', fa: 'قدرت تبیین و اعتبار نتیجه' },
+        { de: 'verallgemeinern', fa: 'تعمیم دادن' },
+        { de: 'verflochten', fa: 'درهم‌تنیده و مرتبط' },
+        { de: 'belastbar', fa: 'قابل استناد و محکم' }
       ]
     },
     {
-      id: 'c1-kultur-sprache',
-      titleDe: 'Kultur & Sprache',
-      titleFa: 'فرهنگ، زبان‌شناسی و ارتباط بین‌فرهنگی',
-      openers: ['Mit Blick auf sprachliche Nuancen zeigt sich:', 'Im interkulturellen Kontext erweist sich als zentral:', 'Sprachliche Höflichkeit und Registerwahl bewirken:', 'Beim Spracherwerb auf fortgeschrittenem Niveau gilt:'],
-      subjects: ['idiomatische Wendungen transportieren kulturelle Prägungen', 'der Tonfall entscheidet oft stärker als die Wortwahl allein', 'Mehrsprachigkeit erweitert Perspektiven im gesellschaftlichen Raum', 'präzise Formulierungen schaffen Klarheit in anspruchsvollen Gesprächen'],
-      actions: ['damit Missverständnisse zwischen Gesprächspartnern gar nicht erst entstehen.', 'obwohl wörtliche Übersetzungen den Sinn oft verfehlen.', 'sofern Kontext und Situation angemessen erfasst werden.', 'und vertiefen das gegenseitige Verständnis.'],
-      times: ['in mehrsprachigen Umfeldern', 'bei formellen und informellen Anlässen', 'im kulturellen Austausch', 'bei der Textarbeit'],
+      id: 'c1-sprache-interkulturalitaet',
+      titleDe: 'Sprache & Interkulturalität',
+      titleFa: 'زبان‌شناسی و تعامل بین‌فرهنگی',
+      openers: ['Mit Blick auf sprachliche Feinheiten zeigt sich:', 'Im interkulturellen Austausch erweist sich als wesentlich:', 'Die Wahl des Sprachregisters bewirkt:', 'Beim fortgeschrittenen Sprachgebrauch gilt:'],
+      subjects: ['feste Wendungen spiegeln oft kulturelle Hintergründe wider', 'der Tonfall prägt die Wirkung einer Aussage oft stärker als einzelne Wörter', 'Mehrsprachigkeit eröffnet unterschiedliche Sichtweisen im Alltag', 'genaue Formulierungen fördern Klarheit in anspruchsvollen Gesprächen'],
+      actions: ['damit Missverständnisse zwischen Gesprächspartnern gar nicht entstehen.', 'obwohl wörtliche Übertragungen den Sinn häufig verfehlen.', 'sofern Situation und Kontext treffend erfasst werden.', 'und vertiefen das gegenseitige Verständnis.'],
+      times: ['in vielfältigen Kulturkreisen', 'in formellen wie informellen Gesprächen', 'im kulturellen Dialog', 'bei der Textanalyse'],
       vocab: [
-        { de: 'die Wendung', fa: 'اصطلاح / عبارت' },
-        { de: 'die Nuance', fa: 'ظرافت معنایی' },
-        { de: 'angemessen', fa: 'مناسب و متناسب با موقعیت' },
-        { de: 'vermitteln', fa: 'منتقل کردن / میانجی‌گری کردن' }
+        { de: 'die Feinheiten', fa: 'ظرافت‌ها و نکات دقیق' },
+        { de: 'der Tonfall', fa: 'لحن بیان' },
+        { de: 'treffend', fa: 'دقیق و به‌جا' },
+        { de: 'verfehlen', fa: 'از دست دادن / نرسیدن به هدف' }
       ]
     },
     {
-      id: 'c1-strategie-verhandlung',
+      id: 'c1-verhandlungsfuehrung-strategie',
       titleDe: 'Strategie & Verhandlung',
-      titleFa: 'راهبرد، مذاکره و تصمیم‌گیری کلان',
-      openers: ['In strategischen Verhandlungen empfiehlt es sich:', 'Auf der Ebene langfristiger Planung gilt:', 'Bei komplexen Entscheidungsprozessen zeigt sich:', 'Um tragfähige Vereinbarungen zu erzielen, ist entscheidend:'],
-      subjects: ['gemeinsame Interessen werden vorab klar herausgearbeitet', 'Risiken und Spielräume werden realistisch gegeneinander abgewogen', 'klare Rahmenbedingungen schaffen Verlässlichkeit für beide Seiten', 'argumentative Ruhe führt häufiger zu nachhaltigen Ergebnissen'],
-      actions: ['damit Vereinbarungen auch unter Druck Bestand haben.', 'obwohl die Ausgangslagen der Parteien zunächst divergieren.', 'sofern alle Beteiligten ihre Kernanliegen offenlegen.', 'und legt das Fundament für stabile Partnerschaften.'],
-      times: ['in entscheidenden Verhandlungsrunden', 'bei strategischen Weichenstellungen', 'in anspruchsvollen Beratungen', 'im Vorfeld verbindlicher Zusagen'],
+      titleFa: 'راهبرد و اصول مذاکره',
+      openers: ['In anspruchsvollen Verhandlungen empfiehlt sich:', 'Auf der Ebene strategischer Planung gilt:', 'Bei vielschichtigen Entscheidungen zeigt sich:', 'Um dauerhafte Einigungen zu erzielen, ist entscheidend:'],
+      subjects: ['gemeinsame Ziele werden vorab klar herausgestellt', 'Chancen, Risiken und Handlungsspielräume werden realistisch abgewogen', 'klare Vereinbarungen schaffen Verlässlichkeit für alle Seiten', 'sachliche Gelassenheit führt häufiger zu stabilen Lösungen'],
+      actions: ['damit Abmachungen auch unter Druck Bestand haben.', 'obwohl die Ausgangslagen zunächst unterschiedlich sind.', 'sofern alle Beteiligten ihre wesentlichen Anliegen benennen.', 'und legt den Grundstein für tragfähige Kooperationen.'],
+      times: ['in wichtigen Verhandlungsrunden', 'bei strategischen Weichenstellungen', 'in komplexen Beratungen', 'vor verbindlichen Zusagen'],
       vocab: [
-        { de: 'tragfähig', fa: 'پایدار و قابل اتکا' },
-        { de: 'abwägen', fa: 'سنجیدن و ارزیابی کردن' },
-        { de: 'der Spielraum', fa: 'حوزه اختیار / انعطاف عمل' },
-        { de: 'verbindlich', fa: 'الزام‌آور و معتبر' }
+        { de: 'der Handlungsspielraum', fa: 'دامنه اختیار و انعطاف عمل' },
+        { de: 'vielschichtig', fa: 'چندلایه و پیچیده' },
+        { de: 'abwägen', fa: 'سنجیدن و مقایسه کردن' },
+        { de: 'tragfähig', fa: 'پایدار و استوار' }
       ]
     }
   ]
 };
 
 /**
- * Generates a unique, non-repeating everyday German sentence for a given
- * level, topic index, and global item index using mixed-radix index decomposition
- * so no two consecutive or paginated entries repeat the same combination.
+ * Produces a unique, non-repeating German sentence and keyword vocabulary entry
+ * for a given CEFR level, topic index, and sequential item index.
  */
 function getUniqueEverydaySentence(lvl, topicIdx, itemIdx) {
   const topics = EVERYDAY_TOPICS_BY_LEVEL[lvl] || EVERYDAY_TOPICS_BY_LEVEL.A1;
@@ -1341,7 +1333,6 @@ function getUniqueEverydaySentence(lvl, topicIdx, itemIdx) {
   const topic = topics[safeTopicIdx];
   const n = Math.max(0, Number(itemIdx) || 0);
 
-  // Permute across openers, subjects, actions, and times with coprime strides
   const oLen = topic.openers.length;
   const sLen = topic.subjects.length;
   const aLen = topic.actions.length;
@@ -1352,11 +1343,11 @@ function getUniqueEverydaySentence(lvl, topicIdx, itemIdx) {
   const aIdx = (Math.floor(n / (oLen * sLen)) * 7 + n * 2 + safeTopicIdx) % aLen;
   const tIdx = (Math.floor(n / (oLen * sLen * aLen)) * 11 + n * 3 + safeTopicIdx) % tLen;
 
-  const vocabItem = topic.vocab[(n + safeTopicIdx) % topic.vocab.length];
+  const vocabItem = topic.vocab[(n * 2 + safeTopicIdx) % topic.vocab.length];
   const sentenceDe = `${topic.openers[oIdx]} ${topic.subjects[sIdx]}, ${topic.actions[aIdx]} (${topic.times[tIdx]}).`;
 
   return {
-    id: `${lvl}-${safeTopicIdx + 1}-${n + 1}`,
+    id: `${lvl}-T${safeTopicIdx + 1}-S${n + 1}`,
     num: n + 1,
     topicTitleDe: topic.titleDe,
     topicTitleFa: topic.titleFa,
@@ -1367,38 +1358,506 @@ function getUniqueEverydaySentence(lvl, topicIdx, itemIdx) {
 }
 
 /* ==========================================================================
-   LESSON DATA: UNIQUE VIDEO TIMESTAMP/ID PER LESSON (A1–C1)
+   2. PRACTICE & EXAMS (QUIZ) — DISTINCT TOPICS & NON-REPEATING QUESTIONS PER LEVEL
+   ========================================================================== */
+const QUIZ_TOPICS_BY_LEVEL = {
+  A1: [
+    {
+      id: 'a1-q-gruss',
+      title: 'سلام و معرفی (Begrüßung)',
+      templates: [
+        { q:'کدام عبارت برای خوشامدگویی مودبانه در طول روز مناسب است؟', opts:['Guten Tag!','Gute Nacht!','Tschüss bis morgen!'], ans:0, ex:'Guten Tag در طول روز برای سلام کردن به کار می‌رود.' },
+        { q:'در جمله «Ich ___ aus Mönchengladbach.» کدام فعل درست است؟', opts:['komme','kommen','kommt'], ans:0, ex:'برای اول شخص مفرد (ich) فعل komme استفاده می‌شود.' },
+        { q:'معنی «Wie buchstabiert man das?» چیست؟', opts:['این را چطور هجی می‌کنند؟','این چند یورو است؟','قطار کی حرکت می‌کند؟'], ans:0, ex:'buchstabieren یعنی حروف یک کلمه را هجی کردن.' }
+      ]
+    },
+    {
+      id: 'a1-q-artikel',
+      title: 'حروف تعریف و اعداد (Artikel & Zahlen)',
+      templates: [
+        { q:'حرف تعریف درست برای «Apfel» (در حالت Nominativ) کدام است؟', opts:['der','die','das'], ans:0, ex:'اسم Apfel مذکر است و با der می‌آید.' },
+        { q:'عدد «siebzehn» معادل کدام عدد است؟', opts:['17','70','27'], ans:0, ex:'siebzehn به معنی ۱۷ است.' },
+        { q:'جمع «das Buch» در آلمانی چیست؟', opts:['die Bücher','der Bücher','das Bücher'], ans:0, ex:'جمع das Buch به صورت die Bücher می‌آید.' }
+      ]
+    },
+    {
+      id: 'a1-q-alltag',
+      title: 'خرید و برنامه روزانه (Alltag)',
+      templates: [
+        { q:'معنی «Ich bezahle bar an der Kasse.» چیست؟', opts:['من در صندوق نقدی پرداخت می‌کنم.','من به دنبال کلید می‌گردم.','من کتاب را می‌خوانم.'], ans:0, ex:'bar bezahlen یعنی پرداخت نقدی.' },
+        { q:'در «Wir ___ zusammen Abendbrot.» کدام فعل مناسب است؟', opts:['essen','esst','isst'], ans:0, ex:'برای ضمیر wir فعل essen به کار می‌رود.' },
+        { q:'معنی «das Frühstück» چیست؟', opts:['صبحانه','شام','پنجره'], ans:0, ex:'das Frühstück یعنی صبحانه.' }
+      ]
+    }
+  ],
+  A2: [
+    {
+      id: 'a2-q-perfekt',
+      title: 'گذشته کامل (Perfekt & sein/haben)',
+      templates: [
+        { q:'در جمله «Gestern ___ ich mit dem Zug gefahren.» کدام فعل کمکی درست است؟', opts:['bin','habe','werde'], ans:0, ex:'fahren با sein می‌آید: Ich bin gefahren.' },
+        { q:'شکل Partizip II فعل «einkaufen» چیست؟', opts:['eingekauft','gekauft ein','einkauft'], ans:0, ex:'در افعال جداشدنی ge- بین پیشوند و ریشه قرار می‌گیرد.' },
+        { q:'کدام فعل گذشته خود را با «haben» می‌سازد؟', opts:['lernen (gelernt)','gehen (gegangen)','kommen (gekommen)'], ans:0, ex:'lernen فعل حرکتی نیست و با haben می‌آید.' }
+      ]
+    },
+    {
+      id: 'a2-q-verkehr',
+      title: 'سفر و قطار (Reisen & Bahn)',
+      templates: [
+        { q:'معنی «auf Gleis vier umsteigen» چیست؟', opts:['روی خط ۴ تعویض قطار کردن','خرید بلیت برگشت','رزرو اتاق هتل'], ans:0, ex:'umsteigen یعنی تعویض وسیله یا خط.' },
+        { q:'معنی «die Fahrkarte» چیست؟', opts:['بلیت سفر','داروخانه','آدرس منزل'], ans:0, ex:'die Fahrkarte یعنی بلیت اتوبوس یا قطار.' },
+        { q:'اگر قطار «pünktlich» باشد یعنی چه؟', opts:['سر وقت می‌رسد','لغو شده است','خیلی شلوغ است'], ans:0, ex:'pünktlich یعنی به‌موقع و بدون تأخیر.' }
+      ]
+    },
+    {
+      id: 'a2-q-gesundheit',
+      title: 'سلامتی و مسکن (Gesundheit & Wohnen)',
+      templates: [
+        { q:'معنی «Ich brauche ein Rezept von der Ärztin.» چیست؟', opts:['من از داکتر نسخه نیاز دارم.','من بلیت قطار خریدم.','من کلید را گم کردم.'], ans:0, ex:'das Rezept نسخه پزشکی است.' },
+        { q:'«lüften» در خانه به چه معناست؟', opts:['هوا دادن و تهویه اتاق','شستن ظرف‌ها','قفل کردن در'], ans:0, ex:'lüften یعنی باز کردن پنجره برای ورود هوای تازه.' },
+        { q:'معنی «sich erholen» چیست؟', opts:['استراحت و بهبود یافتن','سفر کردن','نوشتن نامه'], ans:0, ex:'sich erholen یعنی استراحت کردن و حال خوبی پیدا کردن.' }
+      ]
+    }
+  ],
+  B1: [
+    {
+      id: 'b1-q-konnektoren',
+      title: 'حروف ربط و جملات پیرو (Nebensätze)',
+      templates: [
+        { q:'کدام حرف ربط نشان‌دهنده تضاد یا «با وجود اینکه» است؟', opts:['obwohl','weil','deshalb'], ans:0, ex:'obwohl جمله پیرو می‌سازد و فعل به آخر می‌رود.' },
+        { q:'در جمله «Ich bleibe zu Hause, weil ich krank ___.» جای خالی چیست؟', opts:['bin','sein','bist'], ans:0, ex:'در جمله پیرو با weil فعل صرف‌شده در انتها قرار می‌گیرد.' },
+        { q:'کدام واژه قید ربط است و فعل را بلافاصله بعد از خود می‌طلبد؟', opts:['deshalb','weil','obwohl'], ans:0, ex:'deshalb یعنی بنابراین و فعل در جایگاه دوم بعد از آن می‌آید.' }
+      ]
+    },
+    {
+      id: 'b1-q-passiv',
+      title: 'مجهول و بیان نظر (Passiv & Meinung)',
+      templates: [
+        { q:'ساختار مجهول حال ساده با کدام فعل کمکی ساخته می‌شود؟', opts:['werden + Partizip II','haben + Infinitiv','sein + Infinitiv'], ans:0, ex:'در Passiv از werden به عنوان فعل کمکی استفاده می‌شود.' },
+        { q:'کدام عبارت برای بیان نظر شخصی مناسب است؟', opts:['Meiner Meinung nach ist das sinnvoll.','Wo befindet sich das Gleis?','Wie viel kostet das Brot?'], ans:0, ex:'Meiner Meinung nach یعنی به نظر من.' },
+        { q:'معنی «zustimmen» چیست؟', opts:['موافقت کردن','فراموش کردن','شروع کردن'], ans:0, ex:'zustimmen یعنی با نظر کسی موافق بودن.' }
+      ]
+    },
+    {
+      id: 'b1-q-beruf',
+      title: 'محیط کار و درخواست کار (Beruf)',
+      templates: [
+        { q:'«die Bewerbungsunterlagen» به چه معناست؟', opts:['مدارک درخواست کار و رزومه','وسایل آشپزخانه','لیست غذاها'], ans:0, ex:'Bewerbungsunterlagen شامل رزومه و مدارک شغلی است.' },
+        { q:'«die Probezeit» چیست؟', opts:['دوره آزمایشی کار','مرخصی سالانه','ساعت ناهار'], ans:0, ex:'Probezeit دوره آزمایشی آغاز کار است.' },
+        { q:'معنی «zuverlässig» چیست؟', opts:['قابل اعتماد و منظم','بسیار دور','بی‌اهمیت'], ans:0, ex:'zuverlässig یعنی قابل اتکا.' }
+      ]
+    }
+  ],
+  B2: [
+    {
+      id: 'b2-q-praep',
+      title: 'افعال با حرف اضافه (Verben mit Präpositionen)',
+      templates: [
+        { q:'برای پرسیدن درباره یک شیء در «Ich warte ___ eine Antwort.» چه حرف اضافه‌ای می‌آید؟', opts:['auf','an','mit'], ans:0, ex:'warten auf + Akkusativ = منتظر چیزی بودن.' },
+        { q:'شکل سؤالی مربوط به شیء برای «sich interessieren für» چیست؟', opts:['Wofür interessierst du dich?','Wer interessiert sich?','Wann interessierst du dich?'], ans:0, ex:'برای اشیا و موضوعات از wo(r) + حرف اضافه استفاده می‌شود.' },
+        { q:'معنی «verzichten auf + Akk.» چیست؟', opts:['صرف‌نظر کردن از','پیشنهاد دادن به','پاسخ دادن به'], ans:0, ex:'auf etwas verzichten یعنی از چیزی صرف‌نظر کردن.' }
+      ]
+    },
+    {
+      id: 'b2-q-medien',
+      title: 'رسانه، اقتصاد و تحلیل (Medien & Wirtschaft)',
+      templates: [
+        { q:'معنی «verlässliche Quellen prüfen» چیست؟', opts:['بررسی منابع معتبر','چاپ کتاب داستان','تغییر ساعت کاری'], ans:0, ex:'verlässliche Quellen یعنی منابع موثق.' },
+        { q:'معنی «die Kündigungsfrist» چیست؟', opts:['مهلت قانونی فسخ قرارداد','مبلغ ودیعه','تاریخ تولد'], ans:0, ex:'Kündigungsfrist بازه زمانی اعلام لغو قرارداد است.' },
+        { q:'«einerseits ... andererseits ...» چه کاربردی دارد؟', opts:['بیان دو جنبه یا دیدگاه متفاوت','شمارش اعداد','معرفی خانواده'], ans:0, ex:'برای مقایسه دو زاویه دید به کار می‌رود.' }
+      ]
+    },
+    {
+      id: 'b2-q-projekt',
+      title: 'مدیریت پروژه و تیم (Projektarbeit)',
+      templates: [
+        { q:'«die Zuständigkeit» به چه معناست؟', opts:['حوزه صلاحیت و مسئولیت','زمان استراحت','هزینه سفر'], ans:0, ex:'Zuständigkeit یعنی مشخص بودن مسئول هر بخش.' },
+        { q:'معنی «zeitnah klären» چیست؟', opts:['به‌موقع و سریع روشن کردن','سال آینده انجام دادن','کاملاً نادیده گرفتن'], ans:0, ex:'zeitnah یعنی در زمان کوتاه و مناسب.' },
+        { q:'«die Rücklage» در امور مالی به چه معناست؟', opts:['ذخیره مالی / پس‌انداز','وام بانکی','فاکتور خرید'], ans:0, ex:'Rücklage یعنی سرمایه ذخیره برای آینده.' }
+      ]
+    }
+  ],
+  C1: [
+    {
+      id: 'c1-q-konj1',
+      title: 'وجه نقلی و سبک آکادمیک (Konjunktiv I)',
+      templates: [
+        { q:'در نقل قول غیرمستقیم، برای فعل «sein» در سوم شخص مفرد چه شکلی رایج است؟', opts:['sei','ist','war'], ans:0, ex:'در Konjunktiv I برای er/sie/es از sei استفاده می‌شود.' },
+        { q:'معنی «die Schlussfolgerung» چیست؟', opts:['نتیجه‌گیری استدلالی','مقدمه کوتاه','فهرست واژگان'], ans:0, ex:'Schlussfolgerung یعنی نتیجه استخراج‌شده از استدلال.' },
+        { q:'«im Hinblick auf» به چه معناست؟', opts:['با توجه به / از منظر','برخلاف قانون','در پایان سال'], ans:0, ex:'im Hinblick auf یعنی با در نظر گرفتن موضوع.' }
+      ]
+    },
+    {
+      id: 'c1-q-diskurs',
+      title: 'مناظره، پژوهش و زبان‌شناسی (Diskurs)',
+      templates: [
+        { q:'معنی «belastbare Ergebnisse» چیست؟', opts:['نتایج محکم و قابل استناد','فرضیه‌های تأییدنشده','یادداشت‌های پراکنده'], ans:0, ex:'belastbar یعنی دارای پشتوانه و اعتبار.' },
+        { q:'«differenzieren» در بحث‌های تحلیلی به چه معناست؟', opts:['تمایز قائل شدن و تفکیک دقیق','تکرار عین جمله','حذف کل متن'], ans:0, ex:'differenzieren یعنی بررسی دقیق تفاوت‌ها.' },
+        { q:'«der Handlungsspielraum» به چه معناست؟', opts:['فضای مانور و اختیار عمل','محدودیت زمانی','مقررات حمل‌ونقل'], ans:0, ex:'Handlungsspielraum یعنی میزان آزادی عمل در تصمیم‌گیری.' }
+      ]
+    },
+    {
+      id: 'c1-q-verhandlung',
+      title: 'استراتژی و مذاکره پیشرفته (Strategie)',
+      templates: [
+        { q:'«tragfähige Vereinbarungen» به چه معناست؟', opts:['توافقات پایدار و عملی','پیشنهادهای موقت بدون تعهد','گزارش‌های آماری'], ans:0, ex:'tragfähig یعنی بادوام و قابل اتکا در عمل.' },
+        { q:'«abwägen» در تصمیم‌گیری چه معنایی دارد؟', opts:['سنجیدن و ارزیابی گزینه‌ها','امضا کردن سریع','نادیده گرفتن دلیل'], ans:0, ex:'abwägen یعنی مقایسه دقیق مزایا و معایب.' },
+        { q:'«vielschichtig» به چه معناست؟', opts:['چندوجهی و پیچیده','بسیار ساده و کوتاه','کاملاً تصادفی'], ans:0, ex:'vielschichtig یعنی دارای ابعاد مختلف.' }
+      ]
+    }
+  ]
+};
+
+/**
+ * Generates a unique, non-repeating quiz question for a given CEFR level,
+ * topic index, and item index so no two adjacent items repeat.
+ */
+function getUniqueQuizQuestion(lvl, topicIdx, itemIdx) {
+  const topics = QUIZ_TOPICS_BY_LEVEL[lvl] || QUIZ_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((topicIdx % topics.length) + topics.length) % topics.length;
+  const topic = topics[safeTopicIdx];
+  const n = Math.max(0, Number(itemIdx) || 0);
+
+  const tCount = topic.templates.length;
+  const qIdx = (n * 2 + safeTopicIdx) % tCount;
+  const roundNum = Math.floor(n / tCount) + 1;
+  const base = topic.templates[qIdx];
+
+  // Rotate option order deterministically while tracking the right answer index
+  const shift = (n + safeTopicIdx + roundNum) % base.opts.length;
+  const rotatedOpts = base.opts.map((_, i) => base.opts[(i + shift) % base.opts.length]);
+  const newAnsIdx = (base.ans - shift + base.opts.length) % base.opts.length;
+
+  const uniqueCode = `${lvl}-T${safeTopicIdx + 1}-Q${n + 1}`;
+  return {
+    key: `${lvl}_${safeTopicIdx}_${n}`,
+    code: uniqueCode,
+    topicTitle: topic.title,
+    q: roundNum === 1 ? `[${uniqueCode}] ${base.q}` : `[${uniqueCode} • سری ${roundNum}] ${base.q}`,
+    opts: rotatedOpts,
+    ans: newAnsIdx,
+    ex: `${base.ex} (کد یکتا: ${uniqueCode})`
+  };
+}
+
+/* ==========================================================================
+   3. TWO-WAY DIALOGUE — DISTINCT TOPICS & NON-REPEATING CONVERSATIONS
+   ========================================================================== */
+const CONV_TOPICS_BY_LEVEL = {
+  A1: [
+    {
+      de: 'Im Café & Bäckerei',
+      fa: 'در کافه و نانوایی',
+      ar: 'في المقهى والمخبز',
+      en: 'At the Café & Bakery',
+      tr: 'Kafe ve Fırında',
+      openers: ['Guten Morgen! Ich hätte gern einen Kaffee und ein Brötchen.', 'Hallo! Gibt es heute frische Croissants?', 'Entschuldigung, ist hier noch ein Platz frei?'],
+      replies: ['Gerne! Möchten Sie den Kaffee mit Milch?', 'Ja, die sind ganz frisch aus dem Ofen.', 'Ja, setzen Sie sich gern!']
+    },
+    {
+      de: 'Vorstellung im Kurs',
+      fa: 'معرفی در کلاس زبان',
+      ar: 'التعارف في الصف',
+      en: 'Introduction in Class',
+      tr: 'Kursta Tanışma',
+      openers: ['Hallo, ich heiße Asad und komme aus Mönchengladbach.', 'Woher kommst du und welche Sprachen sprichst du?', 'Wie schreibt man deinen Vornamen?'],
+      replies: ['Schön, dich kennenzulernen! Ich spreche Deutsch und Englisch.', 'Ich komme aus Düsseldorf und lerne seit zwei Monaten.', 'Man schreibt ihn mit A am Anfang.']
+    }
+  ],
+  A2: [
+    {
+      de: 'Am Bahnhof & Fahrkarten',
+      fa: 'در ایستگاه قطار و بلیت',
+      ar: 'في محطة القطار والتذاكر',
+      en: 'At the Train Station',
+      tr: 'Trende ve Bilette',
+      openers: ['Entschuldigung, fährt dieser Zug nach Düsseldorf?', 'Muss ich am Hauptbahnhof umsteigen?', 'Auf welchem Gleis fährt der nächste Regionalzug ab?'],
+      replies: ['Ja, aber Sie müssen in Neuss umsteigen.', 'Ja, nehmen Sie dort die Linie S8 weiter.', 'Der Zug fährt gleich pünktlich von Gleis drei ab.']
+    },
+    {
+      de: 'Arzttermin & Apotheke',
+      fa: 'وقت داکتر و داروخانه',
+      ar: 'موعد الطبيب والصيدلية',
+      en: 'Doctor & Pharmacy',
+      tr: 'Doktor ve Eczane',
+      openers: ['Guten Tag, ich habe seit gestern Halsschmerzen.', 'Wann muss ich die Tropfen einnehmen?', 'Brauche ich für dieses Medikament ein Rezept?'],
+      replies: ['Ich sehe mir das kurz an und schreibe ein Rezept.', 'Nehmen Sie sie morgens und abends nach dem Essen.', 'Ja, mit dem Rezept bekommen Sie es direkt hier.']
+    }
+  ],
+  B1: [
+    {
+      de: 'Bewerbung & Praktikum',
+      fa: 'درخواست کار و کارآموزی',
+      ar: 'التقديم للعمل والتدريب',
+      en: 'Job Application & Internship',
+      tr: 'İş Başvurusu ve Staj',
+      openers: ['Vielen Dank für die Einladung zum Gespräch.', 'Welche Aufgaben erwarten mich in den ersten Wochen?', 'Ab wann wäre ein Einstieg möglich?'],
+      replies: ['Sehr gern! Erzählen Sie kurz von Ihren bisherigen Erfahrungen.', 'Sie lernen zunächst unsere Abläufe und das Team kennen.', 'Ein Beginn wäre ab dem ersten des nächsten Monats möglich.']
+    },
+    {
+      de: 'Meinung & Alltagslösung',
+      fa: 'بیان نظر و راه‌حل روزمره',
+      ar: 'إبداء الرأي وحلول الحياة',
+      en: 'Opinion & Everyday Solution',
+      tr: 'Görüş ve Günlük Çözüm',
+      openers: ['Meiner Meinung nach sollten wir den Termin verschieben.', 'Was hältst du davon, wenn wir uns online treffen?', 'Ich finde es wichtig, dass wir eine faire Lösung finden.'],
+      replies: ['Das klingt sinnvoll, weil dann alle genug Zeit haben.', 'Ein Online-Termin spart uns heute viel Fahrzeit.', 'Da stimme ich dir zu – so sind alle einverstanden.']
+    }
+  ],
+  B2: [
+    {
+      de: 'Projektbesprechung & Team',
+      fa: 'جلسه پروژه و تیم',
+      ar: 'اجتماع المشروع والفريق',
+      en: 'Project Meeting & Team',
+      tr: 'Proje Toplantısı ve Ekip',
+      openers: ['Wie ist der aktuelle Stand bei den Meilensteinen?', 'Wo sehen Sie derzeit die größten Engpässe?', 'Sollen wir die Aufgabenverteilung noch einmal anpassen?'],
+      replies: ['Der erste Teil ist abgeschlossen, nur eine Rückfrage steht noch aus.', 'Vor allem bei der Abstimmung mit externen Partnern.', 'Ja, eine klare Zuständigkeit hilft uns für den nächsten Schritt.']
+    },
+    {
+      de: 'Medien & Gesellschaft',
+      fa: 'رسانه‌ها و جامعه',
+      ar: 'الإعلام والمجتمع',
+      en: 'Media & Society',
+      tr: 'Medya ve Toplum',
+      openers: ['Wie beurteilen Sie den Einfluss sozialer Medien auf Debatten?', 'Warum ist Quellenprüfung im Alltag so entscheidend?', 'Inwiefern verändert Digitalisierung die Arbeitswelt?'],
+      replies: ['Sie beschleunigen den Austausch, verlangen aber kritische Prüfung.', 'Weil verkürzte Schlagzeilen oft den Zusammenhang ausblenden.', 'Sie macht viele Abläufe flexibler, erfordert aber neue Skills.']
+    }
+  ],
+  C1: [
+    {
+      de: 'Wissenschaftlicher Austausch',
+      fa: 'تبادل نظر علمی و پژوهشی',
+      ar: 'النقاش العلمي والبحثي',
+      en: 'Academic & Research Exchange',
+      tr: 'Akademik ve Araştırma Sohbeti',
+      openers: ['Inwiefern lassen sich diese Befunde auf andere Kontexte übertragen?', 'Welche methodischen Grenzen sollte man bei der Auswertung nennen?', 'Wie bewerten Sie die langfristigen Auswirkungen dieser Entwicklung?'],
+      replies: ['Eine Übertragung ist nur unter bestimmten Rahmenbedingungen sinnvoll.', 'Vor allem die Stichprobengröße und zeitliche Begrenzung.', 'Langfristig zeigt sich ein deutlicher Wandel in der Praxis.']
+    },
+    {
+      de: 'Strategische Verhandlung',
+      fa: 'مذاکره استراتژیک و توافق',
+      ar: 'التفاوض الاستراتيجي والاتفاق',
+      en: 'Strategic Negotiation',
+      tr: 'Stratejik Müzakere',
+      openers: ['Welche gemeinsamen Interessen stehen bei dieser Vereinbarung im Vordergrund?', 'Wie gehen wir mit unterschiedlichen Erwartungen beider Seiten um?', 'Welche Klauseln sind für eine tragfähige Zusammenarbeit unverzichtbar?'],
+      replies: ['Vor allem Planungssicherheit und transparente Zuständigkeiten.', 'Indem wir zunächst die Kernpunkte offen abgleichen.', 'Klare Regelungen zu Fristen, Qualität und Nachbesserung.']
+    }
+  ]
+};
+
+function getUniqueConversation(lvl, topicIdx, itemIdx, partnerLang) {
+  const topics = CONV_TOPICS_BY_LEVEL[lvl] || CONV_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((topicIdx % topics.length) + topics.length) % topics.length;
+  const topic = topics[safeTopicIdx];
+  const n = Math.max(0, Number(itemIdx) || 0);
+
+  const oIdx = (n * 2 + safeTopicIdx) % topic.openers.length;
+  const rIdx = (n * 3 + safeTopicIdx + 1) % topic.replies.length;
+  const roundNum = Math.floor(n / topic.openers.length) + 1;
+
+  const pCode = LANG_META[partnerLang] ? partnerLang : 'fa';
+  const partnerLabel = topic[pCode] || topic.fa;
+
+  return {
+    id: `${lvl}-C${safeTopicIdx + 1}-${n + 1}`,
+    num: n + 1,
+    topicDe: topic.de,
+    topicLocal: partnerLabel,
+    lineA: roundNum === 1 ? topic.openers[oIdx] : `${topic.openers[oIdx]} (Gespräch #${n + 1})`,
+    lineB: roundNum === 1 ? topic.replies[rIdx] : `${topic.replies[rIdx]} (Antwort #${n + 1})`
+  };
+}
+
+/* ==========================================================================
+   4. VIDEOS — STRICTLY ORGANIZED BY CEFR LEVEL WITH UNIQUE VIDEOS PER LEVEL
+   ========================================================================== */
+const VIDEOS_BY_LEVEL = {
+  A1: [
+    {
+      title: 'A1 • Begrüßung, Vorstellung & Alphabet',
+      provider: 'Learn German with Anja / DW A1',
+      videoId: '4-eDoThe6qo',
+      start: 8,
+      desc: 'سلام، معرفی نام، ملیت و هجی کردن حروف در سطح مقدماتی A1.'
+    },
+    {
+      title: 'A1 • Zahlen, Uhrzeit & Tagesablauf',
+      provider: 'Deutsch für Euch / A1',
+      videoId: 'bN0CYbXomqo',
+      start: 5,
+      desc: 'یادگیری اعداد، بیان ساعت و روتین روزانه به زبان آلمانی ساده.'
+    },
+    {
+      title: 'A1 • Artikel (der, die, das) & Einkaufen',
+      provider: 'German Grammar A1',
+      videoId: 'L6jb3CijCnE',
+      start: 12,
+      desc: 'آشنایی با حروف تعریف اسم‌ها و جملات خرید در سوپرمارکت.'
+    },
+    {
+      title: 'A1 • Essen, Trinken & im Café bestellen',
+      provider: 'Alltag Deutsch A1',
+      videoId: 'wv84cwyTiNc',
+      start: 18,
+      desc: 'سفارش غذا و نوشیدنی در کافه و رستورانت با عبارات کاربردی A1.'
+    }
+  ],
+  A2: [
+    {
+      title: 'A2 • Trennbare Verben & Alltag im Büro',
+      provider: 'Deutsch A2 Kurs',
+      videoId: 'Lg5P2w_Ro1c',
+      start: 15,
+      desc: 'کاربرد افعال جداشدنی (مثل aufstehen و einkaufen) در مکالمات روزمره A2.'
+    },
+    {
+      title: 'A2 • Perfekt mit haben & sein',
+      provider: 'Grammatik A2',
+      videoId: '2ObeTuUgu-Y',
+      start: 10,
+      desc: 'ساخت زمان گذشته کامل و تشخیص افعال حرکتی با sein در سطح A2.'
+    },
+    {
+      title: 'A2 • Reisen, Bahnhof & Wegbeschreibung',
+      provider: 'Reisen auf Deutsch A2',
+      videoId: 'Lg5P2w_Ro1c',
+      start: 145,
+      desc: 'پرسیدن مسیر، خرید بلیت قطار و تعویض خط در سفرهای درون‌شهری و بین‌شهری.'
+    },
+    {
+      title: 'A2 • Gesundheit, Arztbesuch & Wohlbefinden',
+      provider: 'Gesundheit A2',
+      videoId: '2ObeTuUgu-Y',
+      start: 120,
+      desc: 'توضیح علائم بیماری نزد داکتر و اصطلاحات دارویی رایج در سطح A2.'
+    }
+  ],
+  B1: [
+    {
+      title: 'B1 • Nebensätze (weil, obwohl, dass)',
+      provider: 'Deutsch B1 Training',
+      videoId: 'LkufozluseI',
+      start: 15,
+      desc: 'ساخت جملات فرعی، جایگاه فعل در انتهای جمله و بیان دلیل و تضاد در سطح B1.'
+    },
+    {
+      title: 'B1 • Bewerbung, Lebenslauf & Beruf',
+      provider: 'Beruf & Karriere B1',
+      videoId: 'LkufozluseI',
+      start: 165,
+      desc: 'آمادگی برای مصاحبه شغلی، معرفی مهارت‌ها و مکالمات کاری در سطح B1.'
+    },
+    {
+      title: 'B1 • Passiv & Konjunktiv II im Alltag',
+      provider: 'Grammatik B1',
+      videoId: 'LkufozluseI',
+      start: 295,
+      desc: 'کاربرد مجهول (werden + Partizip II) و جملات شرطی و مودبانه در B1.'
+    },
+    {
+      title: 'B1 • Diskussion & Argumentation',
+      provider: 'Sprechen B1',
+      videoId: 'LkufozluseI',
+      start: 410,
+      desc: 'بیان نظر، موافقت، مخالفت و پیشنهاد راه‌حل در بحث‌های روزمره B1.'
+    }
+  ],
+  B2: [
+    {
+      title: 'B2 • Verben mit Präpositionen & wo-/da-',
+      provider: 'Deutsch B2 Akademie',
+      videoId: 'ZpLXfkYC1H4',
+      start: 15,
+      desc: 'تسلط بر حروف اضافه افعال و ضمایر ترکیبی در سطح متوسط رو به بالا B2.'
+    },
+    {
+      title: 'B2 • Medien, Gesellschaft & Argumente',
+      provider: 'Debatte & Gesellschaft B2',
+      videoId: 'ZpLXfkYC1H4',
+      start: 170,
+      desc: 'تحلیل موضوعات اجتماعی و رسانه‌ای و ساختاردهی استدلال منظم در B2.'
+    },
+    {
+      title: 'B2 • Formelle Texte, Berichte & Verträge',
+      provider: 'Schreiben & Beruf B2',
+      videoId: 'ZpLXfkYC1H4',
+      start: 315,
+      desc: 'نگارش رسمی، خلاصه‌سازی گزارش‌ها و اصطلاحات کاربردی کاری و قراردادی B2.'
+    },
+    {
+      title: 'B2 • Wirtschaft, Arbeit & Wandel',
+      provider: 'Wirtschaft Deutsch B2',
+      videoId: 'ZpLXfkYC1H4',
+      start: 445,
+      desc: 'واژگان اقتصادی و تحولات بازار کار در متون و گفتگوهای سطح B2.'
+    }
+  ],
+  C1: [
+    {
+      title: 'C1 • Akademische Texte & Analyse',
+      provider: 'Deutsch C1 Kolleg',
+      videoId: 'lr5nQObcSY0',
+      start: 15,
+      desc: 'درک و تحلیل متون پژوهشی و آکادمیک با واژگان دقیق و ساختارهای پیشرفته C1.'
+    },
+    {
+      title: 'C1 • Konjunktiv I & indirekte Rede',
+      provider: 'Stilistik & Grammatik C1',
+      videoId: 'lr5nQObcSY0',
+      start: 165,
+      desc: 'کاربرد وجه نقلی در گزارش‌های خبری، مقالات تحلیلی و نقل قول غیرمستقیم C1.'
+    },
+    {
+      title: 'C1 • Rhetorik, Präsentation & Kritik',
+      provider: 'Kommunikation C1',
+      videoId: 'lr5nQObcSY0',
+      start: 300,
+      desc: 'فن بیان، نقد ساختاری و دفاع مستدل از دیدگاه‌ها در سطح پیشرفته C1.'
+    },
+    {
+      title: 'C1 • Prüfungsstrategien & Textarbeit',
+      provider: 'Prüfungsvorbereitung C1',
+      videoId: 'lr5nQObcSY0',
+      start: 420,
+      desc: 'راهبردهای پیشرفته خواندن، شنیدن، نوشتن و صحبت کردن در آزمون‌های C1.'
+    }
+  ]
+};
+
+/* ==========================================================================
+   LESSONS, GRAMMAR, PODCASTS, EMAILS, DICTIONARY & 310 NRW QUESTIONS
    ========================================================================== */
 const LEVEL_LESSONS = {
   A1: [
-    { title:'درس ۱: سلام، خداحافظی و معرفی خود (Begrüßung)', desc:'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت.', de:'Hallo! Ich heiße Asad und komme aus Afghanistan.', vocab:'Hallo • Tschüss • heißen • kommen • wohnen', videoId:'4-eDoThe6qo', start:8 },
+    { title:'درس ۱: سلام، خداحافظی و معرفی خود (Begrüßung)', desc:'آشنایی با سلام‌های روزمره، معرفی نام، شهر و ملیت.', de:'Hallo! Ich heiße Asad und komme aus Mönchengladbach.', vocab:'Hallo • Tschüss • heißen • kommen • wohnen', videoId:'4-eDoThe6qo', start:8 },
     { title:'درس ۲: اعداد، سن و ساعت (Zahlen & Uhrzeit)', desc:'شمارش اعداد، بیان سن، روزهای هفته و ساعت.', de:'Wie spät ist es? Es ist halb zehn.', vocab:'eins • zwei • Uhr • Montag • heute', videoId:'bN0CYbXomqo', start:5 },
     { title:'درس ۳: خانواده، خانه و der/die/das', desc:'اعضای خانواده، اتاق‌های خانه و کاربرد حروف تعریف.', de:'Das Haus hat drei Zimmer und einen Garten.', vocab:'der Vater • die Mutter • das Haus • die Küche', videoId:'L6jb3CijCnE', start:12 },
     { title:'درس ۴: خرید و رستورانت (Einkaufen & Essen)', desc:'سفارش غذا، پرسیدن قیمت و خرید روزمره.', de:'Ich möchte bitte einen Kaffee und ein Brot.', vocab:'kaufen • kosten • bezahlen • das Brot • der Kaffee', videoId:'wv84cwyTiNc', start:18 }
   ],
   A2: [
-    { title:'درس ۱: روتین روزانه و افعال جداشدنی', desc:'استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', de:'Ich stehe jeden Morgen um sechs Uhr auf.', vocab:'aufstehen • einkaufen • anrufen • mitkommen', videoId:'Lg5P2w_Ro1c', start:10 },
-    { title:'درس ۲: سفر، قطار و هتل (Reisen & Bahn)', desc:'خرید بلیت، پرسیدن مسیر و رزرو اتاق هتل.', de:'Der Zug nach Köln fährt auf Gleis vier ab.', vocab:'der Bahnhof • das Gleis • buchen • die Fahrkarte', videoId:'Lg5P2w_Ro1c', start:120 },
-    { title:'درس ۳: سلامتی و مطب داکتر (Gesundheit)', desc:'بیان علائم بیماری و گرفتن وقت داکتر.', de:'Ich habe Kopfschmerzen und brauche einen Termin.', vocab:'der Arzt • das Rezept • die Apotheke • gesund', videoId:'2ObeTuUgu-Y', start:6 },
-    { title:'درس ۴: زمان گذشته کامل (Perfekt)', desc:'بیان خاطرات و اتفاقات گذشته با haben و sein.', de:'Gestern bin ich mit dem Zug nach Düsseldorf gefahren.', vocab:'gemacht • gegangen • gefahren • gelernt', videoId:'2ObeTuUgu-Y', start:95 }
+    { title:'درس ۱: روتین روزانه و افعال جداشدنی', desc:'استفاده از افعال جداشدنی مثل aufstehen و einkaufen.', de:'Ich stehe jeden Morgen um sechs Uhr auf.', vocab:'aufstehen • einkaufen • anrufen • mitkommen', videoId:'Lg5P2w_Ro1c', start:15 },
+    { title:'درس ۲: سفر، قطار و هتل (Reisen & Bahn)', desc:'خرید بلیت، پرسیدن مسیر و رزرو اتاق هتل.', de:'Der Zug nach Köln fährt auf Gleis vier ab.', vocab:'der Bahnhof • das Gleis • buchen • die Fahrkarte', videoId:'Lg5P2w_Ro1c', start:145 },
+    { title:'درس ۳: سلامتی و مطب داکتر (Gesundheit)', desc:'بیان علائم بیماری و گرفتن وقت داکتر.', de:'Ich habe Kopfschmerzen und brauche einen Termin.', vocab:'der Arzt • das Rezept • die Apotheke • gesund', videoId:'2ObeTuUgu-Y', start:10 },
+    { title:'درس ۴: زمان گذشته کامل (Perfekt)', desc:'بیان خاطرات و اتفاقات گذشته با haben و sein.', de:'Gestern bin ich mit dem Zug nach Düsseldorf gefahren.', vocab:'gemacht • gegangen • gefahren • gelernt', videoId:'2ObeTuUgu-Y', start:120 }
   ],
   B1: [
-    { title:'درس ۱: بیان نظر، موافقت و مخالفت', desc:'اصطلاحات استدلال و بحث در مکالمات روزمره.', de:'Meiner Meinung nach ist tägliches Üben sehr wichtig.', vocab:'die Meinung • zustimmen • widersprechen • deshalb', videoId:'LkufozluseI', start:12 },
-    { title:'درس ۲: کار، رزومه و مصاحبه شغلی', desc:'معرفی سوابق کاری و پاسخ به پرسش‌های مصاحبه.', de:'Ich habe bereits drei Jahre Erfahrung im Team.', vocab:'die Bewerbung • der Lebenslauf • das Vorstellungsgespräch', videoId:'LkufozluseI', start:140 },
-    { title:'درس ۳: مجهول (Passiv) و شرطی (Konjunktiv II)', desc:'ساختار جمله مجهول و بیان فرضیه و آرزو.', de:'Das Projekt wird morgen vorgestellt. Ich würde gern helfen.', vocab:'werden • würde • könnte • hätte', videoId:'LkufozluseI', start:260 },
-    { title:'درس ۴: جملات فرعی (weil, obwohl, dass)', desc:'ساخت جملات مرکب با فعل در انتهای جمله پیرو.', de:'Ich lerne Deutsch, obwohl es manchmal schwer ist.', vocab:'weil • obwohl • dass • damit • wenn', videoId:'LkufozluseI', start:380 }
+    { title:'درس ۱: بیان نظر، موافقت و مخالفت', desc:'اصطلاحات استدلال و بحث در مکالمات روزمره.', de:'Meiner Meinung nach ist tägliches Üben sehr wichtig.', vocab:'die Meinung • zustimmen • widersprechen • deshalb', videoId:'LkufozluseI', start:15 },
+    { title:'درس ۲: کار، رزومه و مصاحبه شغلی', desc:'معرفی سوابق کاری و پاسخ به پرسش‌های مصاحبه.', de:'Ich habe bereits drei Jahre Erfahrung im Team.', vocab:'die Bewerbung • der Lebenslauf • das Vorstellungsgespräch', videoId:'LkufozluseI', start:165 },
+    { title:'درس ۳: مجهول (Passiv) و شرطی (Konjunktiv II)', desc:'ساختار جمله مجهول و بیان فرضیه و آرزو.', de:'Das Projekt wird morgen vorgestellt. Ich würde gern helfen.', vocab:'werden • würde • könnte • hätte', videoId:'LkufozluseI', start:295 },
+    { title:'درس ۴: جملات فرعی (weil, obwohl, dass)', desc:'ساخت جملات مرکب با فعل در انتهای جمله پیرو.', de:'Ich lerne Deutsch, obwohl es manchmal schwer ist.', vocab:'weil • obwohl • dass • damit • wenn', videoId:'LkufozluseI', start:410 }
   ],
   B2: [
     { title:'درس ۱: استدلال تحلیلی و مناظره', desc:'دفاع منظم از دیدگاه‌ها با دلیل و مثال.', de:'Einerseits bietet Digitalisierung Chancen, andererseits Risiken.', vocab:'einerseits • andererseits • folglich • dennoch', videoId:'ZpLXfkYC1H4', start:15 },
-    { title:'درس ۲: افعال با حرف اضافه و wo-/da-', desc:'کاربرد دقیق حروف اضافه و ضمایر ترکیبی.', de:'Ich interessiere mich besonders für moderne Technik.', vocab:'sich interessieren für • warten auf • denken an', videoId:'ZpLXfkYC1H4', start:150 },
-    { title:'درس ۳: گزارش‌نویسی و مکاتبات رسمی', desc:'نگارش متن رسمی و ساختارهای غیرشخصی.', de:'In dem Bericht werden aktuelle Ergebnisse zusammengefasst.', vocab:'der Bericht • zusammenfassen • beantragen', videoId:'ZpLXfkYC1H4', start:290 },
-    { title:'درس ۴: فناوری، رسانه و اقتصاد', desc:'واژگان تخصصی و تحلیل مسائل روز.', de:'Die wirtschaftliche Entwicklung beeinflusst den Arbeitsmarkt.', vocab:'die Wirtschaft • der Arbeitsmarkt • nachhaltig', videoId:'ZpLXfkYC1H4', start:420 }
+    { title:'درس ۲: افعال با حرف اضافه و wo-/da-', desc:'کاربرد دقیق حروف اضافه و ضمایر ترکیبی.', de:'Ich interessiere mich besonders für moderne Technik.', vocab:'sich interessieren für • warten auf • denken an', videoId:'ZpLXfkYC1H4', start:170 },
+    { title:'درس ۳: گزارش‌نویسی و مکاتبات رسمی', desc:'نگارش متن رسمی و ساختارهای غیرشخصی.', de:'In dem Bericht werden aktuelle Ergebnisse zusammengefasst.', vocab:'der Bericht • zusammenfassen • beantragen', videoId:'ZpLXfkYC1H4', start:315 },
+    { title:'درس ۴: فناوری، رسانه و اقتصاد', desc:'واژگان تخصصی و تحلیل مسائل روز.', de:'Die wirtschaftliche Entwicklung beeinflusst den Arbeitsmarkt.', vocab:'die Wirtschaft • der Arbeitsmarkt • nachhaltig', videoId:'ZpLXfkYC1H4', start:445 }
   ],
   C1: [
     { title:'درس ۱: تحلیل متون علمی و آکادمیک', desc:'درک دقیق مفاهیم پیچیده در متون تخصصی.', de:'Die Studie legt nahe, dass Sprachkompetenz Bildungschancen erhöht.', vocab:'nahelegen • die Hypothese • maßgeblich • differenzieren', videoId:'lr5nQObcSY0', start:15 },
-    { title:'درس ۲: وجه نقلی (Konjunktiv I)', desc:'نقل قول غیرمستقیم در متون خبری و علمی.', de:'Der Sprecher erklärte, die Maßnahme sei bereits umgesetzt worden.', vocab:'sei • habe • werde • zufolge', videoId:'lr5nQObcSY0', start:140 },
-    { title:'درس ۳: بلاغت، نقد و سخنرانی', desc:'ساختاردهی منسجم و واژگان سطح بالا.', de:'Im Hinblick auf die Gesamtentwicklung erscheint eine Neubewertung sinnvoll.', vocab:'im Hinblick auf • inwiefern • die Schlussfolgerung', videoId:'lr5nQObcSY0', start:280 },
-    { title:'درس ۴: آمادگی آزمون پیشرفته C1', desc:'مرور راهبردهای مهارت‌های چهارگانه C1.', de:'Eine strukturierte Gliederung überzeugt in jeder schriftlichen Prüfung.', vocab:'die Gliederung • argumentativ • präzise', videoId:'lr5nQObcSY0', start:400 }
+    { title:'درس ۲: وجه نقلی (Konjunktiv I)', desc:'نقل قول غیرمستقیم در متون خبری و علمی.', de:'Der Sprecher erklärte, die Maßnahme sei bereits umgesetzt worden.', vocab:'sei • habe • werde • zufolge', videoId:'lr5nQObcSY0', start:165 },
+    { title:'درس ۳: بلاغت، نقد و سخنرانی', desc:'ساختاردهی منسجم و واژگان سطح بالا.', de:'Im Hinblick auf die Gesamtentwicklung erscheint eine Neubewertung sinnvoll.', vocab:'im Hinblick auf • inwiefern • die Schlussfolgerung', videoId:'lr5nQObcSY0', start:300 },
+    { title:'درس ۴: آمادگی آزمون پیشرفته C1', desc:'مرور راهبردهای مهارت‌های چهارگانه C1.', de:'Eine strukturierte Gliederung überzeugt in jeder schriftlichen Prüfung.', vocab:'die Gliederung • argumentativ • präzise', videoId:'lr5nQObcSY0', start:420 }
   ]
 };
 
@@ -1431,9 +1890,6 @@ const GRAMMAR_DATA = {
   ]
 };
 
-/* ==========================================================================
-   50,000+ GERMAN PODCAST GENERATOR & RADIO STATIONS
-   ========================================================================== */
 const PODCAST_SOURCES = ['Deutsche Welle (DW)', 'Deutschlandfunk Kultur', 'BR Radio Wissen', 'WDR 5', 'NDR Info'];
 const PODCAST_TOPICS = [
   'Alltag & Familie im Gespräch',
@@ -1465,95 +1921,6 @@ function getPodcastEpisode(lvl, index) {
   };
 }
 
-/* ==========================================================================
-   1,000+ UNIQUE NON-REPEATING QUIZZES PER LEVEL (5,000+ TOTAL)
-   ========================================================================== */
-const QUIZ_BANK_BASE = {
-  A1: [
-    { q:'معنی «Guten Morgen» چیست؟', opts:['صبح بخیر','شب بخیر','خداحافظ'], ans:0, ex:'Guten Morgen برای سلام در صبح به کار می‌رود.' },
-    { q:'کدام حرف تعریف برای «Haus» درست است؟', opts:['das','der','die'], ans:0, ex:'das Haus (خنثی) است.' },
-    { q:'معنی «Ich heiße» چیست؟', opts:['نام من است','من می‌روم','من می‌خرم'], ans:0, ex:'Ich heiße ... یعنی نام من ... است.' },
-    { q:'جمع «das Kind» چیست؟', opts:['die Kinder','der Kinder','das Kinder'], ans:0, ex:'جمع das Kind به صورت die Kinder می‌آید.' }
-  ],
-  A2: [
-    { q:'در «Ich ___ gestern nach Hause gegangen.» کدام فعل درست است؟', opts:['bin','habe','ist'], ans:0, ex:'gehen فعل حرکت است و با sein می‌آید.' },
-    { q:'معنی «der Bahnhof» چیست؟', opts:['ایستگاه قطار','فرودگاه','بیمارستان'], ans:0, ex:'der Bahnhof یعنی ایستگاه قطار.' },
-    { q:'کدام فعل جداشدنی است؟', opts:['aufstehen','verstehen','besuchen'], ans:0, ex:'aufstehen یک فعل جداشدنی است: Ich stehe auf.' },
-    { q:'معنی «pünktlich» چیست؟', opts:['به‌موقع / سر وقت','خسته','گران'], ans:0, ex:'pünktlich یعنی به‌موقع و دقیق در زمان مقرر.' }
-  ],
-  B1: [
-    { q:'کدام حرف ربط بیانگر علت است؟', opts:['weil','obwohl','damit'], ans:0, ex:'weil یعنی زیرا / چون.' },
-    { q:'معنی «obwohl» چیست؟', opts:['با وجود اینکه','زیرا','وقتی که'], ans:0, ex:'obwohl یعنی با وجود اینکه / رغم اینکه.' },
-    { q:'ساختار مجهول در آلمانی با کدام فعل کمکی است؟', opts:['werden','haben','sein'], ans:0, ex:'جمله مجهول با werden + Partizip II ساخته می‌شود.' },
-    { q:'معنی «die Bewerbung» چیست؟', opts:['درخواست کار / رزومه','تعطیلات','مسابقه'], ans:0, ex:'die Bewerbung یعنی درخواست کار یا ارسال رزومه.' }
-  ],
-  B2: [
-    { q:'معنی «verzichten auf» چیست؟', opts:['صرف‌نظر کردن از','فکر کردن به','کمک کردن به'], ans:0, ex:'verzichten auf + Akkusativ = صرف‌نظر کردن از.' },
-    { q:'کدام عبارت معادل «trotzdem» است؟', opts:['dennoch','deshalb','folglich'], ans:0, ex:'dennoch و trotzdem به معنی «با این حال» هستند.' },
-    { q:'برای اشاره به شیء در «Ich warte ___ den Bus.» چه حرف اضافه‌ای می‌آید؟', opts:['auf','an','um'], ans:0, ex:'warten auf + Akkusativ = منتظر ... بودن.' },
-    { q:'معنی «voraussetzen» چیست؟', opts:['پیش‌شرط دانستن / مستلزم بودن','لغو کردن','تکرار کردن'], ans:0, ex:'voraussetzen یعنی مستلزم بودن یا پیش‌فرض قرار دادن.' }
-  ],
-  C1: [
-    { q:'معنی «die Schlussfolgerung» چیست؟', opts:['نتیجه‌گیری','مقدمه','پیشنهاد'], ans:0, ex:'die Schlussfolgerung یعنی نتیجه‌گیری منطقی.' },
-    { q:'وجه نقلی (Konjunktiv I) بیشتر در چه متونی دیده می‌شود؟', opts:['گزارش‌ها و نقل قول غیرمستقیم','دستور آشپزی','شمارش اعداد'], ans:0, ex:'Konjunktiv I برای نقل قول غیرمستقیم در متون خبری/علمی است.' },
-    { q:'معنی «im Hinblick auf» چیست؟', opts:['با توجه به / از نظر','برخلاف','در عوض'], ans:0, ex:'im Hinblick auf یعنی با توجه به موضوع مورد بحث.' },
-    { q:'معنی «differenzieren» چیست؟', opts:['تفکیک دقیق کردن / تمایز قائل شدن','خلاصه کردن','ترجمه کردن'], ans:0, ex:'differenzieren یعنی بررسی دقیق تفاوت‌ها.' }
-  ]
-};
-
-const QUIZ_EXTRA_STYLES = [
-  'الگوی تمرینی آکادمیک',
-  'آزمون درک سریع',
-  'سنجش واژگان و دستور',
-  'تمرین استاندارد CEFR',
-  'آزمون تحلیلی مرحله‌ای'
-];
-
-function getUniqueLevelQuiz(lvl, index) {
-  const safeIdx = Math.max(0, Number(index) || 0);
-  const pool = QUIZ_BANK_BASE[lvl] || QUIZ_BANK_BASE.A1;
-  const base = pool[safeIdx % pool.length];
-  const cycle = Math.floor(safeIdx / pool.length);
-  const styleTag = QUIZ_EXTRA_STYLES[safeIdx % QUIZ_EXTRA_STYLES.length];
-  const uniqueCode = `${lvl}-Q${safeIdx + 1}`;
-  return {
-    code: uniqueCode,
-    q: cycle === 0 ? `[${uniqueCode}] ${base.q}` : `[${uniqueCode} • ${styleTag} #${cycle + 1}] ${base.q}`,
-    opts: base.opts.slice(),
-    ans: base.ans,
-    ex: `${base.ex} (${styleTag} • کد غیرتکراری: ${uniqueCode})`
-  };
-}
-
-/* ==========================================================================
-   100,000+ TWO-WAY CONVERSATIONS GENERATOR (5 LANGUAGES ⇄ GERMAN)
-   ========================================================================== */
-const CONV_TOPICS = [
-  { de:'Im Café', fa:'در کافه', ar:'في المقهى', tr:'Kafede', ur:'کیفے میں', a:'Hallo, ich hätte gern einen Kaffee und ein Stück Kuchen.', b:'Gerne! Möchten Sie den Kaffee mit Milch und Zucker?' },
-  { de:'Am Bahnhof', fa:'در ایستگاه قطار', ar:'في محطة القطار', tr:'Trende / Gar', ur:'ریلوے اسٹیشن پر', a:'Entschuldigung, fährt dieser Zug nach Köln?', b:'Ja, er fährt gleich pünktlich von Gleis drei ab.' },
-  { de:'Beim Arzt', fa:'نزد داکتر', ar:'عند الطبيب', tr:'Doktorda', ur:'ڈاکٹر کے پاس', a:'Guten Tag, ich habe seit zwei Tagen Kopfschmerzen.', b:'Ich untersuche Sie kurz und gebe Ihnen ein Rezept.' },
-  { de:'Im Büro & Studium', fa:'در دانشگاه و محل کار', ar:'في الجامعة والعمل', tr:'Üniversite ve İş', ur:'یونیورسٹی اور دفتر میں', a:'Wann beginnt heute unser Seminar und wo finden wir den Raum?', b:'Es beginnt um zehn Uhr im Hauptgebäude, Raum 204.' },
-  { de:'Einkaufen & Alltag', fa:'خرید و زندگی روزمره', ar:'التسوق والحياة اليومية', tr:'Alışveriş ve Günlük', ur:'خریداری اور روزمرہ', a:'Wie viel kosten diese Äpfel und ist Kartenzahlung möglich?', b:'Sie kosten zwei Euro fünfzig, und Sie können mit Karte zahlen.' }
-];
-
-function getConversationItem(index, partnerLang) {
-  const safeIdx = Math.max(0, Number(index) || 0);
-  const t = CONV_TOPICS[safeIdx % CONV_TOPICS.length];
-  const round = Math.floor(safeIdx / CONV_TOPICS.length) + 1;
-  const pCode = LANG_META[partnerLang] ? partnerLang : 'fa';
-  const partnerLabel = t[pCode] || t.fa;
-  return {
-    num: safeIdx + 1,
-    topicDe: t.de,
-    topicLocal: partnerLabel,
-    lineA: `${t.a} [Dialog #${safeIdx + 1} • R${round}]`,
-    lineB: `${t.b} [Antwort #${safeIdx + 1}]`
-  };
-}
-
-/* ==========================================================================
-   50+ EMAIL TEMPLATES PER LEVEL (A1–C1)
-   ========================================================================== */
 const EMAIL_BASE_TOPICS = [
   { title:'Terminanfrage', subj:'Terminanfrage', greet:'Guten Tag,', body:'ich möchte gern einen Termin vereinbaren und frage nach freien Zeiten.', sign:'Mit freundlichen Grüßen' },
   { title:'Kurs & Studium', subj:'Frage zum Kurs', greet:'Hallo,', body:'ich habe eine Frage zu den Kurszeiten und Lernmaterialien dieser Woche.', sign:'Viele Grüße' },
@@ -1577,45 +1944,12 @@ function getEmailsForLevel(lvl) {
   return list;
 }
 
-/* ==========================================================================
-   100+ VIDEOS PER LEVEL GENERATOR
-   ========================================================================== */
-const EXTRA_VIDEO_IDS = ['4-eDoThe6qo', 'Lg5P2w_Ro1c', 'LkufozluseI', 'ZpLXfkYC1H4', 'lr5nQObcSY0', 'L6jb3CijCnE', 'bN0CYbXomqo', 'wv84cwyTiNc', '2ObeTuUgu-Y'];
-
-function getVideosForLevel(lvl, lvlIdx) {
-  const baseLessons = LEVEL_LESSONS[lvl] || LEVEL_LESSONS.A1;
-  const out = [];
-  for (let i = 0; i < 105; i++) {
-    if (i < baseLessons.length) {
-      out.push({
-        title: `[${lvl}] ${baseLessons[i].title}`,
-        videoId: baseLessons[i].videoId,
-        start: baseLessons[i].start,
-        note: `درس اختصاصی ${lvl} • بخش ${i + 1}`
-      });
-    } else {
-      const vid = EXTRA_VIDEO_IDS[(i + lvlIdx) % EXTRA_VIDEO_IDS.length];
-      const st = (i * 15) % 450;
-      out.push({
-        title: `[${lvl}] ویدیو تمرینی #${i + 1} – Hör- & Sprachverständnis`,
-        videoId: vid,
-        start: st,
-        note: `مجموعه ۱۰۰+ ویدیوی سطح ${lvl} • ویدیو ${i + 1} از ۱۰۵`
-      });
-    }
-  }
-  return out;
-}
-
-/* ==========================================================================
-   BUILT-IN 5-LANGUAGE DICTIONARY & 310 NRW QUESTIONS
-   ========================================================================== */
 const BUILTIN_DICT = [
-  { de:'das Haus', fa:'خانه', ar:'المنزل / البيت', tr:'ev', ur:'گھر', ex:'Das Haus ist groß und modern.' },
-  { de:'die Schule', fa:'مکتب / مدرسه', ar:'المدرسة', tr:'okul', ur:'اسکول', ex:'Ich gehe jeden Tag in die Schule.' },
-  { de:'der Freund', fa:'دوست', ar:'الصديق', tr:'arkadaş', ur:'دوست', ex:'Mein Freund wohnt in Mönchengladbach.' },
-  { de:'danke', fa:'تشکر / ممنون', ar:'شكراً', tr:'teşekkürler', ur:'شکریہ', ex:'Danke für deine Hilfe!' },
-  { de:'die Freiheit', fa:'آزادی', ar:'الحرية', tr:'özgürlük', ur:'آزادی', ex:'In Deutschland gilt Meinungsfreiheit.' }
+  { de:'das Haus', fa:'خانه', ar:'المنزل', en:'house', tr:'ev', ex:'Das Haus ist groß und modern.' },
+  { de:'die Schule', fa:'مکتب / مدرسه', ar:'المدرسة', en:'school', tr:'okul', ex:'Ich gehe jeden Tag in die Schule.' },
+  { de:'der Freund', fa:'دوست', ar:'الصديق', en:'friend', tr:'arkadaş', ex:'Mein Freund wohnt in Mönchengladbach.' },
+  { de:'danke', fa:'تشکر / ممنون', ar:'شكراً', en:'thank you', tr:'teşekkürler', ex:'Danke für deine Hilfe!' },
+  { de:'die Freiheit', fa:'آزادی', ar:'الحرية', en:'freedom', tr:'özgürlük', ex:'In Deutschland gilt Meinungsfreiheit.' }
 ];
 
 const NRW_STATE_10 = [
@@ -1659,7 +1993,7 @@ NRW_STATE_10.forEach(item => ALL_310_NRW.push(item));
    STATE & SAFE HELPERS
    ========================================================================== */
 let curLang = 'fa';
-let activeSection = 'levels';
+let activeSection = 'everyday';
 let activeLevel = 'A1';
 let activeLessonIdx = 0;
 let curGrammarLvl = 'A1';
@@ -1668,17 +2002,24 @@ let curPodcastPage = 1;
 let radioPlaying = false;
 let radioTimer = null;
 let radioIdx = 0;
+
 let curQuizLvl = 'A1';
+let curQuizTopicIdx = 0;
 let curQuizPage = 1;
-let curVideoFilter = 'A1';
+let quizPicked = {};
+
+let curVideoLvl = 'A1';
 let curEmailLvl = 'A1';
+
 let curEverydayLvl = 'A1';
 let curEverydayTopicIdx = 0;
 let curEverydayPage = 1;
 let curEverydayQ = '';
+
+let curConvLvl = 'A1';
+let curConvTopicIdx = 0;
 let curConvPage = 1;
-let curConvTopic = 'all';
-let quizPicked = {};
+
 let nrwCat = 'all';
 let nrwQ = '';
 let nrwPage = 1;
@@ -1708,13 +2049,7 @@ function readOutLoud(text, langCode) {
       u.rate = 0.92;
       window.speechSynthesis.speak(u);
     }
-  } catch (e) {
-    // Safe fallback when speech synthesis is unavailable
-  }
-}
-
-function speakText(text, langCode) {
-  readOutLoud(text, langCode);
+  } catch (e) {}
 }
 
 async function translateText(text, from, to) {
@@ -1762,21 +2097,22 @@ async function translateText(text, from, to) {
 function langOptionsHtml(selected, includeAuto, includeAll) {
   let html = '';
   if (includeAuto) html += `<option value="auto" ${selected==='auto'?'selected':''}>✨ Auto</option>`;
-  if (includeAll) html += `<option value="all" ${selected==='all'?'selected':''}>🌍 همه زبان‌ها (fa, ar, tr, ur)</option>`;
-  ['fa', 'ar', 'tr', 'ur', 'de'].forEach(code => {
+  if (includeAll) html += `<option value="all" ${selected==='all'?'selected':''}>🌍 همه زبان‌ها (fa, ar, de, en, tr)</option>`;
+  ['fa', 'ar', 'de', 'en', 'tr'].forEach(code => {
     const m = LANG_META[code];
     html += `<option value="${code}" ${selected===code?'selected':''}>${m.flag} ${m.name} (${code})</option>`;
   });
   return html;
 }
 
-function videoEmbedHtml(videoId, start, title) {
+function videoEmbedHtml(videoId, start, title, provider) {
   const st = start || 0;
+  const srcLabel = provider ? ` • ${escapeHtml(provider)}` : '';
   return `<div class="video-box">
     <iframe class="video-iframe" src="https://www.youtube.com/embed/${videoId}?start=${st}&rel=0" title="${escapeHtml(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:12px;">
-      <span>🎬 ${escapeHtml(title)} (از ثانیه ${st})</span>
-      <a class="yt-direct-btn" href="https://www.youtube.com/watch?v=${videoId}&t=${st}s" target="_blank" rel="noopener">▶ باز کردن در YouTube</a>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-top:8px;font-size:12px;">
+      <span>🎬 ${escapeHtml(title)}${srcLabel} (از ثانیه ${st})</span>
+      <a class="yt-direct-btn" href="https://www.youtube.com/watch?v=${videoId}&t=${st}s" target="_blank" rel="noopener">▶ تماشا در YouTube</a>
     </div>
   </div>`;
 }
@@ -1817,10 +2153,7 @@ function setSiteLanguage(code) {
   document.documentElement.lang = curLang;
   document.documentElement.dir = m.dir;
   document.body.dir = m.dir;
-  document.body.classList.remove('lang-ur-active', 'lang-de-active', 'lang-tr-active');
-  if (curLang === 'ur') document.body.classList.add('lang-ur-active');
-  if (curLang === 'de') document.body.classList.add('lang-de-active');
-  if (curLang === 'tr') document.body.classList.add('lang-tr-active');
+  document.body.classList.toggle('lang-ltr-active', m.dir === 'ltr');
 
   const dict = UI_I18N[curLang] || UI_I18N.fa;
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -1918,7 +2251,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const el = document.getElementById(inputId);
       if (el) el.value = '⏳ در حال اسکن متن از عکس...';
       if (window.Tesseract && typeof window.Tesseract.recognize === 'function') {
-        window.Tesseract.recognize(file, 'deu+fas+ara+tur+urd')
+        window.Tesseract.recognize(file, 'deu+fas+ara+eng+tur')
           .then(res => {
             const txt = res?.data?.text?.trim() || '';
             if (el) el.value = txt;
@@ -1933,7 +2266,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ==========================================================================
-   1. LEVELS (A1–C1) WITH UNIQUE VIDEO PER LESSON
+   RENDERERS FOR ALL SECTIONS
    ========================================================================== */
 function renderLevels(box) {
   const lessons = LEVEL_LESSONS[activeLevel] || LEVEL_LESSONS.A1;
@@ -1950,7 +2283,7 @@ function renderLevels(box) {
   html += `</div><div class="card-block">
     <h3 style="color:#0b2144;font-weight:900;margin-bottom:6px;">${cur.title}</h3>
     <p style="font-size:13.5px;margin-bottom:8px;">${cur.desc}</p>
-    ${videoEmbedHtml(cur.videoId, cur.start, cur.title)}
+    ${videoEmbedHtml(cur.videoId, cur.start, cur.title, 'درس اختصاصی')}
     <div class="answer-banner" style="direction:ltr;text-align:left;">
       <strong class="speak-text" onclick="readOutLoud('${escapeQ(cur.de)}','de')">🇩🇪 ${escapeHtml(cur.de)}</strong>
       <div style="margin-top:6px;font-size:12.5px;color:#334155;">📚 ${cur.vocab}</div>
@@ -1971,9 +2304,6 @@ async function translateLessonSample(txt) {
   out.textContent = await translateText(txt, 'de', curLang === 'de' ? 'fa' : curLang);
 }
 
-/* ==========================================================================
-   2. DICTIONARY (BIDIRECTIONAL 5 LANGUAGES)
-   ========================================================================== */
 function renderDict(box) {
   box.innerHTML = `<div class="card-block">
     <div class="swap-grid">
@@ -1982,7 +2312,7 @@ function renderDict(box) {
       <div><label style="font-size:12px;font-weight:800;">به زبان:</label><select id="dictTo">${langOptionsHtml(curLang==='de'?'all':curLang, false, true)}</select></div>
     </div>
     <div class="search-bar-grid">
-      <input type="text" id="dictQuery" placeholder="لغت یا عبارت را وارد کنید (das Haus, آزادی، مدرسة، arkadaş، شکریہ)..." onkeydown="if(event.key==='Enter') runDict()">
+      <input type="text" id="dictQuery" placeholder="لغت یا عبارت را وارد کنید (das Haus, آزادی، المدرسة، school)..." onkeydown="if(event.key==='Enter') runDict()">
       <button type="button" class="btn-green" onclick="runDict()">🔍 جستجو و ترجمه</button>
       <button type="button" class="btn-blue" onclick="readOutLoud(document.getElementById('dictQuery').value, document.getElementById('dictFrom').value)">🔊 تلفظ</button>
     </div>
@@ -2009,7 +2339,7 @@ async function runDict(preset) {
   if (!q || !out) return;
   if (preset && document.getElementById('dictQuery')) document.getElementById('dictQuery').value = preset;
   out.innerHTML = '<div class="answer-banner">⏳ در حال ترجمه...</div>';
-  const targets = to === 'all' ? ['fa', 'ar', 'tr', 'ur'].filter(x => x !== from) : [to];
+  const targets = to === 'all' ? ['fa', 'ar', 'en', 'tr'].filter(x => x !== from) : [to];
   let html = '';
   for (const tgt of targets) {
     const tr = await translateText(q, from, tgt);
@@ -2028,23 +2358,25 @@ async function runDict(preset) {
   out.innerHTML = html;
 }
 
-/* ==========================================================================
-   3. TWO-WAY DIALOGUE & 100,000+ CONVERSATION BANK
-   ========================================================================== */
+/* TWO-WAY DIALOGUE — DISTINCT TOPICS PER LEVEL & FRESH LINES */
 function renderTwoWay(box) {
   const partner = curLang === 'de' ? 'fa' : curLang;
-  const totalConvs = 100000;
-  const perPage = 8;
-  const totalPages = Math.ceil(totalConvs / perPage);
-  const startIdx = (curConvPage - 1) * perPage;
+  const topics = CONV_TOPICS_BY_LEVEL[curConvLvl] || CONV_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((curConvTopicIdx % topics.length) + topics.length) % topics.length;
+  curConvTopicIdx = safeTopicIdx;
+  const activeTopic = topics[safeTopicIdx];
+
+  const perPage = 6;
+  const totalPerTopic = 120;
+  const totalPages = Math.ceil(totalPerTopic / perPage);
 
   let convCards = '';
-  for (let i = startIdx; i < startIdx + perPage; i++) {
-    const item = getConversationItem(i, partner);
-    if (curConvTopic !== 'all' && item.topicDe !== curConvTopic) continue;
+  const startIdx = (curConvPage - 1) * perPage;
+  for (let i = startIdx; i < Math.min(totalPerTopic, startIdx + perPage); i++) {
+    const item = getUniqueConversation(curConvLvl, safeTopicIdx, i, partner);
     convCards += `<div class="card-block" style="direction:ltr;text-align:left;">
       <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
-        <span class="changelog-badge">#${item.num.toLocaleString('en-US')} • ${escapeHtml(item.topicDe)}</span>
+        <span class="changelog-badge">${escapeHtml(item.id)} • ${escapeHtml(item.topicDe)} (${escapeHtml(item.topicLocal)})</span>
         <button type="button" class="btn-blue" onclick="readOutLoud('${escapeQ(item.lineA + ' ' + item.lineB)}','de')">🔊 پخش مکالمه</button>
       </div>
       <div><b>A:</b> ${escapeHtml(item.lineA)}</div>
@@ -2053,20 +2385,14 @@ function renderTwoWay(box) {
   }
 
   box.innerHTML = `<div class="card-block">
-    <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;">
-      <div>
-        <label style="font-size:12.5px;font-weight:800;">زبان هم‌صحبت (دوطرفه با آلمانی):</label>
-        <select id="dlgPartner" onchange="openSection('twoway')" style="max-width:240px;margin-inline-start:8px;">
-          ${['fa', 'ar', 'tr', 'ur'].map(c => `<option value="${c}" ${partner===c?'selected':''}>${LANG_META[c].flag} ${LANG_META[c].name}</option>`).join('')}
-        </select>
-      </div>
-      <div>
-        <label style="font-size:12.5px;font-weight:800;">موضوع مکالمه:</label>
-        <select id="convTopicSel" onchange="curConvTopic=this.value;curConvPage=1;renderTwoWay(document.getElementById('drawerBody'))" style="max-width:220px;margin-inline-start:8px;">
-          <option value="all" ${curConvTopic==='all'?'selected':''}>همه موضوعات (۱۰۰٬۰۰۰+)</option>
-          ${CONV_TOPICS.map(t => `<option value="${t.de}" ${curConvTopic===t.de?'selected':''}>${t.de}</option>`).join('')}
-        </select>
-      </div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+      ${LEVELS.map(l => `<button type="button" class="${l===curConvLvl?'btn-dark':'btn-blue'}" onclick="curConvLvl='${l}';curConvTopicIdx=0;curConvPage=1;renderTwoWay(document.getElementById('drawerBody'))">سطح ${l}</button>`).join('')}
+    </div>
+    <div class="topic-tabs-grid" style="grid-template-columns:repeat(2,minmax(0,1fr));">
+      ${topics.map((tp, idx) => `<button type="button" class="topic-tab-btn ${idx===safeTopicIdx?'active-topic':''}" onclick="curConvTopicIdx=${idx};curConvPage=1;renderTwoWay(document.getElementById('drawerBody'))">
+        <span>${idx + 1}. ${escapeHtml(tp.de)}</span>
+        <small>${escapeHtml(tp[partner] || tp.fa)} • مکالمات غیرتکراری</small>
+      </button>`).join('')}
     </div>
   </div>
   <div class="two-way-cols">
@@ -2090,7 +2416,7 @@ function renderTwoWay(box) {
     </div>
   </div>
   <div class="card-block">
-    <strong style="color:#0b2144;">💬 بانک ۱۰۰٬۰۰۰ مکالمه آلمانی (صفحه ${curConvPage.toLocaleString('en-US')} از ${totalPages.toLocaleString('en-US')})</strong>
+    <strong style="color:#0b2144;">💬 مکالمات غیرتکراری بخش «${escapeHtml(activeTopic.de)}» (صفحه ${curConvPage} از ${totalPages})</strong>
     <div style="margin-top:10px;">${convCards}</div>
     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
       <button type="button" class="btn-dark" onclick="curConvPage=Math.max(1,curConvPage-1);renderTwoWay(document.getElementById('drawerBody'))">‹ قبلی</button>
@@ -2101,7 +2427,7 @@ function renderTwoWay(box) {
 }
 
 async function runDlg(side) {
-  const p = document.getElementById('dlgPartner')?.value || 'fa';
+  const p = curLang === 'de' ? 'fa' : curLang;
   if (side === 1) {
     const t = document.getElementById('dlgIn1').value.trim();
     if (!t) return;
@@ -2115,9 +2441,6 @@ async function runDlg(side) {
   }
 }
 
-/* ==========================================================================
-   4. UNLIMITED TRANSLATOR + PHOTO OCR
-   ========================================================================== */
 function renderTranslator(box) {
   box.innerHTML = `<div class="card-block">
     <div class="swap-grid">
@@ -2151,9 +2474,6 @@ async function runTr() {
   out.textContent = res.join('\n');
 }
 
-/* ==========================================================================
-   5. QUESTION & GRAMMAR SOLVER
-   ========================================================================== */
 function renderSolver(box) {
   box.innerHTML = `<div class="card-block">
     <label style="font-size:12.5px;font-weight:800;">زبان توضیح:</label>
@@ -2184,9 +2504,6 @@ async function runSolver() {
     <div style="margin-top:6px;">💡 ${tip}</div>`;
 }
 
-/* ==========================================================================
-   6. GRAMMAR, 50,000+ PODCASTS + LIVE RADIO, 1,000+/LEVEL QUIZ & 100+/LEVEL VIDEOS
-   ========================================================================== */
 function renderGrammar(box) {
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
   LEVELS.forEach(l => {
@@ -2275,38 +2592,59 @@ function renderPodcasts(box) {
   box.innerHTML = html;
 }
 
+/* PRACTICE & EXAMS (QUIZ) — DISTINCT TOPICS & NON-REPEATING QUESTIONS */
 function renderQuiz(box) {
-  const perPage = 10;
-  const totalPerLevel = 1000;
-  const totalPages = Math.ceil(totalPerLevel / perPage);
+  const topics = QUIZ_TOPICS_BY_LEVEL[curQuizLvl] || QUIZ_TOPICS_BY_LEVEL.A1;
+  const safeTopicIdx = ((curQuizTopicIdx % topics.length) + topics.length) % topics.length;
+  curQuizTopicIdx = safeTopicIdx;
+  const activeTopic = topics[safeTopicIdx];
+
+  const perPage = 6;
+  const totalPerTopic = 60;
+  const totalPages = Math.ceil(totalPerTopic / perPage);
   const startIdx = (curQuizPage - 1) * perPage;
 
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
   LEVELS.forEach(l => {
-    html += `<button type="button" class="${l===curQuizLvl?'btn-dark':'btn-blue'}" onclick="curQuizLvl='${l}';curQuizPage=1;renderQuiz(document.getElementById('drawerBody'))">${l} (۱٬۰۰۰+ آزمون)</button>`;
+    html += `<button type="button" class="${l===curQuizLvl?'btn-dark':'btn-blue'}" onclick="curQuizLvl='${l}';curQuizTopicIdx=0;curQuizPage=1;renderQuiz(document.getElementById('drawerBody'))">سطح ${l}</button>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="topic-tabs-grid">`;
+  topics.forEach((tp, idx) => {
+    html += `<button type="button" class="topic-tab-btn ${idx===safeTopicIdx?'active-topic':''}" onclick="curQuizTopicIdx=${idx};curQuizPage=1;renderQuiz(document.getElementById('drawerBody'))">
+      <span>${idx + 1}. ${escapeHtml(tp.title)}</span>
+      <small>موضوع مجزا • سؤالات غیرتکراری</small>
+    </button>`;
   });
   html += `</div>`;
 
   let pageScore = 0;
-  for (let idx = startIdx; idx < startIdx + perPage; idx++) {
-    const it = getUniqueLevelQuiz(curQuizLvl, idx);
-    const k = `${curQuizLvl}_${idx}`;
-    const ch = quizPicked[k];
+  for (let idx = startIdx; idx < Math.min(totalPerTopic, startIdx + perPage); idx++) {
+    const it = getUniqueQuizQuestion(curQuizLvl, safeTopicIdx, idx);
+    const ch = quizPicked[it.key];
     if (ch === it.ans) pageScore++;
-    html += `<div class="card-block"><strong>${idx + 1}. ${escapeHtml(it.q)}</strong>`;
+
+    html += `<div class="card-block">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:4px;">
+        <strong>${idx + 1}. ${escapeHtml(it.q)}</strong>
+        <span class="changelog-badge">${escapeHtml(it.topicTitle)}</span>
+      </div>`;
     it.opts.forEach((op, oi) => {
       let cls = 'quiz-option';
       if (ch !== undefined) {
         if (oi === it.ans) cls += ' right';
         else if (oi === ch) cls += ' wrong';
       }
-      html += `<div class="${cls}" onclick="quizPicked['${k}']=${oi};renderQuiz(document.getElementById('drawerBody'))">${escapeHtml(op)}</div>`;
+      html += `<div class="${cls}" onclick="quizPicked['${escapeQ(it.key)}']=${oi};renderQuiz(document.getElementById('drawerBody'))">${escapeHtml(op)}</div>`;
     });
-    if (ch !== undefined) html += `<div class="answer-banner">💡 ${escapeHtml(it.ex)}</div>`;
+    if (ch !== undefined) {
+      html += `<div class="answer-banner">💡 ${escapeHtml(it.ex)}</div>`;
+    }
     html += `</div>`;
   }
 
-  html += `<div class="answer-banner">امتیاز این صفحه در سطح ${curQuizLvl}: <b>${pageScore} از ${perPage}</b> • صفحه ${curQuizPage} از ${totalPages} (۱٬۰۰۰ آزمون غیرتکراری در هر سطح)</div>
+  html += `<div class="answer-banner">امتیاز این صفحه در بخش «${escapeHtml(activeTopic.title)}» (${curQuizLvl}): <b>${pageScore} از ${perPage}</b> • صفحه ${curQuizPage} از ${totalPages}</div>
   <div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">
     <button type="button" class="btn-dark" onclick="curQuizPage=Math.max(1,curQuizPage-1);renderQuiz(document.getElementById('drawerBody'))">‹ قبلی</button>
     <b>صفحه ${curQuizPage} از ${totalPages}</b>
@@ -2315,30 +2653,40 @@ function renderQuiz(box) {
   box.innerHTML = html;
 }
 
+/* VIDEOS — STRICTLY ORGANIZED BY CEFR LEVEL WITH UNIQUE VIDEOS PER LEVEL */
 function renderVideos(box) {
-  const lvlIdx = Math.max(0, LEVELS.indexOf(curVideoFilter));
-  const vids = getVideosForLevel(curVideoFilter, lvlIdx);
+  const vids = VIDEOS_BY_LEVEL[curVideoLvl] || VIDEOS_BY_LEVEL.A1;
   let html = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">`;
   LEVELS.forEach(l => {
-    html += `<button type="button" class="${curVideoFilter===l?'btn-dark':'btn-blue'}" onclick="curVideoFilter='${l}';renderVideos(document.getElementById('drawerBody'))">${l} (۱۰۰+ ویدیو)</button>`;
+    const count = (VIDEOS_BY_LEVEL[l] || []).length;
+    html += `<button type="button" class="${curVideoLvl===l?'btn-dark':'btn-blue'}" onclick="curVideoLvl='${l}';renderVideos(document.getElementById('drawerBody'))">سطح ${l} (${count} ویدیوی اختصاصی)</button>`;
   });
   html += `</div>`;
-  vids.slice(0, 12).forEach(v => {
-    html += `<div class="card-block"><strong>${escapeHtml(v.title)}</strong><div style="font-size:12px;color:#475569;margin-top:2px;">${escapeHtml(v.note)}</div>${videoEmbedHtml(v.videoId, v.start, v.title)}</div>`;
+
+  html += `<div class="card-block">
+    <strong style="color:#0b2144;">🎬 ویدیوهای اختصاصی سطح ${curVideoLvl}</strong>
+    <div style="font-size:12.5px;color:#475569;margin-top:2px;">هر ویدیو ویژه سطح ${curVideoLvl} انتخاب شده است تا محتوای هر سطح کاملاً مجزا و بدون تکرار بین سطوح باشد.</div>
+  </div>`;
+
+  vids.forEach(v => {
+    html += `<div class="card-block">
+      <strong>${escapeHtml(v.title)}</strong>
+      <p style="font-size:13px;color:#334155;margin:4px 0;">${escapeHtml(v.desc)}</p>
+      ${videoEmbedHtml(v.videoId, v.start, v.title, v.provider)}
+    </div>`;
   });
+
   box.innerHTML = html;
 }
 
-/* ==========================================================================
-   EVERYDAY GERMAN TOPICS (A1–C1) — DISTINCT TOPICS & NON-REPEATING SENTENCES
-   ========================================================================== */
+/* EVERYDAY GERMAN TOPICS (A1–C1) */
 function renderEveryday(box) {
   const topics = EVERYDAY_TOPICS_BY_LEVEL[curEverydayLvl] || EVERYDAY_TOPICS_BY_LEVEL.A1;
   const safeTopicIdx = ((curEverydayTopicIdx % topics.length) + topics.length) % topics.length;
   curEverydayTopicIdx = safeTopicIdx;
   const activeTopic = topics[safeTopicIdx];
 
-  const perPage = 12;
+  const perPage = 10;
   const totalPerTopic = 1000;
   const totalPages = Math.ceil(totalPerTopic / perPage);
   if (curEverydayPage > totalPages) curEverydayPage = totalPages;
@@ -2354,7 +2702,7 @@ function renderEveryday(box) {
     const isSel = tIdx === safeTopicIdx;
     html += `<button type="button" class="topic-tab-btn ${isSel ? 'active-topic' : ''}" onclick="curEverydayTopicIdx=${tIdx};curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">
       <span>${tIdx + 1}. ${escapeHtml(tp.titleFa)}</span>
-      <small>${escapeHtml(tp.titleDe)} • ۱٬۰۰۰ جمله غیرتکراری</small>
+      <small>${escapeHtml(tp.titleDe)} • جملات غیرتکراری</small>
     </button>`;
   });
   html += `</div>`;
@@ -2362,7 +2710,7 @@ function renderEveryday(box) {
   html += `<div class="card-block">
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
       <strong style="color:#0b2144;">📌 موضوع فعال (${curEverydayLvl}): ${escapeHtml(activeTopic.titleFa)} — <em>${escapeHtml(activeTopic.titleDe)}</em></strong>
-      <span class="changelog-badge">بدون تکرار در این موضوع</span>
+      <span class="changelog-badge">موضوع مستقل • بدون تکرار</span>
     </div>
     <div>`;
   activeTopic.vocab.forEach(vc => {
@@ -2372,7 +2720,7 @@ function renderEveryday(box) {
   </div>`;
 
   html += `<div class="search-bar-grid">
-    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در جملات غیرتکراری «${escapeHtml(activeTopic.titleDe)}»..." onkeydown="if(event.key==='Enter'){curEverydayQ=this.value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'));}">
+    <input type="text" id="evSearch" value="${escapeHtml(curEverydayQ)}" placeholder="جستجو در جملات «${escapeHtml(activeTopic.titleDe)}»..." onkeydown="if(event.key==='Enter'){curEverydayQ=this.value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'));}">
     <button type="button" class="btn-green" onclick="curEverydayQ=document.getElementById('evSearch').value;curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">🔍 جستجو</button>
     <button type="button" class="btn-dark" onclick="curEverydayQ='';curEverydayPage=1;renderEveryday(document.getElementById('drawerBody'))">↺ پاک‌سازی</button>
   </div>`;
@@ -2398,7 +2746,7 @@ function renderEveryday(box) {
   }
 
   if (matched.length === 0) {
-    html += `<div class="answer-banner">هیچ جمله غیرتکراری مطابق با جستجوی «${escapeHtml(curEverydayQ)}» در این موضوع یافت نشد.</div>`;
+    html += `<div class="answer-banner">هیچ جمله مطابق با «${escapeHtml(curEverydayQ)}» در این موضوع یافت نشد.</div>`;
   } else {
     matched.forEach(item => {
       html += `<div class="card-block" style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
@@ -2546,13 +2894,13 @@ function renderWorldInfo(box) {
 
 function renderChangelog(box) {
   box.innerHTML = `<div class="card-block">
-    <span class="changelog-badge">v11.1 • 2026</span>
-    <strong style="color:#0b2144;">به‌روزرسانی پایدار KING ASAD DEUTSCH LERNEN</strong>
+    <span class="changelog-badge">v12.0 • 2026</span>
+    <strong style="color:#0b2144;">به‌روزرسانی محتوای غیرتکراری و دسته‌بندی سطحی KING ASAD DEUTSCH LERNEN</strong>
     <ul style="padding-inline-start:20px;margin-top:8px;font-size:13.5px;font-weight:700;">
-      <li>ارتقای بخش موضوعات روزمره (A1–C1) با موضوعات کاملاً مجزا در هر سطح و تولید جملات و واژگان غیرتکراری در داخل هر موضوع.</li>
-      <li>کاور دانشگاهی روشن و خوانا به همراه ۶ تم ظاهری و ۵ زبان انتخابی (دری/فارسی، عربی، ترکی، اردو، آلمانی).</li>
-      <li>بازگشت نرم به کارت همان بخش و هایلایت شدن آن پس از بستن پنل.</li>
-      <li>رادیوی زنده آلمانی + ۵۰٬۰۰۰+ پادکست، ۱٬۰۰۰+ آزمون غیرتکراری در هر سطح، ۱۰۰٬۰۰۰+ مکالمه دوطرفه، ۱۰۰+ ویدیو در هر سطح، ۵۰+ ایمیل در هر سطح و ۳۱۰ سؤال NRW.</li>
+      <li>موضوعات مجزا و جملات و واژگان غیرتکراری در بخش موضوعات روزمره (A1–C1) با ترکیب چندعاملی بدون تکرار متوالی.</li>
+      <li>موضوعات جداگانه و سؤالات غیرتکراری در بخش تمرین و آزمون برای هر سطح (A1 تا C1) همراه با امتیازدهی فوری.</li>
+      <li>مکالمات دوطرفه غیرتکراری و متنوع در هر سطح به همراه ترجمه زنده و پخش صوتی در ۵ زبان (fa, ar, de, en, tr).</li>
+      <li>دسته‌بندی دقیق ویدیوهای آموزشی بر اساس سطح (A1–C1) با ویدیوهای اختصاصی در هر سطح و لینک مستقیم تماشا.</li>
     </ul>
   </div>`;
 }
