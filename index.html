@@ -305,71 +305,36 @@ body::before {
 }
 
 /* ==========================================================================
-   BRIGHT UNIVERSITY CAMPUS HERO / COVER BANNER
+   SINGLE BRIGHT UNIVERSITY CAMPUS HERO / COVER BANNER
    ========================================================================== */
 .hero-banner {
-  background: var(--surface-bg);
+  background-image: linear-gradient(125deg, rgba(15, 23, 42, 0.62), rgba(30, 58, 138, 0.52), rgba(15, 23, 42, 0.66)), var(--campus-photo);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   backdrop-filter: blur(10px);
-  border: 2px solid var(--surface-border);
+  border: 2.5px solid var(--surface-border);
   border-radius: 24px;
-  padding: 20px;
-  display: grid;
-  grid-template-columns: 270px 1fr;
-  gap: 20px;
+  padding: 28px 22px;
+  display: flex;
   align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
   position: relative;
   overflow: hidden;
 }
 
-.hero-campus-backdrop {
-  position: relative;
-  background-image: linear-gradient(120deg, rgba(15, 23, 42, 0.58), rgba(30, 58, 138, 0.48)), var(--campus-photo);
-  background-size: cover;
-  background-position: center;
-  border: 2px solid rgba(255, 255, 255, 0.45);
-  border-radius: 18px;
-  padding: 18px 20px;
-  color: #ffffff;
-}
-
 body.theme-modern-edu .hero-banner {
+  background-image: linear-gradient(125deg, rgba(255, 255, 255, 0.86), rgba(219, 234, 254, 0.82), rgba(239, 246, 255, 0.88)), var(--campus-photo);
   color: #0f172a;
-}
-
-body.theme-modern-edu .hero-campus-backdrop {
-  background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.84), rgba(219, 234, 254, 0.82)), var(--campus-photo);
-  color: #0f172a;
-  border-color: rgba(37, 99, 235, 0.35);
-}
-
-.student-photo-box {
-  background: rgba(255, 255, 255, 0.96);
-  border: 2px solid var(--accent);
-  border-radius: 18px;
-  padding: 8px;
-  text-align: center;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
-}
-
-.student-photo-box img {
-  width: 100%;
-  height: 196px;
-  object-fit: cover;
-  border-radius: 12px;
-  display: block;
-}
-
-.student-photo-box span {
-  display: block;
-  margin-top: 6px;
-  font-size: 12.5px;
-  font-weight: 900;
-  color: #0b2144;
 }
 
 .hero-center {
-  text-align: center;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
 }
 
 .campus-tag {
@@ -864,26 +829,20 @@ textarea {
     <button type="button" class="style-choice-btn" id="st-academy-pro" onclick="setSiteTheme('theme-academy-pro','st-academy-pro')">🎓 Academy Pro<small>سبزآبی آموزشی</small></button>
   </section>
 
-  <!-- UNIVERSITY CAMPUS HERO / COVER BANNER -->
+  <!-- SINGLE UNIVERSITY CAMPUS HERO / COVER BANNER -->
   <section class="hero-banner">
-    <div class="student-photo-box">
-      <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80" onerror="this.src='https://placehold.co/400x300/1e3a8a/ffffff?text=KING+ASAD'" alt="محصل دانشگاه">
-      <span>🎓 KING ASAD DEUTSCH LERNEN</span>
-    </div>
-    <div class="hero-campus-backdrop">
-      <div class="hero-center">
-        <div class="campus-tag">🏛️ پردیس دانشگاهی و مرکز آموزش زبان آلمانی • Universität &amp; Sprachakademie</div>
-        <div class="cefr-top-pills">
-          <span class="cefr-mini-badge cb-A1" onclick="jumpToLevel('A1')">A1</span>
-          <span class="cefr-mini-badge cb-A2" onclick="jumpToLevel('A2')">A2</span>
-          <span class="cefr-mini-badge cb-B1" onclick="jumpToLevel('B1')">B1</span>
-          <span class="cefr-mini-badge cb-B2" onclick="jumpToLevel('B2')">B2</span>
-          <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
-        </div>
-        <h1 class="hero-main-heading">KING ASAD DEUTSCH LERNEN</h1>
-        <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری • عربی • ترکی • اردو ⇄ آلمانی)</div>
-        <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
+    <div class="hero-center">
+      <div class="campus-tag">🏛️ پردیس دانشگاهی و مرکز آموزش زبان آلمانی • Universität &amp; Sprachakademie</div>
+      <div class="cefr-top-pills">
+        <span class="cefr-mini-badge cb-A1" onclick="jumpToLevel('A1')">A1</span>
+        <span class="cefr-mini-badge cb-A2" onclick="jumpToLevel('A2')">A2</span>
+        <span class="cefr-mini-badge cb-B1" onclick="jumpToLevel('B1')">B1</span>
+        <span class="cefr-mini-badge cb-B2" onclick="jumpToLevel('B2')">B2</span>
+        <span class="cefr-mini-badge cb-C1" onclick="jumpToLevel('C1')">C1</span>
       </div>
+      <h1 class="hero-main-heading">KING ASAD DEUTSCH LERNEN</h1>
+      <div class="hero-slogan-gold" id="heroSlogan">Deutsch einfach – Schritt für Schritt! (دری • عربی • ترکی • اردو ⇄ آلمانی)</div>
+      <div class="hero-world-time" id="worldClockBanner">در حال دریافت ساعت جهانی...</div>
     </div>
   </section>
 
