@@ -4,11 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#061c3d">
-<title>KING ASAD Deutsch Lernen</title>
+<title>KING ASAD Deutsch Lernen — A1 bis C2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Cinzel:wght@700;900&family=Inter:wght@400;600;700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 <style>
 /* ==========================================================================
    DESIGN TOKENS & BASE RESET
@@ -26,24 +25,19 @@
   --border: #cbd5e1;
 }
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
 html, body {
   min-height: 100vh;
   font-family: "Vazirmatn", "Inter", Tahoma, sans-serif;
-  background: linear-gradient(180deg, #dce8f8 0%, #f1f5fb 38%, #eaf0f7 100%);
+  background: linear-gradient(180deg, #dce8f8 0%, #f1f5fb 40%, #eaf0f7 100%);
   color: var(--ink);
   line-height: 1.65;
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
-body.ltr-mode {
-  font-family: "Inter", "Vazirmatn", sans-serif;
-}
+body.ltr-mode { font-family: "Inter", "Vazirmatn", sans-serif; }
 
 /* ==========================================================================
    1. TOP NAVIGATION BAR (NAVY BLUE + GOLD BORDER)
@@ -73,54 +67,19 @@ body.ltr-mode {
   align-items: center;
   gap: 10px;
   cursor: pointer;
-  text-decoration: none;
+  background: transparent;
+  border: none;
+  text-align: start;
+  color: inherit;
 }
 
-.crown-mark {
-  font-size: 34px;
-  line-height: 1;
-  filter: drop-shadow(0 2px 8px rgba(250, 204, 21, 0.55));
-}
+.crown-mark { font-size: 34px; line-height: 1; filter: drop-shadow(0 2px 8px rgba(250, 204, 21, 0.55)); }
+.brand-texts { display: flex; flex-direction: column; }
+.brand-main { font-family: "Cinzel", "Inter", sans-serif; font-weight: 900; font-size: clamp(19px, 2.3vw, 26px); color: var(--gold); letter-spacing: 0.5px; line-height: 1.05; }
+.brand-sub { font-family: "Inter", "Vazirmatn", sans-serif; font-weight: 700; font-size: 13px; color: #ffffff; line-height: 1.2; }
 
-.brand-texts {
-  display: flex;
-  flex-direction: column;
-}
-
-.brand-main {
-  font-family: "Cinzel", "Inter", sans-serif;
-  font-weight: 900;
-  font-size: clamp(19px, 2.3vw, 26px);
-  color: var(--gold);
-  letter-spacing: 0.5px;
-  line-height: 1.05;
-}
-
-.brand-sub {
-  font-family: "Inter", "Vazirmatn", sans-serif;
-  font-weight: 700;
-  font-size: 13px;
-  color: #ffffff;
-  line-height: 1.2;
-}
-
-.header-right {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 7px;
-}
-
-body.ltr-mode .header-right {
-  align-items: flex-end;
-}
-
-.flag-strip {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
+.header-right { display: flex; flex-direction: column; align-items: flex-end; gap: 7px; }
+.flag-strip { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
 .flag-btn {
   display: inline-flex;
@@ -138,20 +97,14 @@ body.ltr-mode .header-right {
   transition: transform 0.14s ease, border-color 0.14s ease, background 0.14s ease;
 }
 
-.flag-btn:hover,
-.flag-btn.active-flag {
+.flag-btn:hover, .flag-btn.active-flag {
   transform: translateY(-1px);
   border-color: var(--gold);
-  background: rgba(250, 204, 21, 0.18);
+  background: rgba(250, 204, 21, 0.2);
   color: var(--gold);
 }
 
-.top-nav-pills {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
+.top-nav-pills { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
 
 .nav-pill-btn {
   background: rgba(4, 21, 46, 0.85);
@@ -167,10 +120,7 @@ body.ltr-mode .header-right {
   white-space: nowrap;
 }
 
-.nav-pill-btn:hover {
-  background: rgba(255, 255, 255, 0.2);
-}
-
+.nav-pill-btn:hover { background: rgba(255, 255, 255, 0.2); }
 .nav-pill-btn.active-pill {
   background: linear-gradient(180deg, #fde047, #eab308);
   color: #061c3d;
@@ -179,27 +129,17 @@ body.ltr-mode .header-right {
 }
 
 /* ==========================================================================
-   PAGE SHELL
+   PAGE SHELL & HERO
    ========================================================================== */
-.page-wrap {
-  max-width: 1440px;
-  margin: 0 auto;
-  padding: 14px 16px 40px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
+.page-wrap { max-width: 1440px; margin: 0 auto; padding: 14px 16px 40px; display: flex; flex-direction: column; gap: 16px; }
 
-/* ==========================================================================
-   2. HERO BANNER
-   ========================================================================== */
 .hero-card {
   position: relative;
   border-radius: 18px;
   overflow: hidden;
-  min-height: 320px;
+  min-height: 290px;
   background:
-    linear-gradient(105deg, rgba(6, 28, 61, 0.86) 0%, rgba(11, 51, 110, 0.72) 48%, rgba(6, 28, 61, 0.88) 100%),
+    linear-gradient(105deg, rgba(6, 28, 61, 0.88) 0%, rgba(11, 51, 110, 0.76) 50%, rgba(6, 28, 61, 0.9) 100%),
     url("https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
   border: 2.5px solid #ffffff;
   box-shadow: 0 16px 34px rgba(6, 28, 61, 0.25);
@@ -211,15 +151,10 @@ body.ltr-mode .header-right {
   color: #ffffff;
 }
 
-.hero-left-chips {
-  display: flex;
-  flex-direction: column;
-  gap: 9px;
-  align-items: flex-start;
-}
+.hero-left-chips { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
 
 .hero-chip {
-  background: rgba(6, 28, 61, 0.84);
+  background: rgba(6, 28, 61, 0.86);
   border: 1px solid rgba(250, 204, 21, 0.55);
   color: #ffffff;
   font-family: inherit;
@@ -233,52 +168,13 @@ body.ltr-mode .header-right {
   gap: 6px;
   transition: transform 0.14s ease, background 0.14s ease;
 }
+.hero-chip:hover { transform: translateY(-2px); background: rgba(11, 51, 110, 0.95); }
 
-.hero-chip:hover {
-  transform: translateY(-2px);
-  background: rgba(11, 51, 110, 0.95);
-}
-
-.hero-center-copy {
-  text-align: center;
-}
-
-.hero-crown {
-  font-size: 42px;
-  line-height: 1;
-  color: var(--gold);
-  margin-bottom: 4px;
-  filter: drop-shadow(0 3px 10px rgba(250, 204, 21, 0.5));
-}
-
-.hero-title {
-  font-family: "Cinzel", "Inter", sans-serif;
-  font-weight: 900;
-  font-size: clamp(28px, 4vw, 46px);
-  color: var(--gold);
-  line-height: 1.05;
-  text-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
-}
-
-.hero-sub-pill {
-  display: inline-block;
-  margin-top: 8px;
-  background: #061c3d;
-  color: #ffffff;
-  border: 1.5px solid rgba(255, 255, 255, 0.65);
-  border-radius: 999px;
-  padding: 4px 20px;
-  font-weight: 800;
-  font-size: clamp(15px, 2vw, 22px);
-}
-
-.hero-tagline {
-  margin-top: 10px;
-  font-weight: 800;
-  font-size: clamp(13px, 1.55vw, 17px);
-  color: #f8fafc;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
-}
+.hero-center-copy { text-align: center; }
+.hero-crown { font-size: 40px; line-height: 1; color: var(--gold); margin-bottom: 4px; filter: drop-shadow(0 3px 10px rgba(250, 204, 21, 0.5)); }
+.hero-title { font-family: "Cinzel", "Inter", sans-serif; font-weight: 900; font-size: clamp(28px, 4vw, 46px); color: var(--gold); line-height: 1.05; text-shadow: 0 4px 14px rgba(0, 0, 0, 0.5); }
+.hero-sub-pill { display: inline-block; margin-top: 8px; background: #061c3d; color: #ffffff; border: 1.5px solid rgba(255, 255, 255, 0.65); border-radius: 999px; padding: 4px 20px; font-weight: 800; font-size: clamp(15px, 2vw, 22px); }
+.hero-tagline { margin-top: 10px; font-weight: 800; font-size: clamp(13px, 1.55vw, 17px); color: #f8fafc; }
 
 .hero-cta {
   margin-top: 14px;
@@ -294,65 +190,24 @@ body.ltr-mode .header-right {
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
   transition: transform 0.15s ease;
 }
+.hero-cta:hover { transform: translateY(-2px); }
 
-.hero-cta:hover {
-  transform: translateY(-2px);
-}
-
-.hero-right-box {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  align-items: stretch;
-}
-
-.hero-script {
-  font-family: "Caveat", cursive;
-  font-size: 27px;
-  color: #fde047;
-  line-height: 1.05;
-  text-align: center;
-  direction: ltr;
-  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
-}
-
-.hero-checklist {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  font-size: 12.5px;
-  font-weight: 700;
-  text-align: left;
-  direction: ltr;
-  background: rgba(6, 28, 61, 0.68);
-  backdrop-filter: blur(6px);
-  padding: 12px 14px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-.hero-checklist li::before {
-  content: "✔ ";
-  color: #4ade80;
-  font-weight: 900;
-}
+.hero-right-box { display: flex; flex-direction: column; gap: 8px; }
+.hero-script { font-family: "Caveat", cursive; font-size: 27px; color: #fde047; line-height: 1.05; text-align: center; direction: ltr; }
+.hero-checklist { list-style: none; display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; font-weight: 700; text-align: left; direction: ltr; background: rgba(6, 28, 61, 0.72); backdrop-filter: blur(6px); padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.25); }
+.hero-checklist li::before { content: "✔ "; color: #4ade80; font-weight: 900; }
 
 /* ==========================================================================
    3. 6 COLORFUL CEFR LEVEL CARDS (A1–C2)
    ========================================================================== */
-.cefr-grid-6 {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 10px;
-}
+.cefr-grid-6 { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; }
 
 .cefr-tile {
   border-radius: 13px;
   padding: 12px 13px;
   color: #ffffff;
   cursor: pointer;
-  border: 2px solid rgba(255, 255, 255, 0.8);
+  border: 2px solid rgba(255, 255, 255, 0.85);
   box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
   display: flex;
   flex-direction: column;
@@ -364,13 +219,8 @@ body.ltr-mode .header-right {
   font-family: inherit;
 }
 
-.cefr-tile:hover {
-  transform: translateY(-3px);
-}
-
-.cefr-tile.selected-cefr {
-  box-shadow: 0 0 0 3.5px var(--gold), 0 12px 24px rgba(15, 23, 42, 0.25);
-}
+.cefr-tile:hover { transform: translateY(-3px); }
+.cefr-tile.selected-cefr { box-shadow: 0 0 0 3.5px var(--gold), 0 12px 24px rgba(15, 23, 42, 0.28); transform: translateY(-2px); }
 
 .tile-a1 { background: linear-gradient(125deg, #1d4ed8, #38bdf8); }
 .tile-a2 { background: linear-gradient(125deg, #15803d, #4ade80); }
@@ -379,36 +229,13 @@ body.ltr-mode .header-right {
 .tile-c1 { background: linear-gradient(125deg, #0369a1, #2dd4bf); }
 .tile-c2 { background: linear-gradient(125deg, #1e3a8a, #3b82f6); }
 
-.cefr-top-line {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 6px;
-}
-
-.cefr-code {
-  font-family: "Inter", sans-serif;
-  font-size: 27px;
-  font-weight: 900;
-  line-height: 1;
-}
-
-.cefr-sub {
-  font-size: 11px;
-  font-weight: 800;
-  opacity: 0.96;
-}
-
-.cefr-fa-label {
-  font-size: 11.5px;
-  font-weight: 800;
-  margin-top: 6px;
-  direction: rtl;
-  text-align: right;
-}
+.cefr-top-line { display: flex; align-items: baseline; justify-content: space-between; gap: 6px; pointer-events: none; }
+.cefr-code { font-family: "Inter", sans-serif; font-size: 27px; font-weight: 900; line-height: 1; }
+.cefr-sub { font-size: 11px; font-weight: 800; opacity: 0.96; }
+.cefr-fa-label { font-size: 11.5px; font-weight: 800; margin-top: 6px; direction: rtl; text-align: right; pointer-events: none; }
 
 /* ==========================================================================
-   4. 6-ITEM WHITE FEATURE STRIP
+   4. FEATURE STRIP & 4-COLUMN DASHBOARD
    ========================================================================== */
 .features-strip-6 {
   background: #ffffff;
@@ -437,35 +264,12 @@ body.ltr-mode .header-right {
   border-radius: 8px;
   transition: background 0.14s ease;
 }
+.feat-item-btn:last-child { border-inline-end: none; }
+.feat-item-btn:hover { background: #eff6ff; }
+.feat-icon { font-size: 20px; flex-shrink: 0; pointer-events: none; }
+.feat-title { font-size: 11.5px; font-weight: 800; line-height: 1.25; color: #0f172a; pointer-events: none; }
 
-.feat-item-btn:last-child {
-  border-inline-end: none;
-}
-
-.feat-item-btn:hover {
-  background: #eff6ff;
-}
-
-.feat-icon {
-  font-size: 20px;
-  flex-shrink: 0;
-}
-
-.feat-title {
-  font-size: 11.5px;
-  font-weight: 800;
-  line-height: 1.25;
-  color: #0f172a;
-}
-
-/* ==========================================================================
-   5. 4 LOWER DASHBOARD COLUMNS
-   ========================================================================== */
-.dash-grid-4 {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 13px;
-}
+.dash-grid-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
 
 .dash-col-card {
   background: #ffffff;
@@ -477,33 +281,10 @@ body.ltr-mode .header-right {
   box-shadow: 0 8px 18px rgba(15, 23, 42, 0.06);
 }
 
-.dash-col-head {
-  background: linear-gradient(180deg, #16478a, #0b2d5c);
-  color: #ffffff;
-  padding: 9px 13px;
-  font-size: 13.5px;
-  font-weight: 800;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-}
+.dash-col-head { background: linear-gradient(180deg, #16478a, #0b2d5c); color: #ffffff; padding: 9px 13px; font-size: 13.5px; font-weight: 800; }
+.dash-col-body { padding: 11px 12px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 8px; }
 
-.dash-col-body {
-  padding: 11px 12px;
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.haupt-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
+.haupt-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
 .haupt-link-btn {
   width: 100%;
   background: #f8fafc;
@@ -520,66 +301,38 @@ body.ltr-mode .header-right {
   justify-content: space-between;
   transition: background 0.14s ease;
 }
+.haupt-link-btn:hover { background: #e0f2fe; }
 
-.haupt-link-btn:hover {
-  background: #e0f2fe;
-}
-
-.mini-media-box {
-  border: 1px solid #cbd5e1;
-  border-radius: 10px;
-  overflow: hidden;
-  background: #f8fafc;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.mini-media-thumb {
-  width: 100%;
-  height: 112px;
-  object-fit: cover;
-  display: block;
-}
-
-.mini-media-foot {
-  padding: 9px 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-}
-
-.mini-media-title {
-  font-size: 12px;
-  font-weight: 800;
-  color: #0f172a;
-  line-height: 1.3;
-}
-
-.btn-blue-action {
-  background: linear-gradient(180deg, #2563eb, #1d4ed8);
-  color: #ffffff;
-  border: none;
-  border-radius: 7px;
-  padding: 6px 12px;
-  font-family: inherit;
-  font-size: 11.5px;
-  font-weight: 800;
-  cursor: pointer;
-  white-space: nowrap;
-}
+.mini-media-box { border: 1px solid #cbd5e1; border-radius: 10px; overflow: hidden; background: #f8fafc; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+.mini-media-thumb { width: 100%; height: 112px; object-fit: cover; display: block; }
+.mini-media-foot { padding: 9px 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mini-media-title { font-size: 12px; font-weight: 800; color: #0f172a; line-height: 1.3; }
+.btn-blue-action { background: linear-gradient(180deg, #2563eb, #1d4ed8); color: #ffffff; border: none; border-radius: 7px; padding: 6px 12px; font-family: inherit; font-size: 11.5px; font-weight: 800; cursor: pointer; white-space: nowrap; }
 
 /* ==========================================================================
-   6. INTERACTIVE WORKSPACE PANEL
+   5. CLOSED BANNER & INTERACTIVE WORKSPACE PANEL
    ========================================================================== */
+.closed-banner {
+  background: linear-gradient(90deg, #eff6ff, #dbeafe);
+  border: 1.5px dashed #2563eb;
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-weight: 800;
+  color: #061c3d;
+}
+
 .workspace-panel {
   background: #ffffff;
   border: 2.5px solid #0b336e;
   border-radius: 16px;
   padding: 18px;
-  box-shadow: 0 14px 32px rgba(6, 28, 61, 0.12);
+  box-shadow: 0 14px 32px rgba(6, 28, 61, 0.14);
 }
 
 .workspace-head {
@@ -593,93 +346,39 @@ body.ltr-mode .header-right {
   margin-bottom: 14px;
 }
 
-.workspace-title {
-  font-size: clamp(16px, 2.2vw, 20px);
-  font-weight: 900;
-  color: #061c3d;
-}
+.workspace-title { font-size: clamp(16px, 2.2vw, 20px); font-weight: 900; color: #061c3d; }
 
-.module-tabs {
-  display: flex;
-  gap: 6px;
-  flex-wrap: wrap;
-  margin-bottom: 14px;
-}
-
-.mod-tab {
-  background: #e2e8f0;
-  color: #0f172a;
-  border: 1px solid #cbd5e1;
+.close-section-btn {
+  background: linear-gradient(180deg, #ef4444, #b91c1c);
+  color: #ffffff;
+  border: 1.5px solid #fecaca;
   border-radius: 8px;
-  padding: 6px 11px;
+  padding: 7px 14px;
   font-family: inherit;
-  font-size: 12px;
-  font-weight: 800;
+  font-size: 12.5px;
+  font-weight: 900;
   cursor: pointer;
-  transition: all 0.14s ease;
-}
-
-.mod-tab:hover {
-  background: #cbd5e1;
-}
-
-.mod-tab.active-mod {
-  background: #0b336e;
-  color: var(--gold);
-  border-color: #0b336e;
-}
-
-.block-card {
-  background: #f8fafc;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 11px;
-  padding: 12px 14px;
-  margin-bottom: 10px;
-}
-
-.result-box {
-  background: #fffbeb;
-  border: 1.5px solid #f59e0b;
-  border-inline-start: 4px solid #d97706;
-  border-radius: 9px;
-  padding: 9px 12px;
-  margin-top: 8px;
-  font-size: 13px;
-  font-weight: 700;
-  color: #0f172a;
-}
-
-.grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
-}
-
-.grid-3 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-}
-
-.swap-row {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 8px;
-  align-items: end;
-  margin-bottom: 10px;
-}
-
-.search-row {
-  display: grid;
-  grid-template-columns: 1fr auto auto;
-  gap: 8px;
+  display: inline-flex;
   align-items: center;
-  margin-bottom: 10px;
+  gap: 6px;
+  box-shadow: 0 4px 10px rgba(185, 28, 28, 0.28);
 }
+.close-section-btn:hover { filter: brightness(1.06); }
 
-input[type="text"],
-textarea,
-select {
+.module-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 14px; }
+.mod-tab { background: #e2e8f0; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 8px; padding: 6px 11px; font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }
+.mod-tab:hover { background: #cbd5e1; }
+.mod-tab.active-mod { background: #0b336e; color: var(--gold); border-color: #0b336e; }
+
+.block-card { background: #f8fafc; border: 1.5px solid #cbd5e1; border-radius: 11px; padding: 12px 14px; margin-bottom: 10px; }
+.result-box { background: #fffbeb; border: 1.5px solid #f59e0b; border-inline-start: 4px solid #d97706; border-radius: 9px; padding: 9px 12px; margin-top: 8px; font-size: 13px; font-weight: 700; color: #0f172a; }
+
+.grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.swap-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: end; margin-bottom: 10px; }
+.search-row { display: grid; grid-template-columns: 1fr auto auto; gap: 8px; align-items: center; margin-bottom: 10px; }
+
+input[type="text"], textarea, select {
   width: 100%;
   padding: 8px 11px;
   border: 1.5px solid #94a3b8;
@@ -689,11 +388,7 @@ select {
   background: #ffffff;
   color: #0f172a;
 }
-
-textarea {
-  min-height: 86px;
-  resize: vertical;
-}
+textarea { min-height: 86px; resize: vertical; }
 
 .btn-sm {
   border: none;
@@ -706,13 +401,14 @@ textarea {
   color: #ffffff;
   white-space: nowrap;
 }
-
+.btn-sm:hover { opacity: 0.92; }
 .b-blue { background: #2563eb; }
 .b-green { background: #16a34a; }
 .b-teal { background: #0f766e; }
 .b-purple { background: #7e22ce; }
 .b-dark { background: #0b2d5c; color: var(--gold); }
 .b-red { background: #dc2626; }
+.b-amber { background: #d97706; }
 
 .topic-tab-btn {
   background: #e2e8f0;
@@ -726,143 +422,29 @@ textarea {
   cursor: pointer;
   text-align: start;
 }
+.topic-tab-btn.active-topic { background: linear-gradient(135deg, #061c3d, #1d4ed8); color: #ffffff; border-color: var(--gold); }
+.topic-tab-btn small { display: block; font-size: 11px; opacity: 0.9; margin-top: 2px; pointer-events: none; }
 
-.topic-tab-btn.active-topic {
-  background: linear-gradient(135deg, #061c3d, #1d4ed8);
-  color: #ffffff;
-  border-color: var(--gold);
-}
+.vocab-chip { display: inline-flex; align-items: center; gap: 5px; background: #eff6ff; border: 1px solid #93c5fd; color: #0f172a; border-radius: 999px; padding: 4px 10px; font-size: 12px; font-weight: 700; margin: 3px; cursor: pointer; }
+.vocab-chip:hover { background: #dbeafe; }
 
-.topic-tab-btn small {
-  display: block;
-  font-size: 11px;
-  opacity: 0.9;
-  margin-top: 2px;
-}
+.trusted-link { display: inline-flex; align-items: center; gap: 6px; background: #061c3d; color: #facc15; text-decoration: none; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; margin: 3px; border: 1px solid #1e3a8a; }
+.trusted-link:hover { background: #0b336e; }
 
-.vocab-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  background: #eff6ff;
-  border: 1px solid #93c5fd;
-  color: #0f172a;
-  border-radius: 999px;
-  padding: 4px 10px;
-  font-size: 12px;
-  font-weight: 700;
-  margin: 3px;
-  cursor: pointer;
-}
+.quiz-opt { padding: 8px 12px; margin: 5px 0; border-radius: 8px; border: 1px solid #cbd5e1; background: #ffffff; cursor: pointer; font-weight: 700; font-size: 13px; }
+.quiz-opt.right { background: #16a34a; color: #ffffff; border-color: #15803d; }
+.quiz-opt.wrong { background: #dc2626; color: #ffffff; border-color: #b91c1c; }
 
-.quiz-opt {
-  padding: 8px 12px;
-  margin: 5px 0;
-  border-radius: 8px;
-  border: 1px solid #cbd5e1;
-  background: #ffffff;
-  cursor: pointer;
-  font-weight: 700;
-  font-size: 13px;
-}
+.badge-tag { display: inline-block; background: #0b2d5c; color: var(--gold); padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800; margin-inline-end: 5px; }
+.video-frame { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 9px; background: #0f172a; display: block; }
+.email-box { background: #ffffff; border: 1.5px solid #9333ea; border-radius: 9px; padding: 11px; white-space: pre-line; font-size: 13px; font-weight: 700; direction: ltr; text-align: left; }
 
-.quiz-opt.right {
-  background: #16a34a;
-  color: #ffffff;
-  border-color: #15803d;
-}
-
-.quiz-opt.wrong {
-  background: #dc2626;
-  color: #ffffff;
-  border-color: #b91c1c;
-}
-
-.badge-tag {
-  display: inline-block;
-  background: #0b2d5c;
-  color: var(--gold);
-  padding: 2px 8px;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 800;
-  margin-inline-end: 5px;
-}
-
-.video-frame {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: 0;
-  border-radius: 9px;
-  background: #0f172a;
-  display: block;
-}
-
-.email-box {
-  background: #ffffff;
-  border: 1.5px solid #9333ea;
-  border-radius: 9px;
-  padding: 11px;
-  white-space: pre-line;
-  font-size: 13px;
-  font-weight: 700;
-  direction: ltr;
-  text-align: left;
-}
-
-.speak-text {
-  cursor: pointer;
-  border-bottom: 1px dashed #2563eb;
-}
-
-/* ==========================================================================
-   7. BOTTOM FOOTER BAR
-   ========================================================================== */
-.bottom-footer {
-  background: linear-gradient(90deg, #061c3d 0%, #0b336e 50%, #061c3d 100%);
-  color: #ffffff;
-  border-top: 3.5px solid var(--gold);
-  padding: 12px 16px;
-}
-
-.footer-inner {
-  max-width: 1440px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  flex-wrap: wrap;
-  font-size: 12.5px;
-  font-weight: 800;
-}
-
-.footer-langs {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.footer-lang-link {
-  background: transparent;
-  border: none;
-  color: #e2e8f0;
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.footer-lang-link:hover {
-  color: var(--gold);
-}
-
-.footer-goal {
-  color: var(--gold);
-  font-weight: 900;
-  font-size: 13.5px;
-}
+.bottom-footer { background: linear-gradient(90deg, #061c3d 0%, #0b336e 50%, #061c3d 100%); color: #ffffff; border-top: 3.5px solid var(--gold); padding: 12px 16px; }
+.footer-inner { max-width: 1440px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12.5px; font-weight: 800; }
+.footer-langs { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.footer-lang-link { background: transparent; border: none; color: #e2e8f0; font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }
+.footer-lang-link:hover { color: var(--gold); }
+.footer-goal { color: var(--gold); font-weight: 900; font-size: 13.5px; }
 
 @media (max-width: 1140px) {
   .cefr-grid-6, .features-strip-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -872,9 +454,7 @@ textarea {
 }
 
 @media (max-width: 680px) {
-  .cefr-grid-6, .features-strip-6, .dash-grid-4, .grid-2, .grid-3, .swap-row, .search-row {
-    grid-template-columns: 1fr;
-  }
+  .cefr-grid-6, .features-strip-6, .dash-grid-4, .grid-2, .grid-3, .swap-row, .search-row { grid-template-columns: 1fr; }
   .feat-item-btn { border-inline-end: none; justify-content: flex-start; }
   .header-right { align-items: flex-start; }
 }
@@ -882,38 +462,36 @@ textarea {
 </head>
 <body>
 
-<input type="file" id="ocrInput" accept="image/*" style="display:none;">
-
 <!-- 1. TOP NAVIGATION BAR -->
 <header class="site-header">
   <div class="header-inner">
-    <a class="brand-box" onclick="openModule('everyday')">
+    <button type="button" class="brand-box" data-open-mod="everyday">
       <span class="crown-mark">👑</span>
-      <div class="brand-texts">
+      <span class="brand-texts">
         <span class="brand-main">KING ASAD</span>
         <span class="brand-sub">Deutsch Lernen</span>
-      </div>
-    </a>
+      </span>
+    </button>
 
     <div class="header-right">
       <div class="flag-strip" aria-label="Language switcher">
-        <button type="button" class="flag-btn" id="flag-de" onclick="setLang('de')">🇩🇪 DE</button>
-        <button type="button" class="flag-btn active-flag" id="flag-fa" onclick="setLang('fa')">🇦🇫 FA</button>
-        <button type="button" class="flag-btn" id="flag-tr" onclick="setLang('tr')">🇹🇷 TR</button>
-        <button type="button" class="flag-btn" id="flag-ar" onclick="setLang('ar')">🇸🇦 AR</button>
-        <button type="button" class="flag-btn" id="flag-en" onclick="setLang('en')">🇬🇧 EN</button>
-        <button type="button" class="flag-btn" id="flag-ur" onclick="setLang('ur')">🇵🇰 UR</button>
+        <button type="button" class="flag-btn" id="flag-de" data-set-lang="de">🇩🇪 DE</button>
+        <button type="button" class="flag-btn active-flag" id="flag-fa" data-set-lang="fa">🇦🇫 FA</button>
+        <button type="button" class="flag-btn" id="flag-tr" data-set-lang="tr">🇹🇷 TR</button>
+        <button type="button" class="flag-btn" id="flag-ar" data-set-lang="ar">🇸🇦 AR</button>
+        <button type="button" class="flag-btn" id="flag-en" data-set-lang="en">🇬🇧 EN</button>
+        <button type="button" class="flag-btn" id="flag-ur" data-set-lang="ur">🇵🇰 UR</button>
       </div>
 
       <nav class="top-nav-pills" aria-label="Main navigation">
-        <button type="button" class="nav-pill-btn active-pill" id="pill-everyday" onclick="openModule('everyday')">🏠 Startseite</button>
-        <button type="button" class="nav-pill-btn" id="pill-levels" onclick="openModule('levels')">📖 Kurse</button>
-        <button type="button" class="nav-pill-btn" id="pill-dict" onclick="openModule('dict')">⊞ Wortschatz</button>
-        <button type="button" class="nav-pill-btn" id="pill-grammar" onclick="openModule('grammar')">✎ Grammatik</button>
-        <button type="button" class="nav-pill-btn" id="pill-videos" onclick="openModule('videos')">▶ Videos</button>
-        <button type="button" class="nav-pill-btn" id="pill-lebenNrw" onclick="openModule('lebenNrw')">🗺 Leben in Deutschland (NRW)</button>
-        <button type="button" class="nav-pill-btn" id="pill-quiz" onclick="openModule('quiz')">🏆 Prüfung</button>
-        <button type="button" class="nav-pill-btn" id="pill-twoway" onclick="openModule('twoway')">••• Mehr</button>
+        <button type="button" class="nav-pill-btn active-pill" id="pill-everyday" data-open-mod="everyday">🏠 محاوره‌ها</button>
+        <button type="button" class="nav-pill-btn" id="pill-levels" data-open-mod="levels">📖 Kurse (A1–C2)</button>
+        <button type="button" class="nav-pill-btn" id="pill-quicktr" data-open-mod="quicktr">✍️ مترجم سریع</button>
+        <button type="button" class="nav-pill-btn" id="pill-dict" data-open-mod="dict">⊞ لغت‌نامه نامحدود</button>
+        <button type="button" class="nav-pill-btn" id="pill-grammar" data-open-mod="grammar">✎ Grammatik</button>
+        <button type="button" class="nav-pill-btn" id="pill-videos" data-open-mod="videos">▶ Videos</button>
+        <button type="button" class="nav-pill-btn" id="pill-lebenNrw" data-open-mod="lebenNrw">🗺 NRW 310</button>
+        <button type="button" class="nav-pill-btn" id="pill-quiz" data-open-mod="quiz">🏆 Prüfung</button>
       </nav>
     </div>
   </div>
@@ -923,9 +501,9 @@ textarea {
   <!-- 2. HERO BANNER -->
   <section class="hero-card">
     <div class="hero-left-chips">
-      <button type="button" class="hero-chip" onclick="openModule('worldinfo')" id="clockChip">🕒 ساعت زنده</button>
-      <button type="button" class="hero-chip" onclick="openModule('podcasts')">🎧 50,000+ Podcasts &amp; Radio</button>
-      <button type="button" class="hero-chip" onclick="openModule('emails')">✉️ E-Mail Regeln (50+)</button>
+      <button type="button" class="hero-chip" id="clockChip" data-open-mod="worldinfo">🕒 ساعت زنده</button>
+      <button type="button" class="hero-chip" data-open-mod="podcasts">🎧 پادکست‌های صوتی نامحدود</button>
+      <button type="button" class="hero-chip" data-open-mod="emails">✉️ E-Mail Regeln (A1–C2)</button>
     </div>
 
     <div class="hero-center-copy">
@@ -933,44 +511,44 @@ textarea {
       <h1 class="hero-title">KING ASAD</h1>
       <div class="hero-sub-pill">Deutsch Lernen</div>
       <div class="hero-tagline">Von A1 bis C2 – Schritt für Schritt zu deinem Erfolg!</div>
-      <button type="button" class="hero-cta" onclick="openModule('levels')">Jetzt kostenlos starten &rsaquo;</button>
+      <button type="button" class="hero-cta" data-open-mod="levels">شروع رایگان درس‌ها &rsaquo;</button>
     </div>
 
     <div class="hero-right-box">
       <div class="hero-script">Lernen. Verstehen. Bestehen!</div>
       <ul class="hero-checklist">
-        <li>Interaktive Kurse</li>
-        <li>Videos &amp; Übungen</li>
-        <li>Wortschatz &amp; Grammatik</li>
-        <li>Leben in Deutschland</li>
-        <li>Prüfungsvorbereitung</li>
+        <li>Alle Stufen A1, A2, B1, B2, C1 &amp; C2</li>
+        <li>Unbegrenzte Themen &amp; Dialoge</li>
+        <li>Videos von DW, Easy German &amp; Goethe</li>
+        <li>Wörterbuch &amp; Schnellübersetzer</li>
+        <li>Audio-Podcasts &amp; Live-Radio</li>
       </ul>
     </div>
   </section>
 
-  <!-- 3. 6 COLORFUL CEFR LEVEL CARDS (A1–C2) -->
-  <section class="cefr-grid-6" aria-label="CEFR Levels">
-    <button type="button" class="cefr-tile tile-a1 selected-cefr" id="tile-A1" onclick="selectCefr('A1')">
+  <!-- 3. 6 COLORFUL CEFR LEVEL CARDS (ALL 6 INDEPENDENT) -->
+  <section class="cefr-grid-6" id="cefrSection" aria-label="CEFR Levels">
+    <button type="button" class="cefr-tile tile-a1 selected-cefr" id="tile-A1" data-select-cefr="A1">
       <div class="cefr-top-line"><span class="cefr-code">A1</span><span class="cefr-sub">Grundlagen</span></div>
       <div class="cefr-fa-label">مقدماتی</div>
     </button>
-    <button type="button" class="cefr-tile tile-a2" id="tile-A2" onclick="selectCefr('A2')">
+    <button type="button" class="cefr-tile tile-a2" id="tile-A2" data-select-cefr="A2">
       <div class="cefr-top-line"><span class="cefr-code">A2</span><span class="cefr-sub">Alltag &amp; Reise</span></div>
       <div class="cefr-fa-label">روزمره و سفر</div>
     </button>
-    <button type="button" class="cefr-tile tile-b1" id="tile-B1" onclick="selectCefr('B1')">
+    <button type="button" class="cefr-tile tile-b1" id="tile-B1" data-select-cefr="B1">
       <div class="cefr-top-line"><span class="cefr-code">B1</span><span class="cefr-sub">Kommunikation</span></div>
       <div class="cefr-fa-label">مکالمه و کار</div>
     </button>
-    <button type="button" class="cefr-tile tile-b2" id="tile-B2" onclick="selectCefr('B2')">
+    <button type="button" class="cefr-tile tile-b2" id="tile-B2" data-select-cefr="B2">
       <div class="cefr-top-line"><span class="cefr-code">B2</span><span class="cefr-sub">Fortgeschritten</span></div>
       <div class="cefr-fa-label">پیشرفته متوسط</div>
     </button>
-    <button type="button" class="cefr-tile tile-c1" id="tile-C1" onclick="selectCefr('C1')">
+    <button type="button" class="cefr-tile tile-c1" id="tile-C1" data-select-cefr="C1">
       <div class="cefr-top-line"><span class="cefr-code">C1</span><span class="cefr-sub">Professionell</span></div>
       <div class="cefr-fa-label">حرفه‌ای و دانشگاهی</div>
     </button>
-    <button type="button" class="cefr-tile tile-c2" id="tile-C2" onclick="selectCefr('C2')">
+    <button type="button" class="cefr-tile tile-c2" id="tile-C2" data-select-cefr="C2">
       <div class="cefr-top-line"><span class="cefr-code">C2</span><span class="cefr-sub">Spezialwissen</span></div>
       <div class="cefr-fa-label">تخصصی و تسلط کامل</div>
     </button>
@@ -978,30 +556,12 @@ textarea {
 
   <!-- 4. 6-ITEM WHITE FEATURE STRIP -->
   <section class="features-strip-6" aria-label="Features">
-    <button type="button" class="feat-item-btn" onclick="openModule('videos')">
-      <span class="feat-icon">▶</span>
-      <span class="feat-title">Video-Lektionen mit Untertiteln</span>
-    </button>
-    <button type="button" class="feat-item-btn" onclick="openModule('podcasts')">
-      <span class="feat-icon">🎧</span>
-      <span class="feat-title">Hörübungen &amp; Aussprache</span>
-    </button>
-    <button type="button" class="feat-item-btn" onclick="openModule('quiz')">
-      <span class="feat-icon">📋</span>
-      <span class="feat-title">Übungen &amp; Tests</span>
-    </button>
-    <button type="button" class="feat-item-btn" onclick="openModule('dict')">
-      <span class="feat-icon">📖</span>
-      <span class="feat-title">Wörterbuch (über 100.000 Wörter)</span>
-    </button>
-    <button type="button" class="feat-item-btn" onclick="openModule('translator')">
-      <span class="feat-icon">🌐</span>
-      <span class="feat-title">Übersetzer (Deutsch &harr; Alle Sprachen)</span>
-    </button>
-    <button type="button" class="feat-item-btn" onclick="openModule('solver')">
-      <span class="feat-icon">🎓</span>
-      <span class="feat-title">Grammatik-Löser &amp; Zertifikat</span>
-    </button>
+    <button type="button" class="feat-item-btn" data-open-mod="videos"><span class="feat-icon">▶</span><span class="feat-title">ویدیوهای آموزشی معتبر (A1–C2)</span></button>
+    <button type="button" class="feat-item-btn" data-open-mod="podcasts"><span class="feat-icon">🎧</span><span class="feat-title">پادکست‌های صوتی و رادیو</span></button>
+    <button type="button" class="feat-item-btn" data-open-mod="quiz"><span class="feat-icon">📋</span><span class="feat-title">آزمون‌های غیرتکراری (A1–C2)</span></button>
+    <button type="button" class="feat-item-btn" data-open-mod="dict"><span class="feat-icon">📖</span><span class="feat-title">فرهنگ لغات نامحدود</span></button>
+    <button type="button" class="feat-item-btn" data-open-mod="quicktr"><span class="feat-icon">✍️</span><span class="feat-title">مترجم سریع جمله و کلمه</span></button>
+    <button type="button" class="feat-item-btn" data-open-mod="solver"><span class="feat-icon">🎓</span><span class="feat-title">حل‌کننده سؤال و گرامر</span></button>
   </section>
 
   <!-- 5. 4 LOWER DASHBOARD COLUMNS -->
@@ -1010,12 +570,12 @@ textarea {
       <div class="dash-col-head">★ Unsere Hauptbereiche</div>
       <div class="dash-col-body">
         <ul class="haupt-list">
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('levels')"><span>Deutschkurse A1–C2</span><span>&rsaquo;</span></button></li>
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('grammar')"><span>Grammatik einfach erklärt</span><span>&rsaquo;</span></button></li>
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('dict')"><span>Wortschatz &amp; Vokabeln</span><span>&rsaquo;</span></button></li>
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('quiz')"><span>Prüfungstraining (Goethe, DTZ)</span><span>&rsaquo;</span></button></li>
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('lebenNrw')"><span>Leben in Deutschland (NRW)</span><span>&rsaquo;</span></button></li>
-          <li><button type="button" class="haupt-link-btn" onclick="openModule('everyday')"><span>Deutsche Kultur &amp; Alltag</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="levels"><span>درس‌های سطح A1–C2</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="quicktr"><span>مترجم سریع جمله و کلمه</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="grammar"><span>گرامر کامل A1–C2</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="dict"><span>فرهنگ لغات نامحدود</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="lebenNrw"><span>Leben in Deutschland (NRW)</span><span>&rsaquo;</span></button></li>
+          <li><button type="button" class="haupt-link-btn" data-open-mod="everyday"><span>محاوره‌ها و موضوعات روزمره</span><span>&rsaquo;</span></button></li>
         </ul>
       </div>
     </div>
@@ -1024,10 +584,10 @@ textarea {
       <div class="dash-col-head">💬 Beliebte Lektionen</div>
       <div class="dash-col-body">
         <div class="mini-media-box">
-          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Deutsch für Anfänger" onerror="this.src='https://placehold.co/600x260/0b336e/facc15?text=Deutsch+A1'">
+          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=80" alt="Deutsch lernen" onerror="this.src='https://placehold.co/600x260/0b336e/facc15?text=Deutsch+A1-C2'">
           <div class="mini-media-foot">
-            <span class="mini-media-title">Deutsch für Anfänger (A1)</span>
-            <button type="button" class="btn-blue-action" onclick="openModule('videos')">Video ansehen &rsaquo;</button>
+            <span class="mini-media-title">ویدیوها از DW &amp; Easy German</span>
+            <button type="button" class="btn-blue-action" data-open-mod="videos">مشاهده &rsaquo;</button>
           </div>
         </div>
       </div>
@@ -1037,10 +597,10 @@ textarea {
       <div class="dash-col-head">📍 Leben in Deutschland</div>
       <div class="dash-col-body">
         <div class="mini-media-box">
-          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=700&q=80" alt="Leben in Deutschland" onerror="this.src='https://placehold.co/600x260/061c3d/facc15?text=NRW+310+Fragen'">
+          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1560969184-10fe8719e047?auto=format&fit=crop&w=700&q=80" alt="NRW" onerror="this.src='https://placehold.co/600x260/061c3d/facc15?text=NRW+310+Fragen'">
           <div class="mini-media-foot">
             <span class="mini-media-title">310 Fragen (NRW) &amp; Infos</span>
-            <button type="button" class="btn-blue-action" onclick="openModule('lebenNrw')">Mehr erfahren &rsaquo;</button>
+            <button type="button" class="btn-blue-action" data-open-mod="lebenNrw">شروع &rsaquo;</button>
           </div>
         </div>
       </div>
@@ -1050,876 +610,1066 @@ textarea {
       <div class="dash-col-head">🎓 Prüfungsvorbereitung</div>
       <div class="dash-col-body">
         <div class="mini-media-box">
-          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="Prüfungsvorbereitung" onerror="this.src='https://placehold.co/600x260/1e3a8a/ffffff?text=Pruefung+A1-C2'">
+          <img class="mini-media-thumb" src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="Prüfung" onerror="this.src='https://placehold.co/600x260/1e3a8a/ffffff?text=Pruefung+A1-C2'">
           <div class="mini-media-foot">
-            <span class="mini-media-title">Optimal vorbereitet für deine Prüfung</span>
-            <button type="button" class="btn-blue-action" onclick="openModule('quiz')">Jetzt üben &rsaquo;</button>
+            <span class="mini-media-title">آمادگی آزمون‌های A1 تا C2</span>
+            <button type="button" class="btn-blue-action" data-open-mod="quiz">تمرین &rsaquo;</button>
           </div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- Compact bar shown when section is closed -->
+  <div id="closedBanner" class="closed-banner">
+    <span>بخش بسته شد — یک سطح یا بخش دیگر را انتخاب کنید.</span>
+    <button type="button" class="btn-sm b-dark" data-action="reopen-last">باز کردن دوباره آخرین بخش</button>
+  </div>
+
   <!-- 6. INTERACTIVE WORKSPACE PANEL -->
   <section class="workspace-panel" id="workspacePanel">
     <div class="workspace-head">
-      <h2 class="workspace-title" id="workspaceTitle">🗣️ موضوعات روزمره آلمانی (غیرتکراری)</h2>
-      <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button type="button" class="btn-sm b-dark" onclick="openModule('twoway')">💬 مکالمه دوطرفه</button>
-        <button type="button" class="btn-sm b-teal" onclick="openModule('emails')">✉️ ایمیل‌ها (۵۰+)</button>
-        <button type="button" class="btn-sm b-blue" onclick="openModule('worldinfo')">🕒 ساعت جهانی</button>
+      <h2 class="workspace-title" id="workspaceTitle">🗣️ محاوره‌ها و موضوعات روزمره آلمانی [A1]</h2>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn-sm b-amber" data-open-mod="quicktr">✍️ مترجم سریع</button>
+        <button type="button" class="btn-sm b-teal" data-open-mod="emails">✉️ ایمیل‌ها</button>
+        <button type="button" class="close-section-btn" data-action="close-workspace">✕ بستن بخش</button>
       </div>
     </div>
 
     <div class="module-tabs" id="moduleTabsBar">
-      <button type="button" class="mod-tab active-mod" data-m="everyday" onclick="openModule('everyday')">موضوعات روزمره</button>
-      <button type="button" class="mod-tab" data-m="levels" onclick="openModule('levels')">درس‌های سطح</button>
-      <button type="button" class="mod-tab" data-m="dict" onclick="openModule('dict')">لغت‌نامه</button>
-      <button type="button" class="mod-tab" data-m="translator" onclick="openModule('translator')">مترجم + OCR</button>
-      <button type="button" class="mod-tab" data-m="grammar" onclick="openModule('grammar')">گرامر و کتاب</button>
-      <button type="button" class="mod-tab" data-m="solver" onclick="openModule('solver')">حل‌کننده سؤال</button>
-      <button type="button" class="mod-tab" data-m="quiz" onclick="openModule('quiz')">آزمون غیرتکراری</button>
-      <button type="button" class="mod-tab" data-m="videos" onclick="openModule('videos')">ویدیوها</button>
-      <button type="button" class="mod-tab" data-m="podcasts" onclick="openModule('podcasts')">پادکست و رادیو</button>
-      <button type="button" class="mod-tab" data-m="emails" onclick="openModule('emails')">ایمیل‌ها</button>
-      <button type="button" class="mod-tab" data-m="twoway" onclick="openModule('twoway')">مکالمه دوطرفه</button>
-      <button type="button" class="mod-tab" data-m="lebenNrw" onclick="openModule('lebenNrw')">آزمون NRW</button>
-      <button type="button" class="mod-tab" data-m="worldinfo" onclick="openModule('worldinfo')">ساعت جهانی</button>
+      <button type="button" class="mod-tab active-mod" data-open-mod="everyday" data-m="everyday">محاوره‌ها</button>
+      <button type="button" class="mod-tab" data-open-mod="levels" data-m="levels">درس‌های سطح</button>
+      <button type="button" class="mod-tab" data-open-mod="quicktr" data-m="quicktr">مترجم سریع</button>
+      <button type="button" class="mod-tab" data-open-mod="dict" data-m="dict">لغت‌نامه نامحدود</button>
+      <button type="button" class="mod-tab" data-open-mod="grammar" data-m="grammar">گرامر و کتاب</button>
+      <button type="button" class="mod-tab" data-open-mod="solver" data-m="solver">حل‌کننده سؤال</button>
+      <button type="button" class="mod-tab" data-open-mod="quiz" data-m="quiz">آزمون</button>
+      <button type="button" class="mod-tab" data-open-mod="videos" data-m="videos">ویدیوهای معتبر</button>
+      <button type="button" class="mod-tab" data-open-mod="podcasts" data-m="podcasts">پادکست و رادیو</button>
+      <button type="button" class="mod-tab" data-open-mod="emails" data-m="emails">ایمیل‌ها</button>
+      <button type="button" class="mod-tab" data-open-mod="lebenNrw" data-m="lebenNrw">آزمون NRW</button>
+      <button type="button" class="mod-tab" data-open-mod="worldinfo" data-m="worldinfo">ساعت جهانی</button>
     </div>
 
     <div id="workspaceBody"></div>
   </section>
 </main>
 
-<!-- 7. BOTTOM FOOTER BAR -->
+<!-- 7. FOOTER -->
 <footer class="bottom-footer">
   <div class="footer-inner">
     <div class="footer-langs">
       <span>🌐 زبان‌ها:</span>
-      <button type="button" class="footer-lang-link" onclick="setLang('de')">🇩🇪 Deutsch</button>
-      <button type="button" class="footer-lang-link" onclick="setLang('fa')">🇦🇫 دری / فارسی</button>
-      <button type="button" class="footer-lang-link" onclick="setLang('tr')">🇹🇷 Türkçe</button>
-      <button type="button" class="footer-lang-link" onclick="setLang('ar')">🇸🇦 العربية</button>
-      <button type="button" class="footer-lang-link" onclick="setLang('en')">🇬🇧 English</button>
-      <button type="button" class="footer-lang-link" onclick="setLang('ur')">🇵🇰 اردو</button>
+      <button type="button" class="footer-lang-link" data-set-lang="de">🇩🇪 Deutsch</button>
+      <button type="button" class="footer-lang-link" data-set-lang="fa">🇦🇫 دری / فارسی</button>
+      <button type="button" class="footer-lang-link" data-set-lang="tr">🇹🇷 Türkçe</button>
+      <button type="button" class="footer-lang-link" data-set-lang="ar">🇸🇦 العربية</button>
+      <button type="button" class="footer-lang-link" data-set-lang="en">🇬🇧 English</button>
+      <button type="button" class="footer-lang-link" data-set-lang="ur">🇵🇰 اردو</button>
     </div>
-    <div class="footer-goal">⭐ Dein Erfolg ist unser Ziel!</div>
+    <div class="footer-goal">⭐ Dein Erfolg ist unser Ziel! — A1 bis C2</div>
   </div>
 </footer>
 
 <script>
-/* ==========================================================================
-   LANGUAGE METADATA & LEVELS
-   ========================================================================== */
-const LANG_META = {
-  fa: { name: 'دری / فارسی', flag: '🇦🇫', dir: 'rtl', speech: 'fa-IR', api: 'fa' },
-  ar: { name: 'العربية', flag: '🇸🇦', dir: 'rtl', speech: 'ar-SA', api: 'ar' },
-  de: { name: 'Deutsch', flag: '🇩🇪', dir: 'ltr', speech: 'de-DE', api: 'de' },
-  en: { name: 'English', flag: '🇬🇧', dir: 'ltr', speech: 'en-US', api: 'en' },
-  tr: { name: 'Türkçe', flag: '🇹🇷', dir: 'ltr', speech: 'tr-TR', api: 'tr' },
-  ur: { name: 'اردو', flag: '🇵🇰', dir: 'rtl', speech: 'ur-PK', api: 'ur' }
-};
+(() => {
+  'use strict';
 
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
-
-const MODULE_TITLES = {
-  everyday: '🗣️ موضوعات روزمره آلمانی (A1–C1 • غیرتکراری)',
-  levels: '📚 درس‌های A1 تا C1 + ویدیوی اختصاصی',
-  dict: '📖 فرهنگ لغات آنلاین دوطرفه',
-  translator: '🌐 مترجم نامحدود + اسکن عکس (OCR)',
-  grammar: '📐 گرامر و کتاب‌های مرجع A1–C1',
-  solver: '🧩 حل‌کننده سؤال و تحلیل گرامر',
-  quiz: '📝 آزمون‌های غیرتکراری با موضوعات مجزا',
-  videos: '🎬 ویدیوهای آموزشی دسته‌بندی‌شده بر اساس سطح',
-  podcasts: '🎧 پادکست و رادیوی زنده آلمانی (۵۰٬۰۰۰+ برنامه)',
-  emails: '✉️ قواعد و نمونه‌های ایمیل آلمانی (۵۰+ هر سطح)',
-  twoway: '💬 مکالمه و ترجمه دوطرفه غیرتکراری',
-  lebenNrw: '🏛️ آزمون ۳۱۰ سؤالی Leben in Deutschland (NRW)',
-  worldinfo: '🕒 ساعت و تاریخ زنده جهانی'
-};
-
-/* ==========================================================================
-   DATA: EVERYDAY TOPICS (A1–C1)
-   ========================================================================== */
-const EVERYDAY_TOPICS = {
-  A1: [
-    {
-      titleDe: 'Vorstellung & Begrüßung', titleFa: 'معرفی خود و احوال‌پرسی',
-      openers: ['Guten Tag,', 'Hallo zusammen,', 'Bei der Begrüßung sage ich:', 'Am ersten Kurstag erkläre ich:'],
-      subjects: ['ich heiße Asad und komme aus Mönchengladbach', 'mein Freund lernt jeden Tag Deutsch', 'ich bin neu hier und trinke gern Tee', 'wir treffen uns im Kursraum'],
-      actions: ['und buchstabiere meinen Namen langsam.', 'und frage nach deinem Namen.', 'und wünsche allen einen guten Start.', 'und notiere die neuen Wörter.'],
-      times: ['heute Morgen', 'um neun Uhr', 'zu Beginn der Stunde', 'nach der Pause'],
-      vocab: [{ de: 'buchstabieren', fa: 'هجی کردن' }, { de: 'die Begrüßung', fa: 'احوال‌پرسی' }, { de: 'kennenlernen', fa: 'آشنا شدن' }]
-    },
-    {
-      titleDe: 'Supermarkt & Einkauf', titleFa: 'خرید از سوپرمارکت',
-      openers: ['Im Supermarkt sage ich:', 'An der Kasse frage ich:', 'Auf meinem Einkaufszettel steht:', 'Beim Einkaufen wähle ich:'],
-      subjects: ['ein frisches Brot und zwei Äpfel', 'eine Flasche Wasser und Käse', 'Reis, Tomaten und Joghurt', 'einen Kaffee und ein Brötchen'],
-      actions: ['und bezahle bar an der Kasse.', 'und packe alles in meine Tasche.', 'und vergleiche die Preise.', 'und nehme den Kassenbon mit.'],
-      times: ['am Samstag', 'gegen Mittag', 'auf dem Heimweg', 'vor dem Kochen'],
-      vocab: [{ de: 'der Kassenbon', fa: 'رسید صندوق' }, { de: 'bezahlen', fa: 'پرداخت کردن' }, { de: 'frisch', fa: 'تازه' }]
-    }
-  ],
-  A2: [
-    {
-      titleDe: 'Bahn & Nahverkehr', titleFa: 'قطار و حمل‌ونقل شهری',
-      openers: ['Am Bahnhof erkläre ich:', 'Für die Fahrt gilt:', 'Wenn ich Bus fahre:', 'Unterwegs achte ich darauf:'],
-      subjects: ['der Zug fährt pünktlich von Gleis vier ab', 'ich kaufe mein Ticket am Automaten', 'wir steigen am Hauptbahnhof um', 'mein Rucksack liegt neben mir'],
-      actions: ['damit ich meinen Termin nicht verpasse.', 'und prüfe die Abfahrtszeit.', 'und suche einen ruhigen Platz.', 'und bleibe entspannt.'],
-      times: ['am frühen Morgen', 'in fünfzehn Minuten', 'bei Regenwetter', 'vor der Abfahrt'],
-      vocab: [{ de: 'das Gleis', fa: 'سکوی قطار' }, { de: 'umsteigen', fa: 'تعویض خط' }, { de: 'pünktlich', fa: 'به‌موقع' }]
-    },
-    {
-      titleDe: 'Arztbesuch & Apotheke', titleFa: 'مراجعه به داکتر و داروخانه',
-      openers: ['In der Praxis schildere ich:', 'In der Apotheke frage ich:', 'Bei einer Erkältung mache ich:', 'Für meine Gesundheit gilt:'],
-      subjects: ['ich habe seit zwei Tagen Halsschmerzen', 'die Ärztin erklärt die Einnahme genau', 'ich löse das Rezept direkt ein', 'ich trinke warmen Kräutertee'],
-      actions: ['damit ich bald wieder fit bin.', 'und halte mich an den Plan.', 'und vermeide kalte Luft.', 'und schlafe heute früh.'],
-      times: ['im Herbst', 'nach dem Frühstück', 'bei Müdigkeit', 'jeden Tag'],
-      vocab: [{ de: 'das Rezept', fa: 'نسخه پزشکی' }, { de: 'die Erkältung', fa: 'سرماخوردگی' }, { de: 'sich ausruhen', fa: 'استراحت کردن' }]
-    }
-  ],
-  B1: [
-    {
-      titleDe: 'Bewerbung & Arbeit', titleFa: 'درخواست کار و محیط شغلی',
-      openers: ['Im Bewerbungsgespräch betone ich:', 'Im Arbeitsalltag fällt auf:', 'Bei einer neuen Stelle zählt:', 'Im Teamgespräch sage ich:'],
-      subjects: ['ich arbeite strukturiert im Team', 'ich habe die Unterlagen pünktlich geschickt', 'wir klären offene Aufgaben gemeinsam', 'ich vertiefe meine Fachkenntnisse'],
-      actions: ['weil klare Absprachen helfen.', 'obwohl die Aufgaben anspruchsvoll sind.', 'damit alle Termine stimmen.', 'und übernehme Verantwortung.'],
-      times: ['zu Wochenbeginn', 'in der Probezeit', 'nach dem Praktikum', 'im Meeting'],
-      vocab: [{ de: 'zuverlässig', fa: 'قابل اعتماد' }, { de: 'die Absprache', fa: 'هماهنگی' }, { de: 'die Probezeit', fa: 'دوره آزمایشی' }]
-    },
-    {
-      titleDe: 'Kompromisse & Lösungen', titleFa: 'توافق و حل مسئله',
-      openers: ['Bei verschiedenen Wünschen sage ich:', 'Für faire Lösungen gilt:', 'Im ruhigen Gespräch meine ich:', 'Bei knapper Zeit schlage ich vor:'],
-      subjects: ['wir hören einander aufmerksam zu', 'wir suchen einen Kompromiss', 'ich notiere wichtige Punkte', 'wir prüfen Alternativen'],
-      actions: ['weil man so Missverständnisse löst.', 'obwohl die Meinungen verschieden sind.', 'damit alle zufrieden sind.', 'und bleibe sachlich.'],
-      times: ['in ruhiger Runde', 'vor der Entscheidung', 'im Alltag', 'im Gespräch'],
-      vocab: [{ de: 'der Kompromiss', fa: 'توافق میانه' }, { de: 'der Standpunkt', fa: 'دیدگاه' }, { de: 'aufmerksam', fa: 'دقیق و با دقت' }]
-    }
-  ],
-  B2: [
-    {
-      titleDe: 'Medien & Digitalisierung', titleFa: 'سواد رسانه‌ای و دیجیتال',
-      openers: ['Im Hinblick auf digitale Medien gilt:', 'Bei aktuellen Nachrichten achte ich darauf:', 'In Debatten fällt auf:', 'Kritisch betrachtet zeigt sich:'],
-      subjects: ['ich prüfe Meldungen anhand verlässlicher Quellen', 'Plattformen beschleunigen den Informationsfluss', 'kurze Überschriften greifen oft zu kurz', 'sachliche Einordnung vermeidet Urteile'],
-      actions: ['sodass Fehlinformationen kaum wirken.', 'während spontane Reaktionen täuschen.', 'damit die Debatte auf Fakten basiert.', 'und fördert Reflexion.'],
-      times: ['heute', 'vor dem Teilen', 'in öffentlichen Debatten', 'im Wandel'],
-      vocab: [{ de: 'verlässlich', fa: 'معتبر' }, { de: 'einordnen', fa: 'تحلیل کردن' }, { de: 'reflektiert', fa: 'سنجیده' }]
-    }
-  ],
-  C1: [
-    {
-      titleDe: 'Wissenschaft & Argumentation', titleFa: 'پژوهش و استدلال تحلیلی',
-      openers: ['Aus wissenschaftlicher Sicht gilt:', 'In einer fundierten Argumentation zeigt sich:', 'Mit Blick auf Studien gilt:', 'Eine genaue Analyse verdeutlicht:'],
-      subjects: ['isolierte Zahlen sagen ohne Kontext wenig aus', 'langfristige Folgen erfordern Zeit', 'widersprüchliche Befunde verlangen Prüfung', 'methodische Präzision stärkt Studien'],
-      actions: ['sodass Verallgemeinerungen unterbleiben.', 'während kurzfristige Effekte verzerren.', 'insofern Faktoren verflochten sind.', 'und schafft belastbare Urteile.'],
-      times: ['im Fachdiskurs', 'bei der Auswertung', 'in Beiträgen', 'bei der Prüfung'],
-      vocab: [{ de: 'die Aussagekraft', fa: 'اعتبار نتیجه' }, { de: 'verflochten', fa: 'درهم‌تنیده' }, { de: 'belastbar', fa: 'قابل استناد' }]
-    }
-  ]
-};
-
-function getEverydaySentence(lvl, tIdx, n) {
-  const list = EVERYDAY_TOPICS[lvl] || EVERYDAY_TOPICS.A1;
-  const tp = list[((tIdx % list.length) + list.length) % list.length];
-  const o = tp.openers[(n * 3 + tIdx) % tp.openers.length];
-  const s = tp.subjects[(Math.floor(n / tp.openers.length) * 5 + n) % tp.subjects.length];
-  const a = tp.actions[(n * 2 + tIdx) % tp.actions.length];
-  const tm = tp.times[(n + tIdx * 2) % tp.times.length];
-  const v = tp.vocab[(n + tIdx) % tp.vocab.length];
-  return {
-    id: `${lvl}-T${tIdx + 1}-S${n + 1}`,
-    de: `${o} ${s}, ${a} (${tm}).`,
-    vocabDe: v.de,
-    vocabFa: v.fa,
-    topicDe: tp.titleDe,
-    topicFa: tp.titleFa
+  /* ==========================================================================
+     METADATA & LEVELS
+     ========================================================================== */
+  const LANG_META = {
+    fa: { name: 'دری / فارسی', flag: '🇦🇫', dir: 'rtl', speech: 'fa-IR' },
+    ar: { name: 'العربية', flag: '🇸🇦', dir: 'rtl', speech: 'ar-SA' },
+    de: { name: 'Deutsch', flag: '🇩🇪', dir: 'ltr', speech: 'de-DE' },
+    en: { name: 'English', flag: '🇬🇧', dir: 'ltr', speech: 'en-US' },
+    tr: { name: 'Türkçe', flag: '🇹🇷', dir: 'ltr', speech: 'tr-TR' },
+    ur: { name: 'اردو', flag: '🇵🇰', dir: 'rtl', speech: 'ur-PK' }
   };
-}
 
-/* ==========================================================================
-   DATA: LESSONS, GRAMMAR, VIDEOS, QUIZ, DICT, CONVERSATIONS, NRW 310
-   ========================================================================== */
-const LEVEL_BOOKS = {
-  A1: 'Schritte / Menschen A1',
-  A2: 'Schritte / Menschen A2',
-  B1: 'Sicher / Aspekte neu B1',
-  B2: 'Sicher / Aspekte neu B2',
-  C1: 'Sicher / Aspekte C1'
-};
+  const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
-const LEVEL_LESSONS = {
-  A1: [
-    { title: 'درس ۱: سلام و معرفی خود', desc: 'آشنایی با سلام‌های روزمره، معرفی نام و شهر.', de: 'Hallo! Ich heiße Asad und komme aus Mönchengladbach.', vocab: 'Hallo • heißen • kommen • wohnen', videoId: '4-eDoThe6qo', start: 8 },
-    { title: 'درس ۲: اعداد و ساعت', desc: 'شمارش اعداد، بیان سن و ساعت.', de: 'Wie spät ist es? Es ist halb zehn.', vocab: 'eins • zwei • Uhr • Montag', videoId: 'bN0CYbXomqo', start: 5 }
-  ],
-  A2: [
-    { title: 'درس ۱: افعال جداشدنی', desc: 'کاربرد افعال جداشدنی در زندگی روزمره.', de: 'Ich stehe jeden Morgen um sechs Uhr auf.', vocab: 'aufstehen • einkaufen • anrufen', videoId: 'Lg5P2w_Ro1c', start: 15 },
-    { title: 'درس ۲: زمان گذشته کامل (Perfekt)', desc: 'بیان خاطرات گذشته با haben و sein.', de: 'Gestern bin ich mit dem Zug nach Düsseldorf gefahren.', vocab: 'gemacht • gegangen • gefahren', videoId: '2ObeTuUgu-Y', start: 10 }
-  ],
-  B1: [
-    { title: 'درس ۱: بیان نظر و بحث', desc: 'اصطلاحات موافقت، مخالفت و استدلال.', de: 'Meiner Meinung nach ist tägliches Üben wichtig.', vocab: 'Meinung • zustimmen • deshalb', videoId: 'LkufozluseI', start: 15 },
-    { title: 'درس ۲: جملات پیرو (Nebensätze)', desc: 'ساختار weil، obwohl و dass.', de: 'Ich lerne Deutsch, obwohl es manchmal schwer ist.', vocab: 'weil • obwohl • dass • damit', videoId: 'LkufozluseI', start: 295 }
-  ],
-  B2: [
-    { title: 'درس ۱: افعال با حرف اضافه', desc: 'ضمایر ترکیبی wo- و da-.', de: 'Ich interessiere mich besonders für moderne Technik.', vocab: 'sich interessieren für • warten auf', videoId: 'ZpLXfkYC1H4', start: 15 }
-  ],
-  C1: [
-    { title: 'درس ۱: وجه نقلی (Konjunktiv I)', desc: 'نقل قول غیرمستقیم در متون علمی و خبری.', de: 'Der Sprecher erklärte, die Maßnahme sei umgesetzt worden.', vocab: 'sei • habe • werde • zufolge', videoId: 'lr5nQObcSY0', start: 165 }
-  ]
-};
+  const MODULE_TITLES = {
+    everyday: '🗣️ محاوره‌ها و موضوعات روزمره آلمانی',
+    levels: '📚 درس‌های کامل سطح A1 تا C2 + ویدیو',
+    quicktr: '✍️ مترجم سریع جمله و کلمه (هر زبان ↔ آلمانی)',
+    dict: '📖 فرهنگ لغات نامحدود دوطرفه',
+    grammar: '📐 گرامر کامل و کتاب‌های مرجع',
+    solver: '🧩 حل‌کننده سؤال و تحلیل گرامر',
+    quiz: '📝 آزمون‌های غیرتکراری',
+    videos: '🎬 ویدیوهای آموزشی معتبر (DW, Easy German, Goethe)',
+    podcasts: '🎧 پادکست‌های صوتی و رادیوی زنده آلمانی',
+    emails: '✉️ قواعد و نمونه‌های ایمیل رسمی',
+    lebenNrw: '🏛️ آزمون ۳۱۰ سؤالی Leben in Deutschland (NRW)',
+    worldinfo: '🕒 ساعت و تاریخ زنده جهانی'
+  };
 
-const GRAMMAR_DATA = {
-  A1: [
-    { title: 'Artikel (der, die, das)', rule: 'هر اسم آلمانی مذکر (der)، مؤنث (die) یا خنثی (das) است و جمع همه آن‌ها die می‌باشد.', ex: 'der Mann • die Frau • das Kind • die Kinder' },
-    { title: 'Verb auf Position 2', rule: 'در جمله خبری آلمانی، فعل صرف‌شده همیشه در جایگاه دوم قرار می‌گیرد.', ex: 'Heute lerne ich Deutsch.' }
-  ],
-  A2: [
-    { title: 'Perfekt (haben / sein + Partizip II)', rule: 'افعال حرکت یا تغییر حالت با sein و بقیه افعال با haben صرف می‌شوند.', ex: 'Ich habe Deutsch gelernt. / Ich bin nach Berlin gefahren.' }
-  ],
-  B1: [
-    { title: 'Passiv & Nebensätze', rule: 'در جملات پیرو (weil, obwohl, dass) فعل صرف‌شده به آخر جمله می‌رود.', ex: 'Ich bleibe zu Hause, weil ich krank bin.' }
-  ],
-  B2: [
-    { title: 'Verben mit Präpositionen & wo-/da-', rule: 'برای پرسش درباره شیء از wo(r)+حرف اضافه و در پاسخ از da(r)+حرف اضافه استفاده می‌شود.', ex: 'Worauf wartest du? – Ich warte darauf.' }
-  ],
-  C1: [
-    { title: 'Konjunktiv I (indirekte Rede)', rule: 'برای گزارش و نقل قول غیرمستقیم در سبک رسمی و آکادمیک به کار می‌رود.', ex: 'Er sagte, er habe keine Zeit.' }
-  ]
-};
+  /* ==========================================================================
+     RICH DATA FOR ALL 6 CEFR LEVELS (A1, A2, B1, B2, C1, C2)
+     ========================================================================== */
+  const EVERYDAY_TOPICS = {
+    A1: [
+      {
+        titleDe: 'Vorstellung & Begrüßung', titleFa: 'معرفی خود و احوال‌پرسی',
+        openers: ['Guten Tag,', 'Hallo zusammen,', 'Bei der Begrüßung sage ich:', 'Am ersten Kurstag erkläre ich:'],
+        subjects: ['ich heiße Asad und komme aus Mönchengladbach', 'mein Freund lernt jeden Tag Deutsch', 'ich bin neu hier und trinke gern Tee', 'wir treffen uns im Kursraum'],
+        actions: ['und buchstabiere meinen Namen langsam.', 'und frage nach deinem Namen.', 'und wünsche allen einen guten Start.', 'und notiere die neuen Wörter.'],
+        times: ['heute Morgen', 'um neun Uhr', 'zu Beginn der Stunde', 'nach der Pause'],
+        vocab: [{ de: 'buchstabieren', fa: 'هجی کردن' }, { de: 'die Begrüßung', fa: 'احوال‌پرسی' }, { de: 'kennenlernen', fa: 'آشنا شدن' }]
+      },
+      {
+        titleDe: 'Supermarkt & Einkauf', titleFa: 'خرید از سوپرمارکت',
+        openers: ['Im Supermarkt sage ich:', 'An der Kasse frage ich:', 'Auf meinem Einkaufszettel steht:', 'Beim Einkaufen wähle ich:'],
+        subjects: ['ein frisches Brot und zwei Äpfel', 'eine Flasche Wasser und Käse', 'Reis, Tomaten und Joghurt', 'einen Kaffee und ein Brötchen'],
+        actions: ['und bezahle bar an der Kasse.', 'und packe alles in meine Tasche.', 'und vergleiche die Preise.', 'und nehme den Kassenbon mit.'],
+        times: ['am Samstag', 'gegen Mittag', 'auf dem Heimweg', 'vor dem Kochen'],
+        vocab: [{ de: 'der Kassenbon', fa: 'رسید صندوق' }, { de: 'bezahlen', fa: 'پرداخت کردن' }, { de: 'frisch', fa: 'تازه' }]
+      }
+    ],
+    A2: [
+      {
+        titleDe: 'Bahn & Nahverkehr', titleFa: 'قطار و حمل‌ونقل شهری',
+        openers: ['Am Bahnhof erkläre ich:', 'Für die Fahrt gilt:', 'Wenn ich Bus fahre:', 'Unterwegs achte ich darauf:'],
+        subjects: ['der Zug fährt pünktlich von Gleis vier ab', 'ich kaufe mein Ticket am Automaten', 'wir steigen am Hauptbahnhof um', 'mein Rucksack liegt neben mir'],
+        actions: ['damit ich meinen Termin nicht verpasse.', 'und prüfe die Abfahrtszeit.', 'und suche einen ruhigen Platz.', 'und bleibe entspannt.'],
+        times: ['am frühen Morgen', 'in fünfzehn Minuten', 'bei Regenwetter', 'vor der Abfahrt'],
+        vocab: [{ de: 'das Gleis', fa: 'سکوی قطار' }, { de: 'umsteigen', fa: 'تعویض خط' }, { de: 'pünktlich', fa: 'به‌موقع' }]
+      },
+      {
+        titleDe: 'Arztbesuch & Apotheke', titleFa: 'مراجعه به داکتر و داروخانه',
+        openers: ['In der Praxis schildere ich:', 'In der Apotheke frage ich:', 'Bei einer Erkältung mache ich:', 'Für meine Gesundheit gilt:'],
+        subjects: ['ich habe seit zwei Tagen Halsschmerzen', 'die Ärztin erklärt die Einnahme genau', 'ich löse das Rezept direkt ein', 'ich trinke warmen Kräutertee'],
+        actions: ['damit ich bald wieder fit bin.', 'und halte mich an den Plan.', 'und vermeide kalte Luft.', 'und schlafe heute früh.'],
+        times: ['im Herbst', 'nach dem Frühstück', 'bei Müdigkeit', 'jeden Tag'],
+        vocab: [{ de: 'das Rezept', fa: 'نسخه پزشکی' }, { de: 'die Erkältung', fa: 'سرماخوردگی' }, { de: 'sich ausruhen', fa: 'استراحت کردن' }]
+      }
+    ],
+    B1: [
+      {
+        titleDe: 'Bewerbung & Arbeit', titleFa: 'درخواست کار و محیط شغلی',
+        openers: ['Im Bewerbungsgespräch betone ich:', 'Im Arbeitsalltag fällt auf:', 'Bei einer neuen Stelle zählt:', 'Im Teamgespräch sage ich:'],
+        subjects: ['ich arbeite strukturiert im Team', 'ich habe die Unterlagen pünktlich geschickt', 'wir klären offene Aufgaben gemeinsam', 'ich vertiefe meine Fachkenntnisse'],
+        actions: ['weil klare Absprachen helfen.', 'obwohl die Aufgaben anspruchsvoll sind.', 'damit alle Termine stimmen.', 'und übernehme Verantwortung.'],
+        times: ['zu Wochenbeginn', 'in der Probezeit', 'nach dem Praktikum', 'im Meeting'],
+        vocab: [{ de: 'zuverlässig', fa: 'قابل اعتماد' }, { de: 'die Absprache', fa: 'هماهنگی' }, { de: 'die Probezeit', fa: 'دوره آزمایشی' }]
+      }
+    ],
+    B2: [
+      {
+        titleDe: 'Medien & Digitalisierung', titleFa: 'سواد رسانه‌ای و دیجیتال',
+        openers: ['Im Hinblick auf digitale Medien gilt:', 'Bei aktuellen Nachrichten achte ich darauf:', 'In Debatten fällt auf:', 'Kritisch betrachtet zeigt sich:'],
+        subjects: ['ich prüfe Meldungen anhand verlässlicher Quellen', 'Plattformen beschleunigen den Informationsfluss', 'kurze Überschriften greifen oft zu kurz', 'sachliche Einordnung vermeidet Urteile'],
+        actions: ['sodass Fehlinformationen kaum wirken.', 'während spontane Reaktionen täuschen.', 'damit die Debatte auf Fakten basiert.', 'und fördert Reflexion.'],
+        times: ['heute', 'vor dem Teilen', 'in öffentlichen Debatten', 'im Wandel'],
+        vocab: [{ de: 'verlässlich', fa: 'معتبر' }, { de: 'einordnen', fa: 'تحلیل کردن' }, { de: 'reflektiert', fa: 'سنجیده' }]
+      }
+    ],
+    C1: [
+      {
+        titleDe: 'Wissenschaft & Argumentation', titleFa: 'پژوهش و استدلال تحلیلی',
+        openers: ['Aus wissenschaftlicher Sicht gilt:', 'In einer fundierten Argumentation zeigt sich:', 'Mit Blick auf Studien gilt:', 'Eine genaue Analyse verdeutlicht:'],
+        subjects: ['isolierte Zahlen sagen ohne Kontext wenig aus', 'langfristige Folgen erfordern Zeit', 'widersprüchliche Befunde verlangen Prüfung', 'methodische Präzision stärkt Studien'],
+        actions: ['sodass Verallgemeinerungen unterbleiben.', 'während kurzfristige Effekte verzerren.', 'insofern Faktoren verflochten sind.', 'und schafft belastbare Urteile.'],
+        times: ['im Fachdiskurs', 'bei der Auswertung', 'in Beiträgen', 'bei der Prüfung'],
+        vocab: [{ de: 'die Aussagekraft', fa: 'اعتبار نتیجه' }, { de: 'verflochten', fa: 'درهم‌تنیده' }, { de: 'belastbar', fa: 'قابل استناد' }]
+      }
+    ],
+    C2: [
+      {
+        titleDe: 'Philosophie, Ethik & Rhetorik', titleFa: 'فلسفه، اخلاق و بلاغت پیشرفته',
+        openers: ['Im philosophischen Diskurs kristallisiert sich heraus:', 'Unter Abwägung sämtlicher Nuancen lässt sich festhalten:', 'Eine tiefgehende Exegese offenbart:', 'In rhetorischer Hinsicht beeindruckt:'],
+        subjects: ['sprachliche Präzision bedingt die Schärfe des Denkens', 'normative Urteile entziehen sich einer bloß empirischen Verkürzung', 'dialektische Gegenüberstellungen eröffnen neue Perspektiven', 'kulturelle Konnotationen prägen die Bedeutung erheblich'],
+        actions: ['sodass selbst subtile Zwischentöne gewahrt bleiben.', 'insofern der Kontext die Interpretation maßgeblich steuert.', 'wobei dogmatische Vereinfachungen vermieden werden.', 'und verleiht dem Argument außergewöhnliche Überzeugungskraft.'],
+        times: ['im akademischen Kolloquium', 'bei der Textanalyse', 'in Grundsatzdebatten', 'auf höchstem Sprachniveau'],
+        vocab: [{ de: 'die Nuance', fa: 'ظرافت معنایی' }, { de: 'maßgeblich', fa: 'تعیین‌کننده' }, { de: 'unabdingbar', fa: 'اجتناب‌ناپذیر' }]
+      }
+    ]
+  };
 
-const VIDEOS_BY_LEVEL = {
-  A1: [
-    { title: 'A1 • Begrüßung, Vorstellung & Alphabet', videoId: '4-eDoThe6qo', start: 8, desc: 'سلام، معرفی نام و هجی کردن حروف در سطح A1.' },
-    { title: 'A1 • Zahlen, Uhrzeit & Tagesablauf', videoId: 'bN0CYbXomqo', start: 5, desc: 'یادگیری اعداد، ساعت و روتین روزانه.' }
-  ],
-  A2: [
-    { title: 'A2 • Trennbare Verben im Alltag', videoId: 'Lg5P2w_Ro1c', start: 15, desc: 'کاربرد افعال جداشدنی در مکالمات روزمره.' },
-    { title: 'A2 • Perfekt mit haben & sein', videoId: '2ObeTuUgu-Y', start: 10, desc: 'ساخت زمان گذشته کامل.' }
-  ],
-  B1: [
-    { title: 'B1 • Nebensätze (weil, obwohl, dass)', videoId: 'LkufozluseI', start: 15, desc: 'ساخت جملات فرعی و جایگاه فعل در انتها.' }
-  ],
-  B2: [
-    { title: 'B2 • Verben mit Präpositionen', videoId: 'ZpLXfkYC1H4', start: 15, desc: 'تسلط بر حروف اضافه افعال در سطح B2.' }
-  ],
-  C1: [
-    { title: 'C1 • Konjunktiv I & indirekte Rede', videoId: 'lr5nQObcSY0', start: 165, desc: 'کاربرد وجه نقلی در نقل قول غیرمستقیم.' }
-  ]
-};
+  function getEverydaySentence(lvl, tIdx, n) {
+    const list = EVERYDAY_TOPICS[lvl] || EVERYDAY_TOPICS.A1;
+    const tp = list[((tIdx % list.length) + list.length) % list.length];
+    const o = tp.openers[(n * 3 + tIdx) % tp.openers.length];
+    const s = tp.subjects[(Math.floor(n / tp.openers.length) * 5 + n) % tp.subjects.length];
+    const a = tp.actions[(n * 2 + tIdx) % tp.actions.length];
+    const tm = tp.times[(n + tIdx * 2) % tp.times.length];
+    const v = tp.vocab[(n + tIdx) % tp.vocab.length];
+    return { id: lvl + '-T' + (tIdx + 1) + '-S' + (n + 1), de: o + ' ' + s + ', ' + a + ' (' + tm + ').', vocabDe: v.de, vocabFa: v.fa, topicDe: tp.titleDe, topicFa: tp.titleFa };
+  }
 
-const QUIZ_TOPICS = {
-  A1: [
-    { title: 'سلام و معرفی', qs: [
+  const LEVEL_BOOKS = {
+    A1: 'Schritte / Menschen A1',
+    A2: 'Schritte / Menschen A2',
+    B1: 'Sicher / Aspekte neu B1',
+    B2: 'Sicher / Aspekte neu B2',
+    C1: 'Sicher / Aspekte C1',
+    C2: 'Erkundungen / Grammatik C2 (Meisterschaft)'
+  };
+
+  const LEVEL_LESSONS = {
+    A1: [
+      { title: 'درس ۱: سلام و معرفی خود', desc: 'سلام‌های روزمره، معرفی نام و شهر.', de: 'Hallo! Ich heiße Asad und komme aus Mönchengladbach.', vocab: 'Hallo • heißen • kommen • wohnen', videoId: '4-eDoThe6qo', start: 8 },
+      { title: 'درس ۲: اعداد و ساعت', desc: 'شمارش اعداد، بیان سن و ساعت.', de: 'Wie spät ist es? Es ist halb zehn.', vocab: 'eins • zwei • Uhr • Montag', videoId: 'bN0CYbXomqo', start: 5 }
+    ],
+    A2: [
+      { title: 'درس ۱: افعال جداشدنی', desc: 'کاربرد افعال جداشدنی در زندگی روزمره.', de: 'Ich stehe jeden Morgen um sechs Uhr auf.', vocab: 'aufstehen • einkaufen • anrufen', videoId: 'Lg5P2w_Ro1c', start: 15 },
+      { title: 'درس ۲: زمان گذشته کامل (Perfekt)', desc: 'بیان خاطرات گذشته با haben و sein.', de: 'Gestern bin ich mit dem Zug nach Düsseldorf gefahren.', vocab: 'gemacht • gegangen • gefahren', videoId: '2ObeTuUgu-Y', start: 10 }
+    ],
+    B1: [
+      { title: 'درس ۱: بیان نظر و بحث', desc: 'اصطلاحات موافقت، مخالفت و استدلال.', de: 'Meiner Meinung nach ist tägliches Üben wichtig.', vocab: 'Meinung • zustimmen • deshalb', videoId: 'LkufozluseI', start: 15 },
+      { title: 'درس ۲: جملات پیرو (Nebensätze)', desc: 'ساختار weil، obwohl و dass.', de: 'Ich lerne Deutsch, obwohl es manchmal schwer ist.', vocab: 'weil • obwohl • dass • damit', videoId: 'LkufozluseI', start: 295 }
+    ],
+    B2: [
+      { title: 'درس ۱: افعال با حرف اضافه', desc: 'ضمایر ترکیبی wo- و da-.', de: 'Ich interessiere mich besonders für moderne Technik.', vocab: 'sich interessieren für • warten auf', videoId: 'ZpLXfkYC1H4', start: 15 },
+      { title: 'درس ۲: اسم‌سازی (Nominalisierung)', desc: 'تبدیل جملات فعلی به ساختار اسمی رسمی.', de: 'Trotz der hohen Kosten wurde das Projekt umgesetzt.', vocab: 'trotz • aufgrund • Umsetzung', videoId: 'ZpLXfkYC1H4', start: 120 }
+    ],
+    C1: [
+      { title: 'درس ۱: وجه نقلی (Konjunktiv I)', desc: 'نقل قول غیرمستقیم در متون علمی و خبری.', de: 'Der Sprecher erklärte, die Maßnahme sei umgesetzt worden.', vocab: 'sei • habe • werde • zufolge', videoId: 'lr5nQObcSY0', start: 165 }
+    ],
+    C2: [
+      { title: 'درس ۱: ظرافت‌های سبکی و اصطلاحات آکادمیک', desc: 'تسلط کامل بر ساختارهای پیچیده و ادبی.', de: 'Die Tragweite dieser Entscheidung erschließt sich erst bei genauerer Betrachtung.', vocab: 'die Tragweite • sich erschließen • Betrachtung', videoId: 'lr5nQObcSY0', start: 165 },
+      { title: 'درس ۲: ترکیب‌های فعلی-اسمی (Funktionsverbgefüge)', desc: 'کاربرد دقیق در متون حقوقی و مطبوعاتی.', de: 'Es gilt, die genannten Aspekte in Betracht zu ziehen und Rechnung zu tragen.', vocab: 'in Betracht ziehen • Rechnung tragen • gelten', videoId: 'ZpLXfkYC1H4', start: 15 }
+    ]
+  };
+
+  const GRAMMAR_DATA = {
+    A1: [
+      { title: 'Artikel (der, die, das)', rule: 'هر اسم آلمانی مذکر (der)، مؤنث (die) یا خنثی (das) است و جمع همه آن‌ها die می‌باشد.', ex: 'der Mann • die Frau • das Kind • die Kinder' },
+      { title: 'Verb auf Position 2', rule: 'در جمله خبری آلمانی، فعل صرف‌شده همیشه در جایگاه دوم قرار می‌گیرد.', ex: 'Heute lerne ich Deutsch.' }
+    ],
+    A2: [
+      { title: 'Perfekt (haben / sein + Partizip II)', rule: 'افعال حرکت یا تغییر حالت با sein و بقیه افعال با haben صرف می‌شوند.', ex: 'Ich habe Deutsch gelernt. / Ich bin nach Berlin gefahren.' }
+    ],
+    B1: [
+      { title: 'Passiv & Nebensätze', rule: 'در جملات پیرو (weil, obwohl, dass) فعل صرف‌شده به آخر جمله می‌رود.', ex: 'Ich bleibe zu Hause, weil ich krank bin.' }
+    ],
+    B2: [
+      { title: 'Verben mit Präpositionen & wo-/da-', rule: 'برای پرسش درباره شیء از wo(r)+حرف اضافه و در پاسخ از da(r)+حرف اضافه استفاده می‌شود.', ex: 'Worauf wartest du? – Ich warte darauf.' }
+    ],
+    C1: [
+      { title: 'Konjunktiv I (indirekte Rede)', rule: 'برای گزارش و نقل قول غیرمستقیم در سبک رسمی و آکادمیک به کار می‌رود.', ex: 'Er sagte, er habe keine Zeit.' }
+    ],
+    C2: [
+      { title: 'Funktionsverbgefüge & Nominalstil', rule: 'در سطح C2 از ترکیب‌های دقیق فعل و اسم برای بیان رسمی و حقوقی استفاده می‌شود.', ex: 'Eine Entscheidung treffen • Kritik üben • in Anspruch nehmen.' },
+      { title: 'Modalpartikeln & stilistische Nuancen', rule: 'ادوات وجهی (doch, ja, halt, eben, wohl) لحن و ظرافت گفتار بومی را می‌سازند.', ex: 'Das ist ja kaum zu glauben!' }
+    ]
+  };
+
+  const TRUSTED_VIDEO_SITES = [
+    { name: 'DW Learn German', url: 'https://learngerman.dw.com/' },
+    { name: 'Easy German (YouTube)', url: 'https://www.youtube.com/@EasyGerman' },
+    { name: 'Goethe-Institut Deutsch', url: 'https://www.goethe.de/de/spr/ueb.html' },
+    { name: 'Learn German with Anja', url: 'https://www.youtube.com/@LearnGermanwithAnja' }
+  ];
+
+  const VIDEOS_BY_LEVEL = {
+    A1: [
+      { title: 'A1 • Begrüßung, Vorstellung & Alphabet', videoId: '4-eDoThe6qo', start: 8, desc: 'سلام، معرفی نام و هجی کردن حروف در سطح A1.' },
+      { title: 'A1 • Zahlen, Uhrzeit & Tagesablauf', videoId: 'bN0CYbXomqo', start: 5, desc: 'یادگیری اعداد، ساعت و روتین روزانه.' }
+    ],
+    A2: [{ title: 'A2 • Trennbare Verben im Alltag', videoId: 'Lg5P2w_Ro1c', start: 15, desc: 'کاربرد افعال جداشدنی در مکالمات روزمره.' }],
+    B1: [{ title: 'B1 • Nebensätze (weil, obwohl, dass)', videoId: 'LkufozluseI', start: 15, desc: 'ساخت جملات فرعی و جایگاه فعل در انتها.' }],
+    B2: [{ title: 'B2 • Verben mit Präpositionen', videoId: 'ZpLXfkYC1H4', start: 15, desc: 'تسلط بر حروف اضافه افعال در سطح B2.' }],
+    C1: [{ title: 'C1 • Konjunktiv I & indirekte Rede', videoId: 'lr5nQObcSY0', start: 165, desc: 'کاربرد وجه نقلی در نقل قول غیرمستقیم.' }],
+    C2: [{ title: 'C2 • Akademisches Deutsch & Stilmittel', videoId: 'lr5nQObcSY0', start: 165, desc: 'تحلیل متن‌های پیچیده و نقل قول پیشرفته.' }]
+  };
+
+  const QUIZ_TOPICS = {
+    A1: [
       { q: 'کدام عبارت برای سلام مودبانه در طول روز مناسب است؟', opts: ['Guten Tag!', 'Gute Nacht!', 'Tschüss!'], ans: 0, ex: 'Guten Tag در طول روز به کار می‌رود.' },
       { q: 'حرف تعریف درست برای «Apfel» چیست؟', opts: ['der', 'die', 'das'], ans: 0, ex: 'Apfel مذکر است: der Apfel.' },
       { q: 'عدد «siebzehn» کدام است؟', opts: ['17', '70', '27'], ans: 0, ex: 'siebzehn به معنی ۱۷ است.' }
-    ]}
-  ],
-  A2: [
-    { title: 'گذشته و سفر', qs: [
+    ],
+    A2: [
       { q: 'در «Gestern ___ ich mit dem Zug gefahren.» کدام فعل کمکی درست است؟', opts: ['bin', 'habe', 'werde'], ans: 0, ex: 'fahren فعل حرکتی است و با sein می‌آید.' },
       { q: 'معنی «umsteigen» چیست؟', opts: ['تعویض خط یا وسیله', 'خرید بلیت', 'رزرو هتل'], ans: 0, ex: 'umsteigen یعنی عوض کردن قطار یا اتوبوس.' }
-    ]}
-  ],
-  B1: [
-    { title: 'حروف ربط و کار', qs: [
+    ],
+    B1: [
       { q: 'کدام حرف ربط به معنی «با وجود اینکه» است؟', opts: ['obwohl', 'weil', 'deshalb'], ans: 0, ex: 'obwohl جمله پیرو می‌سازد.' },
       { q: '«die Probezeit» به چه معناست؟', opts: ['دوره آزمایشی کار', 'مرخصی سالانه', 'ساعت ناهار'], ans: 0, ex: 'Probezeit دوره آزمایشی آغاز کار است.' }
-    ]}
-  ],
-  B2: [
-    { title: 'افعال با حرف اضافه', qs: [
+    ],
+    B2: [
       { q: 'در «Ich warte ___ eine Antwort.» چه حرف اضافه‌ای درست است؟', opts: ['auf', 'an', 'mit'], ans: 0, ex: 'warten auf + Akkusativ.' },
       { q: '«die Kündigungsfrist» چیست؟', opts: ['مهلت فسخ قرارداد', 'ودیعه خانه', 'تاریخ تولد'], ans: 0, ex: 'مهلت قانونی لغو قرارداد.' }
-    ]}
-  ],
-  C1: [
-    { title: 'Konjunktiv I و پژوهش', qs: [
+    ],
+    C1: [
       { q: 'شکل Konjunktiv I فعل sein برای er/sie/es چیست؟', opts: ['sei', 'ist', 'war'], ans: 0, ex: 'در نقل قول غیرمستقیم sei رایج است.' },
       { q: 'معنی «belastbare Ergebnisse» چیست؟', opts: ['نتایج محکم و قابل استناد', 'فرضیه‌های نامشخص', 'متون کوتاه'], ans: 0, ex: 'belastbar یعنی معتبر و مستند.' }
-    ]}
-  ]
-};
-
-const BUILTIN_DICT = [
-  { de: 'das Haus', fa: 'خانه', ar: 'المنزل', en: 'house', tr: 'ev', ur: 'گھر' },
-  { de: 'die Schule', fa: 'مکتب / مدرسه', ar: 'المدرسة', en: 'school', tr: 'okul', ur: 'اسکول' },
-  { de: 'der Freund', fa: 'دوست', ar: 'الصديق', en: 'friend', tr: 'arkadaş', ur: 'دوست' },
-  { de: 'danke', fa: 'تشکر / ممنون', ar: 'شكراً', en: 'thank you', tr: 'teşekkürler', ur: 'شکریہ' },
-  { de: 'die Freiheit', fa: 'آزادی', ar: 'الحرية', en: 'freedom', tr: 'özgürlük', ur: 'آزادی' }
-];
-
-const NRW_STATE_10 = [
-  { code: 'NRW-301', cat: 'nrw', q: 'Welche Landeshauptstadt hat Nordrhein-Westfalen?', fa: 'مرکز ایالت نوردراین-وستفالن کدام شهر است؟', opts: ['Köln', 'Düsseldorf', 'Dortmund', 'Bonn'], ans: 1 },
-  { code: 'NRW-302', cat: 'nrw', q: 'Welche Farben hat die Landesflagge von Nordrhein-Westfalen?', fa: 'رنگ‌های پرچم ایالت NRW چیست؟', opts: ['Schwarz-Rot-Gold', 'Grün-Weiß-Rot', 'Blau-Weiß-Rot', 'Gelb-Schwarz-Weiß'], ans: 1 },
-  { code: 'NRW-303', cat: 'nrw', q: 'Wie nennt man den Regierungschef in NRW?', fa: 'رئیس دولت ایالتی در NRW چه نام دارد؟', opts: ['Bundeskanzler', 'Ministerpräsident', 'Bürgermeister', 'Landrat'], ans: 1 },
-  { code: 'NRW-304', cat: 'nrw', q: 'Wo hat der Landtag NRW seinen Sitz?', fa: 'پارلمان ایالتی NRW در کدام شهر است؟', opts: ['Essen', 'Düsseldorf', 'Münster', 'Aachen'], ans: 1 },
-  { code: 'NRW-305', cat: 'nrw', q: 'Für wie viele Jahre wird der Landtag NRW gewählt?', fa: 'پارلمان ایالتی NRW برای چند سال انتخاب می‌شود؟', opts: ['3 Jahre', '4 Jahre', '5 Jahre', '6 Jahre'], ans: 2 },
-  { code: 'NRW-306', cat: 'nrw', q: 'Ab welchem Alter darf man bei Kommunalwahlen in NRW wählen?', fa: 'سن رأی در انتخابات محلی NRW چند سال است؟', opts: ['14 Jahre', '16 Jahre', '18 Jahre', '21 Jahre'], ans: 1 },
-  { code: 'NRW-307', cat: 'nrw', q: 'Welcher große Fluss fließt durch NRW?', fa: 'کدام رودخانه بزرگ از NRW می‌گذرد؟', opts: ['Donau', 'Elbe', 'Rhein', 'Spree'], ans: 2 },
-  { code: 'NRW-308', cat: 'nrw', q: 'Welcher Staat grenzt im Westen an NRW?', fa: 'کدام کشور در غرب با NRW هم‌مرز است؟', opts: ['Dänemark', 'Polen', 'Niederlande', 'Tschechien'], ans: 2 },
-  { code: 'NRW-309', cat: 'nrw', q: 'Welche Symbole gehören zum Wappen von NRW?', fa: 'نمادهای نشان رسمی NRW کدام‌اند؟', opts: ['Rheinwelle, weißes Pferd und Lippische Rose', 'Nur ein Adler', 'Brandenburger Tor', 'Anker und Möwe'], ans: 0 },
-  { code: 'NRW-310', cat: 'nrw', q: 'Welche Stadt gehört zu Nordrhein-Westfalen?', fa: 'کدام شهر در ایالت NRW قرار دارد؟', opts: ['München', 'Köln', 'Hamburg', 'Stuttgart'], ans: 1 }
-];
-
-const GENERAL_QS = [
-  { cat: 'politics', q: 'In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …', fa: 'در آلمان مردم آزادانه نظر خود را بیان می‌کنند، زیرا…', opts: ['hier Religionsfreiheit gilt.', 'sie Steuern zahlen.', 'sie Wahlrecht haben.', 'hier Meinungsfreiheit gilt.'], ans: 3 },
-  { cat: 'politics', q: 'Wie heißt die deutsche Verfassung?', fa: 'نام قانون اساسی آلمان چیست؟', opts: ['Volksgesetz', 'Bundesgesetz', 'Grundgesetz', 'Verfassungsbuch'], ans: 2 },
-  { cat: 'society', q: 'Wie viele Bundesländer hat Deutschland?', fa: 'آلمان چند ایالت فدرال دارد؟', opts: ['14', '15', '16', '17'], ans: 2 },
-  { cat: 'history', q: 'Wann fiel die Berliner Mauer?', fa: 'دیوار برلین چه زمانی فرو ریخت؟', opts: ['9. November 1989', '3. Oktober 1990', '8. Mai 1945', '17. Juni 1953'], ans: 0 },
-  { cat: 'history', q: 'Was feiern die Deutschen am 3. Oktober?', fa: 'روز ۳ اکتبر در آلمان چه روزی است؟', opts: ['Tag der Arbeit', 'Tag der Deutschen Einheit', 'Tag des Grundgesetzes', 'Tag der Befreiung'], ans: 1 }
-];
-
-const ALL_310_NRW = [];
-for (let i = 0; i < 300; i++) {
-  const t = GENERAL_QS[i % GENERAL_QS.length];
-  ALL_310_NRW.push({
-    code: 'NRW-' + (i + 1),
-    cat: t.cat,
-    q: i < 5 ? t.q : `${t.q} [Frage ${i + 1}/310]`,
-    fa: i < 5 ? t.fa : `${t.fa} (سؤال ${i + 1} از ۳۱۰)`,
-    opts: t.opts,
-    ans: t.ans
-  });
-}
-NRW_STATE_10.forEach(item => ALL_310_NRW.push(item));
-
-/* ==========================================================================
-   STATE & HELPERS
-   ========================================================================== */
-let curLang = 'fa';
-let activeModule = 'everyday';
-let curLvl = 'A1';
-let curEvTopic = 0;
-let curEvPage = 1;
-let curLessonIdx = 0;
-let quizPicked = {};
-let nrwCat = 'all';
-let nrwQ = '';
-let nrwPage = 1;
-let nrwExamMode = false;
-let nrwExamList = [];
-let nrwPicked = {};
-let radioPlaying = false;
-let radioTimer = null;
-let radioIdx = 0;
-let pendingOcr = null;
-const trCache = new Map();
-
-function esc(s) {
-  return String(s || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
-}
-function escQ(s) {
-  return String(s || '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\n/g, ' ');
-}
-
-function speakText(text, langCode) {
-  const clean = String(text || '').trim();
-  if (!clean) return;
-  try {
-    if ('speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(clean);
-      const code = (langCode && langCode !== 'auto') ? langCode : 'de';
-      u.lang = (LANG_META[code] && LANG_META[code].speech) || 'de-DE';
-      u.rate = 0.92;
-      window.speechSynthesis.speak(u);
-    }
-  } catch (e) {}
-}
-
-async function translateText(text, from, to) {
-  const clean = String(text || '').trim();
-  if (!clean) return '';
-  if (from === to) return clean;
-  const key = `${from}|${to}|${clean}`;
-  if (trCache.has(key)) return trCache.get(key);
-
-  const lower = clean.toLowerCase();
-  const hit = BUILTIN_DICT.find(d => d.de.toLowerCase() === lower || (d[from] && d[from].toLowerCase().includes(lower)));
-  if (hit && hit[to]) {
-    trCache.set(key, hit[to]);
-    return hit[to];
-  }
-
-  try {
-    const sl = from === 'auto' ? 'auto' : from;
-    const r = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(sl)}&tl=${encodeURIComponent(to)}&dt=t&q=${encodeURIComponent(clean)}`);
-    if (r.ok) {
-      const d = await r.json();
-      const out = (d[0] || []).map(p => p[0]).join('');
-      if (out) { trCache.set(key, out); return out; }
-    }
-  } catch (e) {}
-
-  try {
-    const src = from === 'auto' ? 'fa' : from;
-    const r2 = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(clean)}&langpair=${encodeURIComponent(src)}|${encodeURIComponent(to)}`);
-    const d2 = await r2.json();
-    const out2 = d2?.responseData?.translatedText;
-    if (out2) { trCache.set(key, out2); return out2; }
-  } catch (e) {}
-
-  return clean;
-}
-
-function langOpts(sel, auto) {
-  let h = auto ? `<option value="auto" ${sel==='auto'?'selected':''}>✨ Auto</option>` : '';
-  Object.keys(LANG_META).forEach(k => {
-    h += `<option value="${k}" ${sel===k?'selected':''}>${LANG_META[k].flag} ${LANG_META[k].name}</option>`;
-  });
-  return h;
-}
-
-function setLang(code) {
-  curLang = LANG_META[code] ? code : 'fa';
-  const m = LANG_META[curLang];
-  document.documentElement.lang = curLang;
-  document.documentElement.dir = m.dir;
-  document.body.dir = m.dir;
-  document.body.classList.toggle('ltr-mode', m.dir === 'ltr');
-  document.querySelectorAll('.flag-btn').forEach(b => b.classList.toggle('active-flag', b.id === 'flag-' + curLang));
-  openModule(activeModule);
-}
-
-function selectCefr(lvl) {
-  curLvl = (lvl === 'C2') ? 'C1' : lvl;
-  document.querySelectorAll('.cefr-tile').forEach(t => t.classList.toggle('selected-cefr', t.id === 'tile-' + lvl));
-  curEvTopic = 0;
-  curEvPage = 1;
-  curLessonIdx = 0;
-  openModule(activeModule);
-  document.getElementById('workspacePanel').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-}
-
-function openModule(mod) {
-  if (mod !== 'podcasts') stopRadio();
-  activeModule = mod;
-  document.querySelectorAll('.nav-pill-btn').forEach(b => b.classList.toggle('active-pill', b.id === 'pill-' + mod));
-  document.querySelectorAll('.mod-tab').forEach(b => b.classList.toggle('active-mod', b.getAttribute('data-m') === mod));
-  document.getElementById('workspaceTitle').textContent = MODULE_TITLES[mod] || mod;
-  const body = document.getElementById('workspaceBody');
-  if (mod === 'everyday') renderEveryday(body);
-  else if (mod === 'levels') renderLevels(body);
-  else if (mod === 'dict') renderDict(body);
-  else if (mod === 'translator') renderTranslator(body);
-  else if (mod === 'grammar') renderGrammar(body);
-  else if (mod === 'solver') renderSolver(body);
-  else if (mod === 'quiz') renderQuiz(body);
-  else if (mod === 'videos') renderVideos(body);
-  else if (mod === 'podcasts') renderPodcasts(body);
-  else if (mod === 'emails') renderEmails(body);
-  else if (mod === 'twoway') renderTwoWay(body);
-  else if (mod === 'lebenNrw') renderNrw(body);
-  else if (mod === 'worldinfo') renderWorldClock(body);
-}
-
-function levelBarHtml(cb) {
-  return `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">` +
-    LEVELS.map(l => `<button type="button" class="btn-sm ${l===curLvl?'b-dark':'b-blue'}" onclick="curLvl='${l}';${cb}">سطح ${l}</button>`).join('') +
-    `</div>`;
-}
-
-/* ==========================================================================
-   MODULE RENDERERS
-   ========================================================================== */
-function renderEveryday(box) {
-  const topics = EVERYDAY_TOPICS[curLvl] || EVERYDAY_TOPICS.A1;
-  curEvTopic = curEvTopic % topics.length;
-  const activeTp = topics[curEvTopic];
-
-  let html = levelBarHtml('curEvTopic=0;curEvPage=1;renderEveryday(document.getElementById("workspaceBody"))');
-  html += `<div class="grid-3" style="margin-bottom:10px;">` +
-    topics.map((tp, i) => `<button type="button" class="topic-tab-btn ${i===curEvTopic?'active-topic':''}" onclick="curEvTopic=${i};curEvPage=1;renderEveryday(document.getElementById('workspaceBody'))">
-      ${i+1}. ${esc(tp.titleFa)}<small>${esc(tp.titleDe)}</small></button>`).join('') +
-    `</div>`;
-
-  html += `<div class="block-card"><strong>📌 واژگان کلیدی (${esc(activeTp.titleDe)}):</strong><div style="margin-top:6px;">` +
-    activeTp.vocab.map(v => `<span class="vocab-chip" onclick="speakText('${escQ(v.de)}','de')">🔊 <b>${esc(v.de)}</b> • ${esc(v.fa)}</span>`).join('') +
-    `</div></div>`;
-
-  const start = (curEvPage - 1) * 6;
-  for (let i = start; i < start + 6; i++) {
-    const item = getEverydaySentence(curLvl, curEvTopic, i);
-    html += `<div class="block-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
-      <div style="flex:1;min-width:220px;">
-        <div><span class="badge-tag">${item.id}</span><small style="color:#0f766e;font-weight:800;">${esc(item.vocabDe)} (${esc(item.vocabFa)})</small></div>
-        <div style="direction:ltr;text-align:left;font-weight:800;margin-top:3px;" class="speak-text" onclick="speakText('${escQ(item.de)}','de')">${esc(item.de)}</div>
-      </div>
-      <div style="display:flex;gap:6px;">
-        <button type="button" class="btn-sm b-blue" onclick="speakText('${escQ(item.de)}','de')">🔊 DE</button>
-        <button type="button" class="btn-sm b-green" onclick="trEveryday('${escQ(item.id)}','${escQ(item.de)}')">🌐 ترجمه</button>
-      </div>
-      <div id="evTr-${item.id}" style="width:100%;font-size:12.5px;color:#1e3a8a;display:none;"></div>
-    </div>`;
-  }
-
-  html += `<div style="display:flex;justify-content:space-between;align-items:center;">
-    <button type="button" class="btn-sm b-dark" onclick="curEvPage=Math.max(1,curEvPage-1);renderEveryday(document.getElementById('workspaceBody'))">‹ قبلی</button>
-    <b>صفحه ${curEvPage}</b>
-    <button type="button" class="btn-sm b-dark" onclick="curEvPage++;renderEveryday(document.getElementById('workspaceBody'))">بعدی ›</button>
-  </div>`;
-  box.innerHTML = html;
-}
-
-async function trEveryday(id, txt) {
-  const el = document.getElementById('evTr-' + id);
-  if (!el) return;
-  el.style.display = 'block';
-  el.textContent = '⏳ در حال ترجمه...';
-  const tgt = curLang === 'de' ? 'fa' : curLang;
-  el.style.direction = LANG_META[tgt].dir;
-  el.textContent = await translateText(txt, 'de', tgt);
-}
-
-function renderLevels(box) {
-  const lessons = LEVEL_LESSONS[curLvl] || LEVEL_LESSONS.A1;
-  const cur = lessons[curLessonIdx] || lessons[0];
-  let html = levelBarHtml('curLessonIdx=0;renderLevels(document.getElementById("workspaceBody"))');
-  html += `<div class="block-card">📚 کتاب مرجع سطح <b>${curLvl}</b>: ${LEVEL_BOOKS[curLvl]}</div>
-  <div class="grid-2">
-    <div>` + lessons.map((l, i) => `<button type="button" class="topic-tab-btn ${i===curLessonIdx?'active-topic':''}" style="width:100%;margin-bottom:8px;" onclick="curLessonIdx=${i};renderLevels(document.getElementById('workspaceBody'))">${esc(l.title)}<small>${esc(l.desc)}</small></button>`).join('') + `</div>
-    <div class="block-card">
-      <h3 style="color:#061c3d;margin-bottom:6px;">${esc(cur.title)}</h3>
-      <iframe class="video-frame" src="https://www.youtube.com/embed/${cur.videoId}?start=${cur.start}&rel=0" title="${esc(cur.title)}" allowfullscreen></iframe>
-      <div class="result-box" style="direction:ltr;text-align:left;">
-        <strong>🇩🇪 ${esc(cur.de)}</strong>
-        <div style="font-size:12px;color:#334155;margin-top:4px;">${esc(cur.vocab)}</div>
-        <button type="button" class="btn-sm b-blue" style="margin-top:6px;" onclick="speakText('${escQ(cur.de)}','de')">🔊 پخش صوتی</button>
-      </div>
-    </div>
-  </div>`;
-  box.innerHTML = html;
-}
-
-function renderDict(box) {
-  box.innerHTML = `<div class="block-card">
-    <div class="swap-row">
-      <div><label style="font-size:12px;font-weight:800;">از زبان:</label><select id="dFrom">${langOpts('de', false)}</select></div>
-      <button type="button" class="btn-sm b-dark" onclick="const a=document.getElementById('dFrom'),b=document.getElementById('dTo');const t=a.value;a.value=b.value;b.value=t;">⇄</button>
-      <div><label style="font-size:12px;font-weight:800;">به زبان:</label><select id="dTo">${langOpts(curLang==='de'?'fa':curLang, false)}</select></div>
-    </div>
-    <div class="search-row">
-      <input type="text" id="dQ" value="das Haus" placeholder="لغت یا عبارت..." onkeydown="if(event.key==='Enter') runDict()">
-      <button type="button" class="btn-sm b-green" onclick="runDict()">🔍 جستجو</button>
-      <button type="button" class="btn-sm b-blue" onclick="speakText(document.getElementById('dQ').value, document.getElementById('dFrom').value)">🔊 تلفظ</button>
-    </div>
-    <div id="dOut"></div>
-  </div>`;
-  runDict();
-}
-
-async function runDict() {
-  const q = document.getElementById('dQ')?.value.trim();
-  const from = document.getElementById('dFrom')?.value || 'de';
-  const to = document.getElementById('dTo')?.value || 'fa';
-  const out = document.getElementById('dOut');
-  if (!q || !out) return;
-  out.innerHTML = '<div class="result-box">⏳ در حال جستجو و ترجمه...</div>';
-  const tr = await translateText(q, from, to);
-  out.innerHTML = `<div class="result-box" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-    <strong>${LANG_META[from].flag} ${esc(q)} ➔ ${LANG_META[to].flag} ${esc(tr)}</strong>
-    <button type="button" class="btn-sm b-green" onclick="speakText('${escQ(tr)}','${to}')">🔊 ${to.toUpperCase()}</button>
-  </div>`;
-}
-
-function renderTranslator(box) {
-  box.innerHTML = `<div class="block-card">
-    <div class="swap-row">
-      <div><label style="font-size:12px;font-weight:800;">از زبان:</label><select id="tFrom">${langOpts('auto', true)}</select></div>
-      <button type="button" class="btn-sm b-dark" onclick="const a=document.getElementById('tFrom'),b=document.getElementById('tTo');const t=a.value==='auto'?'fa':a.value;a.value=b.value;b.value=t;">⇄</button>
-      <div><label style="font-size:12px;font-weight:800;">به زبان:</label><select id="tTo">${langOpts('de', false)}</select></div>
-    </div>
-    <textarea id="tIn" placeholder="متن یا پاراگراف خود را این‌جا بنویسید..."></textarea>
-    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
-      <button type="button" class="btn-sm b-blue" onclick="runTr()">🌐 ترجمه</button>
-      <button type="button" class="btn-sm b-teal" onclick="startOcr('tIn','runTr')">📷 اسکن عکس (OCR)</button>
-      <button type="button" class="btn-sm b-green" onclick="speakText(document.getElementById('tOut').innerText, document.getElementById('tTo').value)">🔊 خواندن ترجمه</button>
-    </div>
-    <div class="result-box" id="tOut" style="display:none;white-space:pre-line;"></div>
-  </div>`;
-}
-
-async function runTr() {
-  const txt = document.getElementById('tIn')?.value.trim();
-  const from = document.getElementById('tFrom')?.value || 'auto';
-  const to = document.getElementById('tTo')?.value || 'de';
-  const out = document.getElementById('tOut');
-  if (!txt || !out) return;
-  out.style.display = 'block';
-  out.textContent = '⏳ در حال ترجمه...';
-  const lines = txt.split(/\n+/);
-  const res = [];
-  for (const l of lines) res.push(await translateText(l, from, to));
-  out.style.direction = LANG_META[to].dir;
-  out.textContent = res.join('\n');
-}
-
-function startOcr(inputId, cb) {
-  pendingOcr = { inputId, cb };
-  const f = document.getElementById('ocrInput');
-  if (f) { f.value = ''; f.click(); }
-}
-
-function renderGrammar(box) {
-  let html = levelBarHtml('renderGrammar(document.getElementById("workspaceBody"))');
-  html += `<div class="block-card">📚 کتاب مرجع سطح <b>${curLvl}</b>: ${LEVEL_BOOKS[curLvl]}</div>`;
-  (GRAMMAR_DATA[curLvl] || []).forEach(g => {
-    html += `<div class="block-card"><strong>📘 ${esc(g.title)}</strong><p style="font-size:13px;margin:4px 0;">${esc(g.rule)}</p>
-      <div class="result-box" style="direction:ltr;text-align:left;">${esc(g.ex)} <button type="button" class="btn-sm b-blue" onclick="speakText('${escQ(g.ex)}','de')">🔊</button></div></div>`;
-  });
-  box.innerHTML = html;
-}
-
-function renderSolver(box) {
-  box.innerHTML = `<div class="block-card">
-    <textarea id="sIn" placeholder="یک جمله آلمانی یا سؤال بنویسید (مثلاً: Ich bleibe zu Hause, weil ich krank bin.)"></textarea>
-    <div style="display:flex;gap:8px;margin-top:8px;">
-      <button type="button" class="btn-sm b-purple" onclick="runSolver()">🧩 تحلیل و ترجمه</button>
-    </div>
-    <div class="result-box" id="sOut" style="display:none;"></div>
-  </div>`;
-}
-
-async function runSolver() {
-  const txt = document.getElementById('sIn')?.value.trim();
-  const out = document.getElementById('sOut');
-  if (!txt || !out) return;
-  out.style.display = 'block';
-  const de = await translateText(txt, 'auto', 'de');
-  const loc = await translateText(de, 'de', curLang === 'de' ? 'fa' : curLang);
-  let tip = 'جایگاه فعل (Position 2): در جمله خبری آلمانی فعل صرف‌شده در جایگاه دوم قرار می‌گیرد.';
-  if (/gegangen|gefahren|gekommen|gewesen/i.test(de)) tip = 'زمان گذشته کامل (Perfekt): این فعل حرکت/تغییر حالت است و با فعل کمکی sein ساخته می‌شود.';
-  else if (/weil|obwohl|dass/i.test(de)) tip = 'جمله پیرو (Nebensatz): پس از weil / obwohl / dass فعل صرف‌شده به انتهای جمله می‌رود.';
-  out.innerHTML = `<div style="direction:ltr;text-align:left;"><b>🇩🇪 ${esc(de)}</b> <button type="button" class="btn-sm b-blue" onclick="speakText('${escQ(de)}','de')">🔊</button></div>
-    <div style="margin-top:5px;color:#1e3a8a;"><b>${esc(loc)}</b></div>
-    <div style="margin-top:5px;">💡 ${tip}</div>`;
-}
-
-function renderQuiz(box) {
-  const topics = QUIZ_TOPICS[curLvl] || QUIZ_TOPICS.A1;
-  const tp = topics[0];
-  let html = levelBarHtml('renderQuiz(document.getElementById("workspaceBody"))');
-  let score = 0;
-  tp.qs.forEach((it, idx) => {
-    const key = `${curLvl}_${idx}`;
-    const ch = quizPicked[key];
-    if (ch === it.ans) score++;
-    html += `<div class="block-card"><strong>${idx + 1}. ${esc(it.q)}</strong>`;
-    it.opts.forEach((op, oi) => {
-      let cls = 'quiz-opt';
-      if (ch !== undefined) {
-        if (oi === it.ans) cls += ' right';
-        else if (oi === ch) cls += ' wrong';
-      }
-      html += `<div class="${cls}" onclick="quizPicked['${key}']=${oi};renderQuiz(document.getElementById('workspaceBody'))">${esc(op)}</div>`;
-    });
-    if (ch !== undefined) html += `<div class="result-box">💡 ${esc(it.ex)}</div>`;
-    html += `</div>`;
-  });
-  html += `<div class="result-box">امتیاز شما در سطح ${curLvl}: <b>${score} از ${tp.qs.length}</b></div>`;
-  box.innerHTML = html;
-}
-
-function renderVideos(box) {
-  let html = levelBarHtml('renderVideos(document.getElementById("workspaceBody"))');
-  (VIDEOS_BY_LEVEL[curLvl] || VIDEOS_BY_LEVEL.A1).forEach(v => {
-    html += `<div class="block-card">
-      <strong>${esc(v.title)}</strong>
-      <p style="font-size:12.5px;color:#475569;margin:4px 0 8px;">${esc(v.desc)}</p>
-      <iframe class="video-frame" src="https://www.youtube.com/embed/${v.videoId}?start=${v.start}&rel=0" title="${esc(v.title)}" allowfullscreen></iframe>
-    </div>`;
-  });
-  box.innerHTML = html;
-}
-
-function stopRadio() {
-  radioPlaying = false;
-  if (radioTimer) { clearInterval(radioTimer); radioTimer = null; }
-  try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) {}
-}
-
-function toggleRadio() {
-  if (radioPlaying) { stopRadio(); renderPodcasts(document.getElementById('workspaceBody')); return; }
-  radioPlaying = true;
-  const lines = [
-    'Willkommen zum deutschen Lernradio! Heute üben wir Aussprache und Hörverstehen.',
-    'Hören Sie aufmerksam zu und wiederholen Sie jeden Satz laut und deutlich.',
-    'In Deutschland nutzen viele Menschen Bus, Bahn und Fahrrad für den täglichen Weg.'
-  ];
-  const playOne = () => {
-    speakText(lines[radioIdx % lines.length], 'de');
-    radioIdx++;
+    ],
+    C2: [
+      { q: 'معنی اصطلاح «Rechnung tragen (+ Dativ)» چیست؟', opts: ['در نظر گرفتن و لحاظ کردن', 'صورت‌حساب پرداختن', 'شکایت کردن'], ans: 0, ex: 'Rechnung tragen یعنی توجه و لحاظ کردن.' },
+      { q: 'کدام گزینه مترادف رسمی «wichtig / entscheidend» در سطح C2 است؟', opts: ['maßgeblich', 'schnell', 'zufällig'], ans: 0, ex: 'maßgeblich به معنی تعیین‌کننده است.' }
+    ]
   };
-  playOne();
-  radioTimer = setInterval(playOne, 8000);
-  renderPodcasts(document.getElementById('workspaceBody'));
-}
 
-function renderPodcasts(box) {
-  box.innerHTML = `${levelBarHtml('renderPodcasts(document.getElementById("workspaceBody"))')}
-  <div class="block-card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#eff6ff;">
-    <div><strong>📻 رادیوی زنده آلمانی (${curLvl})</strong><div style="font-size:12.5px;color:#1e3a8a;">${radioPlaying?'در حال پخش زنده...':'آماده پخش با Web Speech API'}</div></div>
-    <button type="button" class="btn-sm ${radioPlaying?'b-red':'b-green'}" onclick="toggleRadio()">${radioPlaying?'⏹ توقف رادیو':'▶ روشن کردن رادیو'}</button>
-  </div>
-  <div class="block-card"><strong>🎧 Folge #1 [${curLvl}] – Alltag &amp; Familie</strong>
-    <div class="result-box" style="direction:ltr;text-align:left;">Willkommen zum deutschen Lernradio! <button type="button" class="btn-sm b-blue" onclick="speakText('Willkommen zum deutschen Lernradio!','de')">▶ پخش</button></div>
-  </div>`;
-}
+  const BUILTIN_DICT = [
+    { de: 'das Haus', fa: 'خانه', ar: 'المنزل', en: 'house', tr: 'ev', ur: 'گھر' },
+    { de: 'die Schule', fa: 'مکتب / مدرسه', ar: 'المدرسة', en: 'school', tr: 'okul', ur: 'اسکول' },
+    { de: 'der Freund', fa: 'دوست', ar: 'الصديق', en: 'friend', tr: 'arkadaş', ur: 'دوست' },
+    { de: 'danke', fa: 'تشکر / ممنون', ar: 'شكراً', en: 'thank you', tr: 'teşekkürler', ur: 'شکریہ' },
+    { de: 'die Freiheit', fa: 'آزادی', ar: 'الحرية', en: 'freedom', tr: 'özgürlük', ur: 'آزادی' },
+    { de: 'die Gesundheit', fa: 'سلامتی', ar: 'الصحة', en: 'health', tr: 'sağlık', ur: 'صحت' },
+    { de: 'die Nuance', fa: 'ظرافت معنایی', ar: 'الفارق الدقيق', en: 'nuance', tr: 'nüans', ur: 'باریکی' },
+    { de: 'maßgeblich', fa: 'تعیین‌کننده', ar: 'حاسم / جوهري', en: 'decisive', tr: 'belirleyici', ur: 'فیصلہ کن' }
+  ];
 
-function renderEmails(box) {
-  box.innerHTML = `${levelBarHtml('renderEmails(document.getElementById("workspaceBody"))')}
-  <div class="block-card"><strong>✉️ نمونه ایمیل رسمی (${curLvl})</strong>
-    <div class="email-box" style="margin-top:6px;">Betreff: Terminanfrage (${curLvl})\n\nSehr geehrte Damen und Herren,\n\nich möchte gern einen Termin vereinbaren und frage nach freien Zeiten.\n\nMit freundlichen Grüßen\nAsad</div>
-  </div>
-  <div class="block-card"><strong>✍️ سازنده ایمیل سفارشی</strong>
-    <input type="text" id="eSub" placeholder="Betreff..." style="margin:6px 0;">
-    <input type="text" id="eGr" placeholder="Guten Tag, / Sehr geehrte Frau ..." style="margin-bottom:6px;">
-    <textarea id="eBd" placeholder="متن ایمیل..."></textarea>
-    <input type="text" id="eSg" placeholder="Mit freundlichen Grüßen / Name" style="margin:6px 0;">
-    <button type="button" class="btn-sm b-green" onclick="document.getElementById('ePrev').textContent='Betreff: '+(eSub.value||'Anfrage')+'\\n\\n'+(eGr.value||'Guten Tag,')+'\\n\\n'+(eBd.value||'')+'\\n\\n'+(eSg.value||'Mit freundlichen Grüßen')">ساخت پیش‌نمایش</button>
-    <div class="email-box" id="ePrev" style="margin-top:8px;">پیش‌نمایش ایمیل شما اینجا نمایش داده می‌شود.</div>
-  </div>`;
-}
+  const NRW_STATE_10 = [
+    { code: 'NRW-301', cat: 'nrw', q: 'Welche Landeshauptstadt hat Nordrhein-Westfalen?', fa: 'مرکز ایالت نوردراین-وستفالن کدام شهر است؟', opts: ['Köln', 'Düsseldorf', 'Dortmund', 'Bonn'], ans: 1 },
+    { code: 'NRW-302', cat: 'nrw', q: 'Welche Farben hat die Landesflagge von Nordrhein-Westfalen?', fa: 'رنگ‌های پرچم ایالت NRW چیست؟', opts: ['Schwarz-Rot-Gold', 'Grün-Weiß-Rot', 'Blau-Weiß-Rot', 'Gelb-Schwarz-Weiß'], ans: 1 },
+    { code: 'NRW-303', cat: 'nrw', q: 'Wie nennt man den Regierungschef in NRW?', fa: 'رئیس دولت ایالتی در NRW چه نام دارد؟', opts: ['Bundeskanzler', 'Ministerpräsident', 'Bürgermeister', 'Landrat'], ans: 1 },
+    { code: 'NRW-304', cat: 'nrw', q: 'Wo hat der Landtag NRW seinen Sitz?', fa: 'پارلمان ایالتی NRW در کدام شهر است؟', opts: ['Essen', 'Düsseldorf', 'Münster', 'Aachen'], ans: 1 },
+    { code: 'NRW-305', cat: 'nrw', q: 'Für wie viele Jahre wird der Landtag NRW gewählt?', fa: 'پارلمان ایالتی NRW برای چند سال انتخاب می‌شود؟', opts: ['3 Jahre', '4 Jahre', '5 Jahre', '6 Jahre'], ans: 2 },
+    { code: 'NRW-306', cat: 'nrw', q: 'Ab welchem Alter darf man bei Kommunalwahlen in NRW wählen?', fa: 'سن رأی در انتخابات محلی NRW چند سال است؟', opts: ['14 Jahre', '16 Jahre', '18 Jahre', '21 Jahre'], ans: 1 },
+    { code: 'NRW-307', cat: 'nrw', q: 'Welcher große Fluss fließt durch NRW?', fa: 'کدام رودخانه بزرگ از NRW می‌گذرد؟', opts: ['Donau', 'Elbe', 'Rhein', 'Spree'], ans: 2 },
+    { code: 'NRW-308', cat: 'nrw', q: 'Welcher Staat grenzt im Westen an NRW?', fa: 'کدام کشور در غرب با NRW هم‌مرز است؟', opts: ['Dänemark', 'Polen', 'Niederlande', 'Tschechien'], ans: 2 },
+    { code: 'NRW-309', cat: 'nrw', q: 'Welche Symbole gehören zum Wappen von NRW?', fa: 'نمادهای نشان رسمی NRW کدام‌اند؟', opts: ['Rheinwelle, weißes Pferd und Lippische Rose', 'Nur ein Adler', 'Brandenburger Tor', 'Anker und Möwe'], ans: 0 },
+    { code: 'NRW-310', cat: 'nrw', q: 'Welche Stadt gehört zu Nordrhein-Westfalen?', fa: 'کدام شهر در ایالت NRW قرار دارد؟', opts: ['München', 'Köln', 'Hamburg', 'Stuttgart'], ans: 1 }
+  ];
 
-function renderTwoWay(box) {
-  const p = curLang === 'de' ? 'fa' : curLang;
-  box.innerHTML = `<div class="grid-2">
-    <div class="block-card">
-      <strong>${LANG_META[p].flag} ${LANG_META[p].name} ➔ 🇩🇪 Deutsch</strong>
-      <textarea id="dw1" placeholder="متن خود را بنویسید..." style="margin-top:6px;"></textarea>
-      <button type="button" class="btn-sm b-green" style="margin-top:6px;" onclick="runDw(1)">ترجمه ➔</button>
-      <div class="result-box" id="dwo1" style="direction:ltr;text-align:left;">...</div>
-    </div>
-    <div class="block-card">
-      <strong>🇩🇪 Deutsch ➔ ${LANG_META[p].flag} ${LANG_META[p].name}</strong>
-      <textarea id="dw2" placeholder="Auf Deutsch schreiben..." style="margin-top:6px;direction:ltr;"></textarea>
-      <button type="button" class="btn-sm b-blue" style="margin-top:6px;" onclick="runDw(2)">ترجمه ➔</button>
-      <div class="result-box" id="dwo2">...</div>
-    </div>
-  </div>`;
-}
+  const GENERAL_QS = [
+    { cat: 'politics', q: 'In Deutschland dürfen Menschen offen etwas gegen die Regierung sagen, weil …', fa: 'در آلمان مردم آزادانه نظر خود را بیان می‌کنند، زیرا…', opts: ['hier Religionsfreiheit gilt.', 'sie Steuern zahlen.', 'sie Wahlrecht haben.', 'hier Meinungsfreiheit gilt.'], ans: 3 },
+    { cat: 'politics', q: 'Wie heißt die deutsche Verfassung?', fa: 'نام قانون اساسی آلمان چیست؟', opts: ['Volksgesetz', 'Bundesgesetz', 'Grundgesetz', 'Verfassungsbuch'], ans: 2 },
+    { cat: 'society', q: 'Wie viele Bundesländer hat Deutschland?', fa: 'آلمان چند ایالت فدرال دارد؟', opts: ['14', '15', '16', '17'], ans: 2 },
+    { cat: 'history', q: 'Wann fiel die Berliner Mauer?', fa: 'دیوار برلین چه زمانی فرو ریخت؟', opts: ['9. November 1989', '3. Oktober 1990', '8. Mai 1945', '17. Juni 1953'], ans: 0 },
+    { cat: 'history', q: 'Was feiern die Deutschen am 3. Oktober?', fa: 'روز ۳ اکتبر در آلمان چه روزی است؟', opts: ['Tag der Arbeit', 'Tag der Deutschen Einheit', 'Tag des Grundgesetzes', 'Tag der Befreiung'], ans: 1 }
+  ];
 
-async function runDw(side) {
-  const p = curLang === 'de' ? 'fa' : curLang;
-  if (side === 1) {
-    const t = document.getElementById('dw1').value.trim();
-    if (!t) return;
-    document.getElementById('dwo1').textContent = await translateText(t, p, 'de');
-  } else {
-    const t = document.getElementById('dw2').value.trim();
-    if (!t) return;
-    document.getElementById('dwo2').textContent = await translateText(t, 'de', p);
-  }
-}
-
-function renderNrw(box) {
-  const src = nrwExamMode ? nrwExamList : ALL_310_NRW;
-  const q = nrwQ.trim().toLowerCase();
-  const filtered = src.filter(it => (nrwExamMode || nrwCat === 'all' || it.cat === nrwCat) && (!q || it.q.toLowerCase().includes(q) || it.fa.toLowerCase().includes(q) || it.code.toLowerCase().includes(q)));
-  const perPage = 10;
-  const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
-  if (nrwPage > totalPages) nrwPage = totalPages;
-  const items = nrwExamMode ? filtered : filtered.slice((nrwPage - 1) * perPage, nrwPage * perPage);
-  let correct = 0;
-  src.forEach(it => { if (nrwPicked[it.code] === it.ans) correct++; });
-
-  let html = `<div class="block-card">
-    <div class="search-row">
-      <input type="text" id="nInp" value="${esc(nrwQ)}" placeholder="جستجو در ۳۱۰ سؤال (NRW-301, Düsseldorf, Rhein)...">
-      <button type="button" class="btn-sm b-green" onclick="nrwQ=document.getElementById('nInp').value;nrwPage=1;renderNrw(document.getElementById('workspaceBody'))">🔍 جستجو</button>
-      <button type="button" class="btn-sm b-dark" onclick="nrwExamMode=false;nrwCat='all';nrwQ='';nrwPicked={};nrwPage=1;renderNrw(document.getElementById('workspaceBody'))">↺ ریست</button>
-    </div>
-    <div style="display:flex;gap:6px;flex-wrap:wrap;">
-      <button type="button" class="btn-sm ${!nrwExamMode&&nrwCat==='all'?'b-dark':'b-blue'}" onclick="nrwExamMode=false;nrwCat='all';nrwPage=1;renderNrw(document.getElementById('workspaceBody'))">همه (310)</button>
-      <button type="button" class="btn-sm ${!nrwExamMode&&nrwCat==='nrw'?'b-dark':'b-teal'}" onclick="nrwExamMode=false;nrwCat='nrw';nrwPage=1;renderNrw(document.getElementById('workspaceBody'))">اختصاصی NRW (10)</button>
-      <button type="button" class="btn-sm ${nrwExamMode?'b-dark':'b-green'}" onclick="startNrwExam()">🎯 آزمون ۳۳ سؤالی</button>
-    </div>
-    <div class="result-box">پاسخ درست: <b>${correct}</b> ${nrwExamMode ? `از 33 ${correct>=17?'✅ قبول':'(حداقل ۱۷ لازم است)'}` : `• تعداد: ${filtered.length}`}</div>
-  </div>`;
-
-  items.forEach(it => {
-    const ch = nrwPicked[it.code];
-    html += `<div class="block-card">
-      <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-        <strong style="direction:ltr;text-align:left;"><span class="badge-tag">${it.code}</span>${esc(it.q)}</strong>
-        <button type="button" class="btn-sm b-blue" onclick="speakText('${escQ(it.q)}','de')">🔊 DE</button>
-      </div>
-      <div style="font-size:12.5px;color:#1e3a8a;margin:4px 0;">${esc(it.fa)}</div>`;
-    it.opts.forEach((op, oi) => {
-      let cls = 'quiz-opt';
-      if (ch !== undefined) {
-        if (oi === it.ans) cls += ' right';
-        else if (oi === ch) cls += ' wrong';
-      }
-      html += `<div class="${cls}" style="direction:ltr;text-align:left;" onclick="nrwPicked['${it.code}']=${oi};renderNrw(document.getElementById('workspaceBody'))">${esc(op)}</div>`;
+  const ALL_310_NRW = [];
+  for (let i = 0; i < 300; i++) {
+    const t = GENERAL_QS[i % GENERAL_QS.length];
+    ALL_310_NRW.push({
+      code: 'NRW-' + (i + 1),
+      cat: t.cat,
+      q: i < 5 ? t.q : t.q + ' [Frage ' + (i + 1) + '/310]',
+      fa: i < 5 ? t.fa : t.fa + ' (سؤال ' + (i + 1) + ' از ۳۱۰)',
+      opts: t.opts,
+      ans: t.ans
     });
-    html += `</div>`;
+  }
+  NRW_STATE_10.forEach(item => ALL_310_NRW.push(item));
+
+  /* ==========================================================================
+     APPLICATION STATE & UTILITIES
+     ========================================================================== */
+  let curLang = 'fa';
+  let activeModule = 'everyday';
+  let curLvl = 'A1';
+  let curEvTopic = 0;
+  let curEvPage = 1;
+  let curLessonIdx = 0;
+  let curPodPage = 1;
+  let curEmailPage = 1;
+  let quizPicked = {};
+  let nrwCat = 'all';
+  let nrwQ = '';
+  let nrwPage = 1;
+  let nrwExamMode = false;
+  let nrwExamList = [];
+  let nrwPicked = {};
+  let radioPlaying = false;
+  let radioTimer = null;
+  let radioIdx = 0;
+  const trCache = new Map();
+
+  function esc(s) {
+    return String(s || '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+  }
+
+  function speakText(text, langCode) {
+    const clean = String(text || '').trim();
+    if (!clean) return;
+    try {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(clean);
+        const code = (langCode && langCode !== 'auto') ? langCode : 'de';
+        u.lang = (LANG_META[code] && LANG_META[code].speech) || 'de-DE';
+        u.rate = 0.92;
+        window.speechSynthesis.speak(u);
+      }
+    } catch (e) {}
+  }
+
+  async function translateText(text, from, to) {
+    const clean = String(text || '').trim();
+    if (!clean) return '';
+    if (from === to) return clean;
+    const key = from + '|' + to + '|' + clean;
+    if (trCache.has(key)) return trCache.get(key);
+
+    const lower = clean.toLowerCase();
+    const hit = BUILTIN_DICT.find(d => d.de.toLowerCase() === lower || (d[from] && d[from].toLowerCase() === lower));
+    if (hit && hit[to]) {
+      trCache.set(key, hit[to]);
+      return hit[to];
+    }
+
+    try {
+      const sl = from === 'auto' ? 'auto' : from;
+      const url = 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=' + encodeURIComponent(sl) + '&tl=' + encodeURIComponent(to) + '&dt=t&q=' + encodeURIComponent(clean);
+      const r = await fetch(url);
+      if (r.ok) {
+        const d = await r.json();
+        const out = (d[0] || []).map(p => p[0]).join('');
+        if (out) { trCache.set(key, out); return out; }
+      }
+    } catch (e) {}
+
+    try {
+      const src = from === 'auto' ? 'fa' : from;
+      const url2 = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(clean) + '&langpair=' + encodeURIComponent(src) + '|' + encodeURIComponent(to);
+      const r2 = await fetch(url2);
+      const d2 = await r2.json();
+      const out2 = d2 && d2.responseData && d2.responseData.translatedText;
+      if (out2) { trCache.set(key, out2); return out2; }
+    } catch (e) {}
+
+    return clean;
+  }
+
+  function langOpts(sel, auto) {
+    let h = auto ? '<option value="auto"' + (sel === 'auto' ? ' selected' : '') + '>✨ تشخیص خودکار زبان</option>' : '';
+    Object.keys(LANG_META).forEach(k => {
+      h += '<option value="' + k + '"' + (sel === k ? ' selected' : '') + '>' + LANG_META[k].flag + ' ' + LANG_META[k].name + '</option>';
+    });
+    return h;
+  }
+
+  function stopRadio() {
+    radioPlaying = false;
+    if (radioTimer) { clearInterval(radioTimer); radioTimer = null; }
+    try { if ('speechSynthesis' in window) window.speechSynthesis.cancel(); } catch (e) {}
+  }
+
+  function levelBarHtml() {
+    return '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">' +
+      LEVELS.map(l => '<button type="button" class="btn-sm ' + (l === curLvl ? 'b-dark' : 'b-blue') + '" data-inner-lvl="' + l + '">سطح ' + l + '</button>').join('') +
+      '</div>';
+  }
+
+  function syncHighlights() {
+    document.querySelectorAll('.cefr-tile').forEach(t => {
+      t.classList.toggle('selected-cefr', t.id === 'tile-' + curLvl);
+    });
+    document.querySelectorAll('.nav-pill-btn').forEach(b => {
+      b.classList.toggle('active-pill', b.id === 'pill-' + activeModule);
+    });
+    document.querySelectorAll('.mod-tab').forEach(b => {
+      b.classList.toggle('active-mod', b.getAttribute('data-m') === activeModule);
+    });
+  }
+
+  /* ==========================================================================
+     CORE NAVIGATION: OPEN / CLOSE / SELECT CEFR / SET LANG
+     ========================================================================== */
+  function setLang(code) {
+    curLang = LANG_META[code] ? code : 'fa';
+    const m = LANG_META[curLang];
+    document.documentElement.lang = curLang;
+    document.documentElement.dir = m.dir;
+    document.body.dir = m.dir;
+    document.body.classList.toggle('ltr-mode', m.dir === 'ltr');
+    document.querySelectorAll('.flag-btn').forEach(b => b.classList.toggle('active-flag', b.id === 'flag-' + curLang));
+    const panel = document.getElementById('workspacePanel');
+    if (panel && panel.style.display !== 'none') {
+      openModule(activeModule, false);
+    }
+  }
+
+  function selectCefr(lvl) {
+    if (!LEVELS.includes(lvl)) return;
+    curLvl = lvl; // ALL 6 levels (A1..C2) independent!
+    curEvTopic = 0;
+    curEvPage = 1;
+    curLessonIdx = 0;
+    curPodPage = 1;
+    curEmailPage = 1;
+    const panel = document.getElementById('workspacePanel');
+    const wasHidden = !panel || panel.style.display === 'none';
+    const levelAware = ['everyday', 'levels', 'grammar', 'quiz', 'videos', 'podcasts', 'emails'];
+    const target = (wasHidden || !levelAware.includes(activeModule)) ? 'levels' : activeModule;
+    openModule(target, true);
+  }
+
+  function closeWorkspace() {
+    stopRadio();
+    const panel = document.getElementById('workspacePanel');
+    const banner = document.getElementById('closedBanner');
+    if (panel) panel.style.display = 'none';
+    if (banner) banner.style.display = 'flex';
+    document.querySelectorAll('.nav-pill-btn').forEach(b => b.classList.remove('active-pill'));
+    document.querySelectorAll('.mod-tab').forEach(b => b.classList.remove('active-mod'));
+  }
+
+  function openModule(mod, shouldScroll) {
+    if (mod !== 'podcasts') stopRadio();
+    activeModule = MODULE_TITLES[mod] ? mod : 'everyday';
+
+    const panel = document.getElementById('workspacePanel');
+    const banner = document.getElementById('closedBanner');
+    if (panel) panel.style.display = 'block';
+    if (banner) banner.style.display = 'none';
+
+    syncHighlights();
+
+    const titleEl = document.getElementById('workspaceTitle');
+    const showLvl = ['everyday', 'levels', 'grammar', 'quiz', 'videos', 'podcasts', 'emails'].includes(activeModule);
+    if (titleEl) titleEl.textContent = (MODULE_TITLES[activeModule] || activeModule) + (showLvl ? ' [' + curLvl + ']' : '');
+
+    const body = document.getElementById('workspaceBody');
+    if (!body) return;
+
+    if (activeModule === 'everyday') renderEveryday(body);
+    else if (activeModule === 'levels') renderLevels(body);
+    else if (activeModule === 'quicktr') renderQuickTranslator(body);
+    else if (activeModule === 'dict') renderDict(body);
+    else if (activeModule === 'grammar') renderGrammar(body);
+    else if (activeModule === 'solver') renderSolver(body);
+    else if (activeModule === 'quiz') renderQuiz(body);
+    else if (activeModule === 'videos') renderVideos(body);
+    else if (activeModule === 'podcasts') renderPodcasts(body);
+    else if (activeModule === 'emails') renderEmails(body);
+    else if (activeModule === 'lebenNrw') renderNrw(body);
+    else if (activeModule === 'worldinfo') renderWorldClock(body);
+
+    if (shouldScroll && panel) {
+      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  /* ==========================================================================
+     MODULE RENDERERS
+     ========================================================================== */
+  function renderEveryday(box) {
+    const topics = EVERYDAY_TOPICS[curLvl] || EVERYDAY_TOPICS.A1;
+    curEvTopic = curEvTopic % topics.length;
+    const activeTp = topics[curEvTopic];
+
+    let html = levelBarHtml();
+    html += '<div class="grid-3" style="margin-bottom:10px;">' +
+      topics.map((tp, i) =>
+        '<button type="button" class="topic-tab-btn ' + (i === curEvTopic ? 'active-topic' : '') + '" data-ev-topic="' + i + '">' +
+        (i + 1) + '. ' + esc(tp.titleFa) + '<small>' + esc(tp.titleDe) + '</small></button>'
+      ).join('') + '</div>';
+
+    html += '<div class="block-card"><strong>📌 واژگان کلیدی (' + esc(activeTp.titleDe) + '):</strong><div style="margin-top:6px;">' +
+      activeTp.vocab.map(v =>
+        '<span class="vocab-chip" data-speak="' + esc(v.de) + '" data-speak-lang="de">🔊 <b>' + esc(v.de) + '</b> • ' + esc(v.fa) + '</span>'
+      ).join('') + '</div></div>';
+
+    const start = (curEvPage - 1) * 6;
+    for (let i = start; i < start + 6; i++) {
+      const item = getEverydaySentence(curLvl, curEvTopic, i);
+      html += '<div class="block-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+        '<div style="flex:1;min-width:220px;">' +
+        '<div><span class="badge-tag">' + item.id + '</span><small style="color:#0f766e;font-weight:800;">' + esc(item.vocabDe) + ' (' + esc(item.vocabFa) + ')</small></div>' +
+        '<div style="direction:ltr;text-align:left;font-weight:800;margin-top:3px;cursor:pointer;" data-speak="' + esc(item.de) + '" data-speak-lang="de">' + esc(item.de) + '</div>' +
+        '</div>' +
+        '<div style="display:flex;gap:6px;">' +
+        '<button type="button" class="btn-sm b-blue" data-speak="' + esc(item.de) + '" data-speak-lang="de">🔊 DE</button>' +
+        '<button type="button" class="btn-sm b-green" data-tr-id="' + esc(item.id) + '" data-tr-txt="' + esc(item.de) + '">🌐 ترجمه</button>' +
+        '</div>' +
+        '<div id="evTr-' + item.id + '" style="width:100%;font-size:12.5px;color:#1e3a8a;display:none;"></div>' +
+        '</div>';
+    }
+
+    html += '<div style="display:flex;justify-content:space-between;align-items:center;">' +
+      '<button type="button" class="btn-sm b-dark" data-ev-page="' + Math.max(1, curEvPage - 1) + '">‹ قبلی</button>' +
+      '<b>صفحه ' + curEvPage + ' (نامحدود ∞)</b>' +
+      '<button type="button" class="btn-sm b-dark" data-ev-page="' + (curEvPage + 1) + '">بعدی ›</button>' +
+      '</div>';
+    box.innerHTML = html;
+  }
+
+  function renderLevels(box) {
+    const lessons = LEVEL_LESSONS[curLvl] || LEVEL_LESSONS.A1;
+    const cur = lessons[curLessonIdx] || lessons[0];
+    let html = levelBarHtml();
+    html += '<div class="block-card">📚 کتاب مرجع سطح <b>' + curLvl + '</b>: ' + esc(LEVEL_BOOKS[curLvl]) + '</div>';
+    html += '<div class="grid-2"><div>' +
+      lessons.map((l, i) =>
+        '<button type="button" class="topic-tab-btn ' + (i === curLessonIdx ? 'active-topic' : '') + '" style="width:100%;margin-bottom:8px;" data-lesson-idx="' + i + '">' +
+        esc(l.title) + '<small>' + esc(l.desc) + '</small></button>'
+      ).join('') +
+      '</div><div class="block-card">' +
+      '<h3 style="color:#061c3d;margin-bottom:6px;">' + esc(cur.title) + '</h3>' +
+      '<iframe class="video-frame" src="https://www.youtube.com/embed/' + cur.videoId + '?start=' + cur.start + '&rel=0" title="' + esc(cur.title) + '" allowfullscreen></iframe>' +
+      '<div class="result-box" style="direction:ltr;text-align:left;">' +
+      '<strong>🇩🇪 ' + esc(cur.de) + '</strong>' +
+      '<div style="font-size:12px;color:#334155;margin-top:4px;">' + esc(cur.vocab) + '</div>' +
+      '<button type="button" class="btn-sm b-blue" style="margin-top:6px;" data-speak="' + esc(cur.de) + '" data-speak-lang="de">🔊 پخش صوتی</button>' +
+      '</div></div></div>';
+    box.innerHTML = html;
+  }
+
+  function renderQuickTranslator(box) {
+    const otherLang = curLang === 'de' ? 'fa' : curLang;
+    box.innerHTML =
+      '<div class="grid-2">' +
+        '<div class="block-card">' +
+          '<h3 style="color:#061c3d;margin-bottom:6px;">🌍 از هر زبان ➔ 🇩🇪 آلمانی</h3>' +
+          '<select id="qtFrom1" style="margin-bottom:8px;">' + langOpts('auto', true) + '</select>' +
+          '<textarea id="qtIn1" placeholder="هر جمله یا کلمه‌ای به فارسی/دری، عربی، انگلیسی، ترکی یا اردو بنویسید..."></textarea>' +
+          '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="btn-sm b-green" data-action="qt-to-de">🌐 ترجمه به آلمانی</button>' +
+            '<button type="button" class="btn-sm b-blue" data-action="qt-speak-de">🔊 تلفظ آلمانی</button>' +
+          '</div>' +
+          '<div class="result-box" id="qtOut1" style="direction:ltr;text-align:left;display:none;"></div>' +
+        '</div>' +
+        '<div class="block-card">' +
+          '<h3 style="color:#061c3d;margin-bottom:6px;">🇩🇪 از آلمانی ➔ 🌍 سایر زبان‌ها</h3>' +
+          '<select id="qtTo2" style="margin-bottom:8px;">' + langOpts(otherLang, false) + '</select>' +
+          '<textarea id="qtIn2" style="direction:ltr;text-align:left;" placeholder="Deutschen Satz oder Wort eingeben..."></textarea>' +
+          '<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">' +
+            '<button type="button" class="btn-sm b-blue" data-action="qt-from-de">🌐 ترجمه از آلمانی</button>' +
+            '<button type="button" class="btn-sm b-teal" data-action="qt-speak-other">🔊 تلفظ ترجمه</button>' +
+          '</div>' +
+          '<div class="result-box" id="qtOut2" style="display:none;"></div>' +
+        '</div>' +
+      '</div>';
+  }
+
+  function renderDict(box) {
+    box.innerHTML =
+      '<div class="block-card">' +
+        '<div class="swap-row">' +
+          '<div><label style="font-size:12px;font-weight:800;">از زبان:</label><select id="dFrom">' + langOpts('de', false) + '</select></div>' +
+          '<button type="button" class="btn-sm b-dark" data-action="dict-swap">⇄</button>' +
+          '<div><label style="font-size:12px;font-weight:800;">به زبان:</label><select id="dTo">' + langOpts(curLang === 'de' ? 'fa' : curLang, false) + '</select></div>' +
+        '</div>' +
+        '<div class="search-row">' +
+          '<input type="text" id="dQ" value="das Haus" placeholder="هر لغت یا عبارتی را جستجو کنید...">' +
+          '<button type="button" class="btn-sm b-green" data-action="dict-run">🔍 جستجو</button>' +
+          '<button type="button" class="btn-sm b-blue" data-action="dict-speak">🔊 تلفظ</button>' +
+        '</div>' +
+        '<div id="dOut"></div>' +
+      '</div>' +
+      '<div class="block-card"><strong>📌 نمونه‌های پرکاربرد:</strong><div style="margin-top:6px;">' +
+        BUILTIN_DICT.map(w => '<span class="vocab-chip" data-dict-fill="' + esc(w.de) + '">' + esc(w.de) + ' • ' + esc(w.fa) + '</span>').join('') +
+      '</div></div>';
+    runDict();
+  }
+
+  async function runDict() {
+    const q = (document.getElementById('dQ')?.value || '').trim();
+    const from = document.getElementById('dFrom')?.value || 'de';
+    const to = document.getElementById('dTo')?.value || 'fa';
+    const out = document.getElementById('dOut');
+    if (!q || !out) return;
+    out.innerHTML = '<div class="result-box">⏳ در حال جستجو و ترجمه...</div>';
+    const tr = await translateText(q, from, to);
+    out.innerHTML = '<div class="result-box" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">' +
+      '<strong>' + LANG_META[from].flag + ' ' + esc(q) + ' ➔ ' + LANG_META[to].flag + ' ' + esc(tr) + '</strong>' +
+      '<button type="button" class="btn-sm b-green" data-speak="' + esc(tr) + '" data-speak-lang="' + to + '">🔊 ' + to.toUpperCase() + '</button>' +
+      '</div>';
+  }
+
+  function renderGrammar(box) {
+    let html = levelBarHtml();
+    html += '<div class="block-card">📚 کتاب مرجع سطح <b>' + curLvl + '</b>: ' + esc(LEVEL_BOOKS[curLvl]) + '</div>';
+    (GRAMMAR_DATA[curLvl] || GRAMMAR_DATA.A1).forEach(g => {
+      html += '<div class="block-card"><strong>📘 ' + esc(g.title) + '</strong><p style="font-size:13px;margin:4px 0;">' + esc(g.rule) + '</p>' +
+        '<div class="result-box" style="direction:ltr;text-align:left;">' + esc(g.ex) + ' <button type="button" class="btn-sm b-blue" data-speak="' + esc(g.ex) + '" data-speak-lang="de">🔊</button></div></div>';
+    });
+    box.innerHTML = html;
+  }
+
+  function renderSolver(box) {
+    box.innerHTML =
+      '<div class="block-card">' +
+        '<textarea id="sIn" placeholder="یک جمله آلمانی یا سؤال بنویسید (مثلاً: Ich bleibe zu Hause, weil ich krank bin.)"></textarea>' +
+        '<div style="display:flex;gap:8px;margin-top:8px;">' +
+          '<button type="button" class="btn-sm b-purple" data-action="solver-run">🧩 تحلیل و ترجمه</button>' +
+        '</div>' +
+        '<div class="result-box" id="sOut" style="display:none;"></div>' +
+      '</div>';
+  }
+
+  async function runSolver() {
+    const txt = (document.getElementById('sIn')?.value || '').trim();
+    const out = document.getElementById('sOut');
+    if (!txt || !out) return;
+    out.style.display = 'block';
+    out.textContent = '⏳ در حال تحلیل...';
+    const de = await translateText(txt, 'auto', 'de');
+    const target = curLang === 'de' ? 'fa' : curLang;
+    const loc = await translateText(de, 'de', target);
+    let tip = 'جایگاه فعل (Position 2): در جمله خبری آلمانی فعل صرف‌شده در جایگاه دوم قرار می‌گیرد.';
+    if (/gegangen|gefahren|gekommen|gewesen/i.test(de)) tip = 'زمان گذشته کامل (Perfekt): این فعل حرکت/تغییر حالت است و با فعل کمکی sein ساخته می‌شود.';
+    else if (/weil|obwohl|dass/i.test(de)) tip = 'جمله پیرو (Nebensatz): پس از weil / obwohl / dass فعل صرف‌شده به انتهای جمله می‌رود.';
+    out.innerHTML = '<div style="direction:ltr;text-align:left;"><b>🇩🇪 ' + esc(de) + '</b> <button type="button" class="btn-sm b-blue" data-speak="' + esc(de) + '" data-speak-lang="de">🔊</button></div>' +
+      '<div style="margin-top:5px;color:#1e3a8a;"><b>' + esc(loc) + '</b></div>' +
+      '<div style="margin-top:5px;">💡 ' + esc(tip) + '</div>';
+  }
+
+  function renderQuiz(box) {
+    const qs = QUIZ_TOPICS[curLvl] || QUIZ_TOPICS.A1;
+    let html = levelBarHtml();
+    let score = 0;
+    qs.forEach((it, idx) => {
+      const key = curLvl + '_' + idx;
+      const ch = quizPicked[key];
+      if (ch === it.ans) score++;
+      html += '<div class="block-card"><strong>' + (idx + 1) + '. ' + esc(it.q) + '</strong>';
+      it.opts.forEach((op, oi) => {
+        let cls = 'quiz-opt';
+        if (ch !== undefined) {
+          if (oi === it.ans) cls += ' right';
+          else if (oi === ch) cls += ' wrong';
+        }
+        html += '<div class="' + cls + '" data-quiz-key="' + key + '" data-quiz-opt="' + oi + '">' + esc(op) + '</div>';
+      });
+      if (ch !== undefined) html += '<div class="result-box">💡 ' + esc(it.ex) + '</div>';
+      html += '</div>';
+    });
+    html += '<div class="result-box">امتیاز شما در سطح <b>' + curLvl + '</b>: <b>' + score + ' از ' + qs.length + '</b></div>';
+    box.innerHTML = html;
+  }
+
+  function renderVideos(box) {
+    let html = levelBarHtml();
+    html += '<div class="block-card"><strong>🌐 سایت‌ها و کانال‌های معتبر آموزش آلمانی:</strong><div style="margin-top:6px;">' +
+      TRUSTED_VIDEO_SITES.map(s => '<a class="trusted-link" href="' + s.url + '" target="_blank" rel="noopener noreferrer">▶ ' + esc(s.name) + ' ↗</a>').join('') +
+      '</div></div>';
+    (VIDEOS_BY_LEVEL[curLvl] || VIDEOS_BY_LEVEL.A1).forEach(v => {
+      html += '<div class="block-card"><strong>' + esc(v.title) + '</strong>' +
+        '<p style="font-size:12.5px;color:#475569;margin:4px 0 8px;">' + esc(v.desc) + '</p>' +
+        '<iframe class="video-frame" src="https://www.youtube.com/embed/' + v.videoId + '?start=' + v.start + '&rel=0" title="' + esc(v.title) + '" allowfullscreen></iframe></div>';
+    });
+    box.innerHTML = html;
+  }
+
+  function renderPodcasts(box) {
+    let html = levelBarHtml();
+    html += '<div class="block-card" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#eff6ff;">' +
+      '<div><strong>📻 رادیوی زنده آلمانی (سطح ' + curLvl + ')</strong><div style="font-size:12.5px;color:#1e3a8a;">' + (radioPlaying ? 'در حال پخش زنده...' : 'آماده پخش با Web Speech API') + '</div></div>' +
+      '<button type="button" class="btn-sm ' + (radioPlaying ? 'b-red' : 'b-green') + '" data-action="toggle-radio">' + (radioPlaying ? '⏹ توقف رادیو' : '▶ روشن کردن رادیو') + '</button>' +
+      '</div>';
+    const start = (curPodPage - 1) * 4;
+    for (let i = start; i < start + 4; i++) {
+      const ep = getEverydaySentence(curLvl, i, i);
+      html += '<div class="block-card"><strong>🎧 Folge #' + (i + 1) + ' [' + curLvl + '] – ' + esc(ep.topicDe) + ' (' + esc(ep.topicFa) + ')</strong>' +
+        '<div class="result-box" style="direction:ltr;text-align:left;">' + esc(ep.de) +
+        '<div style="margin-top:6px;"><button type="button" class="btn-sm b-blue" data-speak="' + esc(ep.de) + '" data-speak-lang="de">▶ پخش صوتی</button></div></div></div>';
+    }
+    html += '<div style="display:flex;justify-content:space-between;align-items:center;">' +
+      '<button type="button" class="btn-sm b-dark" data-pod-page="' + Math.max(1, curPodPage - 1) + '">‹ قبلی</button>' +
+      '<b>صفحه پادکست ' + curPodPage + ' (نامحدود ∞)</b>' +
+      '<button type="button" class="btn-sm b-dark" data-pod-page="' + (curPodPage + 1) + '">بعدی ›</button>' +
+      '</div>';
+    box.innerHTML = html;
+  }
+
+  function renderEmails(box) {
+    const idx = curEmailPage;
+    const bodyTxt = 'Betreff: Anfrage #' + idx + ' – Niveau ' + curLvl + '\n\nSehr geehrte Damen und Herren,\n\nich möchte gern einen Termin vereinbaren und danke Ihnen im Voraus für eine kurze Rückmeldung.\n\nMit freundlichen Grüßen\nAsad';
+    box.innerHTML = levelBarHtml() +
+      '<div class="block-card"><strong>✉️ نمونه ایمیل رسمی #' + idx + ' (' + curLvl + ')</strong>' +
+        '<div class="email-box" style="margin-top:6px;">' + esc(bodyTxt) + '</div>' +
+        '<div style="display:flex;justify-content:space-between;align-items:center;margin-top:8px;">' +
+          '<button type="button" class="btn-sm b-dark" data-email-page="' + Math.max(1, curEmailPage - 1) + '">‹ قبلی</button>' +
+          '<b>نمونه ' + curEmailPage + ' (نامحدود ∞)</b>' +
+          '<button type="button" class="btn-sm b-dark" data-email-page="' + (curEmailPage + 1) + '">بعدی ›</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="block-card"><strong>✍️ سازنده ایمیل سفارشی</strong>' +
+        '<input type="text" id="eSub" placeholder="Betreff..." style="margin:6px 0;">' +
+        '<input type="text" id="eGr" placeholder="Guten Tag, / Sehr geehrte Frau ..." style="margin-bottom:6px;">' +
+        '<textarea id="eBd" placeholder="متن ایمیل..."></textarea>' +
+        '<input type="text" id="eSg" placeholder="Mit freundlichen Grüßen / Name" style="margin:6px 0;">' +
+        '<button type="button" class="btn-sm b-green" data-action="email-build">ساخت پیش‌نمایش</button>' +
+        '<div class="email-box" id="ePrev" style="margin-top:8px;">پیش‌نمایش ایمیل شما اینجا نمایش داده می‌شود.</div>' +
+      '</div>';
+  }
+
+  function renderNrw(box) {
+    const src = nrwExamMode ? nrwExamList : ALL_310_NRW;
+    const q = nrwQ.trim().toLowerCase();
+    const filtered = src.filter(it => (nrwExamMode || nrwCat === 'all' || it.cat === nrwCat) && (!q || it.q.toLowerCase().includes(q) || it.fa.toLowerCase().includes(q) || it.code.toLowerCase().includes(q)));
+    const perPage = 10;
+    const totalPages = Math.max(1, Math.ceil(filtered.length / perPage));
+    if (nrwPage > totalPages) nrwPage = totalPages;
+    const items = nrwExamMode ? filtered : filtered.slice((nrwPage - 1) * perPage, nrwPage * perPage);
+    let correct = 0;
+    src.forEach(it => { if (nrwPicked[it.code] === it.ans) correct++; });
+
+    let html = '<div class="block-card">' +
+      '<div class="search-row">' +
+        '<input type="text" id="nInp" value="' + esc(nrwQ) + '" placeholder="جستجو در ۳۱۰ سؤال (NRW-301, Düsseldorf, Rhein)...">' +
+        '<button type="button" class="btn-sm b-green" data-action="nrw-search">🔍 جستجو</button>' +
+        '<button type="button" class="btn-sm b-dark" data-action="nrw-reset">↺ ریست</button>' +
+      '</div>' +
+      '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+        '<button type="button" class="btn-sm ' + (!nrwExamMode && nrwCat === 'all' ? 'b-dark' : 'b-blue') + '" data-nrw-cat="all">همه (310)</button>' +
+        '<button type="button" class="btn-sm ' + (!nrwExamMode && nrwCat === 'nrw' ? 'b-dark' : 'b-teal') + '" data-nrw-cat="nrw">اختصاصی NRW (10)</button>' +
+        '<button type="button" class="btn-sm ' + (nrwExamMode ? 'b-dark' : 'b-green') + '" data-action="nrw-exam">🎯 آزمون ۳۳ سؤالی</button>' +
+      '</div>' +
+      '<div class="result-box">پاسخ درست: <b>' + correct + '</b> ' + (nrwExamMode ? ('از 33 ' + (correct >= 17 ? '✅ قبول' : '(حداقل ۱۷ لازم است)')) : ('• تعداد: ' + filtered.length)) + '</div>' +
+    '</div>';
+
+    items.forEach(it => {
+      const ch = nrwPicked[it.code];
+      html += '<div class="block-card">' +
+        '<div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;">' +
+          '<strong style="direction:ltr;text-align:left;"><span class="badge-tag">' + it.code + '</span>' + esc(it.q) + '</strong>' +
+          '<button type="button" class="btn-sm b-blue" data-speak="' + esc(it.q) + '" data-speak-lang="de">🔊 DE</button>' +
+        '</div>' +
+        '<div style="font-size:12.5px;color:#1e3a8a;margin:4px 0;">' + esc(it.fa) + '</div>';
+      it.opts.forEach((op, oi) => {
+        let cls = 'quiz-opt';
+        if (ch !== undefined) {
+          if (oi === it.ans) cls += ' right';
+          else if (oi === ch) cls += ' wrong';
+        }
+        html += '<div class="' + cls + '" style="direction:ltr;text-align:left;" data-nrw-code="' + it.code + '" data-nrw-opt="' + oi + '">' + esc(op) + '</div>';
+      });
+      html += '</div>';
+    });
+
+    if (!nrwExamMode && totalPages > 1) {
+      html += '<div style="display:flex;justify-content:space-between;align-items:center;">' +
+        '<button type="button" class="btn-sm b-dark" data-nrw-page="' + Math.max(1, nrwPage - 1) + '">‹ قبلی</button>' +
+        '<b>صفحه ' + nrwPage + ' از ' + totalPages + '</b>' +
+        '<button type="button" class="btn-sm b-dark" data-nrw-page="' + Math.min(totalPages, nrwPage + 1) + '">بعدی ›</button>' +
+        '</div>';
+    }
+    box.innerHTML = html;
+  }
+
+  function renderWorldClock(box) {
+    const now = new Date();
+    const fmt = tz => now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: tz });
+    box.innerHTML =
+      '<div class="grid-2">' +
+        '<div class="result-box">🇩🇪 برلین (آلمان): <b>' + fmt('Europe/Berlin') + '</b></div>' +
+        '<div class="result-box">🇦🇫 کابل (افغانستان): <b>' + fmt('Asia/Kabul') + '</b></div>' +
+        '<div class="result-box">🇮🇷 تهران (ایران): <b>' + fmt('Asia/Tehran') + '</b></div>' +
+        '<div class="result-box">🇬🇧 لندن: <b>' + fmt('Europe/London') + '</b></div>' +
+        '<div class="result-box">🇺🇸 نیویورک: <b>' + fmt('America/New_York') + '</b></div>' +
+        '<div class="result-box">🇯🇵 توکیو: <b>' + fmt('Asia/Tokyo') + '</b></div>' +
+        '<div class="result-box">🌍 UTC: <b>' + fmt('UTC') + '</b></div>' +
+      '</div>';
+  }
+
+  function tickClockChip() {
+    const el = document.getElementById('clockChip');
+    if (!el) return;
+    const now = new Date();
+    el.textContent = '🕒 Berlin: ' + now.toLocaleTimeString('en-GB', { timeZone: 'Europe/Berlin' }) + ' • Kabul: ' + now.toLocaleTimeString('en-GB', { timeZone: 'Asia/Kabul' });
+  }
+
+  /* ==========================================================================
+     CENTRALIZED EVENT DELEGATION (ZERO INLINE ONCLICK BUGS!)
+     ========================================================================== */
+  document.addEventListener('click', async e => {
+    const target = e.target.closest('button, [data-speak], [data-quiz-key], [data-nrw-code], [data-dict-fill]');
+    if (!target) return;
+
+    // 1. CEFR Level cards (A1–C2)
+    if (target.dataset.selectCefr) {
+      selectCefr(target.dataset.selectCefr);
+      return;
+    }
+
+    // 2. Inner level selector buttons inside workspace
+    if (target.dataset.innerLvl) {
+      curLvl = target.dataset.innerLvl;
+      curEvTopic = 0; curEvPage = 1; curLessonIdx = 0; curPodPage = 1; curEmailPage = 1;
+      openModule(activeModule, false);
+      return;
+    }
+
+    // 3. Open module buttons (nav pills, tabs, feature strip, dashboard)
+    if (target.dataset.openMod) {
+      openModule(target.dataset.openMod, true);
+      return;
+    }
+
+    // 4. Language switcher
+    if (target.dataset.setLang) {
+      setLang(target.dataset.setLang);
+      return;
+    }
+
+    // 5. TTS Speak
+    if (target.dataset.speak) {
+      speakText(target.dataset.speak, target.dataset.speakLang || 'de');
+      return;
+    }
+
+    // 6. Everyday translate button
+    if (target.dataset.trId && target.dataset.trTxt) {
+      const el = document.getElementById('evTr-' + target.dataset.trId);
+      if (el) {
+        el.style.display = 'block';
+        el.textContent = '⏳ در حال ترجمه...';
+        const tgt = curLang === 'de' ? 'fa' : curLang;
+        el.style.direction = LANG_META[tgt].dir;
+        el.textContent = await translateText(target.dataset.trTxt, 'de', tgt);
+      }
+      return;
+    }
+
+    // 7. Everyday topic & page
+    if (target.dataset.evTopic !== undefined) {
+      curEvTopic = Number(target.dataset.evTopic) || 0;
+      curEvPage = 1;
+      renderEveryday(document.getElementById('workspaceBody'));
+      return;
+    }
+    if (target.dataset.evPage !== undefined) {
+      curEvPage = Math.max(1, Number(target.dataset.evPage) || 1);
+      renderEveryday(document.getElementById('workspaceBody'));
+      return;
+    }
+
+    // 8. Lesson index
+    if (target.dataset.lessonIdx !== undefined) {
+      curLessonIdx = Number(target.dataset.lessonIdx) || 0;
+      renderLevels(document.getElementById('workspaceBody'));
+      return;
+    }
+
+    // 9. Dict quick chip fill
+    if (target.dataset.dictFill) {
+      const inp = document.getElementById('dQ');
+      if (inp) inp.value = target.dataset.dictFill;
+      runDict();
+      return;
+    }
+
+    // 10. Quiz option click
+    if (target.dataset.quizKey !== undefined) {
+      quizPicked[target.dataset.quizKey] = Number(target.dataset.quizOpt);
+      renderQuiz(document.getElementById('workspaceBody'));
+      return;
+    }
+
+    // 11. Podcast & Email pagination
+    if (target.dataset.podPage !== undefined) {
+      curPodPage = Math.max(1, Number(target.dataset.podPage) || 1);
+      renderPodcasts(document.getElementById('workspaceBody'));
+      return;
+    }
+    if (target.dataset.emailPage !== undefined) {
+      curEmailPage = Math.max(1, Number(target.dataset.emailPage) || 1);
+      renderEmails(document.getElementById('workspaceBody'));
+      return;
+    }
+
+    // 12. NRW filter, pagination & answer click
+    if (target.dataset.nrwCat) {
+      nrwExamMode = false;
+      nrwCat = target.dataset.nrwCat;
+      nrwPage = 1;
+      renderNrw(document.getElementById('workspaceBody'));
+      return;
+    }
+    if (target.dataset.nrwPage !== undefined) {
+      nrwPage = Math.max(1, Number(target.dataset.nrwPage) || 1);
+      renderNrw(document.getElementById('workspaceBody'));
+      return;
+    }
+    if (target.dataset.nrwCode) {
+      nrwPicked[target.dataset.nrwCode] = Number(target.dataset.nrwOpt);
+      renderNrw(document.getElementById('workspaceBody'));
+      return;
+    }
+
+    // 13. Named actions
+    const act = target.dataset.action;
+    if (act === 'close-workspace') {
+      closeWorkspace();
+    } else if (act === 'reopen-last') {
+      openModule(activeModule || 'levels', true);
+    } else if (act === 'dict-swap') {
+      const a = document.getElementById('dFrom');
+      const b = document.getElementById('dTo');
+      if (a && b) { const tmp = a.value; a.value = b.value; b.value = tmp; }
+    } else if (act === 'dict-run') {
+      runDict();
+    } else if (act === 'dict-speak') {
+      speakText(document.getElementById('dQ')?.value || '', document.getElementById('dFrom')?.value || 'de');
+    } else if (act === 'qt-to-de') {
+      const txt = (document.getElementById('qtIn1')?.value || '').trim();
+      const from = document.getElementById('qtFrom1')?.value || 'auto';
+      const out = document.getElementById('qtOut1');
+      if (txt && out) {
+        out.style.display = 'block';
+        out.textContent = '⏳ در حال ترجمه...';
+        out.textContent = await translateText(txt, from, 'de');
+      }
+    } else if (act === 'qt-speak-de') {
+      speakText(document.getElementById('qtOut1')?.textContent || document.getElementById('qtIn2')?.value || '', 'de');
+    } else if (act === 'qt-from-de') {
+      const txt = (document.getElementById('qtIn2')?.value || '').trim();
+      const to = document.getElementById('qtTo2')?.value || 'fa';
+      const out = document.getElementById('qtOut2');
+      if (txt && out) {
+        out.style.display = 'block';
+        out.textContent = '⏳ در حال ترجمه...';
+        out.style.direction = LANG_META[to].dir;
+        out.textContent = await translateText(txt, 'de', to);
+      }
+    } else if (act === 'qt-speak-other') {
+      const to = document.getElementById('qtTo2')?.value || 'fa';
+      speakText(document.getElementById('qtOut2')?.textContent || '', to);
+    } else if (act === 'solver-run') {
+      runSolver();
+    } else if (act === 'toggle-radio') {
+      if (radioPlaying) {
+        stopRadio();
+      } else {
+        radioPlaying = true;
+        const lines = [
+          'Willkommen zum deutschen Lernradio für das Niveau ' + curLvl + '!',
+          'Hören Sie aufmerksam zu und wiederholen Sie jeden Satz laut und deutlich.',
+          'Tägliches Hören und Sprechen führt Schritt für Schritt zum sicheren Erfolg.'
+        ];
+        const playOne = () => { speakText(lines[radioIdx % lines.length], 'de'); radioIdx++; };
+        playOne();
+        radioTimer = setInterval(playOne, 8000);
+      }
+      renderPodcasts(document.getElementById('workspaceBody'));
+    } else if (act === 'email-build') {
+      const prev = document.getElementById('ePrev');
+      if (prev) {
+        prev.textContent =
+          'Betreff: ' + (document.getElementById('eSub')?.value || 'Anfrage') + '\n\n' +
+          (document.getElementById('eGr')?.value || 'Guten Tag,') + '\n\n' +
+          (document.getElementById('eBd')?.value || '') + '\n\n' +
+          (document.getElementById('eSg')?.value || 'Mit freundlichen Grüßen');
+      }
+    } else if (act === 'nrw-search') {
+      nrwQ = document.getElementById('nInp')?.value || '';
+      nrwPage = 1;
+      renderNrw(document.getElementById('workspaceBody'));
+    } else if (act === 'nrw-reset') {
+      nrwExamMode = false; nrwCat = 'all'; nrwQ = ''; nrwPicked = {}; nrwPage = 1;
+      renderNrw(document.getElementById('workspaceBody'));
+    } else if (act === 'nrw-exam') {
+      nrwExamMode = true;
+      nrwPicked = {};
+      nrwExamList = [];
+      for (let i = 0; i < 30; i++) nrwExamList.push(ALL_310_NRW[(i * 10) % 300]);
+      for (let j = 300; j < 303; j++) nrwExamList.push(ALL_310_NRW[j]);
+      renderNrw(document.getElementById('workspaceBody'));
+    }
   });
 
-  if (!nrwExamMode && totalPages > 1) {
-    html += `<div style="display:flex;justify-content:space-between;align-items:center;">
-      <button type="button" class="btn-sm b-dark" onclick="nrwPage=Math.max(1,nrwPage-1);renderNrw(document.getElementById('workspaceBody'))">‹ قبلی</button>
-      <b>صفحه ${nrwPage} از ${totalPages}</b>
-      <button type="button" class="btn-sm b-dark" onclick="nrwPage=Math.min(${totalPages},nrwPage+1);renderNrw(document.getElementById('workspaceBody'))">بعدی ›</button>
-    </div>`;
-  }
-  box.innerHTML = html;
-}
+  /* Keyboard Enter support for dictionary input */
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && e.target && e.target.id === 'dQ') {
+      runDict();
+    }
+  });
 
-function startNrwExam() {
-  nrwExamMode = true;
-  nrwPicked = {};
-  nrwExamList = [];
-  for (let i = 0; i < 30; i++) nrwExamList.push(ALL_310_NRW[(i * 10) % 300]);
-  for (let j = 300; j < 303; j++) nrwExamList.push(ALL_310_NRW[j]);
-  renderNrw(document.getElementById('workspaceBody'));
-}
-
-function renderWorldClock(box) {
-  const now = new Date();
-  const fmt = tz => now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: tz });
-  box.innerHTML = `<div class="grid-2">
-    <div class="result-box">🇩🇪 برلین (آلمان): <b>${fmt('Europe/Berlin')}</b></div>
-    <div class="result-box">🇦🇫 کابل (افغانستان): <b>${fmt('Asia/Kabul')}</b></div>
-    <div class="result-box">🇮🇷 تهران (ایران): <b>${fmt('Asia/Tehran')}</b></div>
-    <div class="result-box">🇬🇧 لندن: <b>${fmt('Europe/London')}</b></div>
-    <div class="result-box">🇺🇸 نیویورک: <b>${fmt('America/New_York')}</b></div>
-    <div class="result-box">🇯🇵 توکیو: <b>${fmt('Asia/Tokyo')}</b></div>
-    <div class="result-box">🌍 UTC: <b>${fmt('UTC')}</b></div>
-  </div>`;
-}
-
-function tickClockChip() {
-  const el = document.getElementById('clockChip');
-  if (!el) return;
-  const now = new Date();
-  el.textContent = `🕒 Berlin: ${now.toLocaleTimeString('en-GB', { timeZone: 'Europe/Berlin' })} • Kabul: ${now.toLocaleTimeString('en-GB', { timeZone: 'Asia/Kabul' })}`;
-}
-
-window.addEventListener('DOMContentLoaded', () => {
-  const ocrInput = document.getElementById('ocrInput');
-  if (ocrInput) {
-    ocrInput.addEventListener('change', e => {
-      const file = e.target.files?.[0];
-      if (!file || !pendingOcr) return;
-      const { inputId, cb } = pendingOcr;
-      const el = document.getElementById(inputId);
-      if (el) el.value = '⏳ در حال اسکن متن...';
-      if (window.Tesseract && typeof window.Tesseract.recognize === 'function') {
-        window.Tesseract.recognize(file, 'deu+fas+ara+eng+tur')
-          .then(res => {
-            if (el) el.value = res?.data?.text?.trim() || '';
-            if (cb && typeof window[cb] === 'function') window[cb]();
-          })
-          .catch(() => { if (el) el.value = ''; });
-      }
-    });
-  }
+  /* Boot */
   tickClockChip();
   setInterval(tickClockChip, 1000);
-  openModule('everyday');
-});
+  openModule('everyday', false);
+})();
 </script>
 </body>
 </html>
